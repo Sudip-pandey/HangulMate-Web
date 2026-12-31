@@ -1,0 +1,249 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>chapter 16 어휘 · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word>b{font-size:28px}.word .en{color:#475569}.word .ne{color:#9f1239;font-weight:700}
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.crumb{color:#64748b;margin:18px 0}.crumb a{color:#312e81;font-weight:700;text-decoration:none}
+.head{display:flex;gap:18px;align-items:center}.tileword{background:#e0f2fe;color:#0369a1;font-size:30px;font-weight:900;border-radius:20px;padding:22px}
+.head h1{font-size:42px;margin:0}.head p{color:#64748b;margin:4px 0}
+.searchwrap{display:flex;gap:14px;align-items:center}.searchwrap input{max-width:560px}
+.word{position:relative}.word .spk{position:absolute;top:18px;right:18px;background:#ede9fe;border:0;border-radius:12px;padding:10px 12px;cursor:pointer}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;line-height:1.65;align-items:start}
+.def b{font-size:13px}.def .ko{color:#0f172a}.def .en2{color:#475569}.def .ne2{color:#9f1239}
+.gear{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:#4c1d95;color:#fff;border:0;font-size:26px;cursor:pointer;z-index:20}
+dialog{border:0;border-radius:22px;padding:28px;max-width:420px;width:90%}dialog label{display:block;margin:12px 0;font-weight:700}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="wrap"><div class="crumb"><a href="aahuie.html">Aahuie</a> / <a href="aahuie-book.html">book 어휘</a> / chapter 16</div>
+<div class="head"><div class="tileword">단어</div><div><h1>chapter 16</h1><p>36 words · ⚙ for meaning and text size</p></div></div>
+
+<div class="searchwrap"><input class="search" id="q" placeholder="Search Korean, English or Nepali"><span id="found"></span></div>
+<div class="wordgrid"><div class="word"><button class="spk" onclick="speak('아파트')">🔊</button>
+<span class="num">1</span> <b>아파트</b>
+<div class="en">apartment</div><div class="ne">अपार्टमेन्ट</div>
+<div class="def"><b>한국어</b><span class="ko">단독 주택에 살던 나는 지난달에 십오 층 아파트로 이사했다.</span>
+<b>English</b><span class="en2">A residential building made for many households to live independently in one tall, large building.</span>
+<b>नेपाली</b><span class="ne2">아파트: एउटै अग्लो र ठूलो भवनमा धेरै परिवारहरू स्वतन्त्र रूपमा बस्नका लागि बनाइएको आवासीय भवन।</span></div></div><div class="word"><button class="spk" onclick="speak('빌라')">🔊</button>
+<span class="num">2</span> <b>빌라</b>
+<div class="en">small apartment</div><div class="ne">सानो अपार्टमेन्ट</div>
+<div class="def"><b>한국어</b><span class="ko">다세대 주택이나 연립 주택 등의 여러 가구가 거주할 수 있는 공동 주택.</span>
+<b>English</b><span class="en2">An apartment complex where multiple households can live, such as a multi-family house or townhouse.</span>
+<b>नेपाली</b><span class="ne2">빌라: बहुपरिवार वा टाउनहाउस जस्तै धेरै परिवारहरू बस्न सक्ने अपार्टमेन्ट कम्प्लेक्स।</span></div></div><div class="word"><button class="spk" onclick="speak('주택')">🔊</button>
+<span class="num">3</span> <b>주택</b>
+<div class="en">house</div><div class="ne">घर</div>
+<div class="def"><b>한국어</b><span class="ko">사람이 살 수 있도록 만든 건물. 예: 우리는 옆 동네에 새롭게 지어진 주택으로 이사를 갔다.</span>
+<b>English</b><span class="en2">A building constructed for human habitation.</span>
+<b>नेपाली</b><span class="ne2">주택: मानिसहरू बस्नका लागि निर्माण गरिएको भवन।</span></div></div><div class="word"><button class="spk" onclick="speak('오피스텔')">🔊</button>
+<span class="num">4</span> <b>오피스텔</b>
+<div class="en">officetel</div><div class="ne">अफिसटेल</div>
+<div class="def"><b>한국어</b><span class="ko">그는 살던 집이 회사에서 너무 멀어서 역 근처 오피스텔로 이사했다.</span>
+<b>English</b><span class="en2">An office equipped with additional facilities such as a bedroom, a kitchen, a bathroom, etc.</span>
+<b>नेपाली</b><span class="ne2">오피스텔: सुत्ने कोठा, भान्छा, बाथरुम आदि थप सुविधाले सुसज्जित कार्यालय।</span></div></div><div class="word"><button class="spk" onclick="speak('기숙사')">🔊</button>
+<span class="num">5</span> <b>기숙사</b>
+<div class="en">dormitory</div><div class="ne">छात्रावास</div>
+<div class="def"><b>한국어</b><span class="ko">학교나 회사에서 학생이나 직원들이 자고 식사하는 등 생활을 할 수 있도록 제공하는 시설. 예: 여공들은 공장 기숙사에서 생활하며 열심히 일을 하였다.</span>
+<b>English</b><span class="en2">A facility provided by a school or company for students or employees to live in, including sleeping, eating, etc.</span>
+<b>नेपाली</b><span class="ne2">기숙사 | छात्रावास (डर्मिटरी) | विद्यार्थी वा कर्मचारीहरूका लागि सुत्ने, खाने आदि सुविधासहित बस्न विद्यालय वा कम्पनीद्वारा प्रदान गरिएको सुविधा।</span></div></div><div class="word"><button class="spk" onclick="speak('원룸')">🔊</button>
+<span class="num">6</span> <b>원룸</b>
+<div class="en">studio apartment</div><div class="ne">वन-रुम</div>
+<div class="def"><b>한국어</b><span class="ko">방 하나가 침실, 거실, 부엌, 식당의 기능을 모두 하는 집. 예: 나는 집에서 독립하기 위해 원룸을 알아보러 다녔다.</span>
+<b>English</b><span class="en2">A house in which one room functions as a bedroom, living room, and kitchen. </span>
+<b>नेपाली</b><span class="ne2">원룸: एउटै कोठाले सुत्ने कोठा, लिभिङ रुम र भान्छाको रूपमा काम गर्ने घर।</span></div></div><div class="word"><button class="spk" onclick="speak('고시원')">🔊</button>
+<span class="num">7</span> <b>고시원</b>
+<div class="en">goshiwon (a small room typically rented by students)</div><div class="ne">goshiwon (विद्यार्थीहरूले भाडामा लिने सानो कोठा)</div>
+<div class="def"><b>한국어</b><span class="ko">공부하고 잠을 잘 수 있도록 시설을 갖추고, 시험을 준비하는 사람들에게 월세를 받고 빌려주는 방.</span>
+<b>English</b><span class="en2">A house with studying and sleeping facilities, whose rooms are rented out to people preparing for examinations, for a monthly rent.</span>
+<b>नेपाली</b><span class="ne2">고시원: अध्ययन गर्ने र सुत्ने सुविधाहरू भएको घर, जसका कोठाहरू परीक्षाको तयारी गरिरहेका मानिसहरूलाई मासिक भाडामा दिइन्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('부동산에 가다')">🔊</button>
+<span class="num">8</span> <b>부동산에 가다</b>
+<div class="en">to go to a real estate agency</div><div class="ne">घरजग्गा एजेन्सीमा जानु</div>
+<div class="def"><b>한국어</b><span class="ko">부동산에 가다</span>
+<b>English</b><span class="en2">to go to a real estate agency</span>
+<b>नेपाली</b><span class="ne2">부동산에 가다: घरजग्गा कारोबार गर्ने एजेन्सीमा जानु।</span></div></div><div class="word"><button class="spk" onclick="speak('집을 알아보다')">🔊</button>
+<span class="num">9</span> <b>집을 알아보다</b>
+<div class="en">to look for a house</div><div class="ne">घर खोज्नु</div>
+<div class="def"><b>한국어</b><span class="ko">집을 알아보다</span>
+<b>English</b><span class="en2">to look for a house</span>
+<b>नेपाली</b><span class="ne2">집을 알아보다: बस्नका लागि घर खोज्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('집을 보다')">🔊</button>
+<span class="num">10</span> <b>집을 보다</b>
+<div class="en">to view a house</div><div class="ne">घर हेर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">집을 보다</span>
+<b>English</b><span class="en2">to view a house</span>
+<b>नेपाली</b><span class="ne2">집을 보다: बस्नयोग्य घरको अवलोकन गर्नु वा हेर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('계약하다')">🔊</button>
+<span class="num">11</span> <b>계약하다</b>
+<div class="en">to sign the contract</div><div class="ne">सम्झौता पत्रमा हस्ताक्षर गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">돈을 주고받는 거래에서 서로 지켜야 할 의무나 책임을 문서에 적어 약속하다.</span>
+<b>English</b><span class="en2">To agree on and specify mutual obligations or accountabilities in a document, in a transaction where money is exchanged.</span>
+<b>नेपाली</b><span class="ne2">계약하다: पैसाको कारोबार हुने लेनदेनमा पारस्परिक दायित्व वा जिम्मेवारीहरूलाई कागजातमा सहमति जनाएर तोक्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('계약금을 내다')">🔊</button>
+<span class="num">12</span> <b>계약금을 내다</b>
+<div class="en">to pay the holding deposit</div><div class="ne">बैना रकम तिर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">계약금을 내다</span>
+<b>English</b><span class="en2">to pay the holding deposit</span>
+<b>नेपाली</b><span class="ne2">계약금을 내다: घर वा कोठा भाडामा लिँदा वा कुनै सामान किन्दा पक्का गर्नका लागि सुरुमा दिइने रकम तिर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('이사하다')">🔊</button>
+<span class="num">13</span> <b>이사하다</b>
+<div class="en">to move</div><div class="ne">सर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">이사하다</span>
+<b>English</b><span class="en2">to move</span>
+<b>नेपाली</b><span class="ne2">이사하다: आफू बसिरहेको ठाउँ छोडेर अर्को ठाउँमा गएर बस्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('부탁')">🔊</button>
+<span class="num">14</span> <b>부탁</b>
+<div class="en">favor</div><div class="ne">अनुरोध</div>
+<div class="def"><b>한국어</b><span class="ko">어떤 일을 해 달라고 하거나 맡김. 예: 민준이는 돈을 좀 빌려 달라는 승규의 부탁을 냉정하게 거절했다.</span>
+<b>English</b><span class="en2">The act of asking someone to do something or entrusting someone with something.</span>
+<b>नेपाली</b><span class="ne2">부탁: अरू कसैलाई केही काम गरिदिन आग्रह गर्नु वा कुनै कामको जिम्मेवारी सुम्पनु।</span></div></div><div class="word"><button class="spk" onclick="speak('월세')">🔊</button>
+<span class="num">15</span> <b>월세</b>
+<div class="en">monthly rent</div><div class="ne">मासिक भाडा</div>
+<div class="def"><b>한국어</b><span class="ko">다달이 집이나 방을 빌려 쓰는 것. 또는 그 돈. 예: 나는 돈이 없어서 세 달째 월세를 못 내고 있다.</span>
+<b>English</b><span class="en2">The act of renting a house or room on a monthly basis; money spent on renting a house or room on a monthly basis.
+</span>
+<b>नेपाली</b><span class="ne2">월세: घर वा कोठा भाडामा लिएबापत हरेक महिना तिर्नुपर्ने रकम वा त्यसरी भाडामा बस्ने प्रक्रिया।</span></div></div><div class="word"><button class="spk" onclick="speak('보증금')">🔊</button>
+<span class="num">16</span> <b>보증금</b>
+<div class="en">security deposit</div><div class="ne">धरौटी रकम</div>
+<div class="def"><b>한국어</b><span class="ko">돈을 빌릴 때 전체 금액에서 일부를 떼어 돈을 빌려주는 사람에게 담보로 미리 주는 돈. 예: 아저씨는 보증금을 마련해 왔으니 약속한 돈을 빌려 달라고 사정했다.</span>
+<b>English</b><span class="en2">When borrowing money, the portion of the borrowed money given back in advance to the lender as a security deposit.</span>
+<b>नेपाली</b><span class="ne2">보증금: घर वा कोठा भाडामा लिँदा वा ऋण लिँदा सुरक्षाको रूपमा घरधनी वा साहुलाई सुरुमा बुझाउने रकम।</span></div></div><div class="word"><button class="spk" onclick="speak('구하다')">🔊</button>
+<span class="num">17</span> <b>구하다</b>
+<div class="en">to find</div><div class="ne">पाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">필요한 것을 얻으려고 찾다. 또는 찾아서 얻다. 예: 요즘은 불경기라 직장을 구하기가 힘들다.</span>
+<b>English</b><span class="en2">To look for something needed, or obtain it.</span>
+<b>नेपाली</b><span class="ne2">구하다: आफूलाई आवश्यक परेको कुरा खोज्नु वा प्राप्त गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('끝나다')">🔊</button>
+<span class="num">18</span> <b>끝나다</b>
+<div class="en">to expire/end</div><div class="ne">सकिनु</div>
+<div class="def"><b>한국어</b><span class="ko">일이 마지막까지 이루어지다. 예: 영화가 끝나자 극장의 불이 다시 환하게 켜졌다.</span>
+<b>English</b><span class="en2">For something to be completed until the end.
+</span>
+<b>नेपाली</b><span class="ne2">끝나다: कुनै काम वा घटना अन्त्यसम्म पुगेर पूरा हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('편하다')">🔊</button>
+<span class="num">19</span> <b>편하다</b>
+<div class="en">to be comfortable</div><div class="ne">आरामदायी हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">몸이나 마음이 괴롭지 않고 좋다. 예: 시험이 끝나고 며칠 동안은 마음 편하게 그저 놀았다.</span>
+<b>English</b><span class="en2">The state of one&#x27;s body or mind being good, neither sick, nor troubled.</span>
+<b>नेपाली</b><span class="ne2">편하다: शरीर वा मनमा कुनै रोग वा समस्या नभई आरामदायी अवस्थामा हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('넓다')">🔊</button>
+<span class="num">20</span> <b>넓다</b>
+<div class="en">to be spacious</div><div class="ne">फराकिलो हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">면이나 바닥 등의 면적이 크다. 예: 그는 넓은 이마를 가리려고 앞머리를 내렸다.</span>
+<b>English</b><span class="en2">The size of the surface, floor, etc., being large.</span>
+<b>नेपाली</b><span class="ne2">넓다: सतह, कोठा वा ठाउँको क्षेत्रफल ठूलो हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('깨끗하다')">🔊</button>
+<span class="num">21</span> <b>깨끗하다</b>
+<div class="en">to be clean</div><div class="ne">सफा हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">사물이 더럽지 않다. 예: 아이는 흙먼지에 더러워진 손을 깨끗하게 씻었다.</span>
+<b>English</b><span class="en2">Not dirty.</span>
+<b>नेपाली</b><span class="ne2">깨끗하다: फोहोर नभई सफा हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('조용하다')">🔊</button>
+<span class="num">22</span> <b>조용하다</b>
+<div class="en">to be quiet</div><div class="ne">शान्त हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">아무 소리도 들리지 않다. 예: 사장님의 한 마디에 직원들은 쥐 죽은 듯이 조용해졌다.</span>
+<b>English</b><span class="en2">No sound being heard</span>
+<b>नेपाली</b><span class="ne2">조용하다: कुनै आवाज नसुनिने वा शान्त वातावरण हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('집')">🔊</button>
+<span class="num">23</span> <b>집</b>
+<div class="en">house</div><div class="ne">घर</div>
+<div class="def"><b>한국어</b><span class="ko">저는 집에 갑니다.</span>
+<b>English</b><span class="en2">A structure built by a human or animal to serve as protection from cold, heat, etc., and as a place to live in. A unit of counting houses built by humans or animals to live in. Example: I am going home.</span>
+<b>नेपाली</b><span class="ne2">집 | घर | चिसो, गर्मी आदिबाट बच्न र बस्नका लागि मानिस वा जनावरले बनाएको संरचना। उदाहरण: म घर जान्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('방')">🔊</button>
+<span class="num">24</span> <b>방</b>
+<div class="en">room</div><div class="ne">कोठा</div>
+<div class="def"><b>한국어</b><span class="ko">사람이 살거나 일을 하기 위해 벽을 둘러서 막은 공간. 예: 새로 이사한 집은 방이 세 개 있는 집이다.</span>
+<b>English</b><span class="en2">A space enclosed by walls for residential or business purposes.</span>
+<b>नेपाली</b><span class="ne2">방 | कोठा | आवासीय वा व्यावसायिक प्रयोजनका लागि भित्ताहरूले घेरिएको ठाउँ।</span></div></div><div class="word"><button class="spk" onclick="speak('좁다')">🔊</button>
+<span class="num">25</span> <b>좁다</b>
+<div class="en">to be narrow/small</div><div class="ne">साँगुरो हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">면이나 바닥 등의 면적이 작다. 예: 여기는 주차장이 좁아서 큰 차는 들어갈 수가 없다.</span>
+<b>English</b><span class="en2">A surface, floor, etc., being small in size.</span>
+<b>नेपाली</b><span class="ne2">좁다: सतह वा ठाउँको क्षेत्रफल सानो हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('더럽다')">🔊</button>
+<span class="num">26</span> <b>더럽다</b>
+<div class="en">to be dirty</div><div class="ne">फोहोर हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">때나 찌꺼기가 묻어 있어 깨끗하지 못하거나 지저분하다. 예: 오염된 더러운 물을 마시면 여러 가지 병에 걸릴 위험이 있다.</span>
+<b>English</b><span class="en2">Dirty or filthy due to dirt or residue.
+</span>
+<b>नेपाली</b><span class="ne2">더럽다: फोहोर वा मैलो जम्मा भएर सफा नहुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('시끄럽다')">🔊</button>
+<span class="num">27</span> <b>시끄럽다</b>
+<div class="en">to be noisy</div><div class="ne">हल्ला हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">나는 옆집에서 들리는 시끄러운 노랫소리 때문에 잠을 설쳤다.</span>
+<b>English</b><span class="en2">Unpleasantly loud and noisy. Messy because of a trouble or problem.</span>
+<b>नेपाली</b><span class="ne2">시끄럽다: कानलाई अप्रिय लाग्ने गरी धेरै हल्ला हुनु वा समस्याका कारण वातावरण अशान्त हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('편리하다')">🔊</button>
+<span class="num">28</span> <b>편리하다</b>
+<div class="en">to be convenient</div><div class="ne">सुविधाजनक हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">이용하기 쉽고 편하다.</span>
+<b>English</b><span class="en2">Easy and comfortable to use.</span>
+<b>नेपाली</b><span class="ne2">편리하다: कुनै कुरा प्रयोग गर्न सजिलो र आरामदायी हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('좋다')">🔊</button>
+<span class="num">29</span> <b>좋다</b>
+<div class="en">to be good</div><div class="ne">राम्रो हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">어떤 것의 성질이나 내용 등이 훌륭하여 만족할 만하다. 예: 날씨가 좋습니다.</span>
+<b>English</b><span class="en2">Excellent and satisfactory in features and content. Example: The weather is good.</span>
+<b>नेपाली</b><span class="ne2">좋다: गुण वा विशेषताका आधारमा उत्कृष्ट र सन्तोषजनक हुनु। उदाहरण: मौसम राम्रो छ।</span></div></div><div class="word"><button class="spk" onclick="speak('많다')">🔊</button>
+<span class="num">30</span> <b>많다</b>
+<div class="en">to be many</div><div class="ne">धेरै हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">수나 양, 정도 등이 일정한 기준을 넘다. 예: 승규는 장난기가 많은 개구쟁이이다.</span>
+<b>English</b><span class="en2">A number, amount, etc., exceeding a certain standard.</span>
+<b>नेपाली</b><span class="ne2">많다: कुनै निश्चित मापदण्डभन्दा सङ्ख्या, मात्रा आदि बढी हुनु हो।</span></div></div><div class="word"><button class="spk" onclick="speak('교통')">🔊</button>
+<span class="num">31</span> <b>교통</b>
+<div class="en">transportation</div><div class="ne">यातायात</div>
+<div class="def"><b>한국어</b><span class="ko">자동차, 기차, 배, 비행기 등의 탈것을 이용하여 사람이나 짐이 오고 가는 일. 예: 교통이 복잡합니다.</span>
+<b>English</b><span class="en2">The act of carrying passengers or cargo by using vehicles such as cars, trains, ships, airplanes, etc. Example: The traffic is heavy.</span>
+<b>नेपाली</b><span class="ne2">교통: गाडी, रेल, पानीजहाज वा हवाईजहाज जस्ता साधन प्रयोग गरेर मानिस वा सामान ओसारपसार गर्ने कार्य। उदाहरण: यातायात व्यस्त छ।</span></div></div><div class="word"><button class="spk" onclick="speak('전망')">🔊</button>
+<span class="num">32</span> <b>전망</b>
+<div class="en">view</div><div class="ne">दृश्य</div>
+<div class="def"><b>한국어</b><span class="ko">어떤 곳을 멀리 바라봄. 또는 멀리 바라보이는 경치. 예: 사무실 앞에 건물이 새로 들어서서 전망을 가려 버렸다.</span>
+<b>English</b><span class="en2">The act of looking at a distance, or a view that is seen from a distance.</span>
+<b>नेपाली</b><span class="ne2">전망: टाढासम्मको दृश्य हेर्ने कार्य वा टाढाबाट देखिने दृश्य।</span></div></div><div class="word"><button class="spk" onclick="speak('편의 시설')">🔊</button>
+<span class="num">33</span> <b>편의 시설</b>
+<div class="en">facilities</div><div class="ne">सुविधाहरू</div>
+<div class="def"><b>한국어</b><span class="ko">편의 시설</span>
+<b>English</b><span class="en2">facilities</span>
+<b>नेपाली</b><span class="ne2">편의 시설: मानिसहरूलाई दैनिक जीवनमा सजिलो बनाउन उपलब्ध गराइएका सुविधाहरू।</span></div></div><div class="word"><button class="spk" onclick="speak('불편하다')">🔊</button>
+<span class="num">34</span> <b>불편하다</b>
+<div class="en">to be inconvenient</div><div class="ne">असुविधाजनक हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">이용하기에 편리하지 않다.</span>
+<b>English</b><span class="en2">Inconvenient to use something.</span>
+<b>नेपाली</b><span class="ne2">불편하다: कुनै कुरा प्रयोग गर्दा वा काम गर्दा अप्ठ्यारो वा असुविधा हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('나쁘다')">🔊</button>
+<span class="num">35</span> <b>나쁘다</b>
+<div class="en">to be bad</div><div class="ne">नराम्रो हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">좋지 아니하다. 예: 날씨가 나쁩니다.</span>
+<b>English</b><span class="en2">Not good. Example: The weather is bad.</span>
+<b>नेपाली</b><span class="ne2">나쁘다: गुण वा अवस्था राम्रो नहुनु। उदाहरण: मौसम नराम्रो छ।</span></div></div><div class="word"><button class="spk" onclick="speak('부족하다')">🔊</button>
+<span class="num">36</span> <b>부족하다</b>
+<div class="en">to be lacking</div><div class="ne">अपुग हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">필요한 양이나 기준에 모자라거나 넉넉하지 않다.</span>
+<b>English</b><span class="en2">Not enough or less than what is needed.</span>
+<b>नेपाली</b><span class="ne2">부족하다: आवश्यक मात्राभन्दा कम हुनु वा अपुग हुनु।</span></div></div></div></div>
+<button class="gear" onclick="document.getElementById('set').showModal()">⚙</button>
+<dialog id="set"><h3>Settings · सेटिङ</h3>
+<label><input type="checkbox" checked onchange="toggle('.ne',this.checked)"> Show meaning</label>
+<label><input type="checkbox" checked onchange="toggle('.en',this.checked)"> Show English</label>
+<label><input type="checkbox" checked onchange="toggle('.def',this.checked)"> Show details</label>
+<p>Text size <button onclick="ts(-10)">A−</button> <span id="tsp">100%</span> <button onclick="ts(10)">A+</button></p>
+<p>가나다 abc कखग</p><button onclick="location.reload()">Reset</button>
+<button onclick="document.getElementById('set').close()">Close</button></dialog>
+<script>
+function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}
+function toggle(sel,show){document.querySelectorAll(sel).forEach(e=>e.style.display=show?'':'none');}
+let size=100;function ts(d){size+=d;document.getElementById('tsp').textContent=size+'%';document.querySelector('.wordgrid').style.fontSize=size+'%';}
+document.getElementById('q').addEventListener('input',e=>{let n=0;document.querySelectorAll('.word').forEach(r=>{const ok=r.textContent.toLowerCase().includes(e.target.value.toLowerCase());r.style.display=ok?'block':'none';if(ok)n++;});document.getElementById('found').textContent=e.target.value?n+' found':'';});
+</script><footer>HangulMate · Korean · English · नेपाली</footer></body></html>

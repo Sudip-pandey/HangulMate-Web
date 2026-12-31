@@ -1,0 +1,202 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Chapter 50 Meaning · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+
+
+
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px;align-items:stretch}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word .num{display:inline-block;background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:999px;padding:4px 12px;font-size:15px;vertical-align:middle}
+.word>b{font-size:28px;vertical-align:middle;margin:0 6px}
+.word button{display:inline-block;width:auto;max-width:54px;border:1px solid #ddd6fe;background:#f5f3ff;border-radius:999px;padding:6px 12px;cursor:pointer;font-size:16px;vertical-align:middle}
+.word .en{color:#475569;margin-top:8px;font-size:16px}
+.word .ne{color:#9f1239;font-weight:700;font-size:17px;margin-top:2px}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;font-size:15px;line-height:1.65;align-items:start}
+.def b{color:#312e81;font-size:14px;font-weight:800;white-space:nowrap;padding-top:2px}
+.def span{min-width:0;overflow-wrap:break-word}
+@media(max-width:700px){.wordgrid{grid-template-columns:1fr}}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="band" style="background:#ffe4e6"><div class="band-in"><span class="badge">HangulMate</span><h1>Chapter 50 Meaning</h1><p>산림 자원 조성 · 38 words · explanation</p><div class="ko">뜻</div></div></div><div class="wrap"><input class="search" placeholder="Search Korean / English / नेपाली" oninput="document.querySelectorAll('.word').forEach(r=>r.style.display=r.textContent.toLowerCase().includes(this.value.toLowerCase())?'block':'none')"><div class="wordgrid"><div class="word"><span class="num">1</span> <b>나무</b> <button onclick="speak('나무')">🔊</button>
+<div class="en">tree</div><div class="ne">रुख</div>
+<div class="def"><b>한국어</b><span>나무 — 그럼 내가 보여 줄 테니까 잘 보세요. 먼저 나무의 아랫부분에 있는 가지는 이렇게 위로 올려서 밴드로 묶어야 돼요.</span>
+<b>English</b><span>나무 means tree.</span>
+<b>नेपाली</b><span>나무 भनेको रुख हो।</span></div></div><div class="word"><span class="num">2</span> <b>잎</b> <button onclick="speak('잎')">🔊</button>
+<div class="en">leaf</div><div class="ne">पात</div>
+<div class="def"><b>한국어</b><span>잎 — 잎 입니다.</span>
+<b>English</b><span>잎 means leaf.</span>
+<b>नेपाली</b><span>잎 भनेको पात हो।</span></div></div><div class="word"><span class="num">3</span> <b>가지</b> <button onclick="speak('가지')">🔊</button>
+<div class="en">branch</div><div class="ne">हाँगा</div>
+<div class="def"><b>한국어</b><span>가지 — 그럼 내가 보여 줄 테니까 잘 보세요. 먼저 나무의 아랫부분에 있는 가지는 이렇게 위로 올려서 밴드로 묶어야 돼요.</span>
+<b>English</b><span>가지 means branch.</span>
+<b>नेपाली</b><span>가지 भनेको हाँगा हो।</span></div></div><div class="word"><span class="num">4</span> <b>줄기</b> <button onclick="speak('줄기')">🔊</button>
+<div class="en">trunk</div><div class="ne">काण्ड</div>
+<div class="def"><b>한국어</b><span>줄기 — 줄기 입니다.</span>
+<b>English</b><span>줄기 means trunk.</span>
+<b>नेपाली</b><span>줄기 भनेको काण्ड हो।</span></div></div><div class="word"><span class="num">5</span> <b>뿌리</b> <button onclick="speak('뿌리')">🔊</button>
+<div class="en">root</div><div class="ne">जरा</div>
+<div class="def"><b>한국어</b><span>뿌리 — 밴드로 묶었으면 삽으로 나무 주변을 동글게 파다가 잔뿌리가 나오면 뿌리 가위로 잘라요. 그리고 마대로 한 번 감은 후에 밴드로 다시 감아야 하는데요. 내가 밴드를 당길 테니까 민민아웅 씨가 한번 감아 볼래요?</span>
+<b>English</b><span>뿌리 means root.</span>
+<b>नेपाली</b><span>뿌리 भनेको जरा हो।</span></div></div><div class="word"><span class="num">6</span> <b>톱</b> <button onclick="speak('톱')">🔊</button>
+<div class="en">saw</div><div class="ne">आरी</div>
+<div class="def"><b>한국어</b><span>톱 — 네. 체인톱을 챙겼지요? 참, 말뚝도 가져가야 돼요. 톱질을 하다 보면 나무가 움직일 수 있으니까요.</span>
+<b>English</b><span>톱 means saw.</span>
+<b>नेपाली</b><span>톱 भनेको आरी हो।</span></div></div><div class="word"><span class="num">7</span> <b>뿌리 가위</b> <button onclick="speak('뿌리 가위')">🔊</button>
+<div class="en">root shears</div><div class="ne">जरा काट्ने कैंची</div>
+<div class="def"><b>한국어</b><span>뿌리 가위 — 밴드로 묶었으면 삽으로 나무 주변을 동글게 파다가 잔뿌리가 나오면 뿌리 가위로 잘라요. 그리고 마대로 한 번 감은 후에 밴드로 다시 감아야 하는데요. 내가 밴드를 당길 테니까 민민아웅 씨가 한번 감아 볼래요?</span>
+<b>English</b><span>뿌리 가위 means root shears.</span>
+<b>नेपाली</b><span>뿌리 가위 भनेको जरा काट्ने कैंची हो।</span></div></div><div class="word"><span class="num">8</span> <b>마대</b> <button onclick="speak('마대')">🔊</button>
+<div class="en">burlap bag</div><div class="ne">जुटको बोरा</div>
+<div class="def"><b>한국어</b><span>마대 — 밴드로 묶었으면 삽으로 나무 주변을 동글게 파다가 잔뿌리가 나오면 뿌리 가위로 잘라요. 그리고 마대로 한 번 감은 후에 밴드로 다시 감아야 하는데요. 내가 밴드를 당길 테니까 민민아웅 씨가 한번 감아 볼래요?</span>
+<b>English</b><span>마대 means burlap bag.</span>
+<b>नेपाली</b><span>마대 भनेको जुटको बोरा हो।</span></div></div><div class="word"><span class="num">9</span> <b>소형 굴착기</b> <button onclick="speak('소형 굴착기')">🔊</button>
+<div class="en">small excavator</div><div class="ne">सानो एक्स्काभेटर</div>
+<div class="def"><b>한국어</b><span>소형 굴착기 — 소형 굴착기 입니다.</span>
+<b>English</b><span>소형 굴착기 means small excavator.</span>
+<b>नेपाली</b><span>소형 굴착기 भनेको सानो एक्स्काभेटर हो।</span></div></div><div class="word"><span class="num">10</span> <b>나무 밑동 지름의 2~3배 정도 거리에 원을 그려요.</b> <button onclick="speak('나무 밑동 지름의 2~3배 정도 거리에 원을 그려요.')">🔊</button>
+<div class="en">Draw a circle about 2-3 times the diameter of the tree base.</div><div class="ne">रुखको फेदको व्यासभन्दा करिब 2-3 गुणा टाढा गोलो घेरा कोर्नुहोस्।</div>
+<div class="def"><b>한국어</b><span>나무 밑동 지름의 2~3배 정도 거리에 원을 그려요. — 나무 밑동 지름의 2~3배 정도 거리에 원을 그려요. 입니다.</span>
+<b>English</b><span>나무 밑동 지름의 2~3배 정도 거리에 원을 그려요. means Draw a circle about 2-3 times the diameter of the tree base..</span>
+<b>नेपाली</b><span>나무 밑동 지름의 2~3배 정도 거리에 원을 그려요. भनेको रुखको फेदको व्यासभन्दा करिब 2-3 गुणा टाढा गोलो घेरा कोर्नुहोस्। हो।</span></div></div><div class="word"><span class="num">11</span> <b>삽으로 원을 따라 땅을 파요.</b> <button onclick="speak('삽으로 원을 따라 땅을 파요.')">🔊</button>
+<div class="en">Dig around the circle with a shovel.</div><div class="ne">बेल्चाले घेराको वरिपरि खन्नुहोस्।</div>
+<div class="def"><b>한국어</b><span>삽으로 원을 따라 땅을 파요. — 삽으로 원을 따라 땅을 파요. 입니다.</span>
+<b>English</b><span>삽으로 원을 따라 땅을 파요. means Dig around the circle with a shovel..</span>
+<b>नेपाली</b><span>삽으로 원을 따라 땅을 파요. भनेको बेल्चाले घेराको वरिपरि खन्नुहोस्। हो।</span></div></div><div class="word"><span class="num">12</span> <b>뿌리 가위로 잔뿌리를 정리해요.</b> <button onclick="speak('뿌리 가위로 잔뿌리를 정리해요.')">🔊</button>
+<div class="en">Trim the fine roots with root shears.</div><div class="ne">जरा काट्ने कैंचीले मसिना जरा काट्नुहोस्।</div>
+<div class="def"><b>한국어</b><span>뿌리 가위로 잔뿌리를 정리해요. — 뿌리 가위로 잔뿌리를 정리해요. 입니다.</span>
+<b>English</b><span>뿌리 가위로 잔뿌리를 정리해요. means Trim the fine roots with root shears..</span>
+<b>नेपाली</b><span>뿌리 가위로 잔뿌리를 정리해요. भनेको जरा काट्ने कैंचीले मसिना जरा काट्नुहोस्। हो।</span></div></div><div class="word"><span class="num">13</span> <b>분(뿌리의 덩어리)을 동글게 만들어요.</b> <button onclick="speak('분(뿌리의 덩어리)을 동글게 만들어요.')">🔊</button>
+<div class="en">Shape the root ball into a round form.</div><div class="ne">जराको डल्लोलाई गोलो आकार दिनुहोस्।</div>
+<div class="def"><b>한국어</b><span>분(뿌리의 덩어리)을 동글게 만들어요. — 분(뿌리의 덩어리)을 동글게 만들어요. 입니다.</span>
+<b>English</b><span>분(뿌리의 덩어리)을 동글게 만들어요. means Shape the root ball into a round form..</span>
+<b>नेपाली</b><span>분(뿌리의 덩어리)을 동글게 만들어요. भनेको जराको डल्लोलाई गोलो आकार दिनुहोस्। हो।</span></div></div><div class="word"><span class="num">14</span> <b>분을 마대로 한 번 감아요.</b> <button onclick="speak('분을 마대로 한 번 감아요.')">🔊</button>
+<div class="en">Wrap the ball once with burlap.</div><div class="ne">जुटले डल्लोलाई एक पटक बेर्नुहोस्।</div>
+<div class="def"><b>한국어</b><span>분을 마대로 한 번 감아요. — 분을 마대로 한 번 감아요. 입니다.</span>
+<b>English</b><span>분을 마대로 한 번 감아요. means Wrap the ball once with burlap..</span>
+<b>नेपाली</b><span>분을 마대로 한 번 감아요. भनेको जुटले डल्लोलाई एक पटक बेर्नुहोस्। हो।</span></div></div><div class="word"><span class="num">15</span> <b>밴드로 분(뿌리의 덩어리)을 여러 번 감아요.</b> <button onclick="speak('밴드로 분(뿌리의 덩어리)을 여러 번 감아요.')">🔊</button>
+<div class="en">Wrap the ball several times with a band.</div><div class="ne">ब्यान्डले डल्लोलाई धेरै पटक बेर्नुहोस्।</div>
+<div class="def"><b>한국어</b><span>밴드로 분(뿌리의 덩어리)을 여러 번 감아요. — 밴드로 분(뿌리의 덩어리)을 여러 번 감아요. 입니다.</span>
+<b>English</b><span>밴드로 분(뿌리의 덩어리)을 여러 번 감아요. means Wrap the ball several times with a band..</span>
+<b>नेपाली</b><span>밴드로 분(뿌리의 덩어리)을 여러 번 감아요. भनेको ब्यान्डले डल्लोलाई धेरै पटक बेर्नुहोस्। हो।</span></div></div><div class="word"><span class="num">16</span> <b>아랫부분</b> <button onclick="speak('아랫부분')">🔊</button>
+<div class="en">lower part</div><div class="ne">तल्लो भाग</div>
+<div class="def"><b>한국어</b><span>아랫부분 — 그럼 내가 보여 줄 테니까 잘 보세요. 먼저 나무의 아랫부분에 있는 가지는 이렇게 위로 올려서 밴드로 묶어야 돼요.</span>
+<b>English</b><span>아랫부분 means lower part.</span>
+<b>नेपाली</b><span>아랫부분 भनेको तल्लो भाग हो।</span></div></div><div class="word"><span class="num">17</span> <b>표시하다</b> <button onclick="speak('표시하다')">🔊</button>
+<div class="en">to mark</div><div class="ne">चिन्ह लगाउनु</div>
+<div class="def"><b>한국어</b><span>표시하다 — 표시하다 입니다.</span>
+<b>English</b><span>표시하다 means to mark.</span>
+<b>नेपाली</b><span>표시하다 भनेको चिन्ह लगाउनु हो।</span></div></div><div class="word"><span class="num">18</span> <b>잔뿌리</b> <button onclick="speak('잔뿌리')">🔊</button>
+<div class="en">fine roots</div><div class="ne">मसिना जरा</div>
+<div class="def"><b>한국어</b><span>잔뿌리 — 밴드로 묶었으면 삽으로 나무 주변을 동글게 파다가 잔뿌리가 나오면 뿌리 가위로 잘라요. 그리고 마대로 한 번 감은 후에 밴드로 다시 감아야 하는데요. 내가 밴드를 당길 테니까 민민아웅 씨가 한번 감아 볼래요?</span>
+<b>English</b><span>잔뿌리 means fine roots.</span>
+<b>नेपाली</b><span>잔뿌리 भनेको मसिना जरा हो।</span></div></div><div class="word"><span class="num">19</span> <b>분</b> <button onclick="speak('분')">🔊</button>
+<div class="en">root ball</div><div class="ne">जराको डल्लो</div>
+<div class="def"><b>한국어</b><span>분 — 오늘은 분 감기 작업을 합시다. 해 본 적 있어요?</span>
+<b>English</b><span>분 means root ball.</span>
+<b>नेपाली</b><span>분 भनेको जराको डल्लो हो।</span></div></div><div class="word"><span class="num">20</span> <b>동글다</b> <button onclick="speak('동글다')">🔊</button>
+<div class="en">to be round</div><div class="ne">गोलो हुनु</div>
+<div class="def"><b>한국어</b><span>동글다 — 동글다 입니다.</span>
+<b>English</b><span>동글다 means to be round.</span>
+<b>नेपाली</b><span>동글다 भनेको गोलो हुनु हो।</span></div></div><div class="word"><span class="num">21</span> <b>감다</b> <button onclick="speak('감다')">🔊</button>
+<div class="en">to wrap</div><div class="ne">बेर्नु</div>
+<div class="def"><b>한국어</b><span>감다 — 감다 입니다.</span>
+<b>English</b><span>감다 means to wrap.</span>
+<b>नेपाली</b><span>감다 भनेको बेर्नु हो।</span></div></div><div class="word"><span class="num">22</span> <b>밴드</b> <button onclick="speak('밴드')">🔊</button>
+<div class="en">band</div><div class="ne">ब्यान्ड</div>
+<div class="def"><b>한국어</b><span>밴드 — 그럼 내가 보여 줄 테니까 잘 보세요. 먼저 나무의 아랫부분에 있는 가지는 이렇게 위로 올려서 밴드로 묶어야 돼요.</span>
+<b>English</b><span>밴드 means band.</span>
+<b>नेपाली</b><span>밴드 भनेको ब्यान्ड हो।</span></div></div><div class="word"><span class="num">23</span> <b>쏟다</b> <button onclick="speak('쏟다')">🔊</button>
+<div class="en">to spill</div><div class="ne">पोखिनु</div>
+<div class="def"><b>한국어</b><span>쏟다 — 쏟다 입니다.</span>
+<b>English</b><span>쏟다 means to spill.</span>
+<b>नेपाली</b><span>쏟다 भनेको पोखिनु हो।</span></div></div><div class="word"><span class="num">24</span> <b>풀리다</b> <button onclick="speak('풀리다')">🔊</button>
+<div class="en">to loosen</div><div class="ne">खुकुलो हुनु</div>
+<div class="def"><b>한국어</b><span>풀리다 — 풀리다 입니다.</span>
+<b>English</b><span>풀리다 means to loosen.</span>
+<b>नेपाली</b><span>풀리다 भनेको खुकुलो हुनु हो।</span></div></div><div class="word"><span class="num">25</span> <b>부러뜨리다</b> <button onclick="speak('부러뜨리다')">🔊</button>
+<div class="en">to break</div><div class="ne">भाँच्नु</div>
+<div class="def"><b>한국어</b><span>부러뜨리다 — 부러뜨리다 입니다.</span>
+<b>English</b><span>부러뜨리다 means to break.</span>
+<b>नेपाली</b><span>부러뜨리다 भनेको भाँच्नु हो।</span></div></div><div class="word"><span class="num">26</span> <b>벌목</b> <button onclick="speak('벌목')">🔊</button>
+<div class="en">felling</div><div class="ne">रुख काट्ने</div>
+<div class="def"><b>한국어</b><span>벌목 — 벌채지에서 연락이 왔어요. 벌목이 끝났대요.</span>
+<b>English</b><span>벌목 means felling.</span>
+<b>नेपाली</b><span>벌목 भनेको रुख काट्ने हो।</span></div></div><div class="word"><span class="num">27</span> <b>조재</b> <button onclick="speak('조재')">🔊</button>
+<div class="en">bucking</div><div class="ne">मुढा काट्ने</div>
+<div class="def"><b>한국어</b><span>조재 — 그럼 조재 작업을 하러 가야겠네요.</span>
+<b>English</b><span>조재 means bucking.</span>
+<b>नेपाली</b><span>조재 भनेको मुढा काट्ने हो।</span></div></div><div class="word"><span class="num">28</span> <b>집재</b> <button onclick="speak('집재')">🔊</button>
+<div class="en">log gathering</div><div class="ne">मुढा जम्मा गर्ने</div>
+<div class="def"><b>한국어</b><span>집재 — 아니요, 반장님이 벌채지에서는 가지치기만 하고 집재장에서 나머지 작업을 하랬어요. 그렇게 해야 빨리 끝낼 수 있대요.</span>
+<b>English</b><span>집재 means log gathering.</span>
+<b>नेपाली</b><span>집재 भनेको मुढा जम्मा गर्ने हो।</span></div></div><div class="word"><span class="num">29</span> <b>운재</b> <button onclick="speak('운재')">🔊</button>
+<div class="en">log transporting</div><div class="ne">मुढा ढुवानी</div>
+<div class="def"><b>한국어</b><span>운재 — 운재 입니다.</span>
+<b>English</b><span>운재 means log transporting.</span>
+<b>नेपाली</b><span>운재 भनेको मुढा ढुवानी हो।</span></div></div><div class="word"><span class="num">30</span> <b>체인톱</b> <button onclick="speak('체인톱')">🔊</button>
+<div class="en">chainsaw</div><div class="ne">चेन आरी</div>
+<div class="def"><b>한국어</b><span>체인톱 — 네. 체인톱을 챙겼지요? 참, 말뚝도 가져가야 돼요. 톱질을 하다 보면 나무가 움직일 수 있으니까요.</span>
+<b>English</b><span>체인톱 means chainsaw.</span>
+<b>नेपाली</b><span>체인톱 भनेको चेन आरी हो।</span></div></div><div class="word"><span class="num">31</span> <b>하베스터</b> <button onclick="speak('하베스터')">🔊</button>
+<div class="en">harvester</div><div class="ne">हार्भेस्टर</div>
+<div class="def"><b>한국어</b><span>하베스터 — 하베스터 입니다.</span>
+<b>English</b><span>하베스터 means harvester.</span>
+<b>नेपाली</b><span>하베스터 भनेको हार्भेस्टर हो।</span></div></div><div class="word"><span class="num">32</span> <b>가지를 치다</b> <button onclick="speak('가지를 치다')">🔊</button>
+<div class="en">to trim branches</div><div class="ne">हाँगा काट्नु</div>
+<div class="def"><b>한국어</b><span>가지를 치다 — 가지를 치다 입니다.</span>
+<b>English</b><span>가지를 치다 means to trim branches.</span>
+<b>नेपाली</b><span>가지를 치다 भनेको हाँगा काट्नु हो।</span></div></div><div class="word"><span class="num">33</span> <b>토막을 내다</b> <button onclick="speak('토막을 내다')">🔊</button>
+<div class="en">to cut into pieces</div><div class="ne">टुक्रा पार्नु</div>
+<div class="def"><b>한국어</b><span>토막을 내다 — 토막을 내다 입니다.</span>
+<b>English</b><span>토막을 내다 means to cut into pieces.</span>
+<b>नेपाली</b><span>토막을 내다 भनेको टुक्रा पार्नु हो।</span></div></div><div class="word"><span class="num">34</span> <b>챙기다</b> <button onclick="speak('챙기다')">🔊</button>
+<div class="en">to pack</div><div class="ne">तयार राख्नु</div>
+<div class="def"><b>한국어</b><span>챙기다 — 챙기다 입니다.</span>
+<b>English</b><span>챙기다 means to pack.</span>
+<b>नेपाली</b><span>챙기다 भनेको तयार राख्नु हो।</span></div></div><div class="word"><span class="num">35</span> <b>말뚝</b> <button onclick="speak('말뚝')">🔊</button>
+<div class="en">stake</div><div class="ne">किलो</div>
+<div class="def"><b>한국어</b><span>말뚝 — 네. 체인톱을 챙겼지요? 참, 말뚝도 가져가야 돼요. 톱질을 하다 보면 나무가 움직일 수 있으니까요.</span>
+<b>English</b><span>말뚝 means stake.</span>
+<b>नेपाली</b><span>말뚝 भनेको किलो हो।</span></div></div><div class="word"><span class="num">36</span> <b>톱질하다</b> <button onclick="speak('톱질하다')">🔊</button>
+<div class="en">to saw</div><div class="ne">आरीले काट्नु</div>
+<div class="def"><b>한국어</b><span>톱질하다 — 톱질하다 입니다.</span>
+<b>English</b><span>톱질하다 means to saw.</span>
+<b>नेपाली</b><span>톱질하다 भनेको आरीले काट्नु हो।</span></div></div><div class="word"><span class="num">37</span> <b>벌채지</b> <button onclick="speak('벌채지')">🔊</button>
+<div class="en">logging site</div><div class="ne">रुख काट्ने ठाउँ</div>
+<div class="def"><b>한국어</b><span>벌채지 — 벌채지에서 연락이 왔어요. 벌목이 끝났대요.</span>
+<b>English</b><span>벌채지 means logging site.</span>
+<b>नेपाली</b><span>벌채지 भनेको रुख काट्ने ठाउँ हो।</span></div></div><div class="word"><span class="num">38</span> <b>집재장</b> <button onclick="speak('집재장')">🔊</button>
+<div class="en">log yard</div><div class="ne">मुढा राख्ने ठाउँ</div>
+<div class="def"><b>한국어</b><span>집재장 — 아니요, 반장님이 벌채지에서는 가지치기만 하고 집재장에서 나머지 작업을 하랬어요. 그렇게 해야 빨리 끝낼 수 있대요.</span>
+<b>English</b><span>집재장 means log yard.</span>
+<b>नेपाली</b><span>집재장 भनेको मुढा राख्ने ठाउँ हो।</span></div></div></div></div><script>function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}</script><footer>HangulMate · Korean · English · नेपाली · EPS-TOPIK students ko lagi</footer></body></html>

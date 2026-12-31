@@ -1,0 +1,308 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>chapter 21 어휘 · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word>b{font-size:28px}.word .en{color:#475569}.word .ne{color:#9f1239;font-weight:700}
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.crumb{color:#64748b;margin:18px 0}.crumb a{color:#312e81;font-weight:700;text-decoration:none}
+.head{display:flex;gap:18px;align-items:center}.tileword{background:#e0f2fe;color:#0369a1;font-size:30px;font-weight:900;border-radius:20px;padding:22px}
+.head h1{font-size:42px;margin:0}.head p{color:#64748b;margin:4px 0}
+.searchwrap{display:flex;gap:14px;align-items:center}.searchwrap input{max-width:560px}
+.word{position:relative}.word .spk{position:absolute;top:18px;right:18px;background:#ede9fe;border:0;border-radius:12px;padding:10px 12px;cursor:pointer}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;line-height:1.65;align-items:start}
+.def b{font-size:13px}.def .ko{color:#0f172a}.def .en2{color:#475569}.def .ne2{color:#9f1239}
+.gear{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:#4c1d95;color:#fff;border:0;font-size:26px;cursor:pointer;z-index:20}
+dialog{border:0;border-radius:22px;padding:28px;max-width:420px;width:90%}dialog label{display:block;margin:12px 0;font-weight:700}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="wrap"><div class="crumb"><a href="aahuie.html">Aahuie</a> / <a href="aahuie-book.html">book 어휘</a> / chapter 21</div>
+<div class="head"><div class="tileword">단어</div><div><h1>chapter 21</h1><p>48 words · ⚙ for meaning and text size</p></div></div>
+
+<div class="searchwrap"><input class="search" id="q" placeholder="Search Korean, English or Nepali"><span id="found"></span></div>
+<div class="wordgrid"><div class="word"><button class="spk" onclick="speak('접수를 하다')">🔊</button>
+<span class="num">1</span> <b>접수를 하다</b>
+<div class="en">to register</div><div class="ne">दर्ता गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">접수를 하다</span>
+<b>English</b><span class="en2">접수를 하다 means to register.</span>
+<b>नेपाली</b><span class="ne2">접수를 하다: कुनै कार्यक्रम, संस्था वा सेवा लिनका लागि आफ्नो नाम दर्ता गर्ने काम।</span></div></div><div class="word"><button class="spk" onclick="speak('기다리다')">🔊</button>
+<span class="num">2</span> <b>기다리다</b>
+<div class="en">to wait</div><div class="ne">पर्खनु</div>
+<div class="def"><b>한국어</b><span class="ko">사람, 때가 오거나 어떤 일이 이루어질 때까지 시간을 보내다. 예: 곧 돌아온다던 언니는 아무리 기다려도 오지 않았다.</span>
+<b>English</b><span class="en2">To spend time until a person or time comes or a certain event is realized.
+</span>
+<b>नेपाली</b><span class="ne2">기다리다: कुनै व्यक्ति वा समय नआएसम्म वा कुनै घटना घटुञ्जेलसम्म समय बिताउनु।</span></div></div><div class="word"><button class="spk" onclick="speak('체온을 재다')">🔊</button>
+<span class="num">3</span> <b>체온을 재다</b>
+<div class="en">to take one&#x27;s temperature</div><div class="ne">तापक्रम नाप्नु</div>
+<div class="def"><b>한국어</b><span class="ko">체온을 재다</span>
+<b>English</b><span class="en2">to take one&#x27;s temperature</span>
+<b>नेपाली</b><span class="ne2">체온을 재다: शरीरको तापक्रम कति छ भनेर थर्मामिटर वा अन्य उपकरणमार्फत जाँच्ने काम।</span></div></div><div class="word"><button class="spk" onclick="speak('진료를 하다/받다')">🔊</button>
+<span class="num">4</span> <b>진료를 하다/받다</b>
+<div class="en">to provide/receive a medical consultation</div><div class="ne">चिकित्सा परामर्श दिनु/लिनु</div>
+<div class="def"><b>한국어</b><span class="ko">작은 규모로 물건을 펼쳐 놓고 파는 집.</span>
+<b>English</b><span class="en2">A place where products are displayed and sold on a small scale.</span>
+<b>नेपाली</b><span class="ne2">진료를 하다/받다: बिरामीको स्वास्थ्य परीक्षण गरी डाक्टरले परामर्श दिने वा बिरामीले स्वास्थ्य जाँच्ने काम।</span></div></div><div class="word"><button class="spk" onclick="speak('치료를 하다/받다')">🔊</button>
+<span class="num">5</span> <b>치료를 하다/받다</b>
+<div class="en">to provide/receive treatment</div><div class="ne">उपचार गर्नु/गराउनु</div>
+<div class="def"><b>한국어</b><span class="ko">작은 규모로 물건을 펼쳐 놓고 파는 집.</span>
+<b>English</b><span class="en2">A place where products are displayed and sold on a small scale.</span>
+<b>नेपाली</b><span class="ne2">치료를 하다/받다: रोग वा चोटपटक निको पार्नका लागि डाक्टर वा स्वास्थ्यकर्मीले उपचार गर्ने वा गराउने काम।</span></div></div><div class="word"><button class="spk" onclick="speak('엑스레이를 찍다')">🔊</button>
+<span class="num">6</span> <b>엑스레이를 찍다</b>
+<div class="en">to take an x-ray</div><div class="ne">एक्स-रे खिच्नु</div>
+<div class="def"><b>한국어</b><span class="ko">엑스레이를 찍다</span>
+<b>English</b><span class="en2">엑스레이를 찍다 means to take an x-ray.</span>
+<b>नेपाली</b><span class="ne2">엑스레이를 찍다: शरीरको भित्री भाग वा हड्डीको अवस्था थाहा पाउनका लागि एक्स-रे मेसिनद्वारा तस्बिर खिच्ने काम।</span></div></div><div class="word"><button class="spk" onclick="speak('주사를 놓다/맞다')">🔊</button>
+<span class="num">7</span> <b>주사를 놓다/맞다</b>
+<div class="en">to give/get an injection</div><div class="ne">सुई दिनु/लगाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">작은 규모로 물건을 펼쳐 놓고 파는 집.</span>
+<b>English</b><span class="en2">A place where products are displayed and sold on a small scale.</span>
+<b>नेपाली</b><span class="ne2">주사를 놓다/맞다: शरीरमा औषधि वा खोप प्रवेश गराउनका लागि सिरिन्जको प्रयोग गरेर सुई लगाउने वा लगाइदिने काम।</span></div></div><div class="word"><button class="spk" onclick="speak('수술을 하다/받다')">🔊</button>
+<span class="num">8</span> <b>수술을 하다/받다</b>
+<div class="en">to perform/undergo surgery</div><div class="ne">शल्यक्रिया गर्नु/गराउनु</div>
+<div class="def"><b>한국어</b><span class="ko">작은 규모로 물건을 펼쳐 놓고 파는 집.</span>
+<b>English</b><span class="en2">A place where products are displayed and sold on a small scale.</span>
+<b>नेपाली</b><span class="ne2">수술을 하다/받다: रोग वा चोटपटक निको पार्नका लागि शरीरको कुनै भाग काटेर वा चिरेर गरिने चिकित्सकीय शल्यक्रिया।</span></div></div><div class="word"><button class="spk" onclick="speak('처방을 하다/받다')">🔊</button>
+<span class="num">9</span> <b>처방을 하다/받다</b>
+<div class="en">to prescribe/receive a prescription</div><div class="ne">औषधि सिफारिस गर्नु/पुर्जी पाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">작은 규모로 물건을 펼쳐 놓고 파는 집.</span>
+<b>English</b><span class="en2">A place where products are displayed and sold on a small scale.</span>
+<b>नेपाली</b><span class="ne2">처방을 하다/받다: बिरामीको रोगको लक्षण हेori डाक्टरले औषधि खानका लागि लेखിदिने काम वा पुर्जी लिने काम।</span></div></div><div class="word"><button class="spk" onclick="speak('약')">🔊</button>
+<span class="num">10</span> <b>약</b>
+<div class="en">medicine</div><div class="ne">औषधि</div>
+<div class="def"><b>한국어</b><span class="ko">놀림을 받거나 하여 화가 나는 감정. 예: 약을 먹습니다.</span>
+<b>English</b><span class="en2">The feeling of anger from being ridiculed, etc. Example: I take medicine.</span>
+<b>नेपाली</b><span class="ne2">약: रोगको उपचार गर्न, दुखाइ कम गर्न वा स्वास्थ्य ठीक राख्नका लागि सेवन गरिने औषध ० पदार्थ। उदाहरण: औषधि खान्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('신분증')">🔊</button>
+<span class="num">11</span> <b>신분증</b>
+<div class="en">identification card</div><div class="ne">परिचयपत्र</div>
+<div class="def"><b>한국어</b><span class="ko">자신의 신분이나 소속을 증명하는 문서나 카드. 예: 다른 사람의 신분증을 무단으로 도용한 범인이 붙잡혔다.</span>
+<b>English</b><span class="en2">A document or card that proves one&#x27;s identity or affiliation.</span>
+<b>नेपाली</b><span class="ne2">신분증: कुनै व्यक्तिको पहिचान, परिचय वा आबद्धता प्रमाणित गर्ने आधिकारिक कागजात वा कार्ड।</span></div></div><div class="word"><button class="spk" onclick="speak('처방전')">🔊</button>
+<span class="num">12</span> <b>처방전</b>
+<div class="en">prescription</div><div class="ne">औषधिको पुर्जी</div>
+<div class="def"><b>한국어</b><span class="ko">병을 치료하기 위해 약을 짓는 방법을 적은 종이. 예: 지수는 약사가 처방전대로 조제할 동안 기다려야 했다.</span>
+<b>English</b><span class="en2">Written instructions stating a formula for preparing medication to treat an illness.</span>
+<b>नेपाली</b><span class="ne2">처방전: बिरामीको रोगको उपचारका लागि कुन-कुन औषधि कसरी खाने भनेर डाक्टरले लेखिदिएको औषधिको लिखित पुर्जी।</span></div></div><div class="word"><button class="spk" onclick="speak('저희')">🔊</button>
+<span class="num">13</span> <b>저희</b>
+<div class="en">we/our (humble form of 우리)</div><div class="ne">हामी/हाम्रो (नम्र रूप)</div>
+<div class="def"><b>한국어</b><span class="ko">형님 덕분에 저희 가족들이 한 달 동안 편히 쉴 수 있었습니다.</span>
+<b>English</b><span class="en2">A word used by the speaker to refer to a group of people including himself/herself when speaking to another person who is superior to him/her. A word used by the speaker to endearingly refer to something related to himself/herself when speaking to another person who is superior to him/her.</span>
+<b>नेपाली</b><span class="ne2">저희: आफूभन्दा उच्च पद या सम्मानित व्यक्तिको अगाडि बोल्दा वक्ताले आफूसहितको समूहलाई विनम्रतापूर्वक जनाउन प्रयोग गर्ने शब्द।</span></div></div><div class="word"><button class="spk" onclick="speak('처음')">🔊</button>
+<span class="num">14</span> <b>처음</b>
+<div class="en">first time</div><div class="ne">पहिलो पटक</div>
+<div class="def"><b>한국어</b><span class="ko">승규는 시간이 지나도 늘 처음처럼 성실한 자세로 열심히 일한다.</span>
+<b>English</b><span class="en2">The first in order or chronology.</span>
+<b>नेपाली</b><span class="ne2">처음: क्रम वा समयको हिसाबले सबैभन्दा पहिलो वा सुरुको घटना।</span></div></div><div class="word"><button class="spk" onclick="speak('전화번호')">🔊</button>
+<span class="num">15</span> <b>전화번호</b>
+<div class="en">phone number</div><div class="ne">फोन नम्बर</div>
+<div class="def"><b>한국어</b><span class="ko">최신 휴대 전화는 전화번호를 만 개까지 저장할 수 있다.</span>
+<b>English</b><span class="en2">A number unique to a phone.</span>
+<b>नेपाली</b><span class="ne2">전화번호: टेलिफोन वा मोबाइल फोनलाई पहिचान गर्न प्रयोग गरिने अद्वितीय र विशेष अङ्कहरूको सङ्ख्या।</span></div></div><div class="word"><button class="spk" onclick="speak('보호자')">🔊</button>
+<span class="num">16</span> <b>보호자</b>
+<div class="en">guardian</div><div class="ne">अभिभावक</div>
+<div class="def"><b>한국어</b><span class="ko">환자나 노약자, 어린이 등을 보호할 책임이 있는 사람. 예: 어린이를 태운 통학 버스에는 보호자가 동승해야 한다.</span>
+<b>English</b><span class="en2">A person responsible for taking care of children, the sick or elderly, etc.</span>
+<b>नेपाली</b><span class="ne2">보호자: बालबालिका, बिरामी, वृद्धवृद्धा आदिको हेरचाह र सुरक्षाका लागि जिम्मेवार व्यक्ति।</span></div></div><div class="word"><button class="spk" onclick="speak('진료실')">🔊</button>
+<span class="num">17</span> <b>진료실</b>
+<div class="en">consultation room</div><div class="ne">परामर्श कक्ष</div>
+<div class="def"><b>한국어</b><span class="ko">의사가 환자를 진찰하고 치료하는 방.</span>
+<b>English</b><span class="en2">A room where a doctor examines and cares for patients.</span>
+<b>नेपाली</b><span class="ne2">진료실: डाक्टरले बिरामीहरूको जाँज गर्ने र उपचार गर्ने कोठा।</span></div></div><div class="word"><button class="spk" onclick="speak('부르다')">🔊</button>
+<span class="num">18</span> <b>부르다</b>
+<div class="en">to call</div><div class="ne">बोलाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">아이는 엄마가 부르는 소리를 못 들은 척했다.</span>
+<b>English</b><span class="en2">To ask someone to come or draw his/her attention through words or actions. To check by reading aloud names or a list of names.</span>
+<b>नेपाली</b><span class="ne2">부르다: कसैलाई बोल्न लगाएर वा इशारा गरेर आफ्नोतर्फ ध्यान तान्नु वा आउनु भन्नु। नाम वा नामावली पढेर उपस्थिति जाँच्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('그림을 보고 [보기]와 같이 대화를 완성하세요.')">🔊</button>
+<span class="num">19</span> <b>그림을 보고 [보기]와 같이 대화를 완성하세요.</b>
+<div class="en">Look at the pictures and complete the conversations as shown in the example.</div><div class="ne">चित्र हेरेर उदाहरणमा जस्तै कुराकानी पूरा गर्नुहोस्।</div>
+<div class="def"><b>한국어</b><span class="ko">그림을 보고 [보기]와 같이 대화를 완성하세요.</span>
+<b>English</b><span class="en2">그림을 보고 [보기]와 같이 대화를 완성하세요. means Look at the pictures and complete the conversations as shown in the example..</span>
+<b>नेपाली</b><span class="ne2">그림을 보고 [보기]와 같이 대화를 완성하세요. | चित्र हेरेर उदाहरणमा जस्तै कुराकानी पूरा गर्नुहोस्। | 그림을 보고 [보기]와 같이 대화를 완성하세요. को अर्थ चित्रहरू हेर्नुहोस् र उदाहरणमा देखाए जस्तै कुराकानीहरू पूरा गर्नुहोस् भन्ने हो।</span></div></div><div class="word"><button class="spk" onclick="speak('머리')">🔊</button>
+<span class="num">20</span> <b>머리</b>
+<div class="en">head</div><div class="ne">टाउको</div>
+<div class="def"><b>한국어</b><span class="ko">사람이나 동물의 몸에서 얼굴과 머리털이 있는 부분을 모두 포함한 목 위의 부분. 예: 머리가 아픕니다.</span>
+<b>English</b><span class="en2">A part of the human or animal body above the neck that includes the face and hair. Example: My head hurts.</span>
+<b>नेपाली</b><span class="ne2">머리: मानिस वा जनावरको घाँटीभन्दा माथिको भाग, जसमा अनुहार र कपाल पनि पर्दछन्। उदाहरण: टाउको दुखेको छ।</span></div></div><div class="word"><button class="spk" onclick="speak('귀')">🔊</button>
+<span class="num">21</span> <b>귀</b>
+<div class="en">ear</div><div class="ne">कान</div>
+<div class="def"><b>한국어</b><span class="ko">높은 산에 올라오니 귀가 먹먹해서 잘 안 들린다.</span>
+<b>English</b><span class="en2">The part of a human or animal&#x27;s body that hears sounds, located on both sides of the head. The brim of one&#x27;s outer ear that is exposed outside.</span>
+<b>नेपाली</b><span class="ne2">귀: टाउकोको दुवैतिर रहेको, मानिस वा जनावरले आवाज सुन्ने शरीरको अङ्ग।</span></div></div><div class="word"><button class="spk" onclick="speak('얼굴')">🔊</button>
+<span class="num">22</span> <b>얼굴</b>
+<div class="en">face</div><div class="ne">अनुहार</div>
+<div class="def"><b>한국어</b><span class="ko">눈, 코, 입이 있는 머리의 앞쪽 부분. 예: 어머니도 이제 나이가 드셨는지 얼굴에 주름이 많이 늘었다.</span>
+<b>English</b><span class="en2">The front part of the head that has the eyes, nose and mouth.</span>
+<b>नेपाली</b><span class="ne2">얼굴: आँखा, नाक र मुख भएको टाउकोको अगाडिको भाग।</span></div></div><div class="word"><button class="spk" onclick="speak('이')">🔊</button>
+<span class="num">23</span> <b>이</b>
+<div class="en">tooth</div><div class="ne">दाँत</div>
+<div class="def"><b>한국어</b><span class="ko">사람이나 동물의 입안에 있으며 무엇을 물거나 음식물을 씹는 일을 하는 기관. 예: 이 월입니다.</span>
+<b>English</b><span class="en2">A part in the human or animal mouth that is used to bite something or chew food. Example: It is February.</span>
+<b>नेपाली</b><span class="ne2">이: कुनै वस्तु टोक्न वा खाना चपाउनको लागि प्रयोग गरिने मानव वा जनावरको मुखभित्रको अङ्ग। उदाहरण: फेब्रुअरी (दुई महिना) हो।</span></div></div><div class="word"><button class="spk" onclick="speak('눈')">🔊</button>
+<span class="num">24</span> <b>눈</b>
+<div class="en">eye</div><div class="ne">आँखा</div>
+<div class="def"><b>한국어</b><span class="ko">사람이나 동물의 얼굴에 있으며 빛의 자극을 받아 물체를 볼 수 있는 감각 기관. 예: 아이가 침대에 누워 눈을 감고 잠을 잔다.</span>
+<b>English</b><span class="en2">The sensory organ on the face of a person or animal that can see an object when stimulated by the light.</span>
+<b>नेपाली</b><span class="ne2">눈: प्रकाशको माध्यमबाट वस्तुहरूलाई हेर्न र देख्न सकिने, मानिस वा जनावरको अनुहारमा रहेको ज्ञानेन्द्रिय।</span></div></div><div class="word"><button class="spk" onclick="speak('코')">🔊</button>
+<span class="num">25</span> <b>코</b>
+<div class="en">nose</div><div class="ne">नाक</div>
+<div class="def"><b>한국어</b><span class="ko">숨을 쉬고 냄새를 맡는 몸의 한 부분. 예: 아이의 코가 오똑하고 참 예쁘다.</span>
+<b>English</b><span class="en2">The body part that is used for breathing and smelling.</span>
+<b>नेपाली</b><span class="ne2">코: श्वास फेर्न र विभिन्न किसिमका गन्धहरू थाहा पाउन प्रयोग गरिने शरीरको अङ्ग।</span></div></div><div class="word"><button class="spk" onclick="speak('입')">🔊</button>
+<span class="num">26</span> <b>입</b>
+<div class="en">mouth</div><div class="ne">मुख</div>
+<div class="def"><b>한국어</b><span class="ko">음식을 먹고 소리를 내는 기관으로 입술에서 목구멍까지의 부분. 예: 피로가 쌓이면 입에 염증이 생기기도 한다.</span>
+<b>English</b><span class="en2">A bodily organ extending from the lips to the throat that one uses to eat and make sounds.</span>
+<b>नेपाली</b><span class="ne2">입: खानेकुरा खान र विभिन्न प्रकारका आवाजहरू निकाल्न ओठदेखि घाँटीसम्म फैलिएको शरीरको अङ्ग।</span></div></div><div class="word"><button class="spk" onclick="speak('가슴')">🔊</button>
+<span class="num">27</span> <b>가슴</b>
+<div class="en">chest</div><div class="ne">छाती</div>
+<div class="def"><b>한국어</b><span class="ko">인간이나 동물의 목과 배 사이에 있는 몸의 앞 부분. 예: 어머니는 아이를 가슴에 꼭 안았다.</span>
+<b>English</b><span class="en2">The front part of a human or animal&#x27;s body, between the neck and the abdomen.</span>
+<b>नेपाली</b><span class="ne2">가슴: मानिस वा जनावरको घाँटी र पेटको बीचमा रहेको शरीरको अगाडिको भाग।</span></div></div><div class="word"><button class="spk" onclick="speak('어깨')">🔊</button>
+<span class="num">28</span> <b>어깨</b>
+<div class="en">shoulder</div><div class="ne">काँध</div>
+<div class="def"><b>한국어</b><span class="ko">남편은 어깨가 넓고 딱 벌어져서 정장을 입으면 참 멋있다.</span>
+<b>English</b><span class="en2">The body part between the lower end of the neck and the upper end of the arm. The part between the sleeve seam and the collar.</span>
+<b>नेपाली</b><span class="ne2">어깨: घाँटीको तल्लो भाग र पाखुराको माथिल्लो भागको बीचमा रहेको शरीरको अङ्ग।</span></div></div><div class="word"><button class="spk" onclick="speak('팔')">🔊</button>
+<span class="num">29</span> <b>팔</b>
+<div class="en">arm</div><div class="ne">पाखुरा</div>
+<div class="def"><b>한국어</b><span class="ko">어깨에서 손목까지의 신체 부위. 예: 팔 시에 일어납니다.</span>
+<b>English</b><span class="en2">The body part from the shoulder to the wrist. Example: I wake up at eight o&#x27;clock.</span>
+<b>नेपाली</b><span class="ne2">팔: काँधदेखि नाडीसम्मको शरीरको अङ्ग। उदाहरण: आठ बजे उठ्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('손')">🔊</button>
+<span class="num">30</span> <b>손</b>
+<div class="en">hand</div><div class="ne">हात</div>
+<div class="def"><b>한국어</b><span class="ko">팔목 끝에 있으며 무엇을 만지거나 잡을 때 쓰는 몸의 부분. 예: 손이 아픕니다.</span>
+<b>English</b><span class="en2">A body part connected at the end of the wrist that is used to touch or grab something. Example: My hand hurts.</span>
+<b>नेपाली</b><span class="ne2">손: कुनै पनि वस्तु छुन वा समात्नका लागि नाडीको अन्त्यमा जोडिएको शरीरको अङ्ग। उदाहरण: हात दुखेको छ।</span></div></div><div class="word"><button class="spk" onclick="speak('몸')">🔊</button>
+<span class="num">31</span> <b>몸</b>
+<div class="en">body</div><div class="ne">शरीर</div>
+<div class="def"><b>한국어</b><span class="ko">사람이나 동물의 모습을 이루는 머리부터 발까지의 전체. 또는 그것의 상태. 예: 몸이 아픕니다.</span>
+<b>English</b><span class="en2">The entire length of the human or animal body from the head to the feet, or its state. Example: My body hurts.</span>
+<b>नेपाली</b><span class="ne2">몸: टाउकोदेखि खुट्टासम्मको सिङ्गो मानव वा पशु शरीर, वा यसको समग्र भौतिक स्थिति। उदाहरण: शरीर दुखेको छ।</span></div></div><div class="word"><button class="spk" onclick="speak('허리')">🔊</button>
+<span class="num">32</span> <b>허리</b>
+<div class="en">waist</div><div class="ne">कम्मर</div>
+<div class="def"><b>한국어</b><span class="ko">사람이나 동물의 신체에서 갈비뼈 아래에서 엉덩이뼈까지의 부분. 예: 민준은 허리를 구부려 땅에 떨어진 서류를 주웠다.</span>
+<b>English</b><span class="en2">The part between the ribs and hip bones in the human or animal body.</span>
+<b>नेपाली</b><span class="ne2">허리: मानिस वा जनावरको शरीरमा करङ र कम्मरको हाडको बीचको भाग।</span></div></div><div class="word"><button class="spk" onclick="speak('배')">🔊</button>
+<span class="num">33</span> <b>배</b>
+<div class="en">stomach</div><div class="ne">पेट</div>
+<div class="def"><b>한국어</b><span class="ko">사람이나 동물의 몸에서, 가슴 아래에서 다리 위까지의 부분. 예: 배를 탑니다.</span>
+<b>English</b><span class="en2">The part between the chest and legs on the human or animal body. Example: I ride a boat.</span>
+<b>नेपाली</b><span class="ne2">배 | मानिस वा जनावरको शरीरमा छाती र खुट्टाको बीचको भाग। उदाहरण: डुङ्गा चढ्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('손목')">🔊</button>
+<span class="num">34</span> <b>손목</b>
+<div class="en">wrist</div><div class="ne">नाडी</div>
+<div class="def"><b>한국어</b><span class="ko">손과 팔이 이어지는 부분. 예: 소매를 걷어 올리자 그녀의 가녀린 손목이 드러났다.</span>
+<b>English</b><span class="en2">The part that connects the hand and the arm.</span>
+<b>नेपाली</b><span class="ne2">손목: हात र पाखुरालाई जोड्ने शरीरको भाग।</span></div></div><div class="word"><button class="spk" onclick="speak('손가락')">🔊</button>
+<span class="num">35</span> <b>손가락</b>
+<div class="en">finger</div><div class="ne">औंला</div>
+<div class="def"><b>한국어</b><span class="ko">손끝의 다섯 개로 갈라진 부분. 예: 목격자는 손가락으로 범인을 지목했다.</span>
+<b>English</b><span class="en2">The five-part division of the fingertip.</span>
+<b>नेपाली</b><span class="ne2">손가락: हातको पञ्जामा रहेका पाँचवटा औंलाहरू।</span></div></div><div class="word"><button class="spk" onclick="speak('다리')">🔊</button>
+<span class="num">36</span> <b>다리</b>
+<div class="en">leg</div><div class="ne">खुट्टा</div>
+<div class="def"><b>한국어</b><span class="ko">지수는 다리를 꼬고 앉아 잡지를 보고 있다.</span>
+<b>English</b><span class="en2">A body part attached to the bottom of the torso of a person or animal that is used to walk or run. A part attached to the bottom of an item to support something or prevent it from touching the ground directly.</span>
+<b>नेपाली</b><span class="ne2">다리: हिँड्न वा दगुर्नका लागि मानिस वा जनावरको शरीरको तल्लो भागमा जोडिएको अङ्ग।</span></div></div><div class="word"><button class="spk" onclick="speak('무릎')">🔊</button>
+<span class="num">37</span> <b>무릎</b>
+<div class="en">knee</div><div class="ne">घुँडा</div>
+<div class="def"><b>한국어</b><span class="ko">나는 무릎에 묻은 흙을 털며 일어섰다.</span>
+<b>English</b><span class="en2">The round, protruded part between the thigh and the calf.</span>
+<b>नेपाली</b><span class="ne2">무릎: तिघ्रा र पैतलासँग जोडिएको खुट्टाको गोलाकार र υπεर आएको भाग।</span></div></div><div class="word"><button class="spk" onclick="speak('발목')">🔊</button>
+<span class="num">38</span> <b>발목</b>
+<div class="en">ankle</div><div class="ne">गोलीगाँठो</div>
+<div class="def"><b>한국어</b><span class="ko">다리와 발이 서로 이어지는 부분. 예: 지수는 달리기를 하다 넘어져 발목이 심하게 부어 있다.</span>
+<b>English</b><span class="en2">The part that joins the leg and the foot.</span>
+<b>नेपाली</b><span class="ne2">발목: खुट्टा र पैतालालाई जोड्ने जोर्नी वा भाग।</span></div></div><div class="word"><button class="spk" onclick="speak('발')">🔊</button>
+<span class="num">39</span> <b>발</b>
+<div class="en">foot</div><div class="ne">गोडा</div>
+<div class="def"><b>한국어</b><span class="ko">사람이나 동물의 다리 맨 끝부분. 예: 발이 아픕니다.</span>
+<b>English</b><span class="en2">The bottom most part of a human&#x27;s or animal&#x27;s leg. Example: My foot hurts.</span>
+<b>नेपाली</b><span class="ne2">발: मानिस वा जनावरको खुट्टाको सबैभन्दा तल्लो भाग। उदाहरण: खुट्टा दुखेको छ।</span></div></div><div class="word"><button class="spk" onclick="speak('감기에 걸리다')">🔊</button>
+<span class="num">40</span> <b>감기에 걸리다</b>
+<div class="en">to catch a cold</div><div class="ne">रुघा लाग्नु</div>
+<div class="def"><b>한국어</b><span class="ko">감기에 걸리다</span>
+<b>English</b><span class="en2">to catch a cold</span>
+<b>नेपाली</b><span class="ne2">감기에 걸리다: चिसोका कारण रुघाखोकी लाग्नु वा रुघाले समात्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('머리가 아프다')">🔊</button>
+<span class="num">41</span> <b>머리가 아프다</b>
+<div class="en">to have a headache</div><div class="ne">टाउको दुख्नु</div>
+<div class="def"><b>한국어</b><span class="ko">머리가 아프다</span>
+<b>English</b><span class="en2">to have a headache</span>
+<b>नेपाली</b><span class="ne2">머리가 아프다: टाउको दुख्ने शारीरिक समस्या हुनु। यो रोग वा तनावका कारण हुन सक्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('배가 아프다')">🔊</button>
+<span class="num">42</span> <b>배가 아프다</b>
+<div class="en">to have a stomachache</div><div class="ne">पेट दुख्नु</div>
+<div class="def"><b>한국어</b><span class="ko">배가 아프다</span>
+<b>English</b><span class="en2">to have a stomachache</span>
+<b>नेपाली</b><span class="ne2">배가 아프다: पेट दुख्नु - पेट दुख्ने अवस्था हुनु वा पेटमा पीडा महसुस हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('다리를 다치다')">🔊</button>
+<span class="num">43</span> <b>다리를 다치다</b>
+<div class="en">to injure one&#x27;s leg</div><div class="ne">खुट्टा चोट लाग्नु</div>
+<div class="def"><b>한국어</b><span class="ko">다리를 다치다</span>
+<b>English</b><span class="en2">to injure one&#x27;s leg</span>
+<b>नेपाली</b><span class="ne2">다리를 다치다: खुट्टा चोट लाग्नु - कुनै दुर्घटना वा कारणले खुट्टामा चोटपटक लाग्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('눈병이 나다')">🔊</button>
+<span class="num">44</span> <b>눈병이 나다</b>
+<div class="en">to get an eye infection</div><div class="ne">आँखामा सङ्क्रमण हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">눈병이 나다</span>
+<b>English</b><span class="en2">to get an eye infection</span>
+<b>नेपाली</b><span class="ne2">눈병이 나다: आँखामा सङ्क्रमण हुनु - आँखामा कुनै रोग वा सङ्क्रमण हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('환자')">🔊</button>
+<span class="num">45</span> <b>환자</b>
+<div class="en">patient</div><div class="ne">बिरामी</div>
+<div class="def"><b>한국어</b><span class="ko">몸에 병이 들거나 다쳐서 아픈 사람. 예: 환자가 병원에 있습니다.</span>
+<b>English</b><span class="en2">A person who is ill due to a disease or injury.  Example: The patient is in the hospital.</span>
+<b>नेपाली</b><span class="ne2">환자: बिरामी - कुनै रोग वा चोटपटकका कारणले स्वास्थ्य खराब भएको व्यक्ति। उदाहरण: बिरामी अस्पतालमा छ।</span></div></div><div class="word"><button class="spk" onclick="speak('운전하다')">🔊</button>
+<span class="num">46</span> <b>운전하다</b>
+<div class="en">to drive</div><div class="ne">गाडी चलाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">기계나 자동차를 움직이고 조종하다.</span>
+<b>English</b><span class="en2">To move and handle a machine or car.
+</span>
+<b>नेपाली</b><span class="ne2">운전하다: गाडी चलाउनु - कुनै मेशिन वा गाडीलाई नियन्त्रण गरेर अगाडि बढाउनु।</span></div></div><div class="word"><button class="spk" onclick="speak('춥다')">🔊</button>
+<span class="num">47</span> <b>춥다</b>
+<div class="en">to be cold</div><div class="ne">जाडो हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">대기의 온도가 낮다. 예: 날이 추우니 따뜻하게 입고 나가거라.</span>
+<b>English</b><span class="en2">(temperature) Low.</span>
+<b>नेपाली</b><span class="ne2">춥다 | जाडो हुनु | तापक्रम कम हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('그림을 보고 [보기]와 같이 대화를 완성하세요.')">🔊</button>
+<span class="num">48</span> <b>그림을 보고 [보기]와 같이 대화를 완성하세요.</b>
+<div class="en">Look at the pictures and complete the conversations as shown in the example.</div><div class="ne">चित्र हेरेर उदाहरणमा जस्तै कुराकानी पूरा गर्नुहोस्।</div>
+<div class="def"><b>한국어</b><span class="ko">그림을 보고 [보기]와 같이 대화를 완성하세요.</span>
+<b>English</b><span class="en2">그림을 보고 [보기]와 같이 대화를 완성하세요. means Look at the pictures and complete the conversations as shown in the example..</span>
+<b>नेपाली</b><span class="ne2">그림을 보고 [보기]와 같이 대화를 완성하세요. | चित्र हेरेर उदाहरणमा जस्तै कुराकानी पूरा गर्नुहोस्। | 그림을 보고 [보기]와 같이 대화를 완성하세요. को अर्थ चित्रहरू हेर्नुहोस् र उदाहरणमा देखाए जस्तै कुराकानीहरू पूरा गर्नुहोस् भन्ने हो।</span></div></div></div></div>
+<button class="gear" onclick="document.getElementById('set').showModal()">⚙</button>
+<dialog id="set"><h3>Settings · सेटिङ</h3>
+<label><input type="checkbox" checked onchange="toggle('.ne',this.checked)"> Show meaning</label>
+<label><input type="checkbox" checked onchange="toggle('.en',this.checked)"> Show English</label>
+<label><input type="checkbox" checked onchange="toggle('.def',this.checked)"> Show details</label>
+<p>Text size <button onclick="ts(-10)">A−</button> <span id="tsp">100%</span> <button onclick="ts(10)">A+</button></p>
+<p>가나다 abc कखग</p><button onclick="location.reload()">Reset</button>
+<button onclick="document.getElementById('set').close()">Close</button></dialog>
+<script>
+function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}
+function toggle(sel,show){document.querySelectorAll(sel).forEach(e=>e.style.display=show?'':'none');}
+let size=100;function ts(d){size+=d;document.getElementById('tsp').textContent=size+'%';document.querySelector('.wordgrid').style.fontSize=size+'%';}
+document.getElementById('q').addEventListener('input',e=>{let n=0;document.querySelectorAll('.word').forEach(r=>{const ok=r.textContent.toLowerCase().includes(e.target.value.toLowerCase());r.style.display=ok?'block':'none';if(ok)n++;});document.getElementById('found').textContent=e.target.value?n+' found':'';});
+</script><footer>HangulMate · Korean · English · नेपाली</footer></body></html>

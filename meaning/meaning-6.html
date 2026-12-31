@@ -1,0 +1,266 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Chapter 6 Meaning · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+
+
+
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px;align-items:stretch}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word .num{display:inline-block;background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:999px;padding:4px 12px;font-size:15px;vertical-align:middle}
+.word>b{font-size:28px;vertical-align:middle;margin:0 6px}
+.word button{display:inline-block;width:auto;max-width:54px;border:1px solid #ddd6fe;background:#f5f3ff;border-radius:999px;padding:6px 12px;cursor:pointer;font-size:16px;vertical-align:middle}
+.word .en{color:#475569;margin-top:8px;font-size:16px}
+.word .ne{color:#9f1239;font-weight:700;font-size:17px;margin-top:2px}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;font-size:15px;line-height:1.65;align-items:start}
+.def b{color:#312e81;font-size:14px;font-weight:800;white-space:nowrap;padding-top:2px}
+.def span{min-width:0;overflow-wrap:break-word}
+@media(max-width:700px){.wordgrid{grid-template-columns:1fr}}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="band" style="background:#ffe4e6"><div class="band-in"><span class="badge">HangulMate</span><h1>Chapter 6 Meaning</h1><p>하루 일과 · 54 words · explanation</p><div class="ko">뜻</div></div></div><div class="wrap"><input class="search" placeholder="Search Korean / English / नेपाली" oninput="document.querySelectorAll('.word').forEach(r=>r.style.display=r.textContent.toLowerCase().includes(this.value.toLowerCase())?'block':'none')"><div class="wordgrid"><div class="word"><span class="num">1</span> <b>시간 관련 어휘</b> <button onclick="speak('시간 관련 어휘')">🔊</button>
+<div class="en">Vocabulary Related to Time</div><div class="ne">समय सम्बन्धित शब्दावली</div>
+<div class="def"><b>한국어</b><span>시간 관련 어휘 — 시간 관련 어휘 입니다.</span>
+<b>English</b><span>시간 관련 어휘 means Vocabulary Related to Time.</span>
+<b>नेपाली</b><span>시간 관련 어휘 भनेको समय सम्बन्धित शब्दावली हो।</span></div></div><div class="word"><span class="num">2</span> <b>시</b> <button onclick="speak('시')">🔊</button>
+<div class="en">hour</div><div class="ne">बजे</div>
+<div class="def"><b>한국어</b><span>시 — 칼로 씨, 지금 몇 시입니까?</span>
+<b>English</b><span>시 means hour.</span>
+<b>नेपाली</b><span>시 भनेको बजे हो।</span></div></div><div class="word"><span class="num">3</span> <b>1시 (한 시)</b> <button onclick="speak('1시 (한 시)')">🔊</button>
+<div class="en">one o&#x27;clock</div><div class="ne">एक बजे</div>
+<div class="def"><b>한국어</b><span>1시 (한 시) — 1시 (한 시) 입니다.</span>
+<b>English</b><span>1시 (한 시) means one o&#x27;clock.</span>
+<b>नेपाली</b><span>1시 (한 시) भनेको एक बजे हो।</span></div></div><div class="word"><span class="num">4</span> <b>2시 (두 시)</b> <button onclick="speak('2시 (두 시)')">🔊</button>
+<div class="en">two o&#x27;clock</div><div class="ne">दुई बजे</div>
+<div class="def"><b>한국어</b><span>2시 (두 시) — 2시 (두 시) 입니다.</span>
+<b>English</b><span>2시 (두 시) means two o&#x27;clock.</span>
+<b>नेपाली</b><span>2시 (두 시) भनेको दुई बजे हो।</span></div></div><div class="word"><span class="num">5</span> <b>3시 (세 시)</b> <button onclick="speak('3시 (세 시)')">🔊</button>
+<div class="en">three o&#x27;clock</div><div class="ne">तीन बजे</div>
+<div class="def"><b>한국어</b><span>3시 (세 시) — 3시 (세 시) 입니다.</span>
+<b>English</b><span>3시 (세 시) means three o&#x27;clock.</span>
+<b>नेपाली</b><span>3시 (세 시) भनेको तीन बजे हो।</span></div></div><div class="word"><span class="num">6</span> <b>4시 (네 시)</b> <button onclick="speak('4시 (네 시)')">🔊</button>
+<div class="en">four o&#x27;clock</div><div class="ne">चार बजे</div>
+<div class="def"><b>한국어</b><span>4시 (네 시) — 4시 (네 시) 입니다.</span>
+<b>English</b><span>4시 (네 시) means four o&#x27;clock.</span>
+<b>नेपाली</b><span>4시 (네 시) भनेको चार बजे हो।</span></div></div><div class="word"><span class="num">7</span> <b>5시 (다섯 시)</b> <button onclick="speak('5시 (다섯 시)')">🔊</button>
+<div class="en">five o&#x27;clock</div><div class="ne">पाँच बजे</div>
+<div class="def"><b>한국어</b><span>5시 (다섯 시) — 5시 (다섯 시) 입니다.</span>
+<b>English</b><span>5시 (다섯 시) means five o&#x27;clock.</span>
+<b>नेपाली</b><span>5시 (다섯 시) भनेको पाँच बजे हो।</span></div></div><div class="word"><span class="num">8</span> <b>6시 (여섯 시)</b> <button onclick="speak('6시 (여섯 시)')">🔊</button>
+<div class="en">six o&#x27;clock</div><div class="ne">छ बजे</div>
+<div class="def"><b>한국어</b><span>6시 (여섯 시) — 6시 (여섯 시) 입니다.</span>
+<b>English</b><span>6시 (여섯 시) means six o&#x27;clock.</span>
+<b>नेपाली</b><span>6시 (여섯 시) भनेको छ बजे हो।</span></div></div><div class="word"><span class="num">9</span> <b>7시 (일곱 시)</b> <button onclick="speak('7시 (일곱 시)')">🔊</button>
+<div class="en">seven o&#x27;clock</div><div class="ne">सात बजे</div>
+<div class="def"><b>한국어</b><span>7시 (일곱 시) — 7시 (일곱 시) 입니다.</span>
+<b>English</b><span>7시 (일곱 시) means seven o&#x27;clock.</span>
+<b>नेपाली</b><span>7시 (일곱 시) भनेको सात बजे हो।</span></div></div><div class="word"><span class="num">10</span> <b>8시 (여덟 시)</b> <button onclick="speak('8시 (여덟 시)')">🔊</button>
+<div class="en">eight o&#x27;clock</div><div class="ne">आठ बजे</div>
+<div class="def"><b>한국어</b><span>8시 (여덟 시) — 8시 (여덟 시) 입니다.</span>
+<b>English</b><span>8시 (여덟 시) means eight o&#x27;clock.</span>
+<b>नेपाली</b><span>8시 (여덟 시) भनेको आठ बजे हो।</span></div></div><div class="word"><span class="num">11</span> <b>9시 (아홉 시)</b> <button onclick="speak('9시 (아홉 시)')">🔊</button>
+<div class="en">nine o&#x27;clock</div><div class="ne">नौ बजे</div>
+<div class="def"><b>한국어</b><span>9시 (아홉 시) — 9시 (아홉 시) 입니다.</span>
+<b>English</b><span>9시 (아홉 시) means nine o&#x27;clock.</span>
+<b>नेपाली</b><span>9시 (아홉 시) भनेको नौ बजे हो।</span></div></div><div class="word"><span class="num">12</span> <b>10시 (열 시)</b> <button onclick="speak('10시 (열 시)')">🔊</button>
+<div class="en">ten o&#x27;clock</div><div class="ne">दस बजे</div>
+<div class="def"><b>한국어</b><span>10시 (열 시) — 10시 (열 시) 입니다.</span>
+<b>English</b><span>10시 (열 시) means ten o&#x27;clock.</span>
+<b>नेपाली</b><span>10시 (열 시) भनेको दस बजे हो।</span></div></div><div class="word"><span class="num">13</span> <b>11시 (열한 시)</b> <button onclick="speak('11시 (열한 시)')">🔊</button>
+<div class="en">eleven o&#x27;clock</div><div class="ne">एघार बजे</div>
+<div class="def"><b>한국어</b><span>11시 (열한 시) — 11시 (열한 시) 입니다.</span>
+<b>English</b><span>11시 (열한 시) means eleven o&#x27;clock.</span>
+<b>नेपाली</b><span>11시 (열한 시) भनेको एघार बजे हो।</span></div></div><div class="word"><span class="num">14</span> <b>12시 (열두 시)</b> <button onclick="speak('12시 (열두 시)')">🔊</button>
+<div class="en">twelve o&#x27;clock</div><div class="ne">बाह्र बजे</div>
+<div class="def"><b>한국어</b><span>12시 (열두 시) — 12시 (열두 시) 입니다.</span>
+<b>English</b><span>12시 (열두 시) means twelve o&#x27;clock.</span>
+<b>नेपाली</b><span>12시 (열두 시) भनेको बाह्र बजे हो।</span></div></div><div class="word"><span class="num">15</span> <b>오전</b> <button onclick="speak('오전')">🔊</button>
+<div class="en">AM</div><div class="ne">बिहान</div>
+<div class="def"><b>한국어</b><span>오전 — 오전 입니다.</span>
+<b>English</b><span>오전 means AM.</span>
+<b>नेपाली</b><span>오전 भनेको बिहान हो।</span></div></div><div class="word"><span class="num">16</span> <b>오후</b> <button onclick="speak('오후')">🔊</button>
+<div class="en">PM</div><div class="ne">दिउँसो</div>
+<div class="def"><b>한국어</b><span>오후 — 오후 입니다.</span>
+<b>English</b><span>오후 means PM.</span>
+<b>नेपाली</b><span>오후 भनेको दिउँसो हो।</span></div></div><div class="word"><span class="num">17</span> <b>분</b> <button onclick="speak('분')">🔊</button>
+<div class="en">minute</div><div class="ne">मिनेट</div>
+<div class="def"><b>한국어</b><span>분 — 분 입니다.</span>
+<b>English</b><span>분 means minute.</span>
+<b>नेपाली</b><span>분 भनेको मिनेट हो।</span></div></div><div class="word"><span class="num">18</span> <b>5분 (오 분)</b> <button onclick="speak('5분 (오 분)')">🔊</button>
+<div class="en">five minutes</div><div class="ne">पाँच मिनेट</div>
+<div class="def"><b>한국어</b><span>5분 (오 분) — 5분 (오 분) 입니다.</span>
+<b>English</b><span>5분 (오 분) means five minutes.</span>
+<b>नेपाली</b><span>5분 (오 분) भनेको पाँच मिनेट हो।</span></div></div><div class="word"><span class="num">19</span> <b>10분 (십 분)</b> <button onclick="speak('10분 (십 분)')">🔊</button>
+<div class="en">ten minutes</div><div class="ne">दस मिनेट</div>
+<div class="def"><b>한국어</b><span>10분 (십 분) — 10분 (십 분) 입니다.</span>
+<b>English</b><span>10분 (십 분) means ten minutes.</span>
+<b>नेपाली</b><span>10분 (십 분) भनेको दस मिनेट हो।</span></div></div><div class="word"><span class="num">20</span> <b>15분 (십오 분)</b> <button onclick="speak('15분 (십오 분)')">🔊</button>
+<div class="en">fifteen minutes</div><div class="ne">पन्ध्र मिनेट</div>
+<div class="def"><b>한국어</b><span>15분 (십오 분) — 15분 (십오 분) 입니다.</span>
+<b>English</b><span>15분 (십오 분) means fifteen minutes.</span>
+<b>नेपाली</b><span>15분 (십오 분) भनेको पन्ध्र मिनेट हो।</span></div></div><div class="word"><span class="num">21</span> <b>20분 (이십 분)</b> <button onclick="speak('20분 (이십 분)')">🔊</button>
+<div class="en">twenty minutes</div><div class="ne">बीस मिनेट</div>
+<div class="def"><b>한국어</b><span>20분 (이십 분) — 20분 (이십 분) 입니다.</span>
+<b>English</b><span>20분 (이십 분) means twenty minutes.</span>
+<b>नेपाली</b><span>20분 (이십 분) भनेको बीस मिनेट हो।</span></div></div><div class="word"><span class="num">22</span> <b>25분 (이십오 분)</b> <button onclick="speak('25분 (이십오 분)')">🔊</button>
+<div class="en">twenty five minutes</div><div class="ne">पच्चीस मिनेट</div>
+<div class="def"><b>한국어</b><span>25분 (이십오 분) — 25분 (이십오 분) 입니다.</span>
+<b>English</b><span>25분 (이십오 분) means twenty five minutes.</span>
+<b>नेपाली</b><span>25분 (이십오 분) भनेको पच्चीस मिनेट हो।</span></div></div><div class="word"><span class="num">23</span> <b>30분 (삼십 분) = 반</b> <button onclick="speak('30분 (삼십 분) = 반')">🔊</button>
+<div class="en">thirty minutes (half)</div><div class="ne">तीस मिनेट (आधा)</div>
+<div class="def"><b>한국어</b><span>30분 (삼십 분) = 반 — 30분 (삼십 분) = 반 입니다.</span>
+<b>English</b><span>30분 (삼십 분) = 반 means thirty minutes (half).</span>
+<b>नेपाली</b><span>30분 (삼십 분) = 반 भनेको तीस मिनेट (आधा) हो।</span></div></div><div class="word"><span class="num">24</span> <b>35분 (삼십오 분)</b> <button onclick="speak('35분 (삼십오 분)')">🔊</button>
+<div class="en">thirty five minutes</div><div class="ne">पैँतीस मिनेट</div>
+<div class="def"><b>한국어</b><span>35분 (삼십오 분) — 35분 (삼십오 분) 입니다.</span>
+<b>English</b><span>35분 (삼십오 분) means thirty five minutes.</span>
+<b>नेपाली</b><span>35분 (삼십오 분) भनेको पैँतीस मिनेट हो।</span></div></div><div class="word"><span class="num">25</span> <b>40분 (사십 분)</b> <button onclick="speak('40분 (사십 분)')">🔊</button>
+<div class="en">forty minutes</div><div class="ne">चालिस मिनेट</div>
+<div class="def"><b>한국어</b><span>40분 (사십 분) — 40분 (사십 분) 입니다.</span>
+<b>English</b><span>40분 (사십 분) means forty minutes.</span>
+<b>नेपाली</b><span>40분 (사십 분) भनेको चालिस मिनेट हो।</span></div></div><div class="word"><span class="num">26</span> <b>45분 (사십오 분)</b> <button onclick="speak('45분 (사십오 분)')">🔊</button>
+<div class="en">forty five minutes</div><div class="ne">पैँतालीस मिनेट</div>
+<div class="def"><b>한국어</b><span>45분 (사십오 분) — 45분 (사십오 분) 입니다.</span>
+<b>English</b><span>45분 (사십오 분) means forty five minutes.</span>
+<b>नेपाली</b><span>45분 (사십오 분) भनेको पैँतालीस मिनेट हो।</span></div></div><div class="word"><span class="num">27</span> <b>50분 (오십 분)</b> <button onclick="speak('50분 (오십 분)')">🔊</button>
+<div class="en">fifty minutes</div><div class="ne">पचास मिनेट</div>
+<div class="def"><b>한국어</b><span>50분 (오십 분) — 50분 (오십 분) 입니다.</span>
+<b>English</b><span>50분 (오십 분) means fifty minutes.</span>
+<b>नेपाली</b><span>50분 (오십 분) भनेको पचास मिनेट हो।</span></div></div><div class="word"><span class="num">28</span> <b>55분 (오십오 분)</b> <button onclick="speak('55분 (오십오 분)')">🔊</button>
+<div class="en">fifty five minutes</div><div class="ne">पचपन्न मिनेट</div>
+<div class="def"><b>한국어</b><span>55분 (오십오 분) — 55분 (오십오 분) 입니다.</span>
+<b>English</b><span>55분 (오십오 분) means fifty five minutes.</span>
+<b>नेपाली</b><span>55분 (오십오 분) भनेको पचपन्न मिनेट हो।</span></div></div><div class="word"><span class="num">29</span> <b>아침</b> <button onclick="speak('아침')">🔊</button>
+<div class="en">morning</div><div class="ne">बिहान</div>
+<div class="def"><b>한국어</b><span>아침 — 아침 입니다.</span>
+<b>English</b><span>아침 means morning.</span>
+<b>नेपाली</b><span>아침 भनेको बिहान हो।</span></div></div><div class="word"><span class="num">30</span> <b>점심</b> <button onclick="speak('점심')">🔊</button>
+<div class="en">afternoon</div><div class="ne">दिउँसो</div>
+<div class="def"><b>한국어</b><span>점심 — 점심 입니다.</span>
+<b>English</b><span>점심 means afternoon.</span>
+<b>नेपाली</b><span>점심 भनेको दिउँसो हो।</span></div></div><div class="word"><span class="num">31</span> <b>저녁</b> <button onclick="speak('저녁')">🔊</button>
+<div class="en">evening</div><div class="ne">साँझ</div>
+<div class="def"><b>한국어</b><span>저녁 — 저녁 8시에 집에 갑니다.</span>
+<b>English</b><span>저녁 means evening.</span>
+<b>नेपाली</b><span>저녁 भनेको साँझ हो।</span></div></div><div class="word"><span class="num">32</span> <b>새벽</b> <button onclick="speak('새벽')">🔊</button>
+<div class="en">dawn</div><div class="ne">बिहानै</div>
+<div class="def"><b>한국어</b><span>새벽 — 새벽 입니다.</span>
+<b>English</b><span>새벽 means dawn.</span>
+<b>नेपाली</b><span>새벽 भनेको बिहानै हो।</span></div></div><div class="word"><span class="num">33</span> <b>낮</b> <button onclick="speak('낮')">🔊</button>
+<div class="en">daytime</div><div class="ne">दिन</div>
+<div class="def"><b>한국어</b><span>낮 — 낮 입니다.</span>
+<b>English</b><span>낮 means daytime.</span>
+<b>नेपाली</b><span>낮 भनेको दिन हो।</span></div></div><div class="word"><span class="num">34</span> <b>밤</b> <button onclick="speak('밤')">🔊</button>
+<div class="en">night</div><div class="ne">रात</div>
+<div class="def"><b>한국어</b><span>밤 — 밤 입니다.</span>
+<b>English</b><span>밤 means night.</span>
+<b>नेपाली</b><span>밤 भनेको रात हो।</span></div></div><div class="word"><span class="num">35</span> <b>몇 시</b> <button onclick="speak('몇 시')">🔊</button>
+<div class="en">what time</div><div class="ne">कति बजे</div>
+<div class="def"><b>한국어</b><span>몇 시 — 칼로 씨, 지금 몇 시입니까?</span>
+<b>English</b><span>몇 시 means what time.</span>
+<b>नेपाली</b><span>몇 시 भनेको कति बजे हो।</span></div></div><div class="word"><span class="num">36</span> <b>보통</b> <button onclick="speak('보통')">🔊</button>
+<div class="en">usually</div><div class="ne">प्रायः</div>
+<div class="def"><b>한국어</b><span>보통 — 보통 입니다.</span>
+<b>English</b><span>보통 means usually.</span>
+<b>नेपाली</b><span>보통 भनेको प्रायः हो।</span></div></div><div class="word"><span class="num">37</span> <b>요즘</b> <button onclick="speak('요즘')">🔊</button>
+<div class="en">these days</div><div class="ne">आजकल</div>
+<div class="def"><b>한국어</b><span>요즘 — 요즘 입니다.</span>
+<b>English</b><span>요즘 means these days.</span>
+<b>नेपाली</b><span>요즘 भनेको आजकल हो।</span></div></div><div class="word"><span class="num">38</span> <b>일과 관련 어휘</b> <button onclick="speak('일과 관련 어휘')">🔊</button>
+<div class="en">Vocabulary Related to Daily Routines</div><div class="ne">दैनिक दिनचर्या सम्बन्धित शब्दावली</div>
+<div class="def"><b>한국어</b><span>일과 관련 어휘 — 일과 관련 어휘 입니다.</span>
+<b>English</b><span>일과 관련 어휘 means Vocabulary Related to Daily Routines.</span>
+<b>नेपाली</b><span>일과 관련 어휘 भनेको दैनिक दिनचर्या सम्बन्धित शब्दावली हो।</span></div></div><div class="word"><span class="num">39</span> <b>일어나다</b> <button onclick="speak('일어나다')">🔊</button>
+<div class="en">to get up</div><div class="ne">उठ्नु</div>
+<div class="def"><b>한국어</b><span>일어나다 — 일어나다 입니다.</span>
+<b>English</b><span>일어나다 means to get up.</span>
+<b>नेपाली</b><span>일어나다 भनेको उठ्नु हो।</span></div></div><div class="word"><span class="num">40</span> <b>씻다</b> <button onclick="speak('씻다')">🔊</button>
+<div class="en">to wash</div><div class="ne">धुनु</div>
+<div class="def"><b>한국어</b><span>씻다 — 씻다 입니다.</span>
+<b>English</b><span>씻다 means to wash.</span>
+<b>नेपाली</b><span>씻다 भनेको धुनु हो।</span></div></div><div class="word"><span class="num">41</span> <b>이를 닦다</b> <button onclick="speak('이를 닦다')">🔊</button>
+<div class="en">to brush one&#x27;s teeth</div><div class="ne">दाँत माझ्नु</div>
+<div class="def"><b>한국어</b><span>이를 닦다 — 이를 닦다 입니다.</span>
+<b>English</b><span>이를 닦다 means to brush one&#x27;s teeth.</span>
+<b>नेपाली</b><span>이를 닦다 भनेको दाँत माझ्नु हो।</span></div></div><div class="word"><span class="num">42</span> <b>식사하다</b> <button onclick="speak('식사하다')">🔊</button>
+<div class="en">to have a meal</div><div class="ne">खाना खानु</div>
+<div class="def"><b>한국어</b><span>식사하다 — 식사하다 입니다.</span>
+<b>English</b><span>식사하다 means to have a meal.</span>
+<b>नेपाली</b><span>식사하다 भनेको खाना खानु हो।</span></div></div><div class="word"><span class="num">43</span> <b>출근하다</b> <button onclick="speak('출근하다')">🔊</button>
+<div class="en">to go to work</div><div class="ne">काममा जानु</div>
+<div class="def"><b>한국어</b><span>출근하다 — 출근하다 입니다.</span>
+<b>English</b><span>출근하다 means to go to work.</span>
+<b>नेपाली</b><span>출근하다 भनेको काममा जानु हो।</span></div></div><div class="word"><span class="num">44</span> <b>퇴근하다</b> <button onclick="speak('퇴근하다')">🔊</button>
+<div class="en">to leave work</div><div class="ne">कामबाट फर्कनु</div>
+<div class="def"><b>한국어</b><span>퇴근하다 — 퇴근하다 입니다.</span>
+<b>English</b><span>퇴근하다 means to leave work.</span>
+<b>नेपाली</b><span>퇴근하다 भनेको कामबाट फर्कनु हो।</span></div></div><div class="word"><span class="num">45</span> <b>게임하다</b> <button onclick="speak('게임하다')">🔊</button>
+<div class="en">to play a game</div><div class="ne">गेम खेल्नु</div>
+<div class="def"><b>한국어</b><span>게임하다 — 게임하다 입니다.</span>
+<b>English</b><span>게임하다 means to play a game.</span>
+<b>नेपाली</b><span>게임하다 भनेको गेम खेल्नु हो।</span></div></div><div class="word"><span class="num">46</span> <b>청소하다</b> <button onclick="speak('청소하다')">🔊</button>
+<div class="en">to clean</div><div class="ne">सरसफाइ गर्नु</div>
+<div class="def"><b>한국어</b><span>청소하다 — 청소하다 입니다.</span>
+<b>English</b><span>청소하다 means to clean.</span>
+<b>नेपाली</b><span>청소하다 भनेको सरसफाइ गर्नु हो।</span></div></div><div class="word"><span class="num">47</span> <b>장을 보다</b> <button onclick="speak('장을 보다')">🔊</button>
+<div class="en">to go grocery shopping</div><div class="ne">सामान किन्न जानु</div>
+<div class="def"><b>한국어</b><span>장을 보다 — 장을 보다 입니다.</span>
+<b>English</b><span>장을 보다 means to go grocery shopping.</span>
+<b>नेपाली</b><span>장을 보다 भनेको सामान किन्न जानु हो।</span></div></div><div class="word"><span class="num">48</span> <b>산책하다</b> <button onclick="speak('산책하다')">🔊</button>
+<div class="en">to take a walk</div><div class="ne">हिँड्डुल गर्नु</div>
+<div class="def"><b>한국어</b><span>산책하다 — 산책하다 입니다.</span>
+<b>English</b><span>산책하다 means to take a walk.</span>
+<b>नेपाली</b><span>산책하다 भनेको हिँड्डुल गर्नु हो।</span></div></div><div class="word"><span class="num">49</span> <b>샤워하다</b> <button onclick="speak('샤워하다')">🔊</button>
+<div class="en">to take a shower</div><div class="ne">नुहाउनु</div>
+<div class="def"><b>한국어</b><span>샤워하다 — 샤워하다 입니다.</span>
+<b>English</b><span>샤워하다 means to take a shower.</span>
+<b>नेपाली</b><span>샤워하다 भनेको नुहाउनु हो।</span></div></div><div class="word"><span class="num">50</span> <b>친구를 만나다</b> <button onclick="speak('친구를 만나다')">🔊</button>
+<div class="en">to meet a friend</div><div class="ne">साथीलाई भेट्नु</div>
+<div class="def"><b>한국어</b><span>친구를 만나다 — 친구를 만나다 입니다.</span>
+<b>English</b><span>친구를 만나다 means to meet a friend.</span>
+<b>नेपाली</b><span>친구를 만나다 भनेको साथीलाई भेट्नु हो।</span></div></div><div class="word"><span class="num">51</span> <b>휴게실</b> <button onclick="speak('휴게실')">🔊</button>
+<div class="en">lounge</div><div class="ne">विश्राम कक्ष</div>
+<div class="def"><b>한국어</b><span>휴게실 — 휴게실 입니다.</span>
+<b>English</b><span>휴게실 means lounge.</span>
+<b>नेपाली</b><span>휴게실 भनेको विश्राम कक्ष हो।</span></div></div><div class="word"><span class="num">52</span> <b>매점</b> <button onclick="speak('매점')">🔊</button>
+<div class="en">snack bar</div><div class="ne">खाजा पसल</div>
+<div class="def"><b>한국어</b><span>매점 — 매점 입니다.</span>
+<b>English</b><span>매점 means snack bar.</span>
+<b>नेपाली</b><span>매점 भनेको खाजा पसल हो।</span></div></div><div class="word"><span class="num">53</span> <b>공원</b> <button onclick="speak('공원')">🔊</button>
+<div class="en">park</div><div class="ne">पार्क</div>
+<div class="def"><b>한국어</b><span>공원 — 저는 공원에서 운동했습니다.</span>
+<b>English</b><span>공원 means park.</span>
+<b>नेपाली</b><span>공원 भनेको पार्क हो।</span></div></div><div class="word"><span class="num">54</span> <b>사다</b> <button onclick="speak('사다')">🔊</button>
+<div class="en">to buy</div><div class="ne">किन्नु</div>
+<div class="def"><b>한국어</b><span>사다 — 사다 입니다.</span>
+<b>English</b><span>사다 means to buy.</span>
+<b>नेपाली</b><span>사다 भनेको किन्नु हो।</span></div></div></div></div><script>function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}</script><footer>HangulMate · Korean · English · नेपाली · EPS-TOPIK students ko lagi</footer></body></html>

@@ -1,0 +1,386 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>chapter 45 어휘 · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word>b{font-size:28px}.word .en{color:#475569}.word .ne{color:#9f1239;font-weight:700}
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.crumb{color:#64748b;margin:18px 0}.crumb a{color:#312e81;font-weight:700;text-decoration:none}
+.head{display:flex;gap:18px;align-items:center}.tileword{background:#e0f2fe;color:#0369a1;font-size:30px;font-weight:900;border-radius:20px;padding:22px}
+.head h1{font-size:42px;margin:0}.head p{color:#64748b;margin:4px 0}
+.searchwrap{display:flex;gap:14px;align-items:center}.searchwrap input{max-width:560px}
+.word{position:relative}.word .spk{position:absolute;top:18px;right:18px;background:#ede9fe;border:0;border-radius:12px;padding:10px 12px;cursor:pointer}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;line-height:1.65;align-items:start}
+.def b{font-size:13px}.def .ko{color:#0f172a}.def .en2{color:#475569}.def .ne2{color:#9f1239}
+.gear{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:#4c1d95;color:#fff;border:0;font-size:26px;cursor:pointer;z-index:20}
+dialog{border:0;border-radius:22px;padding:28px;max-width:420px;width:90%}dialog label{display:block;margin:12px 0;font-weight:700}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="wrap"><div class="crumb"><a href="aahuie.html">Aahuie</a> / <a href="aahuie-book.html">book 어휘</a> / chapter 45</div>
+<div class="head"><div class="tileword">단어</div><div><h1>chapter 45</h1><p>64 words · ⚙ for meaning and text size</p></div></div>
+
+<div class="searchwrap"><input class="search" id="q" placeholder="Search Korean, English or Nepali"><span id="found"></span></div>
+<div class="wordgrid"><div class="word"><button class="spk" onclick="speak('논')">🔊</button>
+<span class="num">1</span> <b>논</b>
+<div class="en">paddy</div><div class="ne">धानखेत</div>
+<div class="def"><b>한국어</b><span class="ko">벼농사를 짓기 위해 물을 막아 가둬 놓은 땅. 예: 한 농부가 소를 끌고 논을 갈고 있다.</span>
+<b>English</b><span class="en2">An irrigated land for growing rice. </span>
+<b>नेपाली</b><span class="ne2">논: धान खेती गर्नका लागि पानी जम्मा गरेर बनाइएको खेत।</span></div></div><div class="word"><button class="spk" onclick="speak('밭')">🔊</button>
+<span class="num">2</span> <b>밭</b>
+<div class="en">field</div><div class="ne">खेत</div>
+<div class="def"><b>한국어</b><span class="ko">물을 담아 두지 않고 곡식이나 채소를 심어 농사를 짓는 땅. 예: 밭에서 일합니다.</span>
+<b>English</b><span class="en2">A plot of land where grains or vegetables are cultivated without standing water as would be found in a paddy. Example: I work in the field.</span>
+<b>नेपाली</b><span class="ne2">밭: धानखेत जस्तो पानी जम्मा नहुने, तर अन्न वा तरकारी खेती गरिने जमिनको टुक्रा। उदाहरण: खेतमा काम गर्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('비닐하우스')">🔊</button>
+<span class="num">3</span> <b>비닐하우스</b>
+<div class="en">greenhouse</div><div class="ne">ग्रीनहाउस</div>
+<div class="def"><b>한국어</b><span class="ko">적당한 온도를 유지하여 채소, 꽃을 빠르게 기르거나 제철이 아닌 식물을 재배하기 위하여 비닐로 만든 온실.</span>
+<b>English</b><span class="en2">A greenhouse made of plastic to quickly grow vegetables and flowers by maintaining an appropriate temperature, or to grow out-of-season plants.</span>
+<b>नेपाली</b><span class="ne2">비닐하우스: उपयुक्त तापक्रम कायम राखेर बेमौसमी तरकारी वा फूलहरू छिटो उब्जाउन प्लास्टिकले बनाइएको घर।</span></div></div><div class="word"><button class="spk" onclick="speak('지주대')">🔊</button>
+<span class="num">4</span> <b>지주대</b>
+<div class="en">support post</div><div class="ne">आधार खम्बा</div>
+<div class="def"><b>한국어</b><span class="ko">지주대</span>
+<b>English</b><span class="en2">Support post</span>
+<b>नेपाली</b><span class="ne2">지주대: बिरुवा वा अन्य संरचनालाई अड्याउन वा सहारा दिन प्रयोग गरिने खम्बा।</span></div></div><div class="word"><button class="spk" onclick="speak('울타리망을 설치하다/치다')">🔊</button>
+<span class="num">5</span> <b>울타리망을 설치하다/치다</b>
+<div class="en">to set up/erect a net fence</div><div class="ne">जाली बार लगाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">작은 규모로 물건을 펼쳐 놓고 파는 집.</span>
+<b>English</b><span class="en2">A place where products are displayed and sold on a small scale.</span>
+<b>नेपाली</b><span class="ne2">울타리망을 설치하다/치다: जनावर वा मानिसलाई भित्र पस्न नदिन वा सुरक्षाका लागि जग्गाको वरिपरि जाली वा बार लगाउने काम।</span></div></div><div class="word"><button class="spk" onclick="speak('씨앗을 뿌리다')">🔊</button>
+<span class="num">6</span> <b>씨앗을 뿌리다</b>
+<div class="en">to sow seeds</div><div class="ne">बीउ छर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">씨앗을 뿌리다</span>
+<b>English</b><span class="en2">to sow seeds</span>
+<b>नेपाली</b><span class="ne2">씨앗을 뿌리다: बिरुवा उमार्नका लागि माटोमा बीउ छर्ने काम।</span></div></div><div class="word"><button class="spk" onclick="speak('모종을 심다')">🔊</button>
+<span class="num">7</span> <b>모종을 심다</b>
+<div class="en">to plant seedlings</div><div class="ne">बेर्ना रोप्नु</div>
+<div class="def"><b>한국어</b><span class="ko">모종을 심다</span>
+<b>English</b><span class="en2">to plant seedlings</span>
+<b>नेपाली</b><span class="ne2">모종을 심다: नर्सरीमा तयार पारिएका साना बिरुवा वा बेर्नालाई मुख्य खेतबारीमा सार्ने काम।</span></div></div><div class="word"><button class="spk" onclick="speak('모판')">🔊</button>
+<span class="num">8</span> <b>모판</b>
+<div class="en">seedbed</div><div class="ne">बेर्ना क्यारी</div>
+<div class="def"><b>한국어</b><span class="ko">모판</span>
+<b>English</b><span class="en2">Seedbed</span>
+<b>नेपाली</b><span class="ne2">모판: बीउ उमारेर बेर्ना तयार पार्नका लागि बनाइएको सानो क्यारी वा ठाउँ।</span></div></div><div class="word"><button class="spk" onclick="speak('모내기를 하다')">🔊</button>
+<span class="num">9</span> <b>모내기를 하다</b>
+<div class="en">to plant rice seedlings</div><div class="ne">धान रोप्नु</div>
+<div class="def"><b>한국어</b><span class="ko">모내기를 하다</span>
+<b>English</b><span class="en2">to plant rice seedlings</span>
+<b>नेपाली</b><span class="ne2">모내기를 하다: नर्सरीबाट निकालिएका धानका बेर्नाहरूलाई खेतमा रोप्ने काम।</span></div></div><div class="word"><button class="spk" onclick="speak('파종 상자/육모 상자')">🔊</button>
+<span class="num">10</span> <b>파종 상자/육모 상자</b>
+<div class="en">sowing tray/seedling tray</div><div class="ne">बीउ/बेर्ना ट्रे</div>
+<div class="def"><b>한국어</b><span class="ko">작은 규모로 물건을 펼쳐 놓고 파는 집.</span>
+<b>English</b><span class="en2">A place where products are displayed and sold on a small scale.</span>
+<b>नेपाली</b><span class="ne2">파종 상자/육모 상자: बीउ छर्न वा बेर्ना हुर्काउन प्रयोग गरिने विशेष प्रकारको ट्रे वा बाकस।</span></div></div><div class="word"><button class="spk" onclick="speak('비료')">🔊</button>
+<span class="num">11</span> <b>비료</b>
+<div class="en">fertilizer</div><div class="ne">मल</div>
+<div class="def"><b>한국어</b><span class="ko">농사를 지을 때 땅을 기름지게 만들어 식물이 잘 자라게 하려고 뿌리는 물질. 예: 비료를 줍니다.</span>
+<b>English</b><span class="en2">A substance for farming that one spreads over soil to make land fertile, and therefore enable crops to grow well.   Example: I apply fertilizer.</span>
+<b>नेपाली</b><span class="ne2">비료: माटोको उर्वराशक्ति बढाउन र बालीनाली राम्रोसँग फलाउन प्रयोग गरिने रासायनिक वा प्राङ्गारिक मल। उदाहरण: मल दिन्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('거름을 주다')">🔊</button>
+<span class="num">12</span> <b>거름을 주다</b>
+<div class="en">to apply fertilizer</div><div class="ne">मल हाल्नु</div>
+<div class="def"><b>한국어</b><span class="ko">거름을 주다</span>
+<b>English</b><span class="en2">to apply fertilizer</span>
+<b>नेपाली</b><span class="ne2">거름을 주다: बालीनालीको वृद्धि विकासका लागि माटोमा मल हाल्ने वा छर्ने काम।</span></div></div><div class="word"><button class="spk" onclick="speak('삽')">🔊</button>
+<span class="num">13</span> <b>삽</b>
+<div class="en">shovel</div><div class="ne">बेल्चा</div>
+<div class="def"><b>한국어</b><span class="ko">땅을 파고 흙을 푸는 데 쓰는 도구.</span>
+<b>English</b><span class="en2">An implement used for digging in the ground and scooping soil.</span>
+<b>नेपाली</b><span class="ne2">삽: जमिन खन्न, माटो पल्टाउन वा उठाउन प्रयोग गरिने फराकिलो पाता भएको औजार।</span></div></div><div class="word"><button class="spk" onclick="speak('호미')">🔊</button>
+<span class="num">14</span> <b>호미</b>
+<div class="en">hoe</div><div class="ne">कोदालो</div>
+<div class="def"><b>한국어</b><span class="ko">날의 끝은 뾰족하고 세모 모양으로 생겼으며, 김을 매거나 고구마 등을 캐는 데 쓰는 농기구.</span>
+<b>English</b><span class="en2">A triangular-shaped farm instrument with a pointed end that is used to cut out weeds or dig out sweet potatoes, etc.</span>
+<b>नेपाली</b><span class="ne2">호미: झारपात उखेल्न वा जमिनको माथिल्लो भाग कोट्याउन प्रयोग गरिने त्रिकोणात्मक आकारको सानो औजार।</span></div></div><div class="word"><button class="spk" onclick="speak('곡괭이')">🔊</button>
+<span class="num">15</span> <b>곡괭이</b>
+<div class="en">pickaxe</div><div class="ne">गैंती</div>
+<div class="def"><b>한국어</b><span class="ko">길고 뾰족한 쇠붙이의 가운데에 긴 나무 자루를 박아서 주로 단단한 땅을 파는 데 쓰는 농기구.</span>
+<b>English</b><span class="en2">A farm tool with a long wooden handle in the middle of a long, sharp iron head, which is usually used to dig hard soil.</span>
+<b>नेपाली</b><span class="ne2">곡괭이: कडा जमिन वा ढुङ्गा फुटाउन प्रयोग गरिने लामो बिँड भएको धारिलो फलामको औजार।</span></div></div><div class="word"><button class="spk" onclick="speak('호스로 물을 대다')">🔊</button>
+<span class="num">16</span> <b>호스로 물을 대다</b>
+<div class="en">to water with a hose</div><div class="ne">होसले पानी हाल्नु</div>
+<div class="def"><b>한국어</b><span class="ko">호스로 물을 대다</span>
+<b>English</b><span class="en2">to water with a hose</span>
+<b>नेपाली</b><span class="ne2">호스로 물을 대다: पाइप वा होसको प्रयोग गरेर बालीनालीमा पानी सिँचाइ गर्ने काम।</span></div></div><div class="word"><button class="spk" onclick="speak('경운기')">🔊</button>
+<span class="num">17</span> <b>경운기</b>
+<div class="en">rotary tiller</div><div class="ne">रोटरी टिलर</div>
+<div class="def"><b>한국어</b><span class="ko">논이나 밭의 흙을 파서 뒤집어엎는 기계.</span>
+<b>English</b><span class="en2">The machine that is used to dig and turn over the soil of fields or paddies.</span>
+<b>नेपाली</b><span class="ne2">경운기: खेतबारीको माटो जोत्न र पल्टाउन प्रयोग गरिने इन्जिन जडित कृषि मेसिन।</span></div></div><div class="word"><button class="spk" onclick="speak('농작물')">🔊</button>
+<span class="num">18</span> <b>농작물</b>
+<div class="en">crop</div><div class="ne">बाली</div>
+<div class="def"><b>한국어</b><span class="ko">논밭에 심어 가꾸는 곡식이나 채소. 예: 그 농부는 논밭에서 여러 농작물을 경작한다.</span>
+<b>English</b><span class="en2">Grains or vegetables farmers grow in the paddies or fields.</span>
+<b>नेपाली</b><span class="ne2">농작물: किसानले खेतबारीमा उब्जाउने अन्नबाली, तरकारी वा फलफूल।</span></div></div><div class="word"><button class="spk" onclick="speak('따다')">🔊</button>
+<span class="num">19</span> <b>따다</b>
+<div class="en">to pick</div><div class="ne">टिप्नु</div>
+<div class="def"><b>한국어</b><span class="ko">달려 있거나 붙어 있는 것을 잡아서 뜯거나 떼다. 예: 나는 딸기가 먹고 싶어 밭에서 딸기를 따 왔다.</span>
+<b>English</b><span class="en2">To take or tear off something clinging or attached to something.</span>
+<b>नेपाली</b><span class="ne2">따다: बोट वा हाँगामा झुन्डिएको फल वा फूललाई हातले टिप्ने काम।</span></div></div><div class="word"><button class="spk" onclick="speak('뽑다')">🔊</button>
+<span class="num">20</span> <b>뽑다</b>
+<div class="en">to pull out</div><div class="ne">उखेल्नु</div>
+<div class="def"><b>한국어</b><span class="ko">어딘가에 박혀 있는 것을 잡아당기어 나오게 하다. 예: 나는 흰머리를 뽑다가 너무 많아서 그냥 염색을 했다.</span>
+<b>English</b><span class="en2">To pull at a thing stuck somewhere so as to make it come out. </span>
+<b>नेपाली</b><span class="ne2">뽑다: जमिनमा गाडिएको वा अड्किएको वस्तुलाई बल प्रयोग गरेर बाहिर निकाल्ने काम।</span></div></div><div class="word"><button class="spk" onclick="speak('캐다')">🔊</button>
+<span class="num">21</span> <b>캐다</b>
+<div class="en">to dig</div><div class="ne">खन्नु</div>
+<div class="def"><b>한국어</b><span class="ko">땅속에 묻힌 것을 파서 꺼내다. 예: 동네 아낙네들이 뒷동산에서 나물을 캔다.</span>
+<b>English</b><span class="en2">To dig the ground and take something out of the ground.</span>
+<b>नेपाली</b><span class="ne2">캐다: जमिन खनेर भित्र रहेका कन्दमूल वा अन्य वस्तुहरू बाहिर निकाल्ने काम।</span></div></div><div class="word"><button class="spk" onclick="speak('고추')">🔊</button>
+<span class="num">22</span> <b>고추</b>
+<div class="en">pepper</div><div class="ne">खुर्सानी</div>
+<div class="def"><b>한국어</b><span class="ko">손가락만한 크기로 처음에는 초록색이나 익으면 빨갛게 되고 매운맛이 나는 열매. 예: 나는 하루 종일 밭에서 고추를 땄다.</span>
+<b>English</b><span class="en2">A finger-sized, spicy fruit, whose initial green color changes to red when ripe.</span>
+<b>नेपाली</b><span class="ne2">고추: हरियो रङको हुने र पाकेपछि रातो हुने, स्वादमा पिरो हुने एक प्रकारको तरकारी वा मसला।</span></div></div><div class="word"><button class="spk" onclick="speak('오이')">🔊</button>
+<span class="num">23</span> <b>오이</b>
+<div class="en">cucumber</div><div class="ne">काँक्रो</div>
+<div class="def"><b>한국어</b><span class="ko">여름에 노란 꽃이 피고 초록색의 긴 타원형 열매가 열리는 식물. 또는 그 열매. 예: 나는 아삭하고 시원한 오이를 절여 여러 가지 반찬으로 만들었다.</span>
+<b>English</b><span class="en2">A plant which has yellow flowers and long, oval-shaped, green fruits in summer, or its fruit. </span>
+<b>नेपाली</b><span class="ne2">오이: ग्रीष्मऋतुमा पहेँलो फूल फुल्ने र लामो, अण्डाकार तथा हरियो फल दिने एक प्रकारको बिरुवा वा त्यसको फल हो।</span></div></div><div class="word"><button class="spk" onclick="speak('호박')">🔊</button>
+<span class="num">24</span> <b>호박</b>
+<div class="en">pumpkin</div><div class="ne">फर्सी</div>
+<div class="def"><b>한국어</b><span class="ko">잎이 크고 종 모양의 노란 꽃이 피며 크고 둥근 열매를 맺는 덩굴풀. 예: 호박 덩굴이 뻗어 담장을 타고 올라갔다.</span>
+<b>English</b><span class="en2">A trailing vine with large leaves which produces yellow flowers and big, round fruits.</span>
+<b>नेपाली</b><span class="ne2">호박: ठूला पातहरू भएको, पहेँलो फूल र ठूला, गोल फलहरू फलाउने लहरे बिरुवा हो।</span></div></div><div class="word"><button class="spk" onclick="speak('배추')">🔊</button>
+<span class="num">25</span> <b>배추</b>
+<div class="en">cabbage</div><div class="ne">बन्दागोभी</div>
+<div class="def"><b>한국어</b><span class="ko">길고 둥근 잎이 포개져 자라는, 속은 누런 흰색이고 겉은 녹색이며 김칫거리로 많이 쓰이는 채소. 예: 올해는 배추가 풍작이라서 배추 가격이 조금 내려갈 전망이다.</span>
+<b>English</b><span class="en2">A long, green vegetable with yellowish white insides, of which the round leaves are grown overlapping each other, mainly used to make kimchi.</span>
+<b>नेपाली</b><span class="ne2">배추: भित्री भाग पहेंलो मिसाएको सेतो र बाहिरी भाग हरियो हुने, एकअर्कामाथि खप्टिएका गोलो पातहरू भएको लामो तरकारी हो, जुन मुख्यतया किम्ची बनाउन प्रयोग गरिन्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('무')">🔊</button>
+<span class="num">26</span> <b>무</b>
+<div class="en">radish</div><div class="ne">मुला</div>
+<div class="def"><b>한국어</b><span class="ko">김치 등을 만드는, 색깔이 희고 팔뚝만 한 크기의 뿌리에 깃 모양의 잎이 있는 채소. 예: 어머니는 갓 사온 무로 깍두기와 동치미를 담그셨다.</span>
+<b>English</b><span class="en2">A white, forearm-sized vegetable that features feather-like leaves on its roots, used for making kimchi, etc.</span>
+<b>नेपाली</b><span class="ne2">무: जरामा प्वाँखजस्ता पातहरू हुने, पाखुराको जत्रो आकारको सेतो तरकारी हो, जुन किम्ची आदि बनाउन प्रयोग गरिन्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('고구마')">🔊</button>
+<span class="num">27</span> <b>고구마</b>
+<div class="en">sweet potato</div><div class="ne">सखरखण्ड</div>
+<div class="def"><b>한국어</b><span class="ko">껍질이 갈색 또는 붉은 색으로 속살은 노르스름하고 맛은 달면서 구수한, 식물의 뿌리. 예: 다 익은 고구마의 노란 속이 정말 맛있어 보였다.</span>
+<b>English</b><span class="en2">The root of a plant with a brown or red skin, with yellow insides which taste sweet and savory.</span>
+<b>नेपाली</b><span class="ne2">고구마: खैरो वा रातो बोक्रा र भित्र पहेँलो भाग हुने, गुलियो र मीठो स्वाद दिने बिरुवाको जरा हो।</span></div></div><div class="word"><button class="spk" onclick="speak('감자')">🔊</button>
+<span class="num">28</span> <b>감자</b>
+<div class="en">potato</div><div class="ne">आलु</div>
+<div class="def"><b>한국어</b><span class="ko">나는 배가 고파서 삶은 감자 두 알을 간식으로 먹었다.</span>
+<b>English</b><span class="en2">A ball-shaped stem growing underground with pale yellow flesh and light brown skin.</span>
+<b>नेपाली</b><span class="ne2">감자: हल्का पहेंलो भित्री भाग र हल्का खैरो बोक्रा भएको, जमिनमुनि फल्ने गोलो आकारको काण्ड हो।</span></div></div><div class="word"><button class="spk" onclick="speak('낫')">🔊</button>
+<span class="num">29</span> <b>낫</b>
+<div class="en">sickle</div><div class="ne">हँसिया</div>
+<div class="def"><b>한국어</b><span class="ko">농작물이나 풀을 베는 데 쓰는 농기구.</span>
+<b>English</b><span class="en2">A farm implement used to cut crops or mow grass.</span>
+<b>नेपाली</b><span class="ne2">낫: बाली काट्न वा घाँस दाउर्न प्रयोग गरिने एक किसिमको कृषि औजार हो।</span></div></div><div class="word"><button class="spk" onclick="speak('고라니')">🔊</button>
+<span class="num">30</span> <b>고라니</b>
+<div class="en">water deer</div><div class="ne">पानी मृग</div>
+<div class="def"><b>한국어</b><span class="ko">노루의 일종으로 등은 갈색이고 배가 연한 노란색이며 암수 모두 뿔이 없고 송곳니가 밖으로 나와 있는 동물.</span>
+<b>English</b><span class="en2">A type of roe deer with a brown back, pale yellow belly, with both the male and female lacking antlers and dog teeth protruding from the mouth.</span>
+<b>नेपाली</b><span class="ne2">고라니: ढाड खैरो, पेट हल्का पहेँलो भएको, भाले र पोथी दुवैको सिङ नहुने र मुखबाट कुकुरको जस्तो दाँत बाहिर निस्केको एक प्रकारको मृग हो।</span></div></div><div class="word"><button class="spk" onclick="speak('잎사귀')">🔊</button>
+<span class="num">31</span> <b>잎사귀</b>
+<div class="en">leaf</div><div class="ne">पात</div>
+<div class="def"><b>한국어</b><span class="ko">나무나 풀에 달린 하나하나의 잎.</span>
+<b>English</b><span class="en2">A leaf growing from a tree or stem.</span>
+<b>नेपाली</b><span class="ne2">잎사귀: रूख वा डाँठबाट उम्रिने हरियो पात हो।</span></div></div><div class="word"><button class="spk" onclick="speak('나뭇가지')">🔊</button>
+<span class="num">32</span> <b>나뭇가지</b>
+<div class="en">tree branch</div><div class="ne">रूखको हाँगा</div>
+<div class="def"><b>한국어</b><span class="ko">연이 나뭇가지 끝에 걸려서 바람에 이리저리 흔들리고 있었다.</span>
+<b>English</b><span class="en2">A narrow branch, bough, twig, etc., diverging from a trunk.</span>
+<b>नेपाली</b><span class="ne2">나뭇가지: रूखको मुख्य हाँगाबाट छुट्टिएर गएका साना हाँगाहरू, पालुवा वा twig हरू हुन्।</span></div></div><div class="word"><button class="spk" onclick="speak('트랙터')">🔊</button>
+<span class="num">33</span> <b>트랙터</b>
+<div class="en">tractor</div><div class="ne">ट्र्याक्टर</div>
+<div class="def"><b>한국어</b><span class="ko">트랙터</span>
+<b>English</b><span class="en2">Tractor</span>
+<b>नेपाली</b><span class="ne2">트랙터: कृषि कार्यका लागि जोत्ने, तान्ने र विभिन्न काम गर्न प्रयोग गरिने ठूलो इन्जिनयुक्त सवारी साधन वा ट्र्याक्टर हो।</span></div></div><div class="word"><button class="spk" onclick="speak('케이블타이')">🔊</button>
+<span class="num">34</span> <b>케이블타이</b>
+<div class="en">cable tie</div><div class="ne">केबल टाई</div>
+<div class="def"><b>한국어</b><span class="ko">케이블타이</span>
+<b>English</b><span class="en2">cable tie</span>
+<b>नेपाली</b><span class="ne2">케이블타이: तार वा बस्तुहरूलाई बाँध्न र कसेर राख्न प्रयोग गरिने प्लास्टिकको एक प्रकारको कडा फित्ता वा केबल टाई हो।</span></div></div><div class="word"><button class="spk" onclick="speak('파이다')">🔊</button>
+<span class="num">35</span> <b>파이다</b>
+<div class="en">to be dug</div><div class="ne">खन्नु</div>
+<div class="def"><b>한국어</b><span class="ko">구멍이나 구덩이가 만들어지다.</span>
+<b>English</b><span class="en2">For a hole or pit to be made.</span>
+<b>नेपाली</b><span class="ne2">파이다: जमिनमा खाडल वा प्वाल बन्ने वा खन्ने क्रिया हो।</span></div></div><div class="word"><button class="spk" onclick="speak('따 먹다')">🔊</button>
+<span class="num">36</span> <b>따 먹다</b>
+<div class="en">to pick and eat</div><div class="ne">टिपेर खानु</div>
+<div class="def"><b>한국어</b><span class="ko">바둑, 장기, 노름 같은 것에서 상대편의 말을 잡든가 내기로 건 돈을 자기 것으로 만들다.</span>
+<b>English</b><span class="en2">To take another player&#x27;s piece in Korean chess, janggi, or as part of a gamble, etc., or to take gambling money.</span>
+<b>नेपाली</b><span class="ne2">따 먹다: कोरियाली चेस (जाङ्गी) मा अर्को खेलाडीको गोटी खानु वा जुवा आदिमा पैसा जित्नु वा फलफूल टिपेर खानु हो।</span></div></div><div class="word"><button class="spk" onclick="speak('벼를 베다')">🔊</button>
+<span class="num">37</span> <b>벼를 베다</b>
+<div class="en">to cut rice stalks</div><div class="ne">धान काट्नु</div>
+<div class="def"><b>한국어</b><span class="ko">벼를 베다</span>
+<b>English</b><span class="en2">to cut rice stalks</span>
+<b>नेपाली</b><span class="ne2">벼를 베다: पाकेको धानको बाला वा बोटलाई हँसिया वा मेसिनले काट्ने काम हो।</span></div></div><div class="word"><button class="spk" onclick="speak('넘어지다')">🔊</button>
+<span class="num">38</span> <b>넘어지다</b>
+<div class="en">to fall over</div><div class="ne">ढल्नु</div>
+<div class="def"><b>한국어</b><span class="ko">돌부리에 다리가 걸려 넘어진 아이는 무릎을 다쳐 울고 있었다.</span>
+<b>English</b><span class="en2">For a standing person or object to lose balance and fall down. To go bankrupt or fail in achieving something.</span>
+<b>नेपाली</b><span class="ne2">넘어지다: उभिएको मानिस वा बस्तु सन्तुलन गुमाएर लड्नु हो, वा व्यापार व्यवसाय डुब्नु वा असफल हुनु हो।</span></div></div><div class="word"><button class="spk" onclick="speak('과수원')">🔊</button>
+<span class="num">39</span> <b>과수원</b>
+<div class="en">orchard</div><div class="ne">फलफूल बगैँचा</div>
+<div class="def"><b>한국어</b><span class="ko">사과나무나 배나무와 같은 과일나무를 많이 심어 놓은 밭.</span>
+<b>English</b><span class="en2">A farm that grows fruit trees, such as apple or pear trees.</span>
+<b>नेपाली</b><span class="ne2">과수원: स्याउ वा नास्पाती जस्ता फलफूलका रूखहरू लगाइने खेती गर्ने बगैँचा हो।</span></div></div><div class="word"><button class="spk" onclick="speak('봉지를 씌우다')">🔊</button>
+<span class="num">40</span> <b>봉지를 씌우다</b>
+<div class="en">to cover with a bag</div><div class="ne">झोलाले छोप्नु</div>
+<div class="def"><b>한국어</b><span class="ko">봉지를 씌우다</span>
+<b>English</b><span class="en2">to cover with a bag</span>
+<b>नेपाली</b><span class="ne2">봉지를 씌우다: फलफूल वा बस्तुहरूलाई किराबाट बचाउन वा सुरक्षा गर्न झोला वा खोलले ढाक्ने वा छोप्ने काम हो।</span></div></div><div class="word"><button class="spk" onclick="speak('마스크를 쓰다')">🔊</button>
+<span class="num">41</span> <b>마스크를 쓰다</b>
+<div class="en">to wear a mask</div><div class="ne">मास्क लगाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">마스크를 쓰다</span>
+<b>English</b><span class="en2">to wear a mask</span>
+<b>नेपाली</b><span class="ne2">마스크를 쓰다: रोग वा धुलोबाट बच्न मुख र नाकमा मास्क लगाउने काम हो।</span></div></div><div class="word"><button class="spk" onclick="speak('장갑을 끼다')">🔊</button>
+<span class="num">42</span> <b>장갑을 끼다</b>
+<div class="en">to wear gloves</div><div class="ne">पन्जा लगाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">장갑을 끼다</span>
+<b>English</b><span class="en2">to wear gloves</span>
+<b>नेपाली</b><span class="ne2">장갑을 끼다: चिसोबाट बचाउन वा हातको सुरक्षाका लागि पन्जा लगाउने काम हो।</span></div></div><div class="word"><button class="spk" onclick="speak('수확하다')">🔊</button>
+<span class="num">43</span> <b>수확하다</b>
+<div class="en">to harvest</div><div class="ne">बाली भित्र्याउनु</div>
+<div class="def"><b>한국어</b><span class="ko">심어서 가꾼 농작물을 거두어들이다.</span>
+<b>English</b><span class="en2">To gather crops that one grew and raised.</span>
+<b>नेपाली</b><span class="ne2">수확하다: आफूले लगाएको र हुर्काएको बालीनाली वा फलफूल पाकेपछि भित्र्याउने वा काट्ने काम हो।</span></div></div><div class="word"><button class="spk" onclick="speak('사다리')">🔊</button>
+<span class="num">44</span> <b>사다리</b>
+<div class="en">ladder</div><div class="ne">भर्‍याङ</div>
+<div class="def"><b>한국어</b><span class="ko">높은 곳이나 낮은 곳에 오르내릴 때 발을 디딜 수 있도록 만든 물건. 예: 사다리를 오릅니다.</span>
+<b>English</b><span class="en2">An apparatus designed to place one&#x27;s foot on when one climbs up and down. Example: I climb the ladder.</span>
+<b>नेपाली</b><span class="ne2">사다리: माथि चढ्न वा तल ओर्लन खुट्टा राखेर प्रयोग गरिने भर्‍याङ हो। उदाहरण: भर्‍याङ चढ्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('농약을 뿌리다')">🔊</button>
+<span class="num">45</span> <b>농약을 뿌리다</b>
+<div class="en">to spray pesticides</div><div class="ne">विषादी छर्कनु</div>
+<div class="def"><b>한국어</b><span class="ko">농약을 뿌리다</span>
+<b>English</b><span class="en2">to spray pesticides</span>
+<b>नेपाली</b><span class="ne2">농약을 뿌리다: बालीनालीलाई कीरा र रोगबाट बचाउन विषादी वा औषधि छर्कने काम हो।</span></div></div><div class="word"><button class="spk" onclick="speak('예초기')">🔊</button>
+<span class="num">46</span> <b>예초기</b>
+<div class="en">weed cutter</div><div class="ne">झार काट्ने मेसिन</div>
+<div class="def"><b>한국어</b><span class="ko">예초기</span>
+<b>English</b><span class="en2">Weed cutter</span>
+<b>नेपाली</b><span class="ne2">예초기: खेतबारीका अनावश्यक झारपातहरू काट्न प्रयोग गरिने मेसिन वा झार काट्ने यन्त्र हो।</span></div></div><div class="word"><button class="spk" onclick="speak('잡초를 제거하다')">🔊</button>
+<span class="num">47</span> <b>잡초를 제거하다</b>
+<div class="en">to remove weeds</div><div class="ne">झार हटाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">잡초를 제거하다</span>
+<b>English</b><span class="en2">to remove weeds</span>
+<b>नेपाली</b><span class="ne2">잡초를 제거하다: बालीनालीलाई असर गर्ने अनावश्यक झारपातहरू उखेलेर वा काटेर हटाउने काम हो।</span></div></div><div class="word"><button class="spk" onclick="speak('나르다')">🔊</button>
+<span class="num">48</span> <b>나르다</b>
+<div class="en">to carry</div><div class="ne">बोक्नु</div>
+<div class="def"><b>한국어</b><span class="ko">물건을 다른 곳으로 옮기다. 예: 책상이 무거워서 세 사람이 같이 날랐다.</span>
+<b>English</b><span class="en2">To carry an object to another place.</span>
+<b>नेपाली</b><span class="ne2">나르다: कुनै वस्तुलाई एक ठाउँबाट अर्को ठाउँमा सार्नु वा बोकेर लैजानु।</span></div></div><div class="word"><button class="spk" onclick="speak('모으다')">🔊</button>
+<span class="num">49</span> <b>모으다</b>
+<div class="en">to gather</div><div class="ne">जम्मा गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">따로 있는 것을 한데 합치다. 예: 유민이는 의자에 앉아 다리를 다소곳이 모으고 자세를 바르게 했다.</span>
+<b>English</b><span class="en2">To gather things placed here and there in one place.</span>
+<b>नेपाली</b><span class="ne2">모으다: यहाँ-वहाँ छरिएर रहेका चीजहरूलाई एउटै ठाउँमा जम्मा गर्नु वा इकट्ठा गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('상자에 담다')">🔊</button>
+<span class="num">50</span> <b>상자에 담다</b>
+<div class="en">to put into a box</div><div class="ne">बाकसमा हाल्नु</div>
+<div class="def"><b>한국어</b><span class="ko">상자에 담다</span>
+<b>English</b><span class="en2">to put into a box</span>
+<b>नेपाली</b><span class="ne2">상자에 담다: कुनै वस्तुलाई बाकस वा पेटारोभित्र राख्नु वा हाल्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('트럭에 싣다')">🔊</button>
+<span class="num">51</span> <b>트럭에 싣다</b>
+<div class="en">to load onto a truck</div><div class="ne">ट्रकमा लाद्नु</div>
+<div class="def"><b>한국어</b><span class="ko">트럭에 싣다</span>
+<b>English</b><span class="en2">to load onto a truck</span>
+<b>नेपाली</b><span class="ne2">트럭에 싣다: सामान वा वस्तुहरूलाई ट्रकको गाडीमाथि लोड गर्नु वा चढਾउनु।</span></div></div><div class="word"><button class="spk" onclick="speak('과일')">🔊</button>
+<span class="num">52</span> <b>과일</b>
+<div class="en">fruit</div><div class="ne">फलफूल</div>
+<div class="def"><b>한국어</b><span class="ko">과일을 먹습니다.</span>
+<b>English</b><span class="en2">Edible fruit that grows on the stem or branch of a tree, such as apples, pears, grapes, chestnuts, etc. Example: I eat fruit.</span>
+<b>नेपाली</b><span class="ne2">과일: स्याउ, नाशपाती, अंगूर, ओखर जस्ता रूखको हाँगा वा डाँठमा फल्ने खाने योग्य फलफूल हो। उदाहरण: फलफूल खान्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('복숭아')">🔊</button>
+<span class="num">53</span> <b>복숭아</b>
+<div class="en">peach</div><div class="ne">आरु</div>
+<div class="def"><b>한국어</b><span class="ko">맛이 시거나 달고 굵은 씨가 들어 있으며 분홍색이나 하얀색을 띠는 둥근 여름 과일. 예: 복숭아가 아주 잘 익어서 맛이 달다.</span>
+<b>English</b><span class="en2">A round summer fruit that has a pink or white color, sweet taste, and a large stone in the middle. </span>
+<b>नेपाली</b><span class="ne2">복숭아: गुलाबी वा सेतो रङको, गुलियो स्वाद भएको र बीचमा ठूलो दाना वा बियाँ हुने एक प्रकारको गोल ग्रीष्मकालीन फल।</span></div></div><div class="word"><button class="spk" onclick="speak('참외')">🔊</button>
+<span class="num">54</span> <b>참외</b>
+<div class="en">oriental melon</div><div class="ne">पूर्वीय खरबुजा</div>
+<div class="def"><b>한국어</b><span class="ko">색이 노랗고 단맛이 나며 주로 여름에 먹는 열매. 예: 과일 가게에 있는 노란 참외들이 먹음직스러워 보인다.</span>
+<b>English</b><span class="en2">A yellow, sweet fruit that is usually eaten in the summer. </span>
+<b>नेपाली</b><span class="ne2">참외: सामान्यतया गर्मीयाममा खाइने पहेँलो र गुलियो स्वादको एक प्रकारको फल।</span></div></div><div class="word"><button class="spk" onclick="speak('배')">🔊</button>
+<span class="num">55</span> <b>배</b>
+<div class="en">pear</div><div class="ne">नासपाती</div>
+<div class="def"><b>한국어</b><span class="ko">사람이나 동물의 몸에서, 가슴 아래에서 다리 위까지의 부분. 예: 배를 탑니다.</span>
+<b>English</b><span class="en2">The part between the chest and legs on the human or animal body. Example: I ride a boat.</span>
+<b>नेपाली</b><span class="ne2">배 | मानिस वा जनावरको शरीरमा छाती र खुट्टाको बीचको भाग। उदाहरण: डुङ्गा चढ्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('감')">🔊</button>
+<span class="num">56</span> <b>감</b>
+<div class="en">persimmon</div><div class="ne">हलुवाबेद</div>
+<div class="def"><b>한국어</b><span class="ko">둥글거나 둥글넓적하며 익기 전에는 떫지만 익으면 단맛이 나는 주황색 과일. 예: 할아버지는 빨갛게 익은 감을 직접 따서 우리에게 주셨다.</span>
+<b>English</b><span class="en2">An orange-colored, round or roundish flat fruit, which is astringent when unripe but sweet when ripe. </span>
+<b>नेपाली</b><span class="ne2">감: सुन्तला रङको, गोलाकार वा केही तेर्सो परेको गोलाकार फल, जुन काँचो हुँदा ट्रो हुन्छ तर पाकेपछि गुलियो हुन्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('귤')">🔊</button>
+<span class="num">57</span> <b>귤</b>
+<div class="en">tangerine</div><div class="ne">सुन्तला</div>
+<div class="def"><b>한국어</b><span class="ko">귤나무의 열매로, 껍질을 벗겨서 먹는 노란색 또는 주황색의 새콤달콤한 둥근 과일. 예: 귤은 비타민이 많아 감기 예방에 좋다.</span>
+<b>English</b><span class="en2">A sweet-and-sour, orange-colored, round fruit of a tangerine tree, whose skin is peeled before eating.</span>
+<b>नेपाली</b><span class="ne2">귤: अमिलो-गुलियो, सुन्तला रङको, मन्डारिन जातको रूखको गोलाकार फल, जसको बोक्रा ताछेर खाने गरिन्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('블루베리')">🔊</button>
+<span class="num">58</span> <b>블루베리</b>
+<div class="en">blueberry</div><div class="ne">ब्लुबेरी</div>
+<div class="def"><b>한국어</b><span class="ko">검은 빛깔의 작고 둥근 모양에 달고 신 맛이 나는 열매. </span>
+<b>English</b><span class="en2">A small, black, round-shaped fruit with a sweet and sour taste.</span>
+<b>नेपाली</b><span class="ne2">블루베리: गुलियो र अमिलो स्वाद भएको, सानो, कालो र गोलाकार आकारको फल।</span></div></div><div class="word"><button class="spk" onclick="speak('포도')">🔊</button>
+<span class="num">59</span> <b>포도</b>
+<div class="en">grape</div><div class="ne">अङ्गुर</div>
+<div class="def"><b>한국어</b><span class="ko">달면서도 약간 신맛이 나는 작은 열매가 뭉쳐서 송이를 이루는 보라색 과일. 예: 포도 한 송이에 얼마죠?</span>
+<b>English</b><span class="en2">Purple, small fruits forming a bundle, tasting sweet and a little sour.</span>
+<b>नेपाली</b><span class="ne2">포도: झुप्पाको रूपमा रहने, गुलियो र अलिकति अमिलो स्वाद हुने बैजनी रङका साना फलहरू।</span></div></div><div class="word"><button class="spk" onclick="speak('살짝')">🔊</button>
+<span class="num">60</span> <b>살짝</b>
+<div class="en">lightly</div><div class="ne">हल्का रूपमा</div>
+<div class="def"><b>한국어</b><span class="ko">다른 사람이 보지 못하게 재빠르게. 예: 지수는 남들 몰래 떡 하나를 살짝 입에 넣었다.</span>
+<b>English</b><span class="en2">Quickly so that others cannot see.</span>
+<b>नेपाली</b><span class="ne2">살짝: अरूले देख्न नसक्ने गरी वा थाहा नपाउने गरी अति छिटो तरिकाले।</span></div></div><div class="word"><button class="spk" onclick="speak('익다')">🔊</button>
+<span class="num">61</span> <b>익다</b>
+<div class="en">to ripen</div><div class="ne">पाक्नु</div>
+<div class="def"><b>한국어</b><span class="ko">열매나 씨가 여물다. 예: 가을이 되자 벼가 누렇게 익어 간다.</span>
+<b>English</b><span class="en2">For a fruit or seed to become ripe.</span>
+<b>नेपाली</b><span class="ne2">익다: फलफूल वा बीउहरू परिपक्व हुनु वा पाक्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('붉다')">🔊</button>
+<span class="num">62</span> <b>붉다</b>
+<div class="en">to be red</div><div class="ne">रातो हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">빛깔이 피나 익은 고추의 빛과 같다. 예: 가을이 되자 빨간 단풍나무는 온 산을 붉게 물들였다.</span>
+<b>English</b><span class="en2">The color of something being like that of blood or a ripe chili pepper. </span>
+<b>नेपाली</b><span class="ne2">붉다: कुनै वस्तुको रङ रगत वा पाकेको खुर्सानीको जस्तै रातो हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('변하다')">🔊</button>
+<span class="num">63</span> <b>변하다</b>
+<div class="en">to change</div><div class="ne">बदलिनु</div>
+<div class="def"><b>한국어</b><span class="ko">무엇이 다른 것이 되거나 성질이 달라지다. 예: 날이 더워져 냉장고에 보관하지 않은 우유는 맛이 금방 변한다.</span>
+<b>English</b><span class="en2">For something to become something else or become different in nature.</span>
+<b>नेपाली</b><span class="ne2">변하다: कुनै वस्तु अर्कै कुरामा परिणत हुनु वा त्यसको स्वभाव र प्रकृतिमा भिन्नता आउनु।</span></div></div><div class="word"><button class="spk" onclick="speak('손자국이 남다')">🔊</button>
+<span class="num">64</span> <b>손자국이 남다</b>
+<div class="en">to have handprints</div><div class="ne">हातको छाप रहनु</div>
+<div class="def"><b>한국어</b><span class="ko">손자국이 남다</span>
+<b>English</b><span class="en2">to have handprints</span>
+<b>नेपाली</b><span class="ne2">손자국이 남다: कुनै ठाउँ वा वस्तुमा हातको छाप वा निशाना बाँकी रहनु।</span></div></div></div></div>
+<button class="gear" onclick="document.getElementById('set').showModal()">⚙</button>
+<dialog id="set"><h3>Settings · सेटिङ</h3>
+<label><input type="checkbox" checked onchange="toggle('.ne',this.checked)"> Show meaning</label>
+<label><input type="checkbox" checked onchange="toggle('.en',this.checked)"> Show English</label>
+<label><input type="checkbox" checked onchange="toggle('.def',this.checked)"> Show details</label>
+<p>Text size <button onclick="ts(-10)">A−</button> <span id="tsp">100%</span> <button onclick="ts(10)">A+</button></p>
+<p>가나다 abc कखग</p><button onclick="location.reload()">Reset</button>
+<button onclick="document.getElementById('set').close()">Close</button></dialog>
+<script>
+function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}
+function toggle(sel,show){document.querySelectorAll(sel).forEach(e=>e.style.display=show?'':'none');}
+let size=100;function ts(d){size+=d;document.getElementById('tsp').textContent=size+'%';document.querySelector('.wordgrid').style.fontSize=size+'%';}
+document.getElementById('q').addEventListener('input',e=>{let n=0;document.querySelectorAll('.word').forEach(r=>{const ok=r.textContent.toLowerCase().includes(e.target.value.toLowerCase());r.style.display=ok?'block':'none';if(ok)n++;});document.getElementById('found').textContent=e.target.value?n+' found':'';});
+</script><footer>HangulMate · Korean · English · नेपाली</footer></body></html>

@@ -1,0 +1,306 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Chapter 45 Meaning · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+
+
+
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px;align-items:stretch}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word .num{display:inline-block;background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:999px;padding:4px 12px;font-size:15px;vertical-align:middle}
+.word>b{font-size:28px;vertical-align:middle;margin:0 6px}
+.word button{display:inline-block;width:auto;max-width:54px;border:1px solid #ddd6fe;background:#f5f3ff;border-radius:999px;padding:6px 12px;cursor:pointer;font-size:16px;vertical-align:middle}
+.word .en{color:#475569;margin-top:8px;font-size:16px}
+.word .ne{color:#9f1239;font-weight:700;font-size:17px;margin-top:2px}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;font-size:15px;line-height:1.65;align-items:start}
+.def b{color:#312e81;font-size:14px;font-weight:800;white-space:nowrap;padding-top:2px}
+.def span{min-width:0;overflow-wrap:break-word}
+@media(max-width:700px){.wordgrid{grid-template-columns:1fr}}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="band" style="background:#ffe4e6"><div class="band-in"><span class="badge">HangulMate</span><h1>Chapter 45 Meaning</h1><p>농작물 재배 · 64 words · explanation</p><div class="ko">뜻</div></div></div><div class="wrap"><input class="search" placeholder="Search Korean / English / नेपाली" oninput="document.querySelectorAll('.word').forEach(r=>r.style.display=r.textContent.toLowerCase().includes(this.value.toLowerCase())?'block':'none')"><div class="wordgrid"><div class="word"><span class="num">1</span> <b>논</b> <button onclick="speak('논')">🔊</button>
+<div class="en">paddy</div><div class="ne">धानखेत</div>
+<div class="def"><b>한국어</b><span>논 — 논 입니다.</span>
+<b>English</b><span>논 means paddy.</span>
+<b>नेपाली</b><span>논 भनेको धानखेत हो।</span></div></div><div class="word"><span class="num">2</span> <b>밭</b> <button onclick="speak('밭')">🔊</button>
+<div class="en">field</div><div class="ne">खेत</div>
+<div class="def"><b>한국어</b><span>밭 — 사장님, 밭이 엉망이에요. 땅도 파이고 나뭇가지들도 다 부러졌어요.</span>
+<b>English</b><span>밭 means field.</span>
+<b>नेपाली</b><span>밭 भनेको खेत हो।</span></div></div><div class="word"><span class="num">3</span> <b>비닐하우스</b> <button onclick="speak('비닐하우스')">🔊</button>
+<div class="en">greenhouse</div><div class="ne">ग्रीनहाउस</div>
+<div class="def"><b>한국어</b><span>비닐하우스 — 비닐하우스 입니다.</span>
+<b>English</b><span>비닐하우스 means greenhouse.</span>
+<b>नेपाली</b><span>비닐하우스 भनेको ग्रीनहाउस हो।</span></div></div><div class="word"><span class="num">4</span> <b>지주대</b> <button onclick="speak('지주대')">🔊</button>
+<div class="en">support post</div><div class="ne">आधार खम्बा</div>
+<div class="def"><b>한국어</b><span>지주대 — 네. 여기 지주대도 넘어져서 다시 박아야겠어요.</span>
+<b>English</b><span>지주대 means support post.</span>
+<b>नेपाली</b><span>지주대 भनेको आधार खम्बा हो।</span></div></div><div class="word"><span class="num">5</span> <b>울타리망을 설치하다/치다</b> <button onclick="speak('울타리망을 설치하다/치다')">🔊</button>
+<div class="en">to set up/erect a net fence</div><div class="ne">जाली बार लगाउनु</div>
+<div class="def"><b>한국어</b><span>울타리망을 설치하다/치다 — 울타리망을 설치하다/치다 입니다.</span>
+<b>English</b><span>울타리망을 설치하다/치다 means to set up/erect a net fence.</span>
+<b>नेपाली</b><span>울타리망을 설치하다/치다 भनेको जाली बार लगाउनु हो।</span></div></div><div class="word"><span class="num">6</span> <b>씨앗을 뿌리다</b> <button onclick="speak('씨앗을 뿌리다')">🔊</button>
+<div class="en">to sow seeds</div><div class="ne">बीउ छर्नु</div>
+<div class="def"><b>한국어</b><span>씨앗을 뿌리다 — 씨앗을 뿌리다 입니다.</span>
+<b>English</b><span>씨앗을 뿌리다 means to sow seeds.</span>
+<b>नेपाली</b><span>씨앗을 뿌리다 भनेको बीउ छर्नु हो।</span></div></div><div class="word"><span class="num">7</span> <b>모종을 심다</b> <button onclick="speak('모종을 심다')">🔊</button>
+<div class="en">to plant seedlings</div><div class="ne">बेर्ना रोप्नु</div>
+<div class="def"><b>한국어</b><span>모종을 심다 — 모종을 심다 입니다.</span>
+<b>English</b><span>모종을 심다 means to plant seedlings.</span>
+<b>नेपाली</b><span>모종을 심다 भनेको बेर्ना रोप्नु हो।</span></div></div><div class="word"><span class="num">8</span> <b>모판</b> <button onclick="speak('모판')">🔊</button>
+<div class="en">seedbed</div><div class="ne">बेर्ना क्यारी</div>
+<div class="def"><b>한국어</b><span>모판 — 모판 입니다.</span>
+<b>English</b><span>모판 means seedbed.</span>
+<b>नेपाली</b><span>모판 भनेको बेर्ना क्यारी हो।</span></div></div><div class="word"><span class="num">9</span> <b>모내기를 하다</b> <button onclick="speak('모내기를 하다')">🔊</button>
+<div class="en">to plant rice seedlings</div><div class="ne">धान रोप्नु</div>
+<div class="def"><b>한국어</b><span>모내기를 하다 — 모내기를 하다 입니다.</span>
+<b>English</b><span>모내기를 하다 means to plant rice seedlings.</span>
+<b>नेपाली</b><span>모내기를 하다 भनेको धान रोप्नु हो।</span></div></div><div class="word"><span class="num">10</span> <b>파종 상자/육모 상자</b> <button onclick="speak('파종 상자/육모 상자')">🔊</button>
+<div class="en">sowing tray/seedling tray</div><div class="ne">बीउ/बेर्ना ट्रे</div>
+<div class="def"><b>한국어</b><span>파종 상자/육모 상자 — 파종 상자/육모 상자 입니다.</span>
+<b>English</b><span>파종 상자/육모 상자 means sowing tray/seedling tray.</span>
+<b>नेपाली</b><span>파종 상자/육모 상자 भनेको बीउ/बेर्ना ट्रे हो।</span></div></div><div class="word"><span class="num">11</span> <b>비료</b> <button onclick="speak('비료')">🔊</button>
+<div class="en">fertilizer</div><div class="ne">मल</div>
+<div class="def"><b>한국어</b><span>비료 — 비료 입니다.</span>
+<b>English</b><span>비료 means fertilizer.</span>
+<b>नेपाली</b><span>비료 भनेको मल हो।</span></div></div><div class="word"><span class="num">12</span> <b>거름을 주다</b> <button onclick="speak('거름을 주다')">🔊</button>
+<div class="en">to apply fertilizer</div><div class="ne">मल हाल्नु</div>
+<div class="def"><b>한국어</b><span>거름을 주다 — 거름을 주다 입니다.</span>
+<b>English</b><span>거름을 주다 means to apply fertilizer.</span>
+<b>नेपाली</b><span>거름을 주다 भनेको मल हाल्नु हो।</span></div></div><div class="word"><span class="num">13</span> <b>삽</b> <button onclick="speak('삽')">🔊</button>
+<div class="en">shovel</div><div class="ne">बेल्चा</div>
+<div class="def"><b>한국어</b><span>삽 — 삽 입니다.</span>
+<b>English</b><span>삽 means shovel.</span>
+<b>नेपाली</b><span>삽 भनेको बेल्चा हो।</span></div></div><div class="word"><span class="num">14</span> <b>호미</b> <button onclick="speak('호미')">🔊</button>
+<div class="en">hoe</div><div class="ne">कोदालो</div>
+<div class="def"><b>한국어</b><span>호미 — 호미 입니다.</span>
+<b>English</b><span>호미 means hoe.</span>
+<b>नेपाली</b><span>호미 भनेको कोदालो हो।</span></div></div><div class="word"><span class="num">15</span> <b>곡괭이</b> <button onclick="speak('곡괭이')">🔊</button>
+<div class="en">pickaxe</div><div class="ne">गैंती</div>
+<div class="def"><b>한국어</b><span>곡괭이 — 곡괭이 입니다.</span>
+<b>English</b><span>곡괭이 means pickaxe.</span>
+<b>नेपाली</b><span>곡괭이 भनेको गैंती हो।</span></div></div><div class="word"><span class="num">16</span> <b>호스로 물을 대다</b> <button onclick="speak('호스로 물을 대다')">🔊</button>
+<div class="en">to water with a hose</div><div class="ne">होसले पानी हाल्नु</div>
+<div class="def"><b>한국어</b><span>호스로 물을 대다 — 호스로 물을 대다 입니다.</span>
+<b>English</b><span>호스로 물을 대다 means to water with a hose.</span>
+<b>नेपाली</b><span>호스로 물을 대다 भनेको होसले पानी हाल्नु हो।</span></div></div><div class="word"><span class="num">17</span> <b>경운기</b> <button onclick="speak('경운기')">🔊</button>
+<div class="en">rotary tiller</div><div class="ne">रोटरी टिलर</div>
+<div class="def"><b>한국어</b><span>경운기 — 경운기 입니다.</span>
+<b>English</b><span>경운기 means rotary tiller.</span>
+<b>नेपाली</b><span>경운기 भनेको रोटरी टिलर हो।</span></div></div><div class="word"><span class="num">18</span> <b>농작물</b> <button onclick="speak('농작물')">🔊</button>
+<div class="en">crop</div><div class="ne">बाली</div>
+<div class="def"><b>한국어</b><span>농작물 — 농작물 입니다.</span>
+<b>English</b><span>농작물 means crop.</span>
+<b>नेपाली</b><span>농작물 भनेको बाली हो।</span></div></div><div class="word"><span class="num">19</span> <b>따다</b> <button onclick="speak('따다')">🔊</button>
+<div class="en">to pick</div><div class="ne">टिप्नु</div>
+<div class="def"><b>한국어</b><span>따다 — 따다 입니다.</span>
+<b>English</b><span>따다 means to pick.</span>
+<b>नेपाली</b><span>따다 भनेको टिप्नु हो।</span></div></div><div class="word"><span class="num">20</span> <b>뽑다</b> <button onclick="speak('뽑다')">🔊</button>
+<div class="en">to pull out</div><div class="ne">उखेल्नु</div>
+<div class="def"><b>한국어</b><span>뽑다 — 뽑다 입니다.</span>
+<b>English</b><span>뽑다 means to pull out.</span>
+<b>नेपाली</b><span>뽑다 भनेको उखेल्नु हो।</span></div></div><div class="word"><span class="num">21</span> <b>캐다</b> <button onclick="speak('캐다')">🔊</button>
+<div class="en">to dig</div><div class="ne">खन्नु</div>
+<div class="def"><b>한국어</b><span>캐다 — 캐다 입니다.</span>
+<b>English</b><span>캐다 means to dig.</span>
+<b>नेपाली</b><span>캐다 भनेको खन्नु हो।</span></div></div><div class="word"><span class="num">22</span> <b>고추</b> <button onclick="speak('고추')">🔊</button>
+<div class="en">pepper</div><div class="ne">खुर्सानी</div>
+<div class="def"><b>한국어</b><span>고추 — 고추 입니다.</span>
+<b>English</b><span>고추 means pepper.</span>
+<b>नेपाली</b><span>고추 भनेको खुर्सानी हो।</span></div></div><div class="word"><span class="num">23</span> <b>오이</b> <button onclick="speak('오이')">🔊</button>
+<div class="en">cucumber</div><div class="ne">काँक्रो</div>
+<div class="def"><b>한국어</b><span>오이 — 오이 입니다.</span>
+<b>English</b><span>오이 means cucumber.</span>
+<b>नेपाली</b><span>오이 भनेको काँक्रो हो।</span></div></div><div class="word"><span class="num">24</span> <b>호박</b> <button onclick="speak('호박')">🔊</button>
+<div class="en">pumpkin</div><div class="ne">फर्सी</div>
+<div class="def"><b>한국어</b><span>호박 — 호박 입니다.</span>
+<b>English</b><span>호박 means pumpkin.</span>
+<b>नेपाली</b><span>호박 भनेको फर्सी हो।</span></div></div><div class="word"><span class="num">25</span> <b>배추</b> <button onclick="speak('배추')">🔊</button>
+<div class="en">cabbage</div><div class="ne">बन्दागोभी</div>
+<div class="def"><b>한국어</b><span>배추 — 배추 입니다.</span>
+<b>English</b><span>배추 means cabbage.</span>
+<b>नेपाली</b><span>배추 भनेको बन्दागोभी हो।</span></div></div><div class="word"><span class="num">26</span> <b>무</b> <button onclick="speak('무')">🔊</button>
+<div class="en">radish</div><div class="ne">मुला</div>
+<div class="def"><b>한국어</b><span>무 — 무 입니다.</span>
+<b>English</b><span>무 means radish.</span>
+<b>नेपाली</b><span>무 भनेको मुला हो।</span></div></div><div class="word"><span class="num">27</span> <b>고구마</b> <button onclick="speak('고구마')">🔊</button>
+<div class="en">sweet potato</div><div class="ne">सखरखण्ड</div>
+<div class="def"><b>한국어</b><span>고구마 — 고구마 입니다.</span>
+<b>English</b><span>고구마 means sweet potato.</span>
+<b>नेपाली</b><span>고구마 भनेको सखरखण्ड हो।</span></div></div><div class="word"><span class="num">28</span> <b>감자</b> <button onclick="speak('감자')">🔊</button>
+<div class="en">potato</div><div class="ne">आलु</div>
+<div class="def"><b>한국어</b><span>감자 — 감자 입니다.</span>
+<b>English</b><span>감자 means potato.</span>
+<b>नेपाली</b><span>감자 भनेको आलु हो।</span></div></div><div class="word"><span class="num">29</span> <b>낫</b> <button onclick="speak('낫')">🔊</button>
+<div class="en">sickle</div><div class="ne">हँसिया</div>
+<div class="def"><b>한국어</b><span>낫 — 낫 입니다.</span>
+<b>English</b><span>낫 means sickle.</span>
+<b>नेपाली</b><span>낫 भनेको हँसिया हो।</span></div></div><div class="word"><span class="num">30</span> <b>고라니</b> <button onclick="speak('고라니')">🔊</button>
+<div class="en">water deer</div><div class="ne">पानी मृग</div>
+<div class="def"><b>한국어</b><span>고라니 — 이런, 밤에 고라니가 내려와서 열매와 잎사귀를 따 먹은 것 같네요.</span>
+<b>English</b><span>고라니 means water deer.</span>
+<b>नेपाली</b><span>고라니 भनेको पानी मृग हो।</span></div></div><div class="word"><span class="num">31</span> <b>잎사귀</b> <button onclick="speak('잎사귀')">🔊</button>
+<div class="en">leaf</div><div class="ne">पात</div>
+<div class="def"><b>한국어</b><span>잎사귀 — 이런, 밤에 고라니가 내려와서 열매와 잎사귀를 따 먹은 것 같네요.</span>
+<b>English</b><span>잎사귀 means leaf.</span>
+<b>नेपाली</b><span>잎사귀 भनेको पात हो।</span></div></div><div class="word"><span class="num">32</span> <b>나뭇가지</b> <button onclick="speak('나뭇가지')">🔊</button>
+<div class="en">tree branch</div><div class="ne">रूखको हाँगा</div>
+<div class="def"><b>한국어</b><span>나뭇가지 — 사장님, 밭이 엉망이에요. 땅도 파이고 나뭇가지들도 다 부러졌어요.</span>
+<b>English</b><span>나뭇가지 means tree branch.</span>
+<b>नेपाली</b><span>나뭇가지 भनेको रूखको हाँगा हो।</span></div></div><div class="word"><span class="num">33</span> <b>트랙터</b> <button onclick="speak('트랙터')">🔊</button>
+<div class="en">tractor</div><div class="ne">ट्र्याक्टर</div>
+<div class="def"><b>한국어</b><span>트랙터 — 트랙터 입니다.</span>
+<b>English</b><span>트랙터 means tractor.</span>
+<b>नेपाली</b><span>트랙터 भनेको ट्र्याक्टर हो।</span></div></div><div class="word"><span class="num">34</span> <b>케이블타이</b> <button onclick="speak('케이블타이')">🔊</button>
+<div class="en">cable tie</div><div class="ne">केबल टाई</div>
+<div class="def"><b>한국어</b><span>케이블타이 — 그럼 망치하고 케이블타이도 같이 가져오세요.</span>
+<b>English</b><span>케이블타이 means cable tie.</span>
+<b>नेपाली</b><span>케이블타이 भनेको केबल टाई हो।</span></div></div><div class="word"><span class="num">35</span> <b>파이다</b> <button onclick="speak('파이다')">🔊</button>
+<div class="en">to be dug</div><div class="ne">खन्नु</div>
+<div class="def"><b>한국어</b><span>파이다 — 파이다 입니다.</span>
+<b>English</b><span>파이다 means to be dug.</span>
+<b>नेपाली</b><span>파이다 भनेको खन्नु हो।</span></div></div><div class="word"><span class="num">36</span> <b>따 먹다</b> <button onclick="speak('따 먹다')">🔊</button>
+<div class="en">to pick and eat</div><div class="ne">टिपेर खानु</div>
+<div class="def"><b>한국어</b><span>따 먹다 — 따 먹다 입니다.</span>
+<b>English</b><span>따 먹다 means to pick and eat.</span>
+<b>नेपाली</b><span>따 먹다 भनेको टिपेर खानु हो।</span></div></div><div class="word"><span class="num">37</span> <b>벼를 베다</b> <button onclick="speak('벼를 베다')">🔊</button>
+<div class="en">to cut rice stalks</div><div class="ne">धान काट्नु</div>
+<div class="def"><b>한국어</b><span>벼를 베다 — 벼를 베다 입니다.</span>
+<b>English</b><span>벼를 베다 means to cut rice stalks.</span>
+<b>नेपाली</b><span>벼를 베다 भनेको धान काट्नु हो।</span></div></div><div class="word"><span class="num">38</span> <b>넘어지다</b> <button onclick="speak('넘어지다')">🔊</button>
+<div class="en">to fall over</div><div class="ne">ढल्नु</div>
+<div class="def"><b>한국어</b><span>넘어지다 — 넘어지다 입니다.</span>
+<b>English</b><span>넘어지다 means to fall over.</span>
+<b>नेपाली</b><span>넘어지다 भनेको ढल्नु हो।</span></div></div><div class="word"><span class="num">39</span> <b>과수원</b> <button onclick="speak('과수원')">🔊</button>
+<div class="en">orchard</div><div class="ne">फलफूल बगैँचा</div>
+<div class="def"><b>한국어</b><span>과수원 — 과수원 입니다.</span>
+<b>English</b><span>과수원 means orchard.</span>
+<b>नेपाली</b><span>과수원 भनेको फलफूल बगैँचा हो।</span></div></div><div class="word"><span class="num">40</span> <b>봉지를 씌우다</b> <button onclick="speak('봉지를 씌우다')">🔊</button>
+<div class="en">to cover with a bag</div><div class="ne">झोलाले छोप्नु</div>
+<div class="def"><b>한국어</b><span>봉지를 씌우다 — 봉지를 씌우다 입니다.</span>
+<b>English</b><span>봉지를 씌우다 means to cover with a bag.</span>
+<b>नेपाली</b><span>봉지를 씌우다 भनेको झोलाले छोप्नु हो।</span></div></div><div class="word"><span class="num">41</span> <b>마스크를 쓰다</b> <button onclick="speak('마스크를 쓰다')">🔊</button>
+<div class="en">to wear a mask</div><div class="ne">मास्क लगाउनु</div>
+<div class="def"><b>한국어</b><span>마스크를 쓰다 — 마스크를 쓰다 입니다.</span>
+<b>English</b><span>마스크를 쓰다 means to wear a mask.</span>
+<b>नेपाली</b><span>마스크를 쓰다 भनेको मास्क लगाउनु हो।</span></div></div><div class="word"><span class="num">42</span> <b>장갑을 끼다</b> <button onclick="speak('장갑을 끼다')">🔊</button>
+<div class="en">to wear gloves</div><div class="ne">पन्जा लगाउनु</div>
+<div class="def"><b>한국어</b><span>장갑을 끼다 — 장갑을 끼다 입니다.</span>
+<b>English</b><span>장갑을 끼다 means to wear gloves.</span>
+<b>नेपाली</b><span>장갑을 끼다 भनेको पन्जा लगाउनु हो।</span></div></div><div class="word"><span class="num">43</span> <b>수확하다</b> <button onclick="speak('수확하다')">🔊</button>
+<div class="en">to harvest</div><div class="ne">बाली भित्र्याउनु</div>
+<div class="def"><b>한국어</b><span>수확하다 — 수확하다 입니다.</span>
+<b>English</b><span>수확하다 means to harvest.</span>
+<b>नेपाली</b><span>수확하다 भनेको बाली भित्र्याउनु हो।</span></div></div><div class="word"><span class="num">44</span> <b>사다리</b> <button onclick="speak('사다리')">🔊</button>
+<div class="en">ladder</div><div class="ne">भर्‍याङ</div>
+<div class="def"><b>한국어</b><span>사다리 — 사다리 입니다.</span>
+<b>English</b><span>사다리 means ladder.</span>
+<b>नेपाली</b><span>사다리 भनेको भर्‍याङ हो।</span></div></div><div class="word"><span class="num">45</span> <b>농약을 뿌리다</b> <button onclick="speak('농약을 뿌리다')">🔊</button>
+<div class="en">to spray pesticides</div><div class="ne">विषादी छर्कनु</div>
+<div class="def"><b>한국어</b><span>농약을 뿌리다 — 농약을 뿌리다 입니다.</span>
+<b>English</b><span>농약을 뿌리다 means to spray pesticides.</span>
+<b>नेपाली</b><span>농약을 뿌리다 भनेको विषादी छर्कनु हो।</span></div></div><div class="word"><span class="num">46</span> <b>예초기</b> <button onclick="speak('예초기')">🔊</button>
+<div class="en">weed cutter</div><div class="ne">झार काट्ने मेसिन</div>
+<div class="def"><b>한국어</b><span>예초기 — 예초기 입니다.</span>
+<b>English</b><span>예초기 means weed cutter.</span>
+<b>नेपाली</b><span>예초기 भनेको झार काट्ने मेसिन हो।</span></div></div><div class="word"><span class="num">47</span> <b>잡초를 제거하다</b> <button onclick="speak('잡초를 제거하다')">🔊</button>
+<div class="en">to remove weeds</div><div class="ne">झार हटाउनु</div>
+<div class="def"><b>한국어</b><span>잡초를 제거하다 — 잡초를 제거하다 입니다.</span>
+<b>English</b><span>잡초를 제거하다 means to remove weeds.</span>
+<b>नेपाली</b><span>잡초를 제거하다 भनेको झार हटाउनु हो।</span></div></div><div class="word"><span class="num">48</span> <b>나르다</b> <button onclick="speak('나르다')">🔊</button>
+<div class="en">to carry</div><div class="ne">बोक्नु</div>
+<div class="def"><b>한국어</b><span>나르다 — 나르다 입니다.</span>
+<b>English</b><span>나르다 means to carry.</span>
+<b>नेपाली</b><span>나르다 भनेको बोक्नु हो।</span></div></div><div class="word"><span class="num">49</span> <b>모으다</b> <button onclick="speak('모으다')">🔊</button>
+<div class="en">to gather</div><div class="ne">जम्मा गर्नु</div>
+<div class="def"><b>한국어</b><span>모으다 — 모으다 입니다.</span>
+<b>English</b><span>모으다 means to gather.</span>
+<b>नेपाली</b><span>모으다 भनेको जम्मा गर्नु हो।</span></div></div><div class="word"><span class="num">50</span> <b>상자에 담다</b> <button onclick="speak('상자에 담다')">🔊</button>
+<div class="en">to put into a box</div><div class="ne">बाकसमा हाल्नु</div>
+<div class="def"><b>한국어</b><span>상자에 담다 — 상자에 담다 입니다.</span>
+<b>English</b><span>상자에 담다 means to put into a box.</span>
+<b>नेपाली</b><span>상자에 담다 भनेको बाकसमा हाल्नु हो।</span></div></div><div class="word"><span class="num">51</span> <b>트럭에 싣다</b> <button onclick="speak('트럭에 싣다')">🔊</button>
+<div class="en">to load onto a truck</div><div class="ne">ट्रकमा लाद्नु</div>
+<div class="def"><b>한국어</b><span>트럭에 싣다 — 트럭에 싣다 입니다.</span>
+<b>English</b><span>트럭에 싣다 means to load onto a truck.</span>
+<b>नेपाली</b><span>트럭에 싣다 भनेको ट्रकमा लाद्नु हो।</span></div></div><div class="word"><span class="num">52</span> <b>과일</b> <button onclick="speak('과일')">🔊</button>
+<div class="en">fruit</div><div class="ne">फलफूल</div>
+<div class="def"><b>한국어</b><span>과일 — 과일 입니다.</span>
+<b>English</b><span>과일 means fruit.</span>
+<b>नेपाली</b><span>과일 भनेको फलफूल हो।</span></div></div><div class="word"><span class="num">53</span> <b>복숭아</b> <button onclick="speak('복숭아')">🔊</button>
+<div class="en">peach</div><div class="ne">आरु</div>
+<div class="def"><b>한국어</b><span>복숭아 — 주말에 비가 온다고 하니까 오늘은 복숭아부터 땁시다.</span>
+<b>English</b><span>복숭아 means peach.</span>
+<b>नेपाली</b><span>복숭아 भनेको आरु हो।</span></div></div><div class="word"><span class="num">54</span> <b>참외</b> <button onclick="speak('참외')">🔊</button>
+<div class="en">oriental melon</div><div class="ne">पूर्वीय खरबुजा</div>
+<div class="def"><b>한국어</b><span>참외 — 참외 입니다.</span>
+<b>English</b><span>참외 means oriental melon.</span>
+<b>नेपाली</b><span>참외 भनेको पूर्वीय खरबुजा हो।</span></div></div><div class="word"><span class="num">55</span> <b>배</b> <button onclick="speak('배')">🔊</button>
+<div class="en">pear</div><div class="ne">नासपाती</div>
+<div class="def"><b>한국어</b><span>배 — 배 입니다.</span>
+<b>English</b><span>배 means pear.</span>
+<b>नेपाली</b><span>배 भनेको नासपाती हो।</span></div></div><div class="word"><span class="num">56</span> <b>감</b> <button onclick="speak('감')">🔊</button>
+<div class="en">persimmon</div><div class="ne">हलुवाबेद</div>
+<div class="def"><b>한국어</b><span>감 — 감 입니다.</span>
+<b>English</b><span>감 means persimmon.</span>
+<b>नेपाली</b><span>감 भनेको हलुवाबेद हो।</span></div></div><div class="word"><span class="num">57</span> <b>귤</b> <button onclick="speak('귤')">🔊</button>
+<div class="en">tangerine</div><div class="ne">सुन्तला</div>
+<div class="def"><b>한국어</b><span>귤 — 귤 입니다.</span>
+<b>English</b><span>귤 means tangerine.</span>
+<b>नेपाली</b><span>귤 भनेको सुन्तला हो।</span></div></div><div class="word"><span class="num">58</span> <b>블루베리</b> <button onclick="speak('블루베리')">🔊</button>
+<div class="en">blueberry</div><div class="ne">ब्लुबेरी</div>
+<div class="def"><b>한국어</b><span>블루베리 — 블루베리 입니다.</span>
+<b>English</b><span>블루베리 means blueberry.</span>
+<b>नेपाली</b><span>블루베리 भनेको ब्लुबेरी हो।</span></div></div><div class="word"><span class="num">59</span> <b>포도</b> <button onclick="speak('포도')">🔊</button>
+<div class="en">grape</div><div class="ne">अङ्गुर</div>
+<div class="def"><b>한국어</b><span>포도 — 포도 입니다.</span>
+<b>English</b><span>포도 means grape.</span>
+<b>नेपाली</b><span>포도 भनेको अङ्गुर हो।</span></div></div><div class="word"><span class="num">60</span> <b>살짝</b> <button onclick="speak('살짝')">🔊</button>
+<div class="en">lightly</div><div class="ne">हल्का रूपमा</div>
+<div class="def"><b>한국어</b><span>살짝 — 네. 익은 복숭아는 옆으로 살짝 돌리면 쉽게 딸 수 있어요. 복숭아에 털이 있으니까 장갑을 벗지 말고 꼭 끼고 따세요.</span>
+<b>English</b><span>살짝 means lightly.</span>
+<b>नेपाली</b><span>살짝 भनेको हल्का रूपमा हो।</span></div></div><div class="word"><span class="num">61</span> <b>익다</b> <button onclick="speak('익다')">🔊</button>
+<div class="en">to ripen</div><div class="ne">पाक्नु</div>
+<div class="def"><b>한국어</b><span>익다 — 익다 입니다.</span>
+<b>English</b><span>익다 means to ripen.</span>
+<b>नेपाली</b><span>익다 भनेको पाक्नु हो।</span></div></div><div class="word"><span class="num">62</span> <b>붉다</b> <button onclick="speak('붉다')">🔊</button>
+<div class="en">to be red</div><div class="ne">रातो हुनु</div>
+<div class="def"><b>한국어</b><span>붉다 — 붉다 입니다.</span>
+<b>English</b><span>붉다 means to be red.</span>
+<b>नेपाली</b><span>붉다 भनेको रातो हुनु हो।</span></div></div><div class="word"><span class="num">63</span> <b>변하다</b> <button onclick="speak('변하다')">🔊</button>
+<div class="en">to change</div><div class="ne">बदलिनु</div>
+<div class="def"><b>한국어</b><span>변하다 — 변하다 입니다.</span>
+<b>English</b><span>변하다 means to change.</span>
+<b>नेपाली</b><span>변하다 भनेको बदलिनु हो।</span></div></div><div class="word"><span class="num">64</span> <b>손자국이 남다</b> <button onclick="speak('손자국이 남다')">🔊</button>
+<div class="en">to have handprints</div><div class="ne">हातको छाप रहनु</div>
+<div class="def"><b>한국어</b><span>손자국이 남다 — 손자국이 남다 입니다.</span>
+<b>English</b><span>손자국이 남다 means to have handprints.</span>
+<b>नेपाली</b><span>손자국이 남다 भनेको हातको छाप रहनु हो।</span></div></div></div></div><script>function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}</script><footer>HangulMate · Korean · English · नेपाली · EPS-TOPIK students ko lagi</footer></body></html>

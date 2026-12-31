@@ -1,0 +1,226 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>chapter 28 어휘 · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word>b{font-size:28px}.word .en{color:#475569}.word .ne{color:#9f1239;font-weight:700}
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.crumb{color:#64748b;margin:18px 0}.crumb a{color:#312e81;font-weight:700;text-decoration:none}
+.head{display:flex;gap:18px;align-items:center}.tileword{background:#e0f2fe;color:#0369a1;font-size:30px;font-weight:900;border-radius:20px;padding:22px}
+.head h1{font-size:42px;margin:0}.head p{color:#64748b;margin:4px 0}
+.searchwrap{display:flex;gap:14px;align-items:center}.searchwrap input{max-width:560px}
+.word{position:relative}.word .spk{position:absolute;top:18px;right:18px;background:#ede9fe;border:0;border-radius:12px;padding:10px 12px;cursor:pointer}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;line-height:1.65;align-items:start}
+.def b{font-size:13px}.def .ko{color:#0f172a}.def .en2{color:#475569}.def .ne2{color:#9f1239}
+.gear{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:#4c1d95;color:#fff;border:0;font-size:26px;cursor:pointer;z-index:20}
+dialog{border:0;border-radius:22px;padding:28px;max-width:420px;width:90%}dialog label{display:block;margin:12px 0;font-weight:700}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="wrap"><div class="crumb"><a href="aahuie.html">Aahuie</a> / <a href="aahuie-book.html">book 어휘</a> / chapter 28</div>
+<div class="head"><div class="tileword">단어</div><div><h1>chapter 28</h1><p>32 words · ⚙ for meaning and text size</p></div></div>
+
+<div class="searchwrap"><input class="search" id="q" placeholder="Search Korean, English or Nepali"><span id="found"></span></div>
+<div class="wordgrid"><div class="word"><button class="spk" onclick="speak('설날(음력 1월 1일)')">🔊</button>
+<span class="num">1</span> <b>설날(음력 1월 1일)</b>
+<div class="en">Lunar New Year (January 1st on the lunar calendar)</div><div class="ne">चन्द्र नयाँ वर्ष (चन्द्र पात्रोको जनवरी १)</div>
+<div class="def"><b>한국어</b><span class="ko">설날(음력 1월 1일)</span>
+<b>English</b><span class="en2">설날(음력 1월 1일) means Lunar New Year (January 1st on the lunar calendar).</span>
+<b>नेपाली</b><span class="ne2">설날(음력 1월 1일) | चन्द्र नयाँ वर्ष (चन्द्र पात्रो अनुसारको पहिलो महिनाको पहिलो दिन) हो।</span></div></div><div class="word"><button class="spk" onclick="speak('한복을 입다')">🔊</button>
+<span class="num">2</span> <b>한복을 입다</b>
+<div class="en">to wear hanbok (traditional Korean clothing)</div><div class="ne">hanbok (परम्परागत कोरियाली लुगा) लगाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">한복을 입다</span>
+<b>English</b><span class="en2">to wear hanbok (traditional Korean clothing)</span>
+<b>नेपाली</b><span class="ne2">한복을 입다 | कोरियाली परम्परागत पोशाक हानबोक लगाउनु।</span></div></div><div class="word"><button class="spk" onclick="speak('세배하다')">🔊</button>
+<span class="num">3</span> <b>세배하다</b>
+<div class="en">to do the New Year&#x27;s bow</div><div class="ne">नयाँ वर्षको ढोग गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">설에 웃어른에게 인사로 절을 하다.</span>
+<b>English</b><span class="en2">To perform a traditional bow to pay respect to one&#x27;s elders on New Year&#x27;s Day.</span>
+<b>नेपाली</b><span class="ne2">세배하다 | नयाँ वर्षको दिन ठूलाठालु वा बठैहरूलाई सम्मान प्रकट गर्दै परम्परागत ढोग गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('덕담을 하다')">🔊</button>
+<span class="num">4</span> <b>덕담을 하다</b>
+<div class="en">to give well-wishing remarks</div><div class="ne">शुभकामना दिनु</div>
+<div class="def"><b>한국어</b><span class="ko">덕담을 하다</span>
+<b>English</b><span class="en2">to give well-wishing remarks</span>
+<b>नेपाली</b><span class="ne2">덕담을 하다 | अरूलाई सुख, शान्ति र समृद्धिको लागि शुभकामनाका शब्दहरू व्यक्त गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('덕담을 듣다')">🔊</button>
+<span class="num">5</span> <b>덕담을 듣다</b>
+<div class="en">to receive well-wishing remarks</div><div class="ne">शुभकामना पाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">덕담을 듣다</span>
+<b>English</b><span class="en2">to receive well-wishing remarks</span>
+<b>नेपाली</b><span class="ne2">덕담을 듣다 | अरूबाट सुख, शान्ति र समृद्धिको शुभकामनाका शब्दहरू सुन्नु वा पाउनु।</span></div></div><div class="word"><button class="spk" onclick="speak('세뱃돈을 주다')">🔊</button>
+<span class="num">6</span> <b>세뱃돈을 주다</b>
+<div class="en">to give new year’s cash gift</div><div class="ne">नयाँ वर्षको नगद उपहार दिनु</div>
+<div class="def"><b>한국어</b><span class="ko">세뱃돈을 주다</span>
+<b>English</b><span class="en2">세뱃돈을 주다 means to give new year’s cash gift.</span>
+<b>नेपाली</b><span class="ne2">세뱃돈을 주다 | नयाँ वर्षको दिन ठूलाहरूले सानाहरूलाई आशीर्वाद स्वरूप नगद पैसा दिनु।</span></div></div><div class="word"><button class="spk" onclick="speak('세뱃돈을 받다')">🔊</button>
+<span class="num">7</span> <b>세뱃돈을 받다</b>
+<div class="en">to receive new year’s cash gift</div><div class="ne">नयाँ वर्षको नगद उपहार पाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">세뱃돈을 받다</span>
+<b>English</b><span class="en2">세뱃돈을 받다 means to receive new year’s cash gift.</span>
+<b>नेपाली</b><span class="ne2">세뱃돈을 받다 | नयाँ वर्षको दिन सानाहरूले ठूलाहरूबाट आशीर्वाद स्वरूप नगद पैसा पाउनु।</span></div></div><div class="word"><button class="spk" onclick="speak('차례를 지내다')">🔊</button>
+<span class="num">8</span> <b>차례를 지내다</b>
+<div class="en">to hold a memorial service for ancestors</div><div class="ne">पुर्खाहरूको श्राद्ध गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">차례를 지내다</span>
+<b>English</b><span class="en2">차례를 지내다 means to hold a memorial service for ancestors.</span>
+<b>नेपाली</b><span class="ne2">차례를 지내다 | चाडपर्वहरूमा पुर्खाहरूको सम्झनामा श्रद्धाञ्जली अर्पण गर्दै विशेष पूजा वा श्राद्ध गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('떡국을 먹다')">🔊</button>
+<span class="num">9</span> <b>떡국을 먹다</b>
+<div class="en">to eat tteokguk (sliced rice cake soup)</div><div class="ne">tteokguk (चामलको केकको सुप) खानु</div>
+<div class="def"><b>한국어</b><span class="ko">떡국을 먹다</span>
+<b>English</b><span class="en2">to eat tteokguk (sliced rice cake soup)</span>
+<b>नेपाली</b><span class="ne2">떡국을 먹다 | चामलको पिठोबाट बनेको विशेष परिकार (टिकुक) हालेर बनाइएको सुप खानु।</span></div></div><div class="word"><button class="spk" onclick="speak('설날에 하는 놀이')">🔊</button>
+<span class="num">10</span> <b>설날에 하는 놀이</b>
+<div class="en">games played during Lunar New Year</div><div class="ne">चन्द्र नयाँ वर्षमा खेलिने खेलहरू</div>
+<div class="def"><b>한국어</b><span class="ko">설날에 하는 놀이</span>
+<b>English</b><span class="en2">설날에 하는 놀이 means games played during Lunar New Year.</span>
+<b>नेपाली</b><span class="ne2">설날에 하는 놀이 | चन्द्र नयाँ वर्ष (सलनाल) को चाडमा खेलिने परम्परागत खेलहरू।</span></div></div><div class="word"><button class="spk" onclick="speak('절하다')">🔊</button>
+<span class="num">11</span> <b>절하다</b>
+<div class="en">to bow</div><div class="ne">ढोग्नु</div>
+<div class="def"><b>한국어</b><span class="ko">공경하는 뜻으로 몸을 굽혀 인사하다.</span>
+<b>English</b><span class="en2">To greet someone by bending one&#x27;s body as a show of respect.</span>
+<b>नेपाली</b><span class="ne2">절하다 | आदर र सम्मान प्रकट गर्नको लागि आफ्नो शरीर झुकाएर नमस्कार गर्नु वा ढोग्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('윷놀이')">🔊</button>
+<span class="num">12</span> <b>윷놀이</b>
+<div class="en">Yunnori</div><div class="ne">Yunnori (परम्परागत खेल)</div>
+<div class="def"><b>한국어</b><span class="ko">편을 갈라 교대로 윷을 던져 윷판 위의 말을 움직여 승부를 겨루는 놀이. 예: 우리 가족은 정월에는 이렇게 함께 모여 윷놀이를 한다.</span>
+<b>English</b><span class="en2">playing yut; game of yut: A game in which players compete with pieces to reach the finish line first, as they throw a set of four yut sticks and move the pieces.</span>
+<b>नेपाली</b><span class="ne2">윷놀이 | चारवटा काठका टुक्राहरू फालेर प्राप्त अंकका आधारमा गोटी चाली तोकिएको अन्तिम बिन्दुमा पुग्न प्रतिस्पर्धा गर्ने परम्परागत खेल।</span></div></div><div class="word"><button class="spk" onclick="speak('제기차기')">🔊</button>
+<span class="num">13</span> <b>제기차기</b>
+<div class="en">Jegichagi</div><div class="ne">Jegichagi (शटलकक खेल)</div>
+<div class="def"><b>한국어</b><span class="ko">제기를 차면서 노는 한국의 전통 놀이.</span>
+<b>English</b><span class="en2">A traditional Korean game where players kick a jegi, a traditional Korean toy.</span>
+<b>नेपाली</b><span class="ne2">제기차기 | &#x27;जेगी&#x27; भनिने परम्परागत खेलौनालाई खुट्टाले उचालेर सकेसम्म धेरै पटक खसाली खेल्ने परम्परागत कोरियाली खेल।</span></div></div><div class="word"><button class="spk" onclick="speak('연날리기')">🔊</button>
+<span class="num">14</span> <b>연날리기</b>
+<div class="en">kite flying</div><div class="ne">चङ्गा उडाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">바람을 이용하여 연을 하늘 높이 띄움. 또는 그런 놀이. 예: 연을 가장 높이 날린 민준이는 연날리기 대회에서 우승을 했다.</span>
+<b>English</b><span class="en2">The act or game of flying a kite high in the sky by using the wind.</span>
+<b>नेपाली</b><span class="ne2">연날리기 | हावाको सहायताले चङ्गालाई आकाशमा उडाउने खेल वा कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('전통')">🔊</button>
+<span class="num">15</span> <b>전통</b>
+<div class="en">tradition</div><div class="ne">परम्परा</div>
+<div class="def"><b>한국어</b><span class="ko">어떤 집단이나 공동체에서 지난 시대부터 전해 내려오면서 고유하게 만들어진 사상, 관습, 행동 등의 양식. 예: 민속촌에는 옛 조상들이 살던 전통 한옥들을 그대로 재현해 놓았다.</span>
+<b>English</b><span class="en2">A way of life including thoughts, customs, forms of behavior, etc., that have been uniquely formed and passed on from previous generations in a group or community.</span>
+<b>नेपाली</b><span class="ne2">전통 | कुनै समूह वा समुदायमा पूर्वपुस्तादेखि विशिष्ट रूपमा विकसित हुँदै आएका विचार, चलन, बानीबेहोरा र जीवनशैलीहरू अर्को पुस्तामा हस्तान्तरण हुँदै आएको परम्परा।</span></div></div><div class="word"><button class="spk" onclick="speak('연휴')">🔊</button>
+<span class="num">16</span> <b>연휴</b>
+<div class="en">long holiday</div><div class="ne">लामो बिदा</div>
+<div class="def"><b>한국어</b><span class="ko">휴일이 이틀 이상 계속됨. 또는 그 휴일. 예: 긴 연휴 기간이 시작되자 사람들은 모두 여행을 떠났다.</span>
+<b>English</b><span class="en2">A holiday lasting more than two days. Or the holiday.</span>
+<b>नेपाली</b><span class="ne2">연휴 | दुई वा दुईभन्दा बढी दिनसम्म लगातार पर्ने सार्वजनिक बिदाको अवधि।</span></div></div><div class="word"><button class="spk" onclick="speak('추석(음력 8월 15일)')">🔊</button>
+<span class="num">17</span> <b>추석(음력 8월 15일)</b>
+<div class="en">Chuseok (August 15th on the lunar calendar)</div><div class="ne">Chuseok (चन्द्र पात्रोको अगस्ट १५)</div>
+<div class="def"><b>한국어</b><span class="ko">추석(음력 8월 15일)</span>
+<b>English</b><span class="en2">추석(음력 8월 15일) means Chuseok (August 15th on the lunar calendar).</span>
+<b>नेपाली</b><span class="ne2">추석(음력 8월 15일) | कोरियालीहरूको मुख्य चाड चुसक (चन्द्र पात्रोको आठौँ महिनाको पन्ध्रौँ दिन) हो।</span></div></div><div class="word"><button class="spk" onclick="speak('고향에 내려가다')">🔊</button>
+<span class="num">18</span> <b>고향에 내려가다</b>
+<div class="en">to visit one&#x27;s hometown</div><div class="ne">आफ्नो गाउँ जानु</div>
+<div class="def"><b>한국어</b><span class="ko">고향에 내려가다</span>
+<b>English</b><span class="en2">to visit one&#x27;s hometown</span>
+<b>नेपाली</b><span class="ne2">고향에 내려가다 | चाडपर्व वा बिदाको समयमा आफ्नो जन्मस्थल वा मूल घर फर्कन जानु।</span></div></div><div class="word"><button class="spk" onclick="speak('부모님을 찾아뵙다')">🔊</button>
+<span class="num">19</span> <b>부모님을 찾아뵙다</b>
+<div class="en">to visit parents</div><div class="ne">आमाबाबुलाई भेट्न जानु</div>
+<div class="def"><b>한국어</b><span class="ko">부모님을 찾아뵙다</span>
+<b>English</b><span class="en2">부모님을 찾아뵙다 means to visit parents.</span>
+<b>नेपाली</b><span class="ne2">부모님을 찾아뵙다 | आफ्ना आमाबुबालाई भेट्न जानु र उनीहरूको हालखबर बुझ्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('친척집에 가다')">🔊</button>
+<span class="num">20</span> <b>친척집에 가다</b>
+<div class="en">to visit relatives’ homes</div><div class="ne">आफन्तका घर जानु</div>
+<div class="def"><b>한국어</b><span class="ko">친척집에 가다</span>
+<b>English</b><span class="en2">to visit relatives&#x27; homes</span>
+<b>नेपाली</b><span class="ne2">친척집에 가다 | आफ्ना नातेदार वा आफन्तहरूको घरमा भेटघाट गर्न जानु।</span></div></div><div class="word"><button class="spk" onclick="speak('성묘하다')">🔊</button>
+<span class="num">21</span> <b>성묘하다</b>
+<div class="en">to visit ancestral graves</div><div class="ne">पुर्खाको चिहानमा जानु</div>
+<div class="def"><b>한국어</b><span class="ko">조상의 산소에 가서 인사를 드리고 산소를 돌보다.</span>
+<b>English</b><span class="en2">To visit and pay respects to one&#x27;s ancestral grave and tend it.</span>
+<b>नेपाली</b><span class="ne2">성묘하다 | पुर्खाहरूको चिहानमा गएर सफाइ गर्नु, श्रद्धाञ्जली अर्पण गर्नु र सम्मान प्रकट गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('추석 음식을 장만하다')">🔊</button>
+<span class="num">22</span> <b>추석 음식을 장만하다</b>
+<div class="en">to prepare Chuseok food</div><div class="ne">Chuseok को खाना तयार गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">추석 음식을 장만하다</span>
+<b>English</b><span class="en2">to prepare Chuseok food</span>
+<b>नेपाली</b><span class="ne2">추석 음식을 장만하다 | चुसक (शरद् ऋतुको चाड) को लागि आवश्यक पर्ने विशेष खानेकुराहरू तयार पार्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('송편을 만들다')">🔊</button>
+<span class="num">23</span> <b>송편을 만들다</b>
+<div class="en">to make songpyeon</div><div class="ne">songpyeon बनाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">송편을 만들다</span>
+<b>English</b><span class="en2">송편을 만들다 means to make songpyeon.</span>
+<b>नेपाली</b><span class="ne2">송편을 만들다 | चुसकमा खाइने चामलको पिठोबाट बनेको परम्परागत परिकार &#x27;सङफ्योन&#x27; बनाउनु।</span></div></div><div class="word"><button class="spk" onclick="speak('차례상을 차리다')">🔊</button>
+<span class="num">24</span> <b>차례상을 차리다</b>
+<div class="en">to set up the memorial table</div><div class="ne">श्राद्धको टेबल सजाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">차례상을 차리다</span>
+<b>English</b><span class="en2">차례상을 차리다 means to set up the memorial table.</span>
+<b>नेपाली</b><span class="ne2">차례상을 차리다 | चाडपर्वमा पुर्खाहरूको सम्झना र सम्मानका लागि राखिने खानेकुराको टेबल मिलाएर सजाउनु।</span></div></div><div class="word"><button class="spk" onclick="speak('추석에 하는 놀이')">🔊</button>
+<span class="num">25</span> <b>추석에 하는 놀이</b>
+<div class="en">games played during Chuseok</div><div class="ne">Chuseok मा खेलिने खेलहरू</div>
+<div class="def"><b>한국어</b><span class="ko">추석에 하는 놀이</span>
+<b>English</b><span class="en2">추석에 하는 놀이 means games played during Chuseok.</span>
+<b>नेपाली</b><span class="ne2">추석에 하는 놀이: यो भन्नाले कोरियाली चाड छुसकका अवसरमा खेलिने परम्परागत खेलहरू भन्ने बुझाउँछ।</span></div></div><div class="word"><button class="spk" onclick="speak('줄다리기')">🔊</button>
+<span class="num">26</span> <b>줄다리기</b>
+<div class="en">tug-of-war</div><div class="ne">डोरी तान्ने खेल</div>
+<div class="def"><b>한국어</b><span class="ko">여러 사람이 양편으로 갈려서 밧줄을 잡고 서로 자기 편으로 끌어당겨 상대편을 자기 편으로 끌어오면 이기는 놀이. 예: 우리는 소풍 때 줄다리기를 하기 위해 학생을 두 편으로 나눴다.</span>
+<b>English</b><span class="en2">tug of war; rope pulling: A game where two opposing teams of people hold the same rope and pull it toward themselves, and either of the teams becomes a winner if they drag their opponents to their side.</span>
+<b>नेपाली</b><span class="ne2">줄다리기: डोरी तान्ने खेल; दुईवटा विपरीत टोलीहरूले एउटै डोरीलाई समातेर आ-आफ्नो तर्फ तान्ने खेल, जस ꞉मा विपक्षी टोलीलाई आफ्नोतिर तान्न सफल हुने टोली विजयी हुन्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('강강술래')">🔊</button>
+<span class="num">27</span> <b>강강술래</b>
+<div class="en">Ganggangsullae</div><div class="ne">Ganggangsullae (नृत्य खेल)</div>
+<div class="def"><b>한국어</b><span class="ko">대보름이나 한가위에 여러 사람이 함께 손을 잡고 원을 그리며 빙빙 돌면서 춤을 추고 노래를 부르는 민속놀이.</span>
+<b>English</b><span class="en2">A folk game in which several people dance and sing together while holding hands and spinning around in a circle on the full moon day of the first month of the year by the lunar calendar or during Hangawi of August.</span>
+<b>नेपाली</b><span class="ne2">강강술래: कोरियाली लोक नृत्य खेल; जुन खेलमा चन्द्रमाको क्यालेन्डर अनुसार वर्षको पहिलो महिनाको पूर्णिमाको दिन वा अगस्टको हानगावीको दिन धेरै मानिसहरूले हात समातेर गोलो घेरामा घुम्दै सँगै नाच्छन् र गाउँछन्।</span></div></div><div class="word"><button class="spk" onclick="speak('보름달을 보다')">🔊</button>
+<span class="num">28</span> <b>보름달을 보다</b>
+<div class="en">to look at the full moon</div><div class="ne">पूर्णिमाको चन्द्रमा हेर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">보름달을 보다</span>
+<b>English</b><span class="en2">to look at the full moon</span>
+<b>नेपाली</b><span class="ne2">보름달을 보다: पूर्णिमाको चन्द्रमा हेर्नु; आकाशमा पूर्ण चन्द्रमालाई अवलोकन गर्ने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('소원을 빌다')">🔊</button>
+<span class="num">29</span> <b>소원을 빌다</b>
+<div class="en">to make a wish</div><div class="ne">मनोकामना गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">소원을 빌다</span>
+<b>English</b><span class="en2">to make a wish</span>
+<b>नेपाली</b><span class="ne2">소원을 빌다: मनोकामना गर्नु; आफ्नो कुनै विशेष इच्छा वा आकांक्षाहरू पूरा होस् भني ईश्वर वा भाग्यसँग प्रार्थना गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('전날')">🔊</button>
+<span class="num">30</span> <b>전날</b>
+<div class="en">the day before</div><div class="ne">अघिल्लो दिन</div>
+<div class="def"><b>한국어</b><span class="ko">기준으로 한 날의 바로 앞의 날. 예: 유민이는 회사 면접 전날부터 긴장이 되어서 잠을 이루지 못했다.</span>
+<b>English</b><span class="en2">A day right before a baseline day.</span>
+<b>नेपाली</b><span class="ne2">전날: अघिल्लो दिन; कुनै निश्चित वा आधार दिनभन्दा ठ ακै अगाडिको दिन।</span></div></div><div class="word"><button class="spk" onclick="speak('모이다')">🔊</button>
+<span class="num">31</span> <b>모이다</b>
+<div class="en">to gather</div><div class="ne">भेला हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">따로 있는 것이 한데 합쳐지다. 예: 이 산은 돌들이 모여서 된 돌산이었다.</span>
+<b>English</b><span class="en2">For separate things to gather in one place.</span>
+<b>नेपाली</b><span class="ne2">모이다: भेला हुनु; छरिएर रहेका विभिन्न कुरा वा मानिसहरू एकै ठाउँमा जम्मा हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('뵙다')">🔊</button>
+<span class="num">32</span> <b>뵙다</b>
+<div class="en">to see/visit (honorific)</div><div class="ne">भेट्न जानु (आदरार्थी)</div>
+<div class="def"><b>한국어</b><span class="ko">윗사람을 만나다. 예: 선생님을 오랫동안 뵙지 못해 죄송한 마음뿐입니다.</span>
+<b>English</b><span class="en2">To see a person who is elder.</span>
+<b>नेपाली</b><span class="ne2">뵙다: भेट्न जानु (आदरार्थी); आफוभन्दा ठूलो वा सम्मानित व्यक्तिलाई भेट्ने कार्य।</span></div></div></div></div>
+<button class="gear" onclick="document.getElementById('set').showModal()">⚙</button>
+<dialog id="set"><h3>Settings · सेटिङ</h3>
+<label><input type="checkbox" checked onchange="toggle('.ne',this.checked)"> Show meaning</label>
+<label><input type="checkbox" checked onchange="toggle('.en',this.checked)"> Show English</label>
+<label><input type="checkbox" checked onchange="toggle('.def',this.checked)"> Show details</label>
+<p>Text size <button onclick="ts(-10)">A−</button> <span id="tsp">100%</span> <button onclick="ts(10)">A+</button></p>
+<p>가나다 abc कखग</p><button onclick="location.reload()">Reset</button>
+<button onclick="document.getElementById('set').close()">Close</button></dialog>
+<script>
+function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}
+function toggle(sel,show){document.querySelectorAll(sel).forEach(e=>e.style.display=show?'':'none');}
+let size=100;function ts(d){size+=d;document.getElementById('tsp').textContent=size+'%';document.querySelector('.wordgrid').style.fontSize=size+'%';}
+document.getElementById('q').addEventListener('input',e=>{let n=0;document.querySelectorAll('.word').forEach(r=>{const ok=r.textContent.toLowerCase().includes(e.target.value.toLowerCase());r.style.display=ok?'block':'none';if(ok)n++;});document.getElementById('found').textContent=e.target.value?n+' found':'';});
+</script><footer>HangulMate · Korean · English · नेपाली</footer></body></html>

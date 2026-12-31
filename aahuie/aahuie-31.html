@@ -1,0 +1,277 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>chapter 31 어휘 · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word>b{font-size:28px}.word .en{color:#475569}.word .ne{color:#9f1239;font-weight:700}
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.crumb{color:#64748b;margin:18px 0}.crumb a{color:#312e81;font-weight:700;text-decoration:none}
+.head{display:flex;gap:18px;align-items:center}.tileword{background:#e0f2fe;color:#0369a1;font-size:30px;font-weight:900;border-radius:20px;padding:22px}
+.head h1{font-size:42px;margin:0}.head p{color:#64748b;margin:4px 0}
+.searchwrap{display:flex;gap:14px;align-items:center}.searchwrap input{max-width:560px}
+.word{position:relative}.word .spk{position:absolute;top:18px;right:18px;background:#ede9fe;border:0;border-radius:12px;padding:10px 12px;cursor:pointer}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;line-height:1.65;align-items:start}
+.def b{font-size:13px}.def .ko{color:#0f172a}.def .en2{color:#475569}.def .ne2{color:#9f1239}
+.gear{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:#4c1d95;color:#fff;border:0;font-size:26px;cursor:pointer;z-index:20}
+dialog{border:0;border-radius:22px;padding:28px;max-width:420px;width:90%}dialog label{display:block;margin:12px 0;font-weight:700}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="wrap"><div class="crumb"><a href="aahuie.html">Aahuie</a> / <a href="aahuie-book.html">book 어휘</a> / chapter 31</div>
+<div class="head"><div class="tileword">단어</div><div><h1>chapter 31</h1><p>42 words · ⚙ for meaning and text size</p></div></div>
+
+<div class="searchwrap"><input class="search" id="q" placeholder="Search Korean, English or Nepali"><span id="found"></span></div>
+<div class="wordgrid"><div class="word"><button class="spk" onclick="speak('작업복')">🔊</button>
+<span class="num">1</span> <b>작업복</b>
+<div class="en">work clothes</div><div class="ne">कामको पोसाक</div>
+<div class="def"><b>한국어</b><span class="ko">일을 할 때에 입는 옷.</span>
+<b>English</b><span class="en2">Clothes worn when one does work.</span>
+<b>नेपाली</b><span class="ne2">작업복: काम गर्दा लगाइने विशेष पोसाक।</span></div></div><div class="word"><button class="spk" onclick="speak('유니폼')">🔊</button>
+<span class="num">2</span> <b>유니폼</b>
+<div class="en">uniform</div><div class="ne">युनिफर्म</div>
+<div class="def"><b>한국어</b><span class="ko">학교나 회사 등의 조직에서 정해진 규정에 따라 입는 옷.</span>
+<b>English</b><span class="en2">The clothes worn as decided by the rule of an organization such as a school, company, etc.</span>
+<b>नेपाली</b><span class="ne2">유니폼: विद्यालय, कम्पनी जस्ता संस्थाको नियम अनुसार तोकिएको पोसाक।</span></div></div><div class="word"><button class="spk" onclick="speak('정장')">🔊</button>
+<span class="num">3</span> <b>정장</b>
+<div class="en">formal wear</div><div class="ne">औपचारिक पोसाक</div>
+<div class="def"><b>한국어</b><span class="ko">공식적인 자리에서 주로 입는 격식을 차린 옷. 예: 우리 회사 직원들은 대부분 정장을 입고 츨근한다.</span>
+<b>English</b><span class="en2">Formal clothes worn primarily on official occasions.</span>
+<b>नेपाली</b><span class="ne2">정장: औपचारिक अवसरहरूमा लगाइने मर्यादित पोसाक।</span></div></div><div class="word"><button class="spk" onclick="speak('양복')">🔊</button>
+<span class="num">4</span> <b>양복</b>
+<div class="en">business suit</div><div class="ne">व्यावसायिक सुट</div>
+<div class="def"><b>한국어</b><span class="ko">성인 남자의 서양식 정장. 예: 아버지께서 양복에 어울리는 넥타이를 고르고 계신다.</span>
+<b>English</b><span class="en2">A man&#x27;s western-style formal dress. </span>
+<b>नेपाली</b><span class="ne2">양복: पुरुषहरूले लगाउने पश्चिमी शैलीको औपचारिक सुट।</span></div></div><div class="word"><button class="spk" onclick="speak('갈아입다')">🔊</button>
+<span class="num">5</span> <b>갈아입다</b>
+<div class="en">to change one’s clothes</div><div class="ne">लुगा फेर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">입은 옷을 벗고 다른 옷으로 바꾸어 입다. 예: 설날 아침에 우리 가족은 한복으로 옷을 갈아입고 할아버지 댁에 갔다.</span>
+<b>English</b><span class="en2">To take off one&#x27;s clothes and put on other clothes.</span>
+<b>नेपाली</b><span class="ne2">갈아입다: लगाएको लुगा फुकालेर अर्को लुगा लगाउनु।</span></div></div><div class="word"><button class="spk" onclick="speak('벗다')">🔊</button>
+<span class="num">6</span> <b>벗다</b>
+<div class="en">to take off</div><div class="ne">फुकाल्नु</div>
+<div class="def"><b>한국어</b><span class="ko">사람이 몸에 지닌 물건이나 옷 등을 몸에서 떼어 내다. 예: 나는 방 안으로 들어가기 위해 구두를 벗었다.</span>
+<b>English</b><span class="en2">To have an object, clothes, etc., taken off one&#x27;s body.</span>
+<b>नेपाली</b><span class="ne2">벗다: फुकाल्नु - शरीरबाट कुनै वस्तु, कपडा आदिलाई फुकाल्नु वा निकाल्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('단추를 잠그다')">🔊</button>
+<span class="num">7</span> <b>단추를 잠그다</b>
+<div class="en">to button up</div><div class="ne">टाँक लगाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">단추를 잠그다</span>
+<b>English</b><span class="en2">to button up</span>
+<b>नेपाली</b><span class="ne2">단추를 잠그다: टाँक लगाउनु - कपडा आदिको टाँक बन्द गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('단추를 풀다')">🔊</button>
+<span class="num">8</span> <b>단추를 풀다</b>
+<div class="en">to unbutton</div><div class="ne">टाँक खोल्नु</div>
+<div class="def"><b>한국어</b><span class="ko">단추를 풀다</span>
+<b>English</b><span class="en2">to unbutton</span>
+<b>नेपाली</b><span class="ne2">단추를 풀다: टाँक खोल्नु - कपडा आदिको टाँक खोल्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('지퍼를 올리다')">🔊</button>
+<span class="num">9</span> <b>지퍼를 올리다</b>
+<div class="en">to zip up</div><div class="ne">जिपर लगाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">지퍼를 올리다</span>
+<b>English</b><span class="en2">to zip up</span>
+<b>नेपाली</b><span class="ne2">지퍼를 올리다: जिपर लगाउनु - जिपर माथि तानेर बन्द गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('지퍼를 내리다')">🔊</button>
+<span class="num">10</span> <b>지퍼를 내리다</b>
+<div class="en">to unzip</div><div class="ne">जिपर खोल्नु</div>
+<div class="def"><b>한국어</b><span class="ko">지퍼를 내리다</span>
+<b>English</b><span class="en2">to unzip</span>
+<b>नेपाली</b><span class="ne2">지퍼를 내리다: जिपर खोल्नु - जिपर तल तानेर खोल्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('넥타이를 매다')">🔊</button>
+<span class="num">11</span> <b>넥타이를 매다</b>
+<div class="en">to tie a tie</div><div class="ne">टाई लगाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">넥타이를 매다</span>
+<b>English</b><span class="en2">to tie a tie</span>
+<b>नेपाली</b><span class="ne2">넥타이를 매다: टाई लगाउनु - घाँटीमा टाई बाँध्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('넥타이를 풀다')">🔊</button>
+<span class="num">12</span> <b>넥타이를 풀다</b>
+<div class="en">to untie a tie</div><div class="ne">टाई खोल्नु</div>
+<div class="def"><b>한국어</b><span class="ko">넥타이를 풀다</span>
+<b>English</b><span class="en2">to untie a tie</span>
+<b>नेपाली</b><span class="ne2">넥타이를 풀다: टाई खोल्नु - बाँधिएको टाई खोल्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('단정하다')">🔊</button>
+<span class="num">13</span> <b>단정하다</b>
+<div class="en">to be neat</div><div class="ne">चिटिक्क हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">경찰은 김 씨를 이 사건의 범인으로 단정하고 있다.</span>
+<b>English</b><span class="en2">To conclude that something is certain and decide on it.</span>
+<b>नेपाली</b><span class="ne2">단정하다: चिटिक्क हुनु - कुनै कुरा सफासुग्घर, व्यवस्थित र राम्रो हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('새')">🔊</button>
+<span class="num">14</span> <b>새</b>
+<div class="en">new</div><div class="ne">नयाँ</div>
+<div class="def"><b>한국어</b><span class="ko">몸에 깃털과 날개가 있고 날 수 있으며 다리가 둘인 동물. 예: 새가 날아갑니다.</span>
+<b>English</b><span class="en2">A two-legged flying animal with feathers and wings on its body. Example: The bird flies.</span>
+<b>नेपाली</b><span class="ne2">새: नयाँ - शरीरमा प्वाँख र पखेटा भएका दुई खुट्टा हुने उड्ने प्राणी (चरा) वा कुनै पनि नयाँ कुरा। उदाहरण: चरा उड्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('예전')">🔊</button>
+<span class="num">15</span> <b>예전</b>
+<div class="en">old</div><div class="ne">पुरानो</div>
+<div class="def"><b>한국어</b><span class="ko">나이가 든 그 선수는 세월 탓인지 실력이 예전만 못했다.</span>
+<b>English</b><span class="en2">Past days after which quite a long time has passed.</span>
+<b>नेपाली</b><span class="ne2">예전: विगतमा - यस्तो समय जirिन्छ जसमा काफी लामो समय बितिसकेको हुन्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('그렇다')">🔊</button>
+<span class="num">16</span> <b>그렇다</b>
+<div class="en">to be like that</div><div class="ne">त्यस्तो हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">지수는 가만히 있어도 그렇고 숨 쉴 때도 그렇고 가슴이 아프다고 했다.</span>
+<b>English</b><span class="en2">A state, appearance, characteristic, etc. being as such. Not changed much.</span>
+<b>नेपाली</b><span class="ne2">그렇다: त्यस्तो हुनु - कुनै अवस्था, देखिने रूप वा विशेषता उस्तै हुनु, खासै परिवर्तन नहुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('작업하다')">🔊</button>
+<span class="num">17</span> <b>작업하다</b>
+<div class="en">to work</div><div class="ne">काम गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">어떤 일을 하다.</span>
+<b>English</b><span class="en2">To do certain work.</span>
+<b>नेपाली</b><span class="ne2">작업하다: काम गर्नु - कुनै निश्चित काम वा कार्य सम्पन्न गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('안전하다')">🔊</button>
+<span class="num">18</span> <b>안전하다</b>
+<div class="en">to be safe</div><div class="ne">सुरक्षित हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">위험이 생기거나 사고가 날 염려가 없다.</span>
+<b>English</b><span class="en2">Having no worry of falling into danger or becoming the victim of an accident.
+</span>
+<b>नेपाली</b><span class="ne2">안전하다: सुरक्षित हुनु - कुनै खतरामा पर्ने वा दुर्घटनाको सिकार हुने चिन्ता नहुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('익숙해지다')">🔊</button>
+<span class="num">19</span> <b>익숙해지다</b>
+<div class="en">to become accustomed to</div><div class="ne">अभ्यस्त हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">익숙해지다</span>
+<b>English</b><span class="en2">To become accustomed to</span>
+<b>नेपाली</b><span class="ne2">익숙해지다: अभ्यस्त हुनु - कुनै कुरासँग बानी पर्दै जानु वा सहज बन्दै जानु।</span></div></div><div class="word"><button class="spk" onclick="speak('예의가 있다')">🔊</button>
+<span class="num">20</span> <b>예의가 있다</b>
+<div class="en">to be polite</div><div class="ne">शिष्ट हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">예의가 있다</span>
+<b>English</b><span class="en2">to be polite</span>
+<b>नेपाली</b><span class="ne2">예의가 있다: शिष्ट हुनु - राम्रो बानीबे व्यहोरा हुनु, आदर गर्न जान्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('예의가 없다')">🔊</button>
+<span class="num">21</span> <b>예의가 없다</b>
+<div class="en">to be rude</div><div class="ne">अशिष्ट हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">예의가 없다</span>
+<b>English</b><span class="en2">to be rude</span>
+<b>नेपाली</b><span class="ne2">예의가 없다: अशिष्ट हुनु - शिष्टाचार नभएको, असभ्य हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('반말을 하다')">🔊</button>
+<span class="num">22</span> <b>반말을 하다</b>
+<div class="en">to speak in non-honorifics</div><div class="ne">अनौपचारिक शैलीमा बोल्नु</div>
+<div class="def"><b>한국어</b><span class="ko">반말을 하다</span>
+<b>English</b><span class="en2">to speak using non-honorific language</span>
+<b>नेपाली</b><span class="ne2">반말을 하다: आदररहित भाषा बोल्नु - उमेर वा सामाजिक पदमा आफוभन्दा ठूला व्यक्तिहरूसँग कुरा गर्दा आदरार्थी शब्द वा भाषाको प्रयोग नगर्ने कार्यलाई जनाउँछ।</span></div></div><div class="word"><button class="spk" onclick="speak('존댓말을 하다')">🔊</button>
+<span class="num">23</span> <b>존댓말을 하다</b>
+<div class="en">to speak in honorifics</div><div class="ne">आदरार्थी शैलीमा बोल्नु</div>
+<div class="def"><b>한국어</b><span class="ko">존댓말을 하다</span>
+<b>English</b><span class="en2">to speak in honorifics</span>
+<b>नेपाली</b><span class="ne2">존댓말을 하다: आदरार्थी शैलीमा बोल्नु - कसैसँग कुरा गर्दा आदरसूचक शब्द वा भाषा प्रयोग गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('칭찬하다')">🔊</button>
+<span class="num">24</span> <b>칭찬하다</b>
+<div class="en">to compliment</div><div class="ne">प्रशंसा गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">좋은 점이나 잘한 일 등을 매우 훌륭하게 여기는 마음을 말로 나타내다.</span>
+<b>English</b><span class="en2">To express one’s appreciation of someone’s strength or achievement, etc.</span>
+<b>नेपाली</b><span class="ne2">칭찬하다: प्रशंसा गर्नु - कसैको राम्रो काम, गुण वा उपलब्धिको कदर गर्दै तारिफ गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('존중하다')">🔊</button>
+<span class="num">25</span> <b>존중하다</b>
+<div class="en">to respect</div><div class="ne">सम्मान गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">의견이나 사람을 높이어 귀중하게 여기다.</span>
+<b>English</b><span class="en2">To think highly of and value an opinion or person.</span>
+<b>नेपाली</b><span class="ne2">존중하다: सम्मान गर्नु - कसैको विचार, व्यक्तित्व वा व्यक्तिको उच्च मूल्याङ्कन गर्नु र कदर गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('배려하다')">🔊</button>
+<span class="num">26</span> <b>배려하다</b>
+<div class="en">to act considerately</div><div class="ne">विचार पुर्‍याएर व्यवहार गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">도와주거나 보살펴 주다.</span>
+<b>English</b><span class="en2">To give help or care.</span>
+<b>नेपाली</b><span class="ne2">배려하다: विचार पुर्‍याएर व्यवहार गर्नु - अरूलाई अप्ठ्यारो नपरोस् भनेर ख्याल राख्नु, सहयोग वा हेरचाह गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('성실하다')">🔊</button>
+<span class="num">27</span> <b>성실하다</b>
+<div class="en">to be diligent</div><div class="ne">मेहनती हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">태도나 행동이 진실하고 올바르며 정성스럽다.</span>
+<b>English</b><span class="en2">Sincere and genuine in one&#x27;s attitude or behavior.</span>
+<b>नेपाली</b><span class="ne2">성실하다: मेहनती हुनु - आफ्नो काम वा व्यवहारप्रति इमानदार, लगनशील र जिम्मेवार हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('긍정적이다')">🔊</button>
+<span class="num">28</span> <b>긍정적이다</b>
+<div class="en">to be positive</div><div class="ne">सकारात्मक हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">긍정적이다</span>
+<b>English</b><span class="en2">To be positive</span>
+<b>नेपाली</b><span class="ne2">긍정적이다: सकारात्मक हुनु - कुनै पनि कुरालाई राम्रो वा आशावादी दृष्टकोणले हेर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('부정적이다')">🔊</button>
+<span class="num">29</span> <b>부정적이다</b>
+<div class="en">to be negative</div><div class="ne">नकारात्मक हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">부정적이다</span>
+<b>English</b><span class="en2">To be negative</span>
+<b>नेपाली</b><span class="ne2">부정적이다: नकारात्मक हुनु - कुनै पनि कुरालाई शङ्कास्पद वा नराम्रो दृष्टकोणले हेर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('함부로 하다')">🔊</button>
+<span class="num">30</span> <b>함부로 하다</b>
+<div class="en">to act carelessly</div><div class="ne">लापरवाही गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">함부로 하다</span>
+<b>English</b><span class="en2">to act carelessly</span>
+<b>नेपाली</b><span class="ne2">함부로 하다: लापरवाही गर्नु - कुनै कुराको वास्ता नगरी जथाभाबी वा नराम्रो व्यवहार गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('피해를 주다')">🔊</button>
+<span class="num">31</span> <b>피해를 주다</b>
+<div class="en">to cause harm</div><div class="ne">हानि पुर्‍याउनु</div>
+<div class="def"><b>한국어</b><span class="ko">피해를 주다</span>
+<b>English</b><span class="en2">to cause harm</span>
+<b>नेपाली</b><span class="ne2">피해를 주다: हानि पुर्‍याउनु - अरूलाई नोक्सानी वा दुःख दिनु।</span></div></div><div class="word"><button class="spk" onclick="speak('무시하다')">🔊</button>
+<span class="num">32</span> <b>무시하다</b>
+<div class="en">to ignore</div><div class="ne">वास्ता नगर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">중요하게 생각하지 않다.</span>
+<b>English</b><span class="en2">To not be taken seriously.</span>
+<b>नेपाली</b><span class="ne2">무시하다: वास्ता नगर्नु - कसैलाई महत्त्व नदिनु, हेला गर्नु वा गम्भीर रूपमा नलिनु।</span></div></div><div class="word"><button class="spk" onclick="speak('불쾌하다')">🔊</button>
+<span class="num">33</span> <b>불쾌하다</b>
+<div class="en">to be displeased</div><div class="ne">अप्रसन्न हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">어떤 일이 마음에 들지 않아 기분이 좋지 않다.</span>
+<b>English</b><span class="en2">Feeling bad due to dissatisfaction with a certain matter.</span>
+<b>नेपाली</b><span class="ne2">불쾌하다: कुनै निश्चित विषयमा असन्तुष्टिका कारण नराम्रो महसुस गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('서로')">🔊</button>
+<span class="num">34</span> <b>서로</b>
+<div class="en">each other</div><div class="ne">एक-अर्का</div>
+<div class="def"><b>한국어</b><span class="ko">짝을 이루거나 관계를 맺고 있는 상대. 예: 두 남녀는 다가가지 못하고 서로를 바라보기만 했다.</span>
+<b>English</b><span class="en2">A person whom one is in a relationship or paired with. </span>
+<b>नेपाली</b><span class="ne2">서로: दुई व्यक्तिबीच कुनै सम्बन्ध वा जोडी बनेको अवस्था।</span></div></div><div class="word"><button class="spk" onclick="speak('의견')">🔊</button>
+<span class="num">35</span> <b>의견</b>
+<div class="en">opinion</div><div class="ne">विचार</div>
+<div class="def"><b>한국어</b><span class="ko">어떤 대상이나 현상 등에 대해 나름대로 판단하여 가지는 생각. 예: 노동자들은 추가 근무에 대한 임금을 받아야 한다는 데에 의견을 함께했다.</span>
+<b>English</b><span class="en2">A thought one has after making one&#x27;s own judgment on a certain object or phenomenon.</span>
+<b>नेपाली</b><span class="ne2">의견: कुनै निश्चित वस्तु वा घटनामाथि आफ्नै किसिमले निर्णय गरेपछि मनमा उत्पन्न हुने विचार।</span></div></div><div class="word"><button class="spk" onclick="speak('사용하다')">🔊</button>
+<span class="num">36</span> <b>사용하다</b>
+<div class="en">to use</div><div class="ne">प्रयोग गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">무엇을 필요한 일이나 기능에 맞게 쓰다.</span>
+<b>English</b><span class="en2">To use something for a certain job or function.</span>
+<b>नेपाली</b><span class="ne2">사용하다: कुनै निश्चित काम वा कार्यका लागि कुनै वस्तु प्रयोग गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('공장')">🔊</button>
+<span class="num">37</span> <b>공장</b>
+<div class="en">factory</div><div class="ne">कारखाना</div>
+<div class="def"><b>한국어</b><span class="ko">원료나 재료를 가공하여 물건을 만들어 내는 곳. 예: 공장에서 일합니다.</span>
+<b>English</b><span class="en2">A place where products are manufactured by processing raw materials and other materials. Example: I work in a factory.</span>
+<b>नेपाली</b><span class="ne2">공장: काँचो पदार्थ तथा अन्य सामग्रीहरू प्रशोधन गरी उत्पादनहरू तयार गर्ने ठाउँ। उदाहरण: कारखानामा काम गर्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('공장장')">🔊</button>
+<span class="num">38</span> <b>공장장</b>
+<div class="en">factory manager</div><div class="ne">कारखाना प्रमुख</div>
+<div class="def"><b>한국어</b><span class="ko">공장의 일과 노동자를 감독하는 책임자.</span>
+<b>English</b><span class="en2">A manager who supervises the work of a factory and its workers.</span>
+<b>नेपाली</b><span class="ne2">공장장: कारखाना र त्यहाँ काम गर्ने मजदुरहरूको कामको निरीक्षण गर्ने प्रबन्धक।</span></div></div><div class="word"><button class="spk" onclick="speak('다행')">🔊</button>
+<span class="num">39</span> <b>다행</b>
+<div class="en">fortunate thing</div><div class="ne">सौभाग्यको कुरा</div>
+<div class="def"><b>한국어</b><span class="ko">뜻밖에 운이 좋음. 예: 유산 위기를 겪은 우리 부부는 아기가 건강하게 태어난 것을 다행으로 여기고 있다.</span>
+<b>English</b><span class="en2">A state of being lucky beyond expectation. </span>
+<b>नेपाली</b><span class="ne2">다행: अपेक्षा गरेभन्दा बढी भाग्यमानी वा सुखद भएको अवस्था।</span></div></div><div class="word"><button class="spk" onclick="speak('참')">🔊</button>
+<span class="num">40</span> <b>참</b>
+<div class="en">really</div><div class="ne">साँच्चै</div>
+<div class="def"><b>한국어</b><span class="ko">일을 하다가 잠깐 쉬는 동안. 예: 이 세상에는 참과 거짓, 옳고 그름을 분명하게 구분하기 어려운 일이 많이 있다.</span>
+<b>English</b><span class="en2">A period of time in which one takes a brief rest while doing something.</span>
+<b>नेपाली</b><span class="ne2">참: कुनै काम गर्दै जाँदा छोटो समयका लागि आराम गर्ने अवधि।</span></div></div><div class="word"><button class="spk" onclick="speak('항상')">🔊</button>
+<span class="num">41</span> <b>항상</b>
+<div class="en">always</div><div class="ne">सधैं</div>
+<div class="def"><b>한국어</b><span class="ko">어느 때에나 변함없이. 예: 어머니는 항상 자식 걱정을 한다.</span>
+<b>English</b><span class="en2">Invariably at any time. </span>
+<b>नेपाली</b><span class="ne2">항상: जुनसुकै समयमा पनि एकनासले सधैं।</span></div></div><div class="word"><button class="spk" onclick="speak('앞으로')">🔊</button>
+<span class="num">42</span> <b>앞으로</b>
+<div class="en">in the future</div><div class="ne">भविष्यमा</div>
+<div class="def"><b>한국어</b><span class="ko">앞으로</span>
+<b>English</b><span class="en2">앞으로 means in the future.</span>
+<b>नेपाली</b><span class="ne2">앞으로: भविष्यमा हुने वा आउने समयलाई जनाउने शब्द।</span></div></div></div></div>
+<button class="gear" onclick="document.getElementById('set').showModal()">⚙</button>
+<dialog id="set"><h3>Settings · सेटिङ</h3>
+<label><input type="checkbox" checked onchange="toggle('.ne',this.checked)"> Show meaning</label>
+<label><input type="checkbox" checked onchange="toggle('.en',this.checked)"> Show English</label>
+<label><input type="checkbox" checked onchange="toggle('.def',this.checked)"> Show details</label>
+<p>Text size <button onclick="ts(-10)">A−</button> <span id="tsp">100%</span> <button onclick="ts(10)">A+</button></p>
+<p>가나다 abc कखग</p><button onclick="location.reload()">Reset</button>
+<button onclick="document.getElementById('set').close()">Close</button></dialog>
+<script>
+function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}
+function toggle(sel,show){document.querySelectorAll(sel).forEach(e=>e.style.display=show?'':'none');}
+let size=100;function ts(d){size+=d;document.getElementById('tsp').textContent=size+'%';document.querySelector('.wordgrid').style.fontSize=size+'%';}
+document.getElementById('q').addEventListener('input',e=>{let n=0;document.querySelectorAll('.word').forEach(r=>{const ok=r.textContent.toLowerCase().includes(e.target.value.toLowerCase());r.style.display=ok?'block':'none';if(ok)n++;});document.getElementById('found').textContent=e.target.value?n+' found':'';});
+</script><footer>HangulMate · Korean · English · नेपाली</footer></body></html>

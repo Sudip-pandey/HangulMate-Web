@@ -1,0 +1,241 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>chapter 3 어휘 · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word>b{font-size:28px}.word .en{color:#475569}.word .ne{color:#9f1239;font-weight:700}
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.crumb{color:#64748b;margin:18px 0}.crumb a{color:#312e81;font-weight:700;text-decoration:none}
+.head{display:flex;gap:18px;align-items:center}.tileword{background:#e0f2fe;color:#0369a1;font-size:30px;font-weight:900;border-radius:20px;padding:22px}
+.head h1{font-size:42px;margin:0}.head p{color:#64748b;margin:4px 0}
+.searchwrap{display:flex;gap:14px;align-items:center}.searchwrap input{max-width:560px}
+.word{position:relative}.word .spk{position:absolute;top:18px;right:18px;background:#ede9fe;border:0;border-radius:12px;padding:10px 12px;cursor:pointer}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;line-height:1.65;align-items:start}
+.def b{font-size:13px}.def .ko{color:#0f172a}.def .en2{color:#475569}.def .ne2{color:#9f1239}
+.gear{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:#4c1d95;color:#fff;border:0;font-size:26px;cursor:pointer;z-index:20}
+dialog{border:0;border-radius:22px;padding:28px;max-width:420px;width:90%}dialog label{display:block;margin:12px 0;font-weight:700}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="wrap"><div class="crumb"><a href="aahuie.html">Aahuie</a> / <a href="aahuie-book.html">book 어휘</a> / chapter 3</div>
+<div class="head"><div class="tileword">단어</div><div><h1>chapter 3</h1><p>35 words · ⚙ for meaning and text size</p></div></div>
+
+<div class="searchwrap"><input class="search" id="q" placeholder="Search Korean, English or Nepali"><span id="found"></span></div>
+<div class="wordgrid"><div class="word"><button class="spk" onclick="speak('에어컨')">🔊</button>
+<span class="num">1</span> <b>에어컨</b>
+<div class="en">air conditioner</div><div class="ne">एयर कन्डिसनर</div>
+<div class="def"><b>한국어</b><span class="ko">차가운 공기를 나오게 하고 습도를 조절하는 기계. 예: 할머니는 전기 요금이 많이 나올까 봐 에어컨을 켜지 않으신다.</span>
+<b>English</b><span class="en2">A machine that generates cool air and controls humidity.</span>
+<b>नेपाली</b><span class="ne2">에어컨 | एयर कन्डिसनर | चिसो हावा निकाल्ने र आद्रता नियन्त्रण गर्ने मेसिन।</span></div></div><div class="word"><button class="spk" onclick="speak('침대')">🔊</button>
+<span class="num">2</span> <b>침대</b>
+<div class="en">bed</div><div class="ne">ओछ्यान</div>
+<div class="def"><b>한국어</b><span class="ko">사람이 누워서 잘 수 있게 만든 가구. 예: 침대에서 잡니다.</span>
+<b>English</b><span class="en2">A piece of furniture that is made for someone to lie down and sleep on. Example: I sleep in bed.</span>
+<b>नेपाली</b><span class="ne2">침대 | ओछ्यान | कोही पल्टिन र सुत्नको लागि बनाइएको फर्निचर। उदाहरण: ओछ्यानमा सुत्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('의자')">🔊</button>
+<span class="num">3</span> <b>의자</b>
+<div class="en">chair</div><div class="ne">कुर्सी</div>
+<div class="def"><b>한국어</b><span class="ko">의자에 앉습니다.</span>
+<b>English</b><span class="en2">An apparatus made for a person to sit with his/her hip and thighs placed on it. Example: I sit on a chair.</span>
+<b>नेपाली</b><span class="ne2">의자 | कुर्सी | मानिसले आफ्नो कम्मर र तिघ्रा राखेर बस्नको लागि बनाइएको उपकरण। उदाहरण: कुर्सीमा बस्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('책상')">🔊</button>
+<span class="num">4</span> <b>책상</b>
+<div class="en">desk</div><div class="ne">डेस्क</div>
+<div class="def"><b>한국어</b><span class="ko">책상 위에 책이 있습니다.</span>
+<b>English</b><span class="en2">A table at which one reads a book, writes, or handles office work. Example: There is a book on the desk.</span>
+<b>नेपाली</b><span class="ne2">책상 | डेस्क | जसमा बसेर मानिसले किताब पढ्छ, लेख्छ वा अफिसको काम गर्छ। उदाहरण: डेस्कमा किताब छ।</span></div></div><div class="word"><button class="spk" onclick="speak('옷장')">🔊</button>
+<span class="num">5</span> <b>옷장</b>
+<div class="en">closet</div><div class="ne">दराज</div>
+<div class="def"><b>한국어</b><span class="ko">옷을 넣어 두는 가구. 예: 옷장을 정리하면서 잘 안 입는 옷들은 전부 버렸다.</span>
+<b>English</b><span class="en2">A piece of furniture for storing clothes. </span>
+<b>नेपाली</b><span class="ne2">옷장 | दराज | लुगाहरू राख्नको लागि बनाइएको फर्निचर।</span></div></div><div class="word"><button class="spk" onclick="speak('소파')">🔊</button>
+<span class="num">6</span> <b>소파</b>
+<div class="en">sofa</div><div class="ne">सोफा</div>
+<div class="def"><b>한국어</b><span class="ko">등을 기대고 앉을 수 있는, 길고 푹신한 의자. 예: 일요일이 되면 남편은 소파에 가로누워 텔레비전을 본다.</span>
+<b>English</b><span class="en2">A long, soft chair that one can sit on and rest one&#x27;s back against.</span>
+<b>नेपाली</b><span class="ne2">소파 | सोफा | मानिस बस्न र पछाडि अड्याएर आराम गर्न मिल्ने लामो, नरम कुर्सी।</span></div></div><div class="word"><button class="spk" onclick="speak('텔레비전')">🔊</button>
+<span class="num">7</span> <b>텔레비전</b>
+<div class="en">television</div><div class="ne">टेलिभिजन</div>
+<div class="def"><b>한국어</b><span class="ko">방송국에서 전파로 보내오는 영상과 소리를 받아서 보여 주는 기계. 예: 이 교수는 텔레비전에 출연해 행복에 대한 강의를 하였다.</span>
+<b>English</b><span class="en2">A machine that delivers the images and sound that were sent in waves by a broadcasting station.</span>
+<b>नेपाली</b><span class="ne2">텔레비전 | टेलिभिजन | प्रसारण स्टेसनबाट तरङ्गको रूपमा पठाइएका तस्बिर र ध्वनि पुर्‍याउने मेसिन।</span></div></div><div class="word"><button class="spk" onclick="speak('전자레인지')">🔊</button>
+<span class="num">8</span> <b>전자레인지</b>
+<div class="en">microwave</div><div class="ne">माइक्रोवेभ</div>
+<div class="def"><b>한국어</b><span class="ko">나는 잠이 오지 않을 때면 전자레인지에 우유를 한 잔 따뜻하게 데워서 마시고 잔다.</span>
+<b>English</b><span class="en2">A cooking device used to heat food with high-frequency waves.</span>
+<b>नेपाली</b><span class="ne2">전자레인지 | माइक्रोवेभ | उच्च-आवृत्ति तरङ्गहरूद्वारा खाना तताउन प्रयोग गरिने खाना पकाउने उपकरण।</span></div></div><div class="word"><button class="spk" onclick="speak('세탁기')">🔊</button>
+<span class="num">9</span> <b>세탁기</b>
+<div class="en">washer</div><div class="ne">वासिङ मेसिन</div>
+<div class="def"><b>한국어</b><span class="ko">빨래하는 기계. 예: 지수는 세탁기를 돌리는 동안 방을 청소하고 있었다.</span>
+<b>English</b><span class="en2">A machine that does the laundry.</span>
+<b>नेपाली</b><span class="ne2">세탁기 | वासिङ मेसिन | लुगा धुने काम गर्ने मेसिन।</span></div></div><div class="word"><button class="spk" onclick="speak('냉장고')">🔊</button>
+<span class="num">10</span> <b>냉장고</b>
+<div class="en">refrigerator</div><div class="ne">फ्रिज</div>
+<div class="def"><b>한국어</b><span class="ko">음식을 상하지 않게 하거나 차갑게 하려고 낮은 온도에서 보관하는 상자 모양의 기계. 예: 남자는 냉장고 문을 열고 얼음 몇 조각을 꺼내 씹어 먹었다.</span>
+<b>English</b><span class="en2">A box-shaped machine used to store food at a low temperature in order to keep it cold or to prevent it from going bad.</span>
+<b>नेपाली</b><span class="ne2">냉장고 | फ्रिज | खानेकुरालाई चिसो राख्न वा बिग्रनबाट बचाउन कम तापक्रममा भण्डारण गर्न प्रयोग गरिने बाकस आकारको मेसिन।</span></div></div><div class="word"><button class="spk" onclick="speak('청소기')">🔊</button>
+<span class="num">11</span> <b>청소기</b>
+<div class="en">vacuum cleaner</div><div class="ne">भ्याकुम क्लिनर</div>
+<div class="def"><b>한국어</b><span class="ko">전기를 이용하여 먼지나 작은 쓰레기를 빨아들이는, 청소할 때 쓰는 기계. 예: 나는 오랜만에 청소를 하려고 청소기를 돌렸다.</span>
+<b>English</b><span class="en2">An electrical appliance used for cleaning that sucks in dust or small pieces of trash.</span>
+<b>नेपाली</b><span class="ne2">청소기 | भ्याकुम क्लिनर | सरसफाइका लागि प्रयोग गरिने विद्युतीय उपकरण जसले धुलो वा साना फोहोरका टुक्राहरूलाई तान्ने काम गर्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('식탁')">🔊</button>
+<span class="num">12</span> <b>식탁</b>
+<div class="en">table</div><div class="ne">टेबल</div>
+<div class="def"><b>한국어</b><span class="ko">음식을 차려 놓고 둘러앉아서 먹을 때 쓰는 탁자. 예: 나는 어머니가 저녁 식탁을 차리시는 것을 옆에서 거들었다.</span>
+<b>English</b><span class="en2">A table on which food is set to be eaten. </span>
+<b>नेपाली</b><span class="ne2">식탁 | टेबल | खाना खानका लागि परिकारहरू राखिने टेबल।</span></div></div><div class="word"><button class="spk" onclick="speak('그림을 보고 [보기]와 같이 대화를 완성하세요.')">🔊</button>
+<span class="num">13</span> <b>그림을 보고 [보기]와 같이 대화를 완성하세요.</b>
+<div class="en">Look at the pictures and complete the conversations as shown in the example.</div><div class="ne">चित्र हेरेर उदाहरणमा जस्तै कुराकानी पूरा गर्नुहोस्।</div>
+<div class="def"><b>한국어</b><span class="ko">그림을 보고 [보기]와 같이 대화를 완성하세요.</span>
+<b>English</b><span class="en2">그림을 보고 [보기]와 같이 대화를 완성하세요. means Look at the pictures and complete the conversations as shown in the example..</span>
+<b>नेपाली</b><span class="ne2">그림을 보고 [보기]와 같이 대화를 완성하세요. | चित्र हेरेर उदाहरणमा जस्तै कुराकानी पूरा गर्नुहोस्। | 그림을 보고 [보기]와 같이 대화를 완성하세요. को अर्थ चित्रहरू हेर्नुहोस् र उदाहरणमा देखाए जस्तै कुराकानीहरू पूरा गर्नुहोस् भन्ने हो।</span></div></div><div class="word"><button class="spk" onclick="speak('회사')">🔊</button>
+<span class="num">14</span> <b>회사</b>
+<div class="en">workplace</div><div class="ne">कार्यस्थल</div>
+<div class="def"><b>한국어</b><span class="ko">사업을 통해 이익을 얻기 위해 여러 사람이 모여 만든 법인 단체. 예: 회사에 갑니다.</span>
+<b>English</b><span class="en2">A legal entity created together by many people to earn profits by running a certain business.  Example: I go to the company.</span>
+<b>नेपाली</b><span class="ne2">회사 | कार्यस्थल | निश्चित व्यवसाय सञ्चालन गरेर नाफा कमाउन धेरै मानिसहरू मिलेर बनाएको कानुनी संस्था। उदाहरण: कम्पनी जान्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('식당')">🔊</button>
+<span class="num">15</span> <b>식당</b>
+<div class="en">restaurant</div><div class="ne">रेस्टुरेन्ट</div>
+<div class="def"><b>한국어</b><span class="ko">건물 안에 식사를 할 수 있게 만든 방. 예: 식당에서 먹습니다.</span>
+<b>English</b><span class="en2">A place for eating meals within a building. Example: I eat at a restaurant.</span>
+<b>नेपाली</b><span class="ne2">식당 | रेस्टुरेन्ट | भवनभित्र खाना खाने ठाउँ। उदाहरण: रेस्टुरेन्टमा खान्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('은행')">🔊</button>
+<span class="num">16</span> <b>은행</b>
+<div class="en">bank</div><div class="ne">बैंक</div>
+<div class="def"><b>한국어</b><span class="ko">사람들의 돈을 맡아 관리하고 필요한 사람에게 돈을 빌려주는 기관. 예: 나는 매달 삼십만 원씩 은행에 저축을 하고 있다.</span>
+<b>English</b><span class="en2">An institute that keeps and manages the money people have deposited and lends it to those who need it.</span>
+<b>नेपाली</b><span class="ne2">은행 | बैंक | मानिसहरूले जम्मा गरेको पैसालाई सुरक्षित राख्ने, व्यवस्थापन गर्ने र आवश्यक पर्नेहरूलाई ऋण दिने संस्था।</span></div></div><div class="word"><button class="spk" onclick="speak('커피숍')">🔊</button>
+<span class="num">17</span> <b>커피숍</b>
+<div class="en">coffee shop</div><div class="ne">कफी पसल</div>
+<div class="def"><b>한국어</b><span class="ko">사람들이 주로 커피나 차를 마시며 이야기하거나 쉴 수 있도록 꾸며 놓은 가게. 예: 승규는 커피숍에서 커피를 마시며 책을 읽는다.</span>
+<b>English</b><span class="en2">A shop designed for customers to talk or rest, usually while drinking coffee or tea.</span>
+<b>नेपाली</b><span class="ne2">커피숍 | कफी पसल | ग्राहकहरूले कफी वा चिया पिउँदै कुराकानी गर्न वा आराम गर्नका लागि बनाइएको पसल।</span></div></div><div class="word"><button class="spk" onclick="speak('편의점')">🔊</button>
+<span class="num">18</span> <b>편의점</b>
+<div class="en">convenience store</div><div class="ne">सुविधा पसल</div>
+<div class="def"><b>한국어</b><span class="ko">오랜 시간 동안 또는 하루 종일 문을 열고 간단한 생활필수품, 식료품, 즉석식품 등을 파는 가게. 예: 우리 동네 편의점에는 안 파는 물건이 없다.</span>
+<b>English</b><span class="en2">A store that is open for long hours or all day and sells simple daily necessities, groceries, instant food, etc.</span>
+<b>नेपाली</b><span class="ne2">편의점 | सुविधा पसल | लामो समय वा दिनभरि खुल्ने पसल जहाँ दैनिक उपभोग्य वस्तुहरू, किराना सामान, इन्स्ट्यान्ट खानेकुरा आदि पाइन्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('시장')">🔊</button>
+<span class="num">19</span> <b>시장</b>
+<div class="en">market</div><div class="ne">बजार</div>
+<div class="def"><b>한국어</b><span class="ko">시장을 뽑는 선거가 내일로 다가왔다.</span>
+<b>English</b><span class="en2">The highest executive that governs a city.</span>
+<b>नेपाली</b><span class="ne2">시장 | बजार | सहरको शासन गर्ने सर्वोच्च कार्यकारी प्रमुख।</span></div></div><div class="word"><button class="spk" onclick="speak('미용실')">🔊</button>
+<span class="num">20</span> <b>미용실</b>
+<div class="en">hair salon</div><div class="ne">कपाल काट्ने पसल</div>
+<div class="def"><b>한국어</b><span class="ko">머리를 자르거나 염색, 파마, 화장 등을 해 주는 곳. 예: 오랜만에 미용실에 가서 머리를 했더니 기분이 한결 좋아졌다.</span>
+<b>English</b><span class="en2">A place that people go to have their hair cut, dyed, or permed, or to receive makeup service.</span>
+<b>नेपाली</b><span class="ne2">미용실 | कपाल काट्ने पसल | कपाल काट्न, रंगाउन, पर्मा गर्न वा मेकअप सेवा लिन मानिसहरू जाने ठाउँ।</span></div></div><div class="word"><button class="spk" onclick="speak('슈퍼마켓')">🔊</button>
+<span class="num">21</span> <b>슈퍼마켓</b>
+<div class="en">supermarket</div><div class="ne">सुपरमार्केट</div>
+<div class="def"><b>한국어</b><span class="ko">먹을거리와 생활에 필요한 물품 등을 모두 갖추어 놓고 파는 큰 가게. 예: 사람들이 입구에 있는 바구니를 하나씩 집어 들고 슈퍼마켓 안으로 들어갔다.</span>
+<b>English</b><span class="en2">A big store that is equipped with food, daily necessities, etc., and sells them. </span>
+<b>नेपाली</b><span class="ne2">슈퍼마켓 | सुपरमार्केट | खानेकुरा, दैनिक उपभोग्य वस्तुहरू आदिले सुसज्जित ठूलो पसल जहाँ सामानहरू बिक्री गरिन्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('약국')">🔊</button>
+<span class="num">22</span> <b>약국</b>
+<div class="en">pharmacy</div><div class="ne">औषधि पसल</div>
+<div class="def"><b>한국어</b><span class="ko">약사가 약을 만들거나 파는 곳. 예: 친구는 몸이 약해서 병원과 약국에 자주 다녔다.</span>
+<b>English</b><span class="en2">A place where pharmacists prepare or sell medicine. </span>
+<b>नेपाली</b><span class="ne2">약국 | औषधि पसल | जहाँ फार्मासिस्टहरूले औषधि तयार पार्छन् वा बिक्री गर्छन्।</span></div></div><div class="word"><button class="spk" onclick="speak('병원')">🔊</button>
+<span class="num">23</span> <b>병원</b>
+<div class="en">hospital</div><div class="ne">अस्पताल</div>
+<div class="def"><b>한국어</b><span class="ko">시설을 갖추고 의사와 간호사가 병든 사람을 치료해 주는 기관. 예: 아파서 병원에 갑니다.</span>
+<b>English</b><span class="en2">An institution with facilities and doctors and nurses to treat sick people. Example: I go to the hospital because I am sick.</span>
+<b>नेपाली</b><span class="ne2">병원 | अस्पताल | बिरामीहरूको उपचारका लागि डाक्टर, नर्स र आवश्यक सुविधाहरू भएको संस्था। उदाहरण: बिरामी भएर अस्पताल जान्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('우체국')">🔊</button>
+<span class="num">24</span> <b>우체국</b>
+<div class="en">post office</div><div class="ne">हुलाक कार्यालय</div>
+<div class="def"><b>한국어</b><span class="ko">편지, 소포를 보내는 일이나 예금 관리 등의 일을 하는 공공 기관. 예: 나는 우체국에 가서 빠른우편으로 편지를 부쳤다.</span>
+<b>English</b><span class="en2">A public institution whose work involves delivering letters and packages, or managing monetary deposits, etc.</span>
+<b>नेपाली</b><span class="ne2">우체국 | हुलाक कार्यालय | चिठी र पार्सलहरू पुर्‍याउने वा पैसा जम्मा गर्ने जस्ता काम गर्ने सार्वजनिक संस्था।</span></div></div><div class="word"><button class="spk" onclick="speak('집')">🔊</button>
+<span class="num">25</span> <b>집</b>
+<div class="en">house</div><div class="ne">घर</div>
+<div class="def"><b>한국어</b><span class="ko">저는 집에 갑니다.</span>
+<b>English</b><span class="en2">A structure built by a human or animal to serve as protection from cold, heat, etc., and as a place to live in. A unit of counting houses built by humans or animals to live in. Example: I am going home.</span>
+<b>नेपाली</b><span class="ne2">집 | घर | चिसो, गर्मी आदिबाट बच्न र बस्नका लागि मानिस वा जनावरले बनाएको संरचना। उदाहरण: म घर जान्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('방')">🔊</button>
+<span class="num">26</span> <b>방</b>
+<div class="en">room</div><div class="ne">कोठा</div>
+<div class="def"><b>한국어</b><span class="ko">사람이 살거나 일을 하기 위해 벽을 둘러서 막은 공간. 예: 새로 이사한 집은 방이 세 개 있는 집이다.</span>
+<b>English</b><span class="en2">A space enclosed by walls for residential or business purposes.</span>
+<b>नेपाली</b><span class="ne2">방 | कोठा | आवासीय वा व्यावसायिक प्रयोजनका लागि भित्ताहरूले घेरिएको ठाउँ।</span></div></div><div class="word"><button class="spk" onclick="speak('화장실')">🔊</button>
+<span class="num">27</span> <b>화장실</b>
+<div class="en">restroom</div><div class="ne">शौचालय</div>
+<div class="def"><b>한국어</b><span class="ko">대변이나 소변을 볼 수 있는 시설이 있는 장소. 예: 나는 화장실 변기 위에 십 분간 앉아서 일을 보았다.</span>
+<b>English</b><span class="en2">A place with facilities for defecating or urinating.</span>
+<b>नेपाली</b><span class="ne2">화장실 | शौचालय | दिसा वा पिसाब फेर्नका लागि आवश्यक सुविधा भएको ठाउँ।</span></div></div><div class="word"><button class="spk" onclick="speak('거실')">🔊</button>
+<span class="num">28</span> <b>거실</b>
+<div class="en">living room</div><div class="ne">बैठक कोठा</div>
+<div class="def"><b>한국어</b><span class="ko">서양식 집에서, 가족이 모여서 생활하거나 손님을 맞는 중심 공간. 예: 거실에는 소파와 탁자가 놓여 있었다.</span>
+<b>English</b><span class="en2">The central room in a western house, where family members spend time together or talk with visitors.</span>
+<b>नेपाली</b><span class="ne2">거실 | बैठक कोठा | पश्चिमी घरको मुख्य कोठा, जहाँ परिवारका सदस्यहरू सँगै समय बिताउँछन् वा पाहुनाहरूसँग कुराकानी गर्छन्।</span></div></div><div class="word"><button class="spk" onclick="speak('부엌')">🔊</button>
+<span class="num">29</span> <b>부엌</b>
+<div class="en">here</div><div class="ne">यहाँ</div>
+<div class="def"><b>한국어</b><span class="ko">어머니는 밥상을 들고 부엌에서 나오셨다.</span>
+<b>English</b><span class="en2">An area in a house where meal-related work such as cooking, dishwashing, etc., is done.</span>
+<b>नेपाली</b><span class="ne2">부엌 | भान्सा | घरको यस्तो क्षेत्र जहाँ खाना पकाउने, भाँडा माझ्ने जस्ता खानासँग सम्बन्धित काम गरिन्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('여기')">🔊</button>
+<span class="num">30</span> <b>여기</b>
+<div class="en">there</div><div class="ne">त्यहाँ</div>
+<div class="def"><b>한국어</b><span class="ko">말하는 사람에게 가까운 곳을 가리키는 말. 예: 여기가 제가 일하는 곳입니다.</span>
+<b>English</b><span class="en2">A pronoun used to indicate a place close to the speaker.</span>
+<b>नेपाली</b><span class="ne2">여기 | यहाँ | वक्ताको नजिकैको ठाउँलाई संकेत गर्न प्रयोग गरिने सर्वनाम।</span></div></div><div class="word"><button class="spk" onclick="speak('거기')">🔊</button>
+<span class="num">31</span> <b>거기</b>
+<div class="en">kitchen</div><div class="ne">भान्सा</div>
+<div class="def"><b>한국어</b><span class="ko">듣는 사람에게 가까운 곳을 가리키는 말. 예: 거기에서 조금만 기다려 주세요.</span>
+<b>English</b><span class="en2">A pronoun used to indicate a place close to the listener.</span>
+<b>नेपाली</b><span class="ne2">거기 | त्यहाँ | सुन्ने व्यक्तिको नजिकैको ठाउँलाई संकेत गर्न प्रयोग गरिने सर्वनाम।</span></div></div><div class="word"><button class="spk" onclick="speak('저기')">🔊</button>
+<span class="num">32</span> <b>저기</b>
+<div class="en">over there</div><div class="ne">उता</div>
+<div class="def"><b>한국어</b><span class="ko">말하는 사람이나 듣는 사람으로부터 멀리 떨어져 있는 곳을 가리키는 말. 예: 저기 보이는 분수 옆 벤치에서 나는 청혼을 받았다.</span>
+<b>English</b><span class="en2">A word used to describe a place that is far away from the speaker or the listener.</span>
+<b>नेपाली</b><span class="ne2">저기 | उता | वक्ता वा सुन्ने व्यक्ति दुवैबाट टाढा रहेको ठाउँलाई वर्णन गर्न प्रयोग गरिने शब्द।</span></div></div><div class="word"><button class="spk" onclick="speak('어디')">🔊</button>
+<span class="num">33</span> <b>어디</b>
+<div class="en">where</div><div class="ne">कहाँ</div>
+<div class="def"><b>한국어</b><span class="ko">나는 어디 가 볼 데가 있다.</span>
+<b>English</b><span class="en2">The word that means a place which one does not know. The word that means a place which one does not specify to the listener.</span>
+<b>नेपाली</b><span class="ne2">어디 | कहाँ | आफूलाई थाहा नभएको ठाउँलाई बुझाउने शब्द। सुन्ने व्यक्तिलाई नतोकिएको ठाउँलाई बुझाउने शब्द।</span></div></div><div class="word"><button class="spk" onclick="speak('기숙사')">🔊</button>
+<span class="num">34</span> <b>기숙사</b>
+<div class="en">dorm (dormitory)</div><div class="ne">छात्रावास (डर्मिटरी)</div>
+<div class="def"><b>한국어</b><span class="ko">학교나 회사에서 학생이나 직원들이 자고 식사하는 등 생활을 할 수 있도록 제공하는 시설. 예: 여공들은 공장 기숙사에서 생활하며 열심히 일을 하였다.</span>
+<b>English</b><span class="en2">A facility provided by a school or company for students or employees to live in, including sleeping, eating, etc.</span>
+<b>नेपाली</b><span class="ne2">기숙사 | छात्रावास (डर्मिटरी) | विद्यार्थी वा कर्मचारीहरूका लागि सुत्ने, खाने आदि सुविधासहित बस्न विद्यालय वा कम्पनीद्वारा प्रदान गरिएको सुविधा।</span></div></div><div class="word"><button class="spk" onclick="speak('그림을 보고 [보기]와 같이 대화를 완성하세요.')">🔊</button>
+<span class="num">35</span> <b>그림을 보고 [보기]와 같이 대화를 완성하세요.</b>
+<div class="en">Look at the pictures and complete the conversations as shown in the example.</div><div class="ne">चित्र हेरेर उदाहरणमा जस्तै कुराकानी पूरा गर्नुहोस्।</div>
+<div class="def"><b>한국어</b><span class="ko">그림을 보고 [보기]와 같이 대화를 완성하세요.</span>
+<b>English</b><span class="en2">그림을 보고 [보기]와 같이 대화를 완성하세요. means Look at the pictures and complete the conversations as shown in the example..</span>
+<b>नेपाली</b><span class="ne2">그림을 보고 [보기]와 같이 대화를 완성하세요. | चित्र हेरेर उदाहरणमा जस्तै कुराकानी पूरा गर्नुहोस्। | 그림을 보고 [보기]와 같이 대화를 완성하세요. को अर्थ चित्रहरू हेर्नुहोस् र उदाहरणमा देखाए जस्तै कुराकानीहरू पूरा गर्नुहोस् भन्ने हो।</span></div></div></div></div>
+<button class="gear" onclick="document.getElementById('set').showModal()">⚙</button>
+<dialog id="set"><h3>Settings · सेटिङ</h3>
+<label><input type="checkbox" checked onchange="toggle('.ne',this.checked)"> Show meaning</label>
+<label><input type="checkbox" checked onchange="toggle('.en',this.checked)"> Show English</label>
+<label><input type="checkbox" checked onchange="toggle('.def',this.checked)"> Show details</label>
+<p>Text size <button onclick="ts(-10)">A−</button> <span id="tsp">100%</span> <button onclick="ts(10)">A+</button></p>
+<p>가나다 abc कखग</p><button onclick="location.reload()">Reset</button>
+<button onclick="document.getElementById('set').close()">Close</button></dialog>
+<script>
+function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}
+function toggle(sel,show){document.querySelectorAll(sel).forEach(e=>e.style.display=show?'':'none');}
+let size=100;function ts(d){size+=d;document.getElementById('tsp').textContent=size+'%';document.querySelector('.wordgrid').style.fontSize=size+'%';}
+document.getElementById('q').addEventListener('input',e=>{let n=0;document.querySelectorAll('.word').forEach(r=>{const ok=r.textContent.toLowerCase().includes(e.target.value.toLowerCase());r.style.display=ok?'block':'none';if(ok)n++;});document.getElementById('found').textContent=e.target.value?n+' found':'';});
+</script><footer>HangulMate · Korean · English · नेपाली</footer></body></html>

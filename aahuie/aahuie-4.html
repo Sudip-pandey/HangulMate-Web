@@ -1,0 +1,231 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>chapter 4 어휘 · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word>b{font-size:28px}.word .en{color:#475569}.word .ne{color:#9f1239;font-weight:700}
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.crumb{color:#64748b;margin:18px 0}.crumb a{color:#312e81;font-weight:700;text-decoration:none}
+.head{display:flex;gap:18px;align-items:center}.tileword{background:#e0f2fe;color:#0369a1;font-size:30px;font-weight:900;border-radius:20px;padding:22px}
+.head h1{font-size:42px;margin:0}.head p{color:#64748b;margin:4px 0}
+.searchwrap{display:flex;gap:14px;align-items:center}.searchwrap input{max-width:560px}
+.word{position:relative}.word .spk{position:absolute;top:18px;right:18px;background:#ede9fe;border:0;border-radius:12px;padding:10px 12px;cursor:pointer}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;line-height:1.65;align-items:start}
+.def b{font-size:13px}.def .ko{color:#0f172a}.def .en2{color:#475569}.def .ne2{color:#9f1239}
+.gear{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:#4c1d95;color:#fff;border:0;font-size:26px;cursor:pointer;z-index:20}
+dialog{border:0;border-radius:22px;padding:28px;max-width:420px;width:90%}dialog label{display:block;margin:12px 0;font-weight:700}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="wrap"><div class="crumb"><a href="aahuie.html">Aahuie</a> / <a href="aahuie-book.html">book 어휘</a> / chapter 4</div>
+<div class="head"><div class="tileword">단어</div><div><h1>chapter 4</h1><p>33 words · ⚙ for meaning and text size</p></div></div>
+
+<div class="searchwrap"><input class="search" id="q" placeholder="Search Korean, English or Nepali"><span id="found"></span></div>
+<div class="wordgrid"><div class="word"><button class="spk" onclick="speak('일하다')">🔊</button>
+<span class="num">1</span> <b>일하다</b>
+<div class="en">to work</div><div class="ne">काम गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">무엇을 이루려고 몸이나 정신을 사용하다. 예: 공장에서 일합니다.</span>
+<b>English</b><span class="en2">To use one&#x27;s body or mind to achieve something. Example: I work in a factory.</span>
+<b>नेपाली</b><span class="ne2">일하다 | काम गर्नु | केही कुरा हासिल गर्न आफ्नो शरीर वा दिमागको प्रयोग गर्नु। उदाहरण: कारखानामा काम गर्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('공부하다')">🔊</button>
+<span class="num">2</span> <b>공부하다</b>
+<div class="en">to study</div><div class="ne">अध्ययन गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">한국어를 공부합니다.</span>
+<b>English</b><span class="en2">To gain knowledge by learning studies or techniques. Example: I study Korean.</span>
+<b>नेपाली</b><span class="ne2">공부하다 | अध्ययन गर्नु | अध्ययन वा प्रविधिहरू सिकेर ज्ञान प्राप्त गर्नु। उदाहरण: कोरियाली अध्ययन गर्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('운동하다')">🔊</button>
+<span class="num">3</span> <b>운동하다</b>
+<div class="en">to exercise</div><div class="ne">व्यायाम गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">몸을 단련하거나 건강을 위해 몸을 움직이다.</span>
+<b>English</b><span class="en2">To move one&#x27;s body in order to train it or improve one&#x27;s health.</span>
+<b>नेपाली</b><span class="ne2">운동하다 | व्यायाम गर्नु | शरीरलाई तालिम दिन वा स्वास्थ्य सुधार गर्न आफ्नो शरीरलाई चलाउनु।</span></div></div><div class="word"><button class="spk" onclick="speak('전화하다')">🔊</button>
+<span class="num">4</span> <b>전화하다</b>
+<div class="en">to call</div><div class="ne">फोन गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">전화하다</span>
+<b>English</b><span class="en2">to call</span>
+<b>नेपाली</b><span class="ne2">전화하다 | फोन गर्नु | फोन कल गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('요리하다')">🔊</button>
+<span class="num">5</span> <b>요리하다</b>
+<div class="en">to cook</div><div class="ne">खाना पकाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">음식을 만들다.</span>
+<b>English</b><span class="en2">To make food.</span>
+<b>नेपाली</b><span class="ne2">요리하다 | खाना पकाउनु | खाना बनाउनु।</span></div></div><div class="word"><button class="spk" onclick="speak('쇼핑하다')">🔊</button>
+<span class="num">6</span> <b>쇼핑하다</b>
+<div class="en">to shop</div><div class="ne">किनमेल गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">백화점이나 가게를 돌아다니고 구경하면서 물건을 사다.</span>
+<b>English</b><span class="en2">To go around a department store or shop, look at things, and buy them.</span>
+<b>नेपाली</b><span class="ne2">쇼핑하다 | किनमेल गर्नु | डिपार्टमेन्ट स्टोर वा पसलमा घुम्दै सामानहरू हेर्नु र किन्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('쉬다')">🔊</button>
+<span class="num">7</span> <b>쉬다</b>
+<div class="en">to take a break</div><div class="ne">आराम गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">피로를 없애기 위해 몸을 편안하게 하다. 예: 조금 쉽니다.</span>
+<b>English</b><span class="en2">To relax oneself to relieve one&#x27;s fatigue. Example: I rest a little.</span>
+<b>नेपाली</b><span class="ne2">쉬다 | आराम गर्नु | थकान मेटाउन आफैंलाई आराम दिनु। उदाहरण: अलि आराम गर्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('자다')">🔊</button>
+<span class="num">8</span> <b>자다</b>
+<div class="en">to sleep</div><div class="ne">सुत्नु</div>
+<div class="def"><b>한국어</b><span class="ko">눈을 감고 몸과 정신의 활동을 멈추고 한동안 쉬는 상태가 되다. 예: 남편은 휴일에 침대에서 잠만 잤다.</span>
+<b>English</b><span class="en2">To be in the state of taking a rest for a period of time with one&#x27;s eyes closed and mental activities suspended.</span>
+<b>नेपाली</b><span class="ne2">자다 | सुत्नु | आँखा चिम्लेर र मानसिक गतिविधिहरूलाई स्थगित गरी केही समयका लागि आराम गर्ने अवस्थामा रहनु।</span></div></div><div class="word"><button class="spk" onclick="speak('&#x27;가다&#x27;, &#x27;오다&#x27;는 &#x27;장소+에&#x27;와 함께 사용해요.')">🔊</button>
+<span class="num">9</span> <b>&#x27;가다&#x27;, &#x27;오다&#x27;는 &#x27;장소+에&#x27;와 함께 사용해요.</b>
+<div class="en">Verbs ‘가다 (to go)’ and ‘오다 (to come)’ are used with ‘place +에’.</div><div class="ne">क्रिया ‘가다 (जानु)’ र ‘오다 (आउनु)’ ‘ठाउँ +에’ सँग प्रयोग गरिन्छ।</div>
+<div class="def"><b>한국어</b><span class="ko">&#x27;가다&#x27;, &#x27;오다&#x27;는 &#x27;장소+에&#x27;와 함께 사용해요.</span>
+<b>English</b><span class="en2">&#x27;가다&#x27;, &#x27;오다&#x27;는 &#x27;장소+에&#x27;와 함께 사용해요. means Verbs ‘가다 (to go)’ and ‘오다 (to come)’ are used with ‘place +에’..</span>
+<b>नेपाली</b><span class="ne2">&#x27;가다&#x27;, &#x27;오다&#x27;는 &#x27;장소+에&#x27;와 함께 사용해요. | क्रिया ‘가다 (जानु)’ र ‘오다 (आउनु)’ ‘ठाउँ +에’ सँग प्रयोग गरिन्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('가다')">🔊</button>
+<span class="num">10</span> <b>가다</b>
+<div class="en">to go</div><div class="ne">जानु</div>
+<div class="def"><b>한국어</b><span class="ko">한 곳에서 다른 곳으로 장소를 이동하다. 예: 학교에 갑니다.</span>
+<b>English</b><span class="en2">To move from one place to another place. Example: I go to school.</span>
+<b>नेपाली</b><span class="ne2">가다 | जानु | एक ठाउँबाट अर्को ठाउँमा सर्नु। उदाहरण: विद्यालय जान्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('오다')">🔊</button>
+<span class="num">11</span> <b>오다</b>
+<div class="en">to come</div><div class="ne">आउनु</div>
+<div class="def"><b>한국어</b><span class="ko">무엇이 다른 곳에서 이곳으로 움직이다. 예: 친구가 옵니다.</span>
+<b>English</b><span class="en2">For something to move from another place to here. Example: My friend comes.</span>
+<b>नेपाली</b><span class="ne2">오다 | आउनु | कुनै कुरा अर्को ठाउँबाट यहाँ सर्नु। उदाहरण: साथी आउँछ।</span></div></div><div class="word"><button class="spk" onclick="speak('하다')">🔊</button>
+<span class="num">12</span> <b>하다</b>
+<div class="en">to do</div><div class="ne">गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">어떤 행동이나 동작, 활동 등을 행하다. 예: 학생은 선생님의 질문에 대답을 했다.</span>
+<b>English</b><span class="en2">To perform a certain move, action, activity, etc.</span>
+<b>नेपाली</b><span class="ne2">하다 | गर्नु | कुनै निश्चित चाल, कार्य, गतिविधि आदि प्रदर्शन गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('관계있는 것끼리 연결하세요.')">🔊</button>
+<span class="num">13</span> <b>관계있는 것끼리 연결하세요.</b>
+<div class="en">Connect the related items.</div><div class="ne">सम्बन्धित कुराहरू जोडा मिलाउनुहोस्।</div>
+<div class="def"><b>한국어</b><span class="ko">관계있는 것끼리 연결하세요.</span>
+<b>English</b><span class="en2">관계있는 것끼리 연결하세요. means Connect the related items..</span>
+<b>नेपाली</b><span class="ne2">관계있는 것끼리 연결하세요.: सम्बन्धित कुराहरू जोडा मिलाउनुहोस्। भनेको सम्बन्धित वस्तुहरू जोडा मिलाउनुहोस् भन्ने हो।</span></div></div><div class="word"><button class="spk" onclick="speak('밥')">🔊</button>
+<span class="num">14</span> <b>밥</b>
+<div class="en">rice</div><div class="ne">भात</div>
+<div class="def"><b>한국어</b><span class="ko">쌀과 다른 곡식에 물을 붓고 물이 없어질 때까지 끓여서 익힌 음식. 예: 밥을 먹습니다.</span>
+<b>English</b><span class="en2">A dish made by boiling rice and other grains until the water has cooked away. Example: I eat rice.</span>
+<b>नेपाली</b><span class="ne2">밥 | भात | चामल र अन्य अन्नलाई पानी सुक्ने गरी उमालेर बनाइएको परिकार। उदाहरण: भात खान्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('빵')">🔊</button>
+<span class="num">15</span> <b>빵</b>
+<div class="en">bread</div><div class="ne">पाउरोटी</div>
+<div class="def"><b>한국어</b><span class="ko">밀가루를 반죽하여 발효시켜 찌거나 구운 음식. 예: 빵을 먹습니다.</span>
+<b>English</b><span class="en2">Food made by baking or steaming fermented dough. Example: I eat bread.</span>
+<b>नेपाली</b><span class="ne2">빵 | पाउरोटी | खमीर उठाइएको पिठोलाई बेक गरेर वा बाफमा पकाएर बनाइएको खानेकुरा। उदाहरण: रोटी खान्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('물')">🔊</button>
+<span class="num">16</span> <b>물</b>
+<div class="en">water</div><div class="ne">पानी</div>
+<div class="def"><b>한국어</b><span class="ko">강, 호수, 바다, 지하수 등에 있으며 순수한 것은 빛깔, 냄새, 맛이 없고 투명한 액체. 예: 물을 마십니다.</span>
+<b>English</b><span class="en2">A liquid that constitutes rivers, lakes, oceans, underground reservoirs, etc., a pure form of which is colorless, orderless, tasteless and transparent. Example: I drink water.</span>
+<b>नेपाली</b><span class="ne2">물 | पानी | नदी, ताल, महासागर, भूमिगत भण्डार आदि बनाउने तरल पदार्थ, जसको शुद्ध रूप रंगहीन, गन्धहीन, स्वादहीन र पारदर्शी हुन्छ। उदाहरण: पानी पिउँछु।</span></div></div><div class="word"><button class="spk" onclick="speak('주스')">🔊</button>
+<span class="num">17</span> <b>주스</b>
+<div class="en">juice</div><div class="ne">जुस</div>
+<div class="def"><b>한국어</b><span class="ko">과일이나 채소에서 짜낸 즙. 또는 그것으로 만든 음료. 예: 그는 커피는 건강에 해롭다며 종업원에게 오렌지 주스 한 잔을 주문했다.</span>
+<b>English</b><span class="en2">A liquid extracted from fruits or vegetables, or a drink made of such liquid.</span>
+<b>नेपाली</b><span class="ne2">주스: फलफूल वा तरकारीबाट निकालिएको झोल पदार्थ वा त्यस्तो झोलबाट बनाइएको पेय पदार्थ।</span></div></div><div class="word"><button class="spk" onclick="speak('먹다')">🔊</button>
+<span class="num">18</span> <b>먹다</b>
+<div class="en">to eat</div><div class="ne">खानु</div>
+<div class="def"><b>한국어</b><span class="ko">음식 등을 입을 통하여 배 속에 들여보내다. 예: 밥을 먹습니다.</span>
+<b>English</b><span class="en2">To put food into one&#x27;s mouth and take it in one&#x27;s stomach. Example: I eat rice.</span>
+<b>नेपाली</b><span class="ne2">먹다: मुखमा खाना राखेर पेटमा पुर्‍याउने क्रिया। उदाहरण: भात खान्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('마시다')">🔊</button>
+<span class="num">19</span> <b>마시다</b>
+<div class="en">to drink</div><div class="ne">पिउनु</div>
+<div class="def"><b>한국어</b><span class="ko">물 등의 액체를 목구멍으로 넘어가게 하다. 예: 물을 마십니다.</span>
+<b>English</b><span class="en2">To make liquid such as water, etc., pass down one&#x27;s throat. Example: I drink water.</span>
+<b>नेपाली</b><span class="ne2">마시다: पानी आदिका झोल पदार्थहरू घाँटीबाट तल निल्ने काम। उदाहरण: पानी पिउँछु।</span></div></div><div class="word"><button class="spk" onclick="speak('사과')">🔊</button>
+<span class="num">20</span> <b>사과</b>
+<div class="en">apple</div><div class="ne">स्याउ</div>
+<div class="def"><b>한국어</b><span class="ko">모양이 둥글고 붉으며 새콤하고 단맛이 나는 과일. 예: 사과를 먹습니다.</span>
+<b>English</b><span class="en2">A round-shaped sweet and sour fruit with red skin.  Example: I eat an apple.</span>
+<b>नेपाली</b><span class="ne2">사과: रातो बोक्रा भएको, गोलो आकारको अमिलो-पिरो (मिठो) फल। उदाहरण: स्याउ खान्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('과자')">🔊</button>
+<span class="num">21</span> <b>과자</b>
+<div class="en">snack</div><div class="ne">खाजा</div>
+<div class="def"><b>한국어</b><span class="ko">밀가루나 쌀가루 등에 우유, 설탕 등을 넣고 반죽하여 굽거나 튀긴 간식. 예: 승규는 과자를 좋아해서 매일 간식으로 사 먹는다.</span>
+<b>English</b><span class="en2">Snacks baked or fried by mixing milk, sugar, etc., into flour or rice powder.</span>
+<b>नेपाली</b><span class="ne2">과자: पिठो वा चामलको पिठोमा दूध, चिनी आदि मिसाएर पकाइएको वा तारेको खाजा वा बिस्कुट।</span></div></div><div class="word"><button class="spk" onclick="speak('우유')">🔊</button>
+<span class="num">22</span> <b>우유</b>
+<div class="en">milk</div><div class="ne">दूध</div>
+<div class="def"><b>한국어</b><span class="ko">암소의 젖으로, 아이스크림, 버터, 치즈 등을 만드는 데 사용하는 흰 액체. 예: 우유를 마십니다.</span>
+<b>English</b><span class="en2">The milk of a cow; a white liquid used to produce ice cream, butter, cheese, etc. Example: I drink milk.</span>
+<b>नेपाली</b><span class="ne2">우유: गाईको दूध; आइसक्रिम, बटर, चिज आदि बनाउन प्रयोग गरिने सेतो झोल पदार्थ। उदाहरण: दूध पिउँछु।</span></div></div><div class="word"><button class="spk" onclick="speak('커피')">🔊</button>
+<span class="num">23</span> <b>커피</b>
+<div class="en">coffee</div><div class="ne">कफी</div>
+<div class="def"><b>한국어</b><span class="ko">커피를 마십니다.</span>
+<b>English</b><span class="en2">The fruit of a coffee tree drunk as a brew, after being roasted, ground, and boiled, or its powder. Thick, brown, aromatic brew, tasting a little bitter and containing caffeine, which is made of the fruits of a coffee tree. Example: I drink coffee.</span>
+<b>नेपाली</b><span class="ne2">커피: कफीको रुखको दानालाई पोलेर, पिधेर र उमालेर पिइने पेय पदार्थ वा यसको धुलो। यो कफीको फलबाट बनेको थिक, खैरो र सुगन्धित पेय हो, जसको स्वाद अलि तितो हुन्छ र यसमा क्याफिन हुन्छ। उदाहरण: कफी पिउँछु।</span></div></div><div class="word"><button class="spk" onclick="speak('보다')">🔊</button>
+<span class="num">24</span> <b>보다</b>
+<div class="en">to watch</div><div class="ne">हेर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">눈으로 대상의 존재나 겉모습을 알다. 예: 책을 봅니다.</span>
+<b>English</b><span class="en2">To perceive with eyes the existence or appearance of an object. Example: I look at the book.</span>
+<b>नेपाली</b><span class="ne2">보다: कुनै वस्तुको अस्तित्व वा रूपलाई आँखाद्वारा महसुस गर्ने वा हेर्ने काम। उदाहरण: किताब हेर्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('읽다')">🔊</button>
+<span class="num">25</span> <b>읽다</b>
+<div class="en">to read</div><div class="ne">पढ्नु</div>
+<div class="def"><b>한국어</b><span class="ko">글이나 글자를 보고 그 음대로 소리를 내어 말로 나타내다. 예: 절에 가니 스님이 경을 읽는 소리가 들렸다.</span>
+<b>English</b><span class="en2">To see written words or letters, and utter them as they are pronounced.</span>
+<b>नेपाली</b><span class="ne2">읽다: लेखिएका शब्द वा अक्षरहरूलाई हेरेर तिनको उच्चारणअनुसार बोल्ने काम।</span></div></div><div class="word"><button class="spk" onclick="speak('텔레비전')">🔊</button>
+<span class="num">26</span> <b>텔레비전</b>
+<div class="en">television</div><div class="ne">टेलिभिजन</div>
+<div class="def"><b>한국어</b><span class="ko">방송국에서 전파로 보내오는 영상과 소리를 받아서 보여 주는 기계. 예: 이 교수는 텔레비전에 출연해 행복에 대한 강의를 하였다.</span>
+<b>English</b><span class="en2">A machine that delivers the images and sound that were sent in waves by a broadcasting station.</span>
+<b>नेपाली</b><span class="ne2">텔레비전 | टेलिभिजन | प्रसारण स्टेसनबाट तरङ्गको रूपमा पठाइएका तस्बिर र ध्वनि पुर्‍याउने मेसिन।</span></div></div><div class="word"><button class="spk" onclick="speak('영화')">🔊</button>
+<span class="num">27</span> <b>영화</b>
+<div class="en">movie</div><div class="ne">चलचित्र</div>
+<div class="def"><b>한국어</b><span class="ko">일정한 의미를 갖고 움직이는 대상을 촬영하여 영사기로 영사막에 비추어서 보게 하는 종합 예술. 예: 이 액션 영화는 화려한 영상으로 관객들의 시선을 사로잡았다.</span>
+<b>English</b><span class="en2">A composite art which captures moving objects on film with a certain message and then shows it on a screen by using a projector.</span>
+<b>नेपाली</b><span class="ne2">영화: निश्चित सन्देशसहित चलिरहेका दृश्यहरूलाई फिल्ममा कैद गरी प्रोजेक्टरको प्रयोगमार्फत पर्दामा देखाउने संयुक्त कला।</span></div></div><div class="word"><button class="spk" onclick="speak('책')">🔊</button>
+<span class="num">28</span> <b>책</b>
+<div class="en">book</div><div class="ne">किताब</div>
+<div class="def"><b>한국어</b><span class="ko">글이나 그림 등을 인쇄하여 묶어 놓은 것. 예: 책을 읽습니다.</span>
+<b>English</b><span class="en2">Pieces of writing, pictures, etc., that are printed and bound. Example: I read a book.</span>
+<b>नेपाली</b><span class="ne2">책: छपाई गरिएका र बाइन्ड गरिएका लेखाइहरू, चित्रहरू आदिको सङ्ग्रह। उदाहरण: किताब पढ्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('신문')">🔊</button>
+<span class="num">29</span> <b>신문</b>
+<div class="en">newspaper</div><div class="ne">अखबार</div>
+<div class="def"><b>한국어</b><span class="ko">정기적으로 세상에서 일어나는 새로운 일들을 알려 주는 간행물. 예: 선생님은 나를 범인으로 확신하고 끈질긴 신문을 하셨다.</span>
+<b>English</b><span class="en2">A publication that delivers to its readership information about new events occurring around the world on a regular basis. </span>
+<b>नेपाली</b><span class="ne2">신문: संसारभरि घटिरहेका नयाँ घटनाहरूको जानकारी नियमित रूपमा आफ्ना पाठकहरूलाई पुर्‍याउने प्रकाशन।</span></div></div><div class="word"><button class="spk" onclick="speak('지금')">🔊</button>
+<span class="num">30</span> <b>지금</b>
+<div class="en">now</div><div class="ne">अहिले</div>
+<div class="def"><b>한국어</b><span class="ko">말을 하고 있는 바로 이때. 예: 지금부터 시험을 시작하겠습니다.</span>
+<b>English</b><span class="en2">The present moment as one speaks.</span>
+<b>नेपाली</b><span class="ne2">지금: बोल्दै गरेको वर्तमान क्षण।</span></div></div><div class="word"><button class="spk" onclick="speak('오늘')">🔊</button>
+<span class="num">31</span> <b>오늘</b>
+<div class="en">today</div><div class="ne">आज</div>
+<div class="def"><b>한국어</b><span class="ko">지금 지나가고 있는 이날. 예: 오늘은 월요일입니다.</span>
+<b>English</b><span class="en2">The day that is passing at the present time. Example: Today is Monday.</span>
+<b>नेपाली</b><span class="ne2">오늘: अहिले बितिरहेको वर्तमान दिन। उदाहरण: आज सोमबार हो।</span></div></div><div class="word"><button class="spk" onclick="speak('빈칸에 들어갈 말로 알맞은 것을 쓰세요.')">🔊</button>
+<span class="num">32</span> <b>빈칸에 들어갈 말로 알맞은 것을 쓰세요.</b>
+<div class="en">Fill in the blanks with the correct words.</div><div class="ne">सही शब्दले खाली ठाउँ भर्नुहोस्।</div>
+<div class="def"><b>한국어</b><span class="ko">빈칸에 들어갈 말로 알맞은 것을 쓰세요.</span>
+<b>English</b><span class="en2">빈칸에 들어갈 말로 알맞은 것을 쓰세요. means Fill in the blanks with the correct words..</span>
+<b>नेपाली</b><span class="ne2">빈칸에 들어갈 말로 알맞은 것을 쓰세요.: सही शब्दले खाली ठाउँहरू भर्नुहोस्।</span></div></div><div class="word"><button class="spk" onclick="speak('모음으로 끝나는 용언들은 &#x27;-아요/어요&#x27;가 붙을 때 &#x27;-아/어&#x27;가 탈락하거나 어간의 마지막 모음과 &#x27;-아/어&#x27;가 하나의 모음으로 축약되기도 한다.')">🔊</button>
+<span class="num">33</span> <b>모음으로 끝나는 용언들은 &#x27;-아요/어요&#x27;가 붙을 때 &#x27;-아/어&#x27;가 탈락하거나 어간의 마지막 모음과 &#x27;-아/어&#x27;가 하나의 모음으로 축약되기도 한다.</b>
+<div class="en">When combining ‘-아요/어요’ with verbs or adjectives ending with a vowel, ‘-아/어’ is sometimes omitted or combines with the last vowel of the verb or adjective stem into a single vowel.</div><div class="ne">‘-아요/어요’ स्वरमा टुङ्गिने क्रिया वा विशेषणसँग जोडिँदा ‘-아/어’ कहिलेकाहीँ हट्छ वा क्रिया/विशेषणको मूलको अन्तिम स्वरसँग मिलेर एउटै स्वर बन्छ।</div>
+<div class="def"><b>한국어</b><span class="ko">모음으로 끝나는 용언들은 &#x27;-아요/어요&#x27;가 붙을 때 &#x27;-아/어&#x27;가 탈락하거나 어간의 마지막 모음과 &#x27;-아/어&#x27;가 하나의 모음으로 축약되기도 한다.</span>
+<b>English</b><span class="en2">모음으로 끝나는 용언들은 &#x27;-아요/어요&#x27;가 붙을 때 &#x27;-아/어&#x27;가 탈락하거나 어간의 마지막 모음과 &#x27;-아/어&#x27;가 하나의 모음으로 축약되기도 한다. means When combining ‘-아요/어요’ with verbs or adjectives ending with a vowel, ‘-아/어’ is sometimes omitted or combines with the last vowel of the verb or adjective stem into a single vowel..</span>
+<b>नेपाली</b><span class="ne2">모음으로 끝나는 용언들은 &#x27;-아요/어요&#x27;가 붙을 때 &#x27;-아/어&#x27;가 탈락하거나 어간의 마지막 모음과 &#x27;-아/어&#x27;가 하나의 모음으로 축약되기도 한다.: स्वर वर्णमा अन्त्य हुने क्रिया वा विशेषणहरूसँग ‘-아요/어요’ जोडिन आउँदा ‘-아/어’ हराउने गर्छ वा क्रिया वा विशेषणको मूल शब्दको अन्तिम स्वरसँग मिलेर एउटै स्वर बन्ने गर्छ।</span></div></div></div></div>
+<button class="gear" onclick="document.getElementById('set').showModal()">⚙</button>
+<dialog id="set"><h3>Settings · सेटिङ</h3>
+<label><input type="checkbox" checked onchange="toggle('.ne',this.checked)"> Show meaning</label>
+<label><input type="checkbox" checked onchange="toggle('.en',this.checked)"> Show English</label>
+<label><input type="checkbox" checked onchange="toggle('.def',this.checked)"> Show details</label>
+<p>Text size <button onclick="ts(-10)">A−</button> <span id="tsp">100%</span> <button onclick="ts(10)">A+</button></p>
+<p>가나다 abc कखग</p><button onclick="location.reload()">Reset</button>
+<button onclick="document.getElementById('set').close()">Close</button></dialog>
+<script>
+function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}
+function toggle(sel,show){document.querySelectorAll(sel).forEach(e=>e.style.display=show?'':'none');}
+let size=100;function ts(d){size+=d;document.getElementById('tsp').textContent=size+'%';document.querySelector('.wordgrid').style.fontSize=size+'%';}
+document.getElementById('q').addEventListener('input',e=>{let n=0;document.querySelectorAll('.word').forEach(r=>{const ok=r.textContent.toLowerCase().includes(e.target.value.toLowerCase());r.style.display=ok?'block':'none';if(ok)n++;});document.getElementById('found').textContent=e.target.value?n+' found':'';});
+</script><footer>HangulMate · Korean · English · नेपाली</footer></body></html>

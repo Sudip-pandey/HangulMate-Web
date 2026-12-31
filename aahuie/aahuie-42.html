@@ -1,0 +1,247 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>chapter 42 어휘 · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word>b{font-size:28px}.word .en{color:#475569}.word .ne{color:#9f1239;font-weight:700}
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.crumb{color:#64748b;margin:18px 0}.crumb a{color:#312e81;font-weight:700;text-decoration:none}
+.head{display:flex;gap:18px;align-items:center}.tileword{background:#e0f2fe;color:#0369a1;font-size:30px;font-weight:900;border-radius:20px;padding:22px}
+.head h1{font-size:42px;margin:0}.head p{color:#64748b;margin:4px 0}
+.searchwrap{display:flex;gap:14px;align-items:center}.searchwrap input{max-width:560px}
+.word{position:relative}.word .spk{position:absolute;top:18px;right:18px;background:#ede9fe;border:0;border-radius:12px;padding:10px 12px;cursor:pointer}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;line-height:1.65;align-items:start}
+.def b{font-size:13px}.def .ko{color:#0f172a}.def .en2{color:#475569}.def .ne2{color:#9f1239}
+.gear{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:#4c1d95;color:#fff;border:0;font-size:26px;cursor:pointer;z-index:20}
+dialog{border:0;border-radius:22px;padding:28px;max-width:420px;width:90%}dialog label{display:block;margin:12px 0;font-weight:700}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="wrap"><div class="crumb"><a href="aahuie.html">Aahuie</a> / <a href="aahuie-book.html">book 어휘</a> / chapter 42</div>
+<div class="head"><div class="tileword">단어</div><div><h1>chapter 42</h1><p>36 words · ⚙ for meaning and text size</p></div></div>
+
+<div class="searchwrap"><input class="search" id="q" placeholder="Search Korean, English or Nepali"><span id="found"></span></div>
+<div class="wordgrid"><div class="word"><button class="spk" onclick="speak('원목/목재')">🔊</button>
+<span class="num">1</span> <b>원목/목재</b>
+<div class="en">hardwood</div><div class="ne">कडा काठ</div>
+<div class="def"><b>한국어</b><span class="ko">원목/목재</span>
+<b>English</b><span class="en2">원목/목재 means hardwood.</span>
+<b>नेपाली</b><span class="ne2">원목/목재: कडा काठ - रुखबाट प्राप्त हुने काठ, जुन निर्माण कार्य वा फर्निचर बनाउन प्रयोग गरिन्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('길이')">🔊</button>
+<span class="num">2</span> <b>길이</b>
+<div class="en">length</div><div class="ne">लम्बाइ</div>
+<div class="def"><b>한국어</b><span class="ko">이 운동장 한 바퀴의 길이는 정확하게 사백 미터이다.</span>
+<b>English</b><span class="en2">The distance from one end of something to the other end. The duration from a certain point of time to another.</span>
+<b>नेपाली</b><span class="ne2">길이: लम्बाइ - कुनै वस्तुको एक छेउबाट अर्को छेउ सम्मको दूरी, वा कुनै निश्चित समयको अवधि।</span></div></div><div class="word"><button class="spk" onclick="speak('폭')">🔊</button>
+<span class="num">3</span> <b>폭</b>
+<div class="en">width</div><div class="ne">चौडाइ</div>
+<div class="def"><b>한국어</b><span class="ko">평면이나 넓은 물체의 가로 길이. 예: 그 건물의 복도는 폭이 좁아서 한꺼번에 많은 사람들이 지나다닐 수 없다.</span>
+<b>English</b><span class="en2">The horizontal length of a plane figure or a wide object.</span>
+<b>नेपाली</b><span class="ne2">폭: चौडाइ - कुनै समतल वस्तु वा फराकिलो वस्तुको तेर्सो लम्बाइ।</span></div></div><div class="word"><button class="spk" onclick="speak('두께')">🔊</button>
+<span class="num">4</span> <b>두께</b>
+<div class="en">thickness</div><div class="ne">मोटाइ</div>
+<div class="def"><b>한국어</b><span class="ko">한창 추운 겨울에는 강물 가장자리에 두께가 제법 되는 얼음이 언다.</span>
+<b>English</b><span class="en2">The degree of thickness of an object.</span>
+<b>नेपाली</b><span class="ne2">두께 | कुनै वस्तुको बाक्लोपनको नाप वा मात्रा।</span></div></div><div class="word"><button class="spk" onclick="speak('센티미터')">🔊</button>
+<span class="num">5</span> <b>센티미터</b>
+<div class="en">centimeters</div><div class="ne">सेन्टिमिटर</div>
+<div class="def"><b>한국어</b><span class="ko">길이의 단위. 예: 민준이의 키는 백칠십오 센티미터이다.</span>
+<b>English</b><span class="en2">A length unit.
+</span>
+<b>नेपाली</b><span class="ne2">센티미터: सेन्टिमिटर - लम्बाइ नाप्ने एकाइ, जुन एक मिटरको सय भागको एक भाग हुन्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('밀리미터')">🔊</button>
+<span class="num">6</span> <b>밀리미터</b>
+<div class="en">millimeters</div><div class="ne">मिलिमिटर</div>
+<div class="def"><b>한국어</b><span class="ko">길이의 단위. 예: 일반 자의 눈금은 보통 밀리미터 단위로 표시한다.</span>
+<b>English</b><span class="en2">A bound noun used as a unit of length.</span>
+<b>नेपाली</b><span class="ne2">밀리미터 | लम्बाइ नाप्ने एकाइको रूपमा प्रयोग हुने मिलिमिटर (mm)।</span></div></div><div class="word"><button class="spk" onclick="speak('인치')">🔊</button>
+<span class="num">7</span> <b>인치</b>
+<div class="en">inch</div><div class="ne">इन्च</div>
+<div class="def"><b>한국어</b><span class="ko">인치</span>
+<b>English</b><span class="en2">Inch</span>
+<b>नेपाली</b><span class="ne2">인치: इन्च - लम्बाइ नाप्ने एकाइ, जुन सामान्यतया २.५४ सेन्टिमिटर बराबर हुन्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('테이블톱과 날물')">🔊</button>
+<span class="num">8</span> <b>테이블톱과 날물</b>
+<div class="en">table saw and saw blade</div><div class="ne">टेबल आरा र आराको ब्लेड</div>
+<div class="def"><b>한국어</b><span class="ko">테이블톱과 날물</span>
+<b>English</b><span class="en2">table saw and saw blade</span>
+<b>नेपाली</b><span class="ne2">테이블톱과 날물: टेबल आरा र आराको ब्लेड - काठ काट्न प्रयोग गरिने टेबलमा जडित आरा र त्यसको काट्ने धारिलो भाग।</span></div></div><div class="word"><button class="spk" onclick="speak('그라인더')">🔊</button>
+<span class="num">9</span> <b>그라인더</b>
+<div class="en">grinder</div><div class="ne">ग्राइन्डर</div>
+<div class="def"><b>한국어</b><span class="ko">그라인더</span>
+<b>English</b><span class="en2">grinder</span>
+<b>नेपाली</b><span class="ne2">그라인더: ग्राइन्डर - चीजहरू काट्न, काट्न वा चिल्लो बनाउन प्रयोग गरिने मेसिन वा उपकरण।</span></div></div><div class="word"><button class="spk" onclick="speak('대패')">🔊</button>
+<span class="num">10</span> <b>대패</b>
+<div class="en">plane</div><div class="ne">रन्दा</div>
+<div class="def"><b>한국어</b><span class="ko">나무의 겉을 얇게 깎아 매끈하게 만드는 도구.</span>
+<b>English</b><span class="en2">A tool used to smoothen the surface of wood by shaving it.</span>
+<b>नेपाली</b><span class="ne2">대패: रन्दा - काठको सतहलाई छिलेर चिल्लो बनाउन प्रयोग गरिने औजार।</span></div></div><div class="word"><button class="spk" onclick="speak('끌')">🔊</button>
+<span class="num">11</span> <b>끌</b>
+<div class="en">chisel</div><div class="ne">छिनो</div>
+<div class="def"><b>한국어</b><span class="ko">나무에 구멍을 파거나 표면을 깎는 데 쓰는 도구.</span>
+<b>English</b><span class="en2">An implement used to make a hole in wood or cut the wood surface.</span>
+<b>नेपाली</b><span class="ne2">끌: छिनो - काठमा प्वाल पार्न वा काठको सतह काट्न प्रयोग गरिने औजार।</span></div></div><div class="word"><button class="spk" onclick="speak('클램프')">🔊</button>
+<span class="num">12</span> <b>클램프</b>
+<div class="en">clamp</div><div class="ne">क्ल्याम्प</div>
+<div class="def"><b>한국어</b><span class="ko">클램프</span>
+<b>English</b><span class="en2">Clamp</span>
+<b>नेपाली</b><span class="ne2">클램프: क्ल्याम्प - काम गर्दा वा जोड्दा वस्तुहरूलाई कैंची वा च्यापेर सुरक्षित रूपमा समात्न प्रयोग गरिने औजार।</span></div></div><div class="word"><button class="spk" onclick="speak('-짜리')">🔊</button>
+<span class="num">13</span> <b>-짜리</b>
+<div class="en">worth (money, time, etc)</div><div class="ne">बराबरको (पैसा, समय आदि)</div>
+<div class="def"><b>한국어</b><span class="ko">-짜리</span>
+<b>English</b><span class="en2">-짜리 means worth (money, time, etc).</span>
+<b>नेपाली</b><span class="ne2">-짜리: बराबरको (पैसा, समय आदि) - कुनै पनि वस्तुको मूल्य, समय, वा मात्राको बराबर मूल्य वा अवधि बुझाउने प्रत्यय।</span></div></div><div class="word"><button class="spk" onclick="speak('메모하다')">🔊</button>
+<span class="num">14</span> <b>메모하다</b>
+<div class="en">to take notes</div><div class="ne">टिपोट गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">메모하다</span>
+<b>English</b><span class="en2">To write down in simple words something that one should not forget or deliver to another person.</span>
+<b>नेपाली</b><span class="ne2">메모하다: टिपोट गर्नु - नबिर्सन वा अर्को व्यक्तिलाई जानकारी दिनका लागि साधारण शब्दहरूमा कुराहरू लेखेर राख्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('분무기')">🔊</button>
+<span class="num">15</span> <b>분무기</b>
+<div class="en">sprayer</div><div class="ne">स्प्रेयर</div>
+<div class="def"><b>한국어</b><span class="ko">물이나 약품 등을 뿜어내는 도구.</span>
+<b>English</b><span class="en2">A device for spraying water, a chemical, etc. </span>
+<b>नेपाली</b><span class="ne2">분무기: स्प्रेयर - पानी, रासायनिक पदार्थ वा अन्य झोल पदार्थहरूलाई फोहराको रूपमा छर्कन प्रयोग गरिने यन्त्र।</span></div></div><div class="word"><button class="spk" onclick="speak('물을 뿌리다')">🔊</button>
+<span class="num">16</span> <b>물을 뿌리다</b>
+<div class="en">to sprinkle water</div><div class="ne">पानी छर्कनु</div>
+<div class="def"><b>한국어</b><span class="ko">물을 뿌리다</span>
+<b>English</b><span class="en2">to sprinkle water</span>
+<b>नेपाली</b><span class="ne2">물을 뿌리다: पानी छर्कनु - कुनै पनि ठाउँ वा वस्तुमा पानी छर्ने वा छिट्ने काम गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('사포')">🔊</button>
+<span class="num">17</span> <b>사포</b>
+<div class="en">sandpaper</div><div class="ne">स्यान्डपेपर (घोट्ने कागज)</div>
+<div class="def"><b>한국어</b><span class="ko">물체의 표면을 문질러 매끄럽게 닦는 데에 쓰는, 모래나 유리 가루 등을 발라 붙인 천이나 종이.</span>
+<b>English</b><span class="en2">A piece of paper or cloth coated with powered sand, glass, etc., used to rub and smooth the surface of an object. </span>
+<b>नेपाली</b><span class="ne2">사포: स्यान्डपेपर (घोट्ने कागज) - बालुवा वा सिसाको धुलो टाँसिएको कागज वा कपडा, जसलाई कुनै वस्तुको सतह घोटेर चिल्लो बनाउन प्रयोग गरिन्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('샌딩을 하다/사포질을 하다')">🔊</button>
+<span class="num">18</span> <b>샌딩을 하다/사포질을 하다</b>
+<div class="en">to sand</div><div class="ne">घोट्नु</div>
+<div class="def"><b>한국어</b><span class="ko">작은 규모로 물건을 펼쳐 놓고 파는 집.</span>
+<b>English</b><span class="en2">A place where products are displayed and sold on a small scale.</span>
+<b>नेपाली</b><span class="ne2">샌딩을 하다/사포질을 하다: घोट्नु - स्यान्डपेपर वा घोट्ने मेसिन प्रयोग गरेर काठ वा अन्य वस्तुको सतहलाई चिल्लो वा सफा बनाउने काम गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('퍼티헤라')">🔊</button>
+<span class="num">19</span> <b>퍼티헤라</b>
+<div class="en">puttyhera</div><div class="ne">पुट्टी हेरा</div>
+<div class="def"><b>한국어</b><span class="ko">퍼티헤라</span>
+<b>English</b><span class="en2">Putty knife</span>
+<b>नेपाली</b><span class="ne2">퍼티헤라: पुट्टी हेरा - भित्ता वा काठको प्वालहरूमा पुट्टी लगाउन र मिलाउन प्रयोग गरिने चेप्टो औजार (पुट्टी नाइफ)।</span></div></div><div class="word"><button class="spk" onclick="speak('홈')">🔊</button>
+<span class="num">20</span> <b>홈</b>
+<div class="en">groove</div><div class="ne">खाल्डो</div>
+<div class="def"><b>한국어</b><span class="ko">물체에 오목하고 길게 팬 줄.</span>
+<b>English</b><span class="en2">A long, narrow line carved on an object. </span>
+<b>नेपाली</b><span class="ne2">홈: खाल्डो - कुनै वस्तुको सतहमा कोरिएको वा कुँदिएको लामो र साँघुरो रेखा वा खोदिएको भाग।</span></div></div><div class="word"><button class="spk" onclick="speak('퍼티')">🔊</button>
+<span class="num">21</span> <b>퍼티</b>
+<div class="en">putty</div><div class="ne">पुट्टी</div>
+<div class="def"><b>한국어</b><span class="ko">퍼티</span>
+<b>English</b><span class="en2">Putty</span>
+<b>नेपाली</b><span class="ne2">퍼티: पुट्टी - भित्ता वा काठका प्वाल, चिरा वा खाल्डाहरू भर्न र सतह मिलाउन प्रयोग गरिने लेदो पदार्थ।</span></div></div><div class="word"><button class="spk" onclick="speak('홈을 메우다')">🔊</button>
+<span class="num">22</span> <b>홈을 메우다</b>
+<div class="en">to fill up grooves</div><div class="ne">खाल्डो भर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">홈을 메우다</span>
+<b>English</b><span class="en2">to fill up grooves</span>
+<b>नेपाली</b><span class="ne2">홈을 메우다: खाल्डो भर्नु - वस्तुमा रहेका खाल्डाहरू वा चेप्टो परेका भागहरूलाई पुट्टी वा अन्य सामग्रीले टालnb या भर्ने काम गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('젯소')">🔊</button>
+<span class="num">23</span> <b>젯소</b>
+<div class="en">gesso</div><div class="ne">जेसो (प्राइमर)</div>
+<div class="def"><b>한국어</b><span class="ko">젯소</span>
+<b>English</b><span class="en2">Gesso</span>
+<b>नेपाली</b><span class="ne2">젯소: जेसो (प्राइमर) - रङ लगाउनु अघि काठ वा क्यानभासको सतहमा लगाइने आधारभूत लेप (प्राइमर)।</span></div></div><div class="word"><button class="spk" onclick="speak('롤러')">🔊</button>
+<span class="num">24</span> <b>롤러</b>
+<div class="en">roller</div><div class="ne">रोलर</div>
+<div class="def"><b>한국어</b><span class="ko">금속재의 두께를 줄이거나 평평하게 하는 데 쓰는 원통형 기구.</span>
+<b>English</b><span class="en2">A cylindrical implement used for flattening metals or reducing its thickness. </span>
+<b>नेपाली</b><span class="ne2">롤러: रोलर - धातुहरूलाई सम्याउन वा पातलो बनाउन, अथवा भित्तामा रङ लगाउन प्रयोग गरिने बेलनाकार घुम्ने उपकरण।</span></div></div><div class="word"><button class="spk" onclick="speak('초벌재를 칠하다/바르다')">🔊</button>
+<span class="num">25</span> <b>초벌재를 칠하다/바르다</b>
+<div class="en">to apply a base coat</div><div class="ne">आधार तह लगाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">작은 규모로 물건을 펼쳐 놓고 파는 집.</span>
+<b>English</b><span class="en2">A place where products are displayed and sold on a small scale.</span>
+<b>नेपाली</b><span class="ne2">초벌재를 칠하다/바르다: आधार तह लगाउनु - मुख्य रङ लगाउनु अघि सतहको तयारीको लागि पहिलो चरणको आधारभूत लेप लगाउने काम गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('페인트')">🔊</button>
+<span class="num">26</span> <b>페인트</b>
+<div class="en">paint</div><div class="ne">रङ</div>
+<div class="def"><b>한국어</b><span class="ko">물체의 겉에 칠하면 굳어져서 빛깔을 내고 물체를 보호해 주는 물질.</span>
+<b>English</b><span class="en2">Substance applied to the surface of an object, which, if solidified, expresses colors and protects the object.</span>
+<b>नेपाली</b><span class="ne2">페인트: रङ - कुनै वस्तुको सतहमा लगाइने पदार्थ, जुन सुकेपछि रङ दिन्छ र वस्तुलाई बाहिरी असरबाट बचाउँछ।</span></div></div><div class="word"><button class="spk" onclick="speak('붓')">🔊</button>
+<span class="num">27</span> <b>붓</b>
+<div class="en">brush</div><div class="ne">ब्रस</div>
+<div class="def"><b>한국어</b><span class="ko">지수는 하얀색 페인트를 묻힌 붓으로 벽에 칠을 하였다.</span>
+<b>English</b><span class="en2">A tool made of bristles fastened into a handle and used for painting or drawing with ink, paint, or watercolor. Any writing tool such as a pencil, fountain pen, ball-point pen, etc.</span>
+<b>नेपाली</b><span class="ne2">붓: ब्रस - डन्डीमा कपाल वा रेसाहरू जोडेर बनाइएको औजार, जसलाई मसी, रङ वा पानी रङले चित्र कोर्न वा रङ लगाउन प्रयोग गरिन्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('페인트를 칠하다')">🔊</button>
+<span class="num">28</span> <b>페인트를 칠하다</b>
+<div class="en">to paint</div><div class="ne">रङ लगाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">페인트를 칠하다</span>
+<b>English</b><span class="en2">to paint</span>
+<b>नेपाली</b><span class="ne2">페인트를 칠하다: रङ लगाउनु - वस्तुको सतहलाई सुरक्षित राख्न वा राम्रो देखाउनका लागि पेन्ट वा रङ लगाउने काम गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('바니시')">🔊</button>
+<span class="num">29</span> <b>바니시</b>
+<div class="en">varnish</div><div class="ne">बार्निस</div>
+<div class="def"><b>한국어</b><span class="ko">바니시</span>
+<b>English</b><span class="en2">Varnish</span>
+<b>नेपाली</b><span class="ne2">바니시: बार्निस - काठको सतहमा टल्काउन र सुरक्षित राख्न लगाइने पारदर्शी तर तरल पदार्थ।</span></div></div><div class="word"><button class="spk" onclick="speak('마감재를 칠하다/바르다')">🔊</button>
+<span class="num">30</span> <b>마감재를 칠하다/바르다</b>
+<div class="en">to apply a finish (coating)</div><div class="ne">अन्तिम तह लगाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">작은 규모로 물건을 펼쳐 놓고 파는 집.</span>
+<b>English</b><span class="en2">A place where products are displayed and sold on a small scale.</span>
+<b>नेपाली</b><span class="ne2">마감재를 칠하다/바르다: अन्तिम तह लगाउनु - काम पूरा गर्नु अघि सुरक्षा वा सुन्दरताका लागि अन्तिम चरणको लेप वा फिनिसिङ लगाउने काम गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('페인트를 섞다/혼합하다')">🔊</button>
+<span class="num">31</span> <b>페인트를 섞다/혼합하다</b>
+<div class="en">to mix paint</div><div class="ne">रङ मिसाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">작은 규모로 물건을 펼쳐 놓고 파는 집.</span>
+<b>English</b><span class="en2">A place where products are displayed and sold on a small scale.</span>
+<b>नेपाली</b><span class="ne2">페인트를 섞다/혼합하다: रङ मिसाउनु - सही रङ वा गुणस्तर प्राप्त गर्नका लागि दुई वा सोभन्दा बढी रङहरूलाई आपसमा मिसाउने काम गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('스프레이 건')">🔊</button>
+<span class="num">32</span> <b>스프레이 건</b>
+<div class="en">spray gun</div><div class="ne">स्प्रे गन</div>
+<div class="def"><b>한국어</b><span class="ko">스프레이 건</span>
+<b>English</b><span class="en2">spray gun</span>
+<b>नेपाली</b><span class="ne2">스프레이 건: स्प्रे गन - हावाको दबाब प्रयोग गरेर रङ वा अन्य झोल पदार्थहरूलाई छिटो र बराबरी रूपमा छर्कन प्रयोग गरिने बन्दुक आकारको यन्त्र।</span></div></div><div class="word"><button class="spk" onclick="speak('스프레이를 뿌리다')">🔊</button>
+<span class="num">33</span> <b>스프레이를 뿌리다</b>
+<div class="en">to spray</div><div class="ne">स्प्रे गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">스프레이를 뿌리다</span>
+<b>English</b><span class="en2">to spray</span>
+<b>नेपाली</b><span class="ne2">스프레이를 뿌리다: स्प्रे गर्नु - स्प्रेयर वा स्प्रे गन प्रयोग गरेर तरल पदार्थलाई फोहराको रूपमा छर्ने वा उडाउने काम गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('열풍기')">🔊</button>
+<span class="num">34</span> <b>열풍기</b>
+<div class="en">hot air fan</div><div class="ne">तातो हावाको पङ्खा</div>
+<div class="def"><b>한국어</b><span class="ko">열풍기</span>
+<b>English</b><span class="en2">hot-air blower</span>
+<b>नेपाली</b><span class="ne2">열풍기: तातो हावा फ्याँक्ने मेसिन, जसले तातो हावाको प्रवाहद्वारा कुनै वस्तु वा ठाउँलाई तताउने वा सुकाउने काम गर्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('말리다/건조시키다')">🔊</button>
+<span class="num">35</span> <b>말리다/건조시키다</b>
+<div class="en">to dry</div><div class="ne">सुकाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">말리다/건조시키다</span>
+<b>English</b><span class="en2">말리다/건조시키다 means to dry.</span>
+<b>नेपाली</b><span class="ne2">말리다/건조시키다: ओसिलो वा भिजेको वस्तुबाट पानी वा चिस्यान हटाएर त्यसलाई सुक्खा बनाउने प्रक्रिया।</span></div></div><div class="word"><button class="spk" onclick="speak('도색')">🔊</button>
+<span class="num">36</span> <b>도색</b>
+<div class="en">painting</div><div class="ne">रङ लगाउने काम</div>
+<div class="def"><b>한국어</b><span class="ko">도색</span>
+<b>English</b><span class="en2">painting</span>
+<b>नेपाली</b><span class="ne2">도색: कुनै वस्तु, भित्ता वा संरचनालाई सुन्दर बनाउन वा सुरक्षा प्रदान गर्न रङ लगाउने कार्य।</span></div></div></div></div>
+<button class="gear" onclick="document.getElementById('set').showModal()">⚙</button>
+<dialog id="set"><h3>Settings · सेटिङ</h3>
+<label><input type="checkbox" checked onchange="toggle('.ne',this.checked)"> Show meaning</label>
+<label><input type="checkbox" checked onchange="toggle('.en',this.checked)"> Show English</label>
+<label><input type="checkbox" checked onchange="toggle('.def',this.checked)"> Show details</label>
+<p>Text size <button onclick="ts(-10)">A−</button> <span id="tsp">100%</span> <button onclick="ts(10)">A+</button></p>
+<p>가나다 abc कखग</p><button onclick="location.reload()">Reset</button>
+<button onclick="document.getElementById('set').close()">Close</button></dialog>
+<script>
+function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}
+function toggle(sel,show){document.querySelectorAll(sel).forEach(e=>e.style.display=show?'':'none');}
+let size=100;function ts(d){size+=d;document.getElementById('tsp').textContent=size+'%';document.querySelector('.wordgrid').style.fontSize=size+'%';}
+document.getElementById('q').addEventListener('input',e=>{let n=0;document.querySelectorAll('.word').forEach(r=>{const ok=r.textContent.toLowerCase().includes(e.target.value.toLowerCase());r.style.display=ok?'block':'none';if(ok)n++;});document.getElementById('found').textContent=e.target.value?n+' found':'';});
+</script><footer>HangulMate · Korean · English · नेपाली</footer></body></html>

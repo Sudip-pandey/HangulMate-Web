@@ -1,0 +1,211 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>chapter 2 어휘 · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word>b{font-size:28px}.word .en{color:#475569}.word .ne{color:#9f1239;font-weight:700}
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.crumb{color:#64748b;margin:18px 0}.crumb a{color:#312e81;font-weight:700;text-decoration:none}
+.head{display:flex;gap:18px;align-items:center}.tileword{background:#e0f2fe;color:#0369a1;font-size:30px;font-weight:900;border-radius:20px;padding:22px}
+.head h1{font-size:42px;margin:0}.head p{color:#64748b;margin:4px 0}
+.searchwrap{display:flex;gap:14px;align-items:center}.searchwrap input{max-width:560px}
+.word{position:relative}.word .spk{position:absolute;top:18px;right:18px;background:#ede9fe;border:0;border-radius:12px;padding:10px 12px;cursor:pointer}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;line-height:1.65;align-items:start}
+.def b{font-size:13px}.def .ko{color:#0f172a}.def .en2{color:#475569}.def .ne2{color:#9f1239}
+.gear{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:#4c1d95;color:#fff;border:0;font-size:26px;cursor:pointer;z-index:20}
+dialog{border:0;border-radius:22px;padding:28px;max-width:420px;width:90%}dialog label{display:block;margin:12px 0;font-weight:700}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="wrap"><div class="crumb"><a href="aahuie.html">Aahuie</a> / <a href="aahuie-book.html">book 어휘</a> / chapter 2</div>
+<div class="head"><div class="tileword">단어</div><div><h1>chapter 2</h1><p>29 words · ⚙ for meaning and text size</p></div></div>
+
+<div class="searchwrap"><input class="search" id="q" placeholder="Search Korean, English or Nepali"><span id="found"></span></div>
+<div class="wordgrid"><div class="word"><button class="spk" onclick="speak('이것')">🔊</button>
+<span class="num">1</span> <b>이것</b>
+<div class="en">this (thing)</div><div class="ne">यो (चीज)</div>
+<div class="def"><b>한국어</b><span class="ko">말하는 사람에게 가까이 있거나 말하는 사람이 생각하고 있는 것을 가리키는 말. 예: 이것은 책상입니다.</span>
+<b>English</b><span class="en2">The word that refers to something that is close to the speaker or something that the speaker is thinking of.</span>
+<b>नेपाली</b><span class="ne2">이것 | यो (चीज) | वक्ताको नजिक भएको वा वक्ताले सोचेको कुरालाई जनाउने शब्द।</span></div></div><div class="word"><button class="spk" onclick="speak('저것')">🔊</button>
+<span class="num">2</span> <b>저것</b>
+<div class="en">that (thing over there)</div><div class="ne">त्यो (उताको चीज)</div>
+<div class="def"><b>한국어</b><span class="ko">말하는 사람과 듣는 사람으로부터 멀리 있는 것을 가리키는 말. 예: “저것이 무슨 나무인지 알겠어?” 친구는 멀리 보이는 나무 하나를 가리켰다.</span>
+<b>English</b><span class="en2">A word referring to something that is far away from the speaker and the listener.</span>
+<b>नेपाली</b><span class="ne2">저것 | त्यो (उताको चीज) | वक्ता र श्रोता दुवैबाट टाढा रहेको कुरालाई जनाउने शब्द।</span></div></div><div class="word"><button class="spk" onclick="speak('그것')">🔊</button>
+<span class="num">3</span> <b>그것</b>
+<div class="en">that (thing)</div><div class="ne">त्यो (चीज)</div>
+<div class="def"><b>한국어</b><span class="ko">듣는 사람에게 가까이 있거나 듣는 사람이 생각하고 있는 것을 가리키는 말. 예: 이것은 내 책이고, 네 옆에 있는 그것이 네 책이다.</span>
+<b>English</b><span class="en2">A pronoun used to indicate something close to the listener, or something the listener has in mind.</span>
+<b>नेपाली</b><span class="ne2">그것 | त्यो (चीज) | श्रोताको नजिक भएको वा श्रोताको दिमागमा रहेको कुरालाई सङ्केत गर्न प्रयोग हुने सर्वनाम।</span></div></div><div class="word"><button class="spk" onclick="speak('무엇/뭐')">🔊</button>
+<span class="num">4</span> <b>무엇/뭐</b>
+<div class="en">what</div><div class="ne">के</div>
+<div class="def"><b>한국어</b><span class="ko">무엇/뭐</span>
+<b>English</b><span class="en2">무엇/뭐 means what.</span>
+<b>नेपाली</b><span class="ne2">무엇/뭐 | के | 무엇/뭐 ले &#x27;के&#x27; भन्ने बुझाउँछ।</span></div></div><div class="word"><button class="spk" onclick="speak('연필')">🔊</button>
+<span class="num">5</span> <b>연필</b>
+<div class="en">pencil</div><div class="ne">सिसाकलम</div>
+<div class="def"><b>한국어</b><span class="ko">가늘고 긴 검은색 심을 나무 막대 속에 넣어 글씨를 쓰거나 그림을 그릴 때 쓰는 도구. 예: 승규는 공책에 연필로 무엇인가를 끼적거리고 있었다.</span>
+<b>English</b><span class="en2">An implement used to write or draw by putting thin and long black lead in a wooden stick.</span>
+<b>नेपाली</b><span class="ne2">연필 | सिसाकलम | काठको डन्डीमा पातलो र लामो कालो सिसा राखेर लेख्न वा चित्र कोर्न प्रयोग गरिने साधन।</span></div></div><div class="word"><button class="spk" onclick="speak('볼펜')">🔊</button>
+<span class="num">6</span> <b>볼펜</b>
+<div class="en">(ballpoint) pen</div><div class="ne">बलपेन</div>
+<div class="def"><b>한국어</b><span class="ko">펜 끝의 작은 철 구슬이 펜의 움직임에 따라 돌면서 잉크를 내어 쓰도록 된 필기도구. 예: 아이가 벽에 볼펜으로 낙서를 한 것이 지워지지 않아서 지저분하다.</span>
+<b>English</b><span class="en2">A writing instrument which disperses ink by using the rotation of a small metal ball at its point when it moves.</span>
+<b>नेपाली</b><span class="ne2">볼펜 | बलपेन | चलाउँदा यसको टुप्पोमा हुने सानो धातुको गोलो भाग घुमेर मसी छोड्ने लेख्ने उपकरण।</span></div></div><div class="word"><button class="spk" onclick="speak('가위')">🔊</button>
+<span class="num">7</span> <b>가위</b>
+<div class="en">scissors</div><div class="ne">कैँची</div>
+<div class="def"><b>한국어</b><span class="ko">가위로 종이를 자릅니다.</span>
+<b>English</b><span class="en2">A tool for cutting paper, fabric, hair, etc. In the scissors-paper-stone game, the act of holding out the index and middle fingers alone; or such a hand. Example: I cut paper with scissors.</span>
+<b>नेपाली</b><span class="ne2">가위 | कैँची | कागज, कपडा, कपाल आदि काट्ने औजार। ढुङ्गा-कागज-कैँची खेलमा चोरऔंला र माझी औंला मात्र तेर्स्याउने क्रिया वा त्यस्तो हात। उदाहरण: कैंचीले कागज काट्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('칼')">🔊</button>
+<span class="num">8</span> <b>칼</b>
+<div class="en">boxcutter</div><div class="ne">कटर चक्कु</div>
+<div class="def"><b>한국어</b><span class="ko">물건을 베거나 깎거나 써는 데 쓰는 도구. 예: 칼로 자릅니다.</span>
+<b>English</b><span class="en2">A tool that is used to cut, peel or chop something. Example: I cut with a knife.</span>
+<b>नेपाली</b><span class="ne2">칼 | कटर चक्कु | कुनै पनि कुरा काट्न, बोक्र्याउन वा टुक्रा पार्न प्रयोग गरिने औजार। उदाहरण: चक्कुले काट्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('시계')">🔊</button>
+<span class="num">9</span> <b>시계</b>
+<div class="en">clock/watch</div><div class="ne">घडी</div>
+<div class="def"><b>한국어</b><span class="ko">시간을 나타내는 기계. 예: 시계를 봅니다.</span>
+<b>English</b><span class="en2">A machine that shows the time. Example: I look at the clock.</span>
+<b>नेपाली</b><span class="ne2">시계 | घडी | समय देखाउने मेसिन। उदाहरण: घडी हेर्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('달력')">🔊</button>
+<span class="num">10</span> <b>달력</b>
+<div class="en">calendar</div><div class="ne">पात्रो</div>
+<div class="def"><b>한국어</b><span class="ko">한 해의 달, 날, 요일, 절기, 행사일 등을 날짜에 따라 적어 놓은 것. 예: 민준은 달력을 보면서 어머니의 음력 생신이 언제인지 계산하였다.</span>
+<b>English</b><span class="en2">Paper or a booklet with months, days, days of week, seasonal divisions, dates of events, etc., printed in sequence by date. </span>
+<b>नेपाली</b><span class="ne2">달력 | पात्रो | मिति अनुसार महिना, दिन, हप्ताको बार, ऋतु, घटनाका मितिहरू क्रमबद्ध रूपमा छाकिएको कागज वा पुस्तिका।</span></div></div><div class="word"><button class="spk" onclick="speak('컴퓨터')">🔊</button>
+<span class="num">11</span> <b>컴퓨터</b>
+<div class="en">computer</div><div class="ne">कम्प्युटर</div>
+<div class="def"><b>한국어</b><span class="ko">전자 회로를 이용하여 문서, 사진, 영상 등의 대량의 데이터를 빠르고 정확하게 처리하는 기계. 예: 컴퓨터를 사용합니다.</span>
+<b>English</b><span class="en2">A machine made from electronic circuits that quickly and accurately processes mass data such as documents, photographs, videos, etc. Example: I use a computer.</span>
+<b>नेपाली</b><span class="ne2">컴퓨터 | कम्प्युटर | कागजात, तस्बिर, भिडियो आदि जस्ता ठूला डाटालाई छिटो र सही तरिकाले प्रशोधन गर्ने इलेक्ट्रोड सर्किटबाट बनेको मेसिन। उदाहरण: कम्प्युटर प्रयोग गर्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('안경')">🔊</button>
+<span class="num">12</span> <b>안경</b>
+<div class="en">glasses</div><div class="ne">चश्मा</div>
+<div class="def"><b>한국어</b><span class="ko">시력이 나쁜 눈을 잘 볼 수 있게 하거나 바람, 햇빛 등으로부터 지키기 위해서 눈에 쓰는 물건. 예: 안경을 씁니다.</span>
+<b>English</b><span class="en2">An object worn over the eyes to help those with poor eyesight see better or to protect them from wind, sunlight, etc. Example: I wear glasses.</span>
+<b>नेपाली</b><span class="ne2">안경 | चश्मा | कमजोर दृष्ट भएकाहरूलाई राम्ररी हेर्न मद्दत गर्न वा हावा, घाम आदिबाट बचाउन आँखामा लगाइने वस्तु। उदाहरण: चस्मा लगाउँछु।</span></div></div><div class="word"><button class="spk" onclick="speak('휴대폰/휴대전화')">🔊</button>
+<span class="num">13</span> <b>휴대폰/휴대전화</b>
+<div class="en">cell phone</div><div class="ne">मोबाइल फोन</div>
+<div class="def"><b>한국어</b><span class="ko">휴대폰/휴대전화</span>
+<b>English</b><span class="en2">휴대폰/휴대전화 means cell phone.</span>
+<b>नेपाली</b><span class="ne2">휴대폰/휴대전화 | मोबाइल फोन | 휴대폰/휴대전화 ले मोबाइल फोन भन्ने बुझाउँछ।</span></div></div><div class="word"><button class="spk" onclick="speak('계산기')">🔊</button>
+<span class="num">14</span> <b>계산기</b>
+<div class="en">calculator</div><div class="ne">क्याल्कुलेटर</div>
+<div class="def"><b>한국어</b><span class="ko">계산을 빠르고 정확하게 하는 데 쓰는 기계. 예: 민준이는 암산이 서툴러서 계산기를 자주 사용한다.</span>
+<b>English</b><span class="en2">A machine used to calculate quickly and accurately.</span>
+<b>नेपाली</b><span class="ne2">계산기 | क्याल्कुलेटर | छिटो र सही रूपमा हिसाब गर्न प्रयोग गरिने मेसिन।</span></div></div><div class="word"><button class="spk" onclick="speak('컵')">🔊</button>
+<span class="num">15</span> <b>컵</b>
+<div class="en">cup</div><div class="ne">कप</div>
+<div class="def"><b>한국어</b><span class="ko">물이나 음료를 담는 그릇. 예: 식당 주인은 손님 앞에 물병과 컵을 놔 주고 메뉴판을 내밀었다.</span>
+<b>English</b><span class="en2">A glass to pour water or a beverage into.</span>
+<b>नेपाली</b><span class="ne2">컵 | कप | पानी वा कुनै पेय पदार्थ हाल्ने गिलास।</span></div></div><div class="word"><button class="spk" onclick="speak('관계있는 것끼리 연결하세요.')">🔊</button>
+<span class="num">16</span> <b>관계있는 것끼리 연결하세요.</b>
+<div class="en">Connect the related items.</div><div class="ne">सम्बन्धित कुराहरू जोडा मिलाउनुहोस्।</div>
+<div class="def"><b>한국어</b><span class="ko">관계있는 것끼리 연결하세요.</span>
+<b>English</b><span class="en2">관계있는 것끼리 연결하세요. means Connect the related items..</span>
+<b>नेपाली</b><span class="ne2">관계있는 것끼리 연결하세요.: सम्बन्धित कुराहरू जोडा मिलाउनुहोस्। भनेको सम्बन्धित वस्तुहरू जोडा मिलाउनुहोस् भन्ने हो।</span></div></div><div class="word"><button class="spk" onclick="speak('휴지')">🔊</button>
+<span class="num">17</span> <b>휴지</b>
+<div class="en">toilet paper</div><div class="ne">ट्वाइलेट पेपर</div>
+<div class="def"><b>한국어</b><span class="ko">쓸모없는 종이. 예: 회사가 망할 경우 그 회사의 주식은 휴지 조각으로 전락한다.</span>
+<b>English</b><span class="en2">Useless paper</span>
+<b>नेपाली</b><span class="ne2">휴지 | ट्वाइलेट पेपर | काम नलाग्ने कागज।</span></div></div><div class="word"><button class="spk" onclick="speak('가족사진')">🔊</button>
+<span class="num">18</span> <b>가족사진</b>
+<div class="en">family picture</div><div class="ne">परिवारको फोटो</div>
+<div class="def"><b>한국어</b><span class="ko">가족들이 함께 찍은 사진.</span>
+<b>English</b><span class="en2">A photo taken with my family.</span>
+<b>नेपाली</b><span class="ne2">가족사진 | परिवारको फोटो | मेरो परिवारसँग खिचेको फोटो।</span></div></div><div class="word"><button class="spk" onclick="speak('여권')">🔊</button>
+<span class="num">19</span> <b>여권</b>
+<div class="en">passport</div><div class="ne">राहदानी</div>
+<div class="def"><b>한국어</b><span class="ko">다른 나라를 여행하는 사람의 신분이나 국적을 증명하고, 여행하는 나라에 그 사람의 보호를 맡기는 문서. 예: 최근 여권 향상을 위한 여성 단체의 움직임이 활발하다.</span>
+<b>English</b><span class="en2">An official document that proves a traveler&#x27;s nationality or identity in a foreign country, and requests his/her protection for the country.  </span>
+<b>नेपाली</b><span class="ne2">여권 | राहदानी | विदेशमा यात्रीको राष्ट्रियता वा पहिचान प्रमाणित गर्ने र देशको तर्फबाट सुरक्षाको माग गर्ने आधिकारिक कागजात।</span></div></div><div class="word"><button class="spk" onclick="speak('지갑')">🔊</button>
+<span class="num">20</span> <b>지갑</b>
+<div class="en">wallet</div><div class="ne">वालेट</div>
+<div class="def"><b>한국어</b><span class="ko">나는 지갑에서 돈을 꺼내 물건값을 냈다.</span>
+<b>English</b><span class="en2">An object made of leather, cloth, etc., for carrying money, credit cards, business cards, etc.</span>
+<b>नेपाली</b><span class="ne2">지갑 | वालेट | पैसा, क्रेडिट कार्ड, व्यापारिक कार्ड आदि बोक्नको लागि छाला, कपडा आदिबाट बनेको वस्तु।</span></div></div><div class="word"><button class="spk" onclick="speak('열쇠')">🔊</button>
+<span class="num">21</span> <b>열쇠</b>
+<div class="en">key</div><div class="ne">साँचो</div>
+<div class="def"><b>한국어</b><span class="ko">열쇠로 문을 엽니다.</span>
+<b>English</b><span class="en2">A device for locking or opening a lock. (figurative) An important piece of information or an object that helps resolve a case or problem. Example: I open the door with a key.</span>
+<b>नेपाली</b><span class="ne2">열쇠 | साँचो | ताल्चा लगाउन वा खोल्न प्रयोग गरिने साधन। (लक्षित अर्थमा) कुनै मुद्दा वा समस्या समाधान गर्न मद्दत गर्ने महत्त्वपूर्ण जानकारी वा वस्तु। उदाहरण: चाबीले ढोका खोल्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('가방')">🔊</button>
+<span class="num">22</span> <b>가방</b>
+<div class="en">bag</div><div class="ne">झोला</div>
+<div class="def"><b>한국어</b><span class="ko">물건을 넣어 손에 들거나 어깨에 멜 수 있게 만든 것. 예: 가방을 맙니다.</span>
+<b>English</b><span class="en2">A container for storing a person&#x27;s belongings, which can be held with a hand or hung on a shoulder. Example: I carry a bag.</span>
+<b>नेपाली</b><span class="ne2">가방 | झोला | मानिसको सामानहरू राख्ने भाँडो, जसलाई हातमा समात्न वा काँधमा झुन्ड्याउन सकिन्छ। उदाहरण: झोला बोक्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('우산')">🔊</button>
+<span class="num">23</span> <b>우산</b>
+<div class="en">umbrella</div><div class="ne">छाता</div>
+<div class="def"><b>한국어</b><span class="ko">긴 막대 위에 지붕 같은 막을 펼쳐서 비가 올 때 손에 들고 머리 위를 가리는 도구. 예: 우산을 씁니다.</span>
+<b>English</b><span class="en2">An implement that folds out like a canopy on a rod, which one holds over one&#x27;s head as a cover from rain. Example: I use an umbrella.</span>
+<b>नेपाली</b><span class="ne2">우산 | छाता | लट्ठीमा छाना जस्तै फिंजिने साधन, जसलाई पानीबाट बच्न कभरको रूपमा टाउको माथि समात् गरिन्छ। उदाहरण: छाता ओढ्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('화장품')">🔊</button>
+<span class="num">24</span> <b>화장품</b>
+<div class="en">cosmetics (skin care)</div><div class="ne">सौन्दर्य सामग्री (छाला हेरचाह)</div>
+<div class="def"><b>한국어</b><span class="ko">예쁘게 보이기 위해, 또는 피부를 가꾸기 위해 얼굴에 바르는 물건. 예: 지수가 바른 화장품은 색이 지수의 얼굴에 어울리지 않는다.</span>
+<b>English</b><span class="en2">A substance applied over the face to make oneself look more beautiful or to pamper the skin. </span>
+<b>नेपाली</b><span class="ne2">화장품 | सौन्दर्य सामग्री (छाला हेरचाह) | अनुहारलाई अझ राम्रो देखाउन वा छालाको हेरचाह गर्न अनुहारमा लगाइने पदार्थ।</span></div></div><div class="word"><button class="spk" onclick="speak('거울')">🔊</button>
+<span class="num">25</span> <b>거울</b>
+<div class="en">mirror</div><div class="ne">ऐना</div>
+<div class="def"><b>한국어</b><span class="ko">물체의 모양을 비추어 보는 얇고 평평한 물건. 예: 여자는 거울을 보면서 화장을 했다.</span>
+<b>English</b><span class="en2">A thin, flat object reflecting the appearance of an object or person.</span>
+<b>नेपाली</b><span class="ne2">거울 | ऐना | कुनै वस्तु वा व्यक्तिको रूप प्रतिबिम्बित गर्ने पातलो, समतल वस्तु।</span></div></div><div class="word"><button class="spk" onclick="speak('빗')">🔊</button>
+<span class="num">26</span> <b>빗</b>
+<div class="en">brush</div><div class="ne">ब्रस</div>
+<div class="def"><b>한국어</b><span class="ko">머리카락을 빗는 데 쓰는 도구. 예: 그녀는 마지막으로 머리를 빗으로 단정하게 정리하는 것으로 외출 준비를 마쳤다.</span>
+<b>English</b><span class="en2">A tool used to comb hair.</span>
+<b>नेपाली</b><span class="ne2">빗 | ब्रस | कपाल कोर्न प्रयोग गरिने औजार।</span></div></div><div class="word"><button class="spk" onclick="speak('베개')">🔊</button>
+<span class="num">27</span> <b>베개</b>
+<div class="en">pillow</div><div class="ne">सिरानी</div>
+<div class="def"><b>한국어</b><span class="ko">잠을 자거나 누울 때 머리를 두는 물건. 예: 아이는 베개도 제대로 베지 않고, 이불도 덮지 않은 채 자고 있었다.</span>
+<b>English</b><span class="en2">An object on which one&#x27;s head is rested when asleep or lying.</span>
+<b>नेपाली</b><span class="ne2">베개 | सिरानी | सुत्दा वा पल्टिदा टाउको अड्याइने वस्तु।</span></div></div><div class="word"><button class="spk" onclick="speak('이불')">🔊</button>
+<span class="num">28</span> <b>이불</b>
+<div class="en">blanket</div><div class="ne">कम्बल</div>
+<div class="def"><b>한국어</b><span class="ko">잘 때 몸을 덮기 위해 천 등으로 만든 것. 예: 바닥에 새 이불을 깔고 누운 지수는 잠이 잘 올 것만 같았다.</span>
+<b>English</b><span class="en2">Something made of fabric, etc., to cover a person&#x27;s body when sleeping.</span>
+<b>नेपाली</b><span class="ne2">이불 | कम्बल | सुत्दा मानिसको शरीर ढाक्न कपडा आदिबाट बनेको कुरा।</span></div></div><div class="word"><button class="spk" onclick="speak('그림을 보고 [보기]와 같이 대화를 완성하세요.')">🔊</button>
+<span class="num">29</span> <b>그림을 보고 [보기]와 같이 대화를 완성하세요.</b>
+<div class="en">Look at the pictures and complete the conversations as shown in the example.</div><div class="ne">चित्र हेरेर उदाहरणमा जस्तै कुराकानी पूरा गर्नुहोस्।</div>
+<div class="def"><b>한국어</b><span class="ko">그림을 보고 [보기]와 같이 대화를 완성하세요.</span>
+<b>English</b><span class="en2">그림을 보고 [보기]와 같이 대화를 완성하세요. means Look at the pictures and complete the conversations as shown in the example..</span>
+<b>नेपाली</b><span class="ne2">그림을 보고 [보기]와 같이 대화를 완성하세요. | चित्र हेरेर उदाहरणमा जस्तै कुराकानी पूरा गर्नुहोस्। | 그림을 보고 [보기]와 같이 대화를 완성하세요. को अर्थ चित्रहरू हेर्नुहोस् र उदाहरणमा देखाए जस्तै कुराकानीहरू पूरा गर्नुहोस् भन्ने हो।</span></div></div></div></div>
+<button class="gear" onclick="document.getElementById('set').showModal()">⚙</button>
+<dialog id="set"><h3>Settings · सेटिङ</h3>
+<label><input type="checkbox" checked onchange="toggle('.ne',this.checked)"> Show meaning</label>
+<label><input type="checkbox" checked onchange="toggle('.en',this.checked)"> Show English</label>
+<label><input type="checkbox" checked onchange="toggle('.def',this.checked)"> Show details</label>
+<p>Text size <button onclick="ts(-10)">A−</button> <span id="tsp">100%</span> <button onclick="ts(10)">A+</button></p>
+<p>가나다 abc कखग</p><button onclick="location.reload()">Reset</button>
+<button onclick="document.getElementById('set').close()">Close</button></dialog>
+<script>
+function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}
+function toggle(sel,show){document.querySelectorAll(sel).forEach(e=>e.style.display=show?'':'none');}
+let size=100;function ts(d){size+=d;document.getElementById('tsp').textContent=size+'%';document.querySelector('.wordgrid').style.fontSize=size+'%';}
+document.getElementById('q').addEventListener('input',e=>{let n=0;document.querySelectorAll('.word').forEach(r=>{const ok=r.textContent.toLowerCase().includes(e.target.value.toLowerCase());r.style.display=ok?'block':'none';if(ok)n++;});document.getElementById('found').textContent=e.target.value?n+' found':'';});
+</script><footer>HangulMate · Korean · English · नेपाली</footer></body></html>

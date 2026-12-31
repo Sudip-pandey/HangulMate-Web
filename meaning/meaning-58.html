@@ -1,0 +1,226 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Chapter 58 Meaning · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+
+
+
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px;align-items:stretch}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word .num{display:inline-block;background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:999px;padding:4px 12px;font-size:15px;vertical-align:middle}
+.word>b{font-size:28px;vertical-align:middle;margin:0 6px}
+.word button{display:inline-block;width:auto;max-width:54px;border:1px solid #ddd6fe;background:#f5f3ff;border-radius:999px;padding:6px 12px;cursor:pointer;font-size:16px;vertical-align:middle}
+.word .en{color:#475569;margin-top:8px;font-size:16px}
+.word .ne{color:#9f1239;font-weight:700;font-size:17px;margin-top:2px}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;font-size:15px;line-height:1.65;align-items:start}
+.def b{color:#312e81;font-size:14px;font-weight:800;white-space:nowrap;padding-top:2px}
+.def span{min-width:0;overflow-wrap:break-word}
+@media(max-width:700px){.wordgrid{grid-template-columns:1fr}}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="band" style="background:#ffe4e6"><div class="band-in"><span class="badge">HangulMate</span><h1>Chapter 58 Meaning</h1><p>근로기준법 · 44 words · explanation</p><div class="ko">뜻</div></div></div><div class="wrap"><input class="search" placeholder="Search Korean / English / नेपाली" oninput="document.querySelectorAll('.word').forEach(r=>r.style.display=r.textContent.toLowerCase().includes(this.value.toLowerCase())?'block':'none')"><div class="wordgrid"><div class="word"><span class="num">1</span> <b>근로 조건</b> <button onclick="speak('근로 조건')">🔊</button>
+<div class="en">working conditions</div><div class="ne">काम गर्ने अवस्था</div>
+<div class="def"><b>한국어</b><span>근로 조건 — 근로 조건 입니다.</span>
+<b>English</b><span>근로 조건 means working conditions.</span>
+<b>नेपाली</b><span>근로 조건 भनेको काम गर्ने अवस्था हो।</span></div></div><div class="word"><span class="num">2</span> <b>근로 계약 기간</b> <button onclick="speak('근로 계약 기간')">🔊</button>
+<div class="en">period of employment</div><div class="ne">रोजगार अवधि</div>
+<div class="def"><b>한국어</b><span>근로 계약 기간 — 근로 계약 기간 입니다.</span>
+<b>English</b><span>근로 계약 기간 means period of employment.</span>
+<b>नेपाली</b><span>근로 계약 기간 भनेको रोजगार अवधि हो।</span></div></div><div class="word"><span class="num">3</span> <b>수습 기간</b> <button onclick="speak('수습 기간')">🔊</button>
+<div class="en">probationary period</div><div class="ne">परीक्षण अवधि</div>
+<div class="def"><b>한국어</b><span>수습 기간 — 여보세요? 제가 어제 표준근로계약서를 받았는데 궁금한 게 있어요. ‘수습 기간’이 뭐예요?</span>
+<b>English</b><span>수습 기간 means probationary period.</span>
+<b>नेपाली</b><span>수습 기간 भनेको परीक्षण अवधि हो।</span></div></div><div class="word"><span class="num">4</span> <b>근로 시간</b> <button onclick="speak('근로 시간')">🔊</button>
+<div class="en">working hours</div><div class="ne">काम गर्ने समय</div>
+<div class="def"><b>한국어</b><span>근로 시간 — 그렇군요. 궁금한 게 하나 더 있는데요. 표준근로계약서에 있는 근로 시간에만 일을 하면 되는 거예요?</span>
+<b>English</b><span>근로 시간 means working hours.</span>
+<b>नेपाली</b><span>근로 시간 भनेको काम गर्ने समय हो।</span></div></div><div class="word"><span class="num">5</span> <b>휴게 시간</b> <button onclick="speak('휴게 시간')">🔊</button>
+<div class="en">recess hours</div><div class="ne">विश्राम समय</div>
+<div class="def"><b>한국어</b><span>휴게 시간 — 휴게 시간 입니다.</span>
+<b>English</b><span>휴게 시간 means recess hours.</span>
+<b>नेपाली</b><span>휴게 시간 भनेको विश्राम समय हो।</span></div></div><div class="word"><span class="num">6</span> <b>임금</b> <button onclick="speak('임금')">🔊</button>
+<div class="en">payment</div><div class="ne">तलब</div>
+<div class="def"><b>한국어</b><span>임금 — 임금 입니다.</span>
+<b>English</b><span>임금 means payment.</span>
+<b>नेपाली</b><span>임금 भनेको तलब हो।</span></div></div><div class="word"><span class="num">7</span> <b>임금 지급일</b> <button onclick="speak('임금 지급일')">🔊</button>
+<div class="en">payday</div><div class="ne">तलब दिने दिन</div>
+<div class="def"><b>한국어</b><span>임금 지급일 — 임금 지급일 입니다.</span>
+<b>English</b><span>임금 지급일 means payday.</span>
+<b>नेपाली</b><span>임금 지급일 भनेको तलब दिने दिन हो।</span></div></div><div class="word"><span class="num">8</span> <b>지급 방법</b> <button onclick="speak('지급 방법')">🔊</button>
+<div class="en">payment method</div><div class="ne">भुक्तानी विधि</div>
+<div class="def"><b>한국어</b><span>지급 방법 — 지급 방법 입니다.</span>
+<b>English</b><span>지급 방법 means payment method.</span>
+<b>नेपाली</b><span>지급 방법 भनेको भुक्तानी विधि हो।</span></div></div><div class="word"><span class="num">9</span> <b>업무 내용</b> <button onclick="speak('업무 내용')">🔊</button>
+<div class="en">job duties</div><div class="ne">कामको विवरण</div>
+<div class="def"><b>한국어</b><span>업무 내용 — 업무 내용 입니다.</span>
+<b>English</b><span>업무 내용 means job duties.</span>
+<b>नेपाली</b><span>업무 내용 भनेको कामको विवरण हो।</span></div></div><div class="word"><span class="num">10</span> <b>숙식</b> <button onclick="speak('숙식')">🔊</button>
+<div class="en">room and board</div><div class="ne">बास र खाना</div>
+<div class="def"><b>한국어</b><span>숙식 — 숙식 입니다.</span>
+<b>English</b><span>숙식 means room and board.</span>
+<b>नेपाली</b><span>숙식 भनेको बास र खाना हो।</span></div></div><div class="word"><span class="num">11</span> <b>제공하다</b> <button onclick="speak('제공하다')">🔊</button>
+<div class="en">to provide</div><div class="ne">उपलब्ध गराउनु</div>
+<div class="def"><b>한국어</b><span>제공하다 — 제공하다 입니다.</span>
+<b>English</b><span>제공하다 means to provide.</span>
+<b>नेपाली</b><span>제공하다 भनेको उपलब्ध गराउनु हो।</span></div></div><div class="word"><span class="num">12</span> <b>부담하다</b> <button onclick="speak('부담하다')">🔊</button>
+<div class="en">to bear a responsibility</div><div class="ne">खर्च बेहोर्नु</div>
+<div class="def"><b>한국어</b><span>부담하다 — 부담하다 입니다.</span>
+<b>English</b><span>부담하다 means to bear a responsibility.</span>
+<b>नेपाली</b><span>부담하다 भनेको खर्च बेहोर्नु हो।</span></div></div><div class="word"><span class="num">13</span> <b>월급이 들어오다</b> <button onclick="speak('월급이 들어오다')">🔊</button>
+<div class="en">to receive one&#x27;s monthly salary</div><div class="ne">मासिक तलब आउनु</div>
+<div class="def"><b>한국어</b><span>월급이 들어오다 — 월급이 들어오다 입니다.</span>
+<b>English</b><span>월급이 들어오다 means to receive one&#x27;s monthly salary.</span>
+<b>नेपाली</b><span>월급이 들어오다 भनेको मासिक तलब आउनु हो।</span></div></div><div class="word"><span class="num">14</span> <b>야간</b> <button onclick="speak('야간')">🔊</button>
+<div class="en">night-time</div><div class="ne">रातको समय</div>
+<div class="def"><b>한국어</b><span>야간 — 네. 그런데 일이 많으면 기본 근로 시간뿐만 아니라 야간이나 휴일에도 일할 수 있어요.</span>
+<b>English</b><span>야간 means night-time.</span>
+<b>नेपाली</b><span>야간 भनेको रातको समय हो।</span></div></div><div class="word"><span class="num">15</span> <b>휴일</b> <button onclick="speak('휴일')">🔊</button>
+<div class="en">holiday</div><div class="ne">बिदा</div>
+<div class="def"><b>한국어</b><span>휴일 — 네. 그런데 일이 많으면 기본 근로 시간뿐만 아니라 야간이나 휴일에도 일할 수 있어요.</span>
+<b>English</b><span>휴일 means holiday.</span>
+<b>नेपाली</b><span>휴일 भनेको बिदा हो।</span></div></div><div class="word"><span class="num">16</span> <b>궁금하다</b> <button onclick="speak('궁금하다')">🔊</button>
+<div class="en">to be curious</div><div class="ne">जान्न चाहनु</div>
+<div class="def"><b>한국어</b><span>궁금하다 — 궁금하다 입니다.</span>
+<b>English</b><span>궁금하다 means to be curious.</span>
+<b>नेपाली</b><span>궁금하다 भनेको जान्न चाहनु हो।</span></div></div><div class="word"><span class="num">17</span> <b>기본</b> <button onclick="speak('기본')">🔊</button>
+<div class="en">basic</div><div class="ne">आधारभूत</div>
+<div class="def"><b>한국어</b><span>기본 — 네. 그런데 일이 많으면 기본 근로 시간뿐만 아니라 야간이나 휴일에도 일할 수 있어요.</span>
+<b>English</b><span>기본 means basic.</span>
+<b>नेपाली</b><span>기본 भनेको आधारभूत हो।</span></div></div><div class="word"><span class="num">18</span> <b>수당</b> <button onclick="speak('수당')">🔊</button>
+<div class="en">extra pay</div><div class="ne">थप भत्ता</div>
+<div class="def"><b>한국어</b><span>수당 — 그건 사업장마다 달라요. 야간이나 휴일에 일하면 추가로 수당을 받을 수 있어요.</span>
+<b>English</b><span>수당 means extra pay.</span>
+<b>नेपाली</b><span>수당 भनेको थप भत्ता हो।</span></div></div><div class="word"><span class="num">19</span> <b>급여 명세서</b> <button onclick="speak('급여 명세서')">🔊</button>
+<div class="en">pay stub</div><div class="ne">तलब विवरण</div>
+<div class="def"><b>한국어</b><span>급여 명세서 — 급여 명세서 입니다.</span>
+<b>English</b><span>급여 명세서 means pay stub.</span>
+<b>नेपाली</b><span>급여 명세서 भनेको तलब विवरण हो।</span></div></div><div class="word"><span class="num">20</span> <b>지급 내역</b> <button onclick="speak('지급 내역')">🔊</button>
+<div class="en">details of payment</div><div class="ne">भुक्तानी विवरण</div>
+<div class="def"><b>한국어</b><span>지급 내역 — 지급 내역 입니다.</span>
+<b>English</b><span>지급 내역 means details of payment.</span>
+<b>नेपाली</b><span>지급 내역 भनेको भुक्तानी विवरण हो।</span></div></div><div class="word"><span class="num">21</span> <b>지급액</b> <button onclick="speak('지급액')">🔊</button>
+<div class="en">payment amount</div><div class="ne">भुक्तानी रकम</div>
+<div class="def"><b>한국어</b><span>지급액 — 지급액 입니다.</span>
+<b>English</b><span>지급액 means payment amount.</span>
+<b>नेपाली</b><span>지급액 भनेको भुक्तानी रकम हो।</span></div></div><div class="word"><span class="num">22</span> <b>공제 내역</b> <button onclick="speak('공제 내역')">🔊</button>
+<div class="en">deduction details</div><div class="ne">कटौती विवरण</div>
+<div class="def"><b>한국어</b><span>공제 내역 — 공제 내역 입니다.</span>
+<b>English</b><span>공제 내역 means deduction details.</span>
+<b>नेपाली</b><span>공제 내역 भनेको कटौती विवरण हो।</span></div></div><div class="word"><span class="num">23</span> <b>공제액</b> <button onclick="speak('공제액')">🔊</button>
+<div class="en">deduction amount</div><div class="ne">कटौती रकम</div>
+<div class="def"><b>한국어</b><span>공제액 — 공제액 입니다.</span>
+<b>English</b><span>공제액 means deduction amount.</span>
+<b>नेपाली</b><span>공제액 भनेको कटौती रकम हो।</span></div></div><div class="word"><span class="num">24</span> <b>기본급</b> <button onclick="speak('기본급')">🔊</button>
+<div class="en">base pay</div><div class="ne">आधारभूत तलब</div>
+<div class="def"><b>한국어</b><span>기본급 — 기본급 입니다.</span>
+<b>English</b><span>기본급 means base pay.</span>
+<b>नेपाली</b><span>기본급 भनेको आधारभूत तलब हो।</span></div></div><div class="word"><span class="num">25</span> <b>소득세</b> <button onclick="speak('소득세')">🔊</button>
+<div class="en">income tax</div><div class="ne">आयकर</div>
+<div class="def"><b>한국어</b><span>소득세 — 소득세 입니다.</span>
+<b>English</b><span>소득세 means income tax.</span>
+<b>नेपाली</b><span>소득세 भनेको आयकर हो।</span></div></div><div class="word"><span class="num">26</span> <b>연장 근로 수당</b> <button onclick="speak('연장 근로 수당')">🔊</button>
+<div class="en">overtime pay</div><div class="ne">अतिरिक्त समय भत्ता</div>
+<div class="def"><b>한국어</b><span>연장 근로 수당 — 연장 근로 수당 입니다.</span>
+<b>English</b><span>연장 근로 수당 means overtime pay.</span>
+<b>नेपाली</b><span>연장 근로 수당 भनेको अतिरिक्त समय भत्ता हो।</span></div></div><div class="word"><span class="num">27</span> <b>주민세</b> <button onclick="speak('주민세')">🔊</button>
+<div class="en">resident tax</div><div class="ne">बासिन्दा कर</div>
+<div class="def"><b>한국어</b><span>주민세 — 주민세 입니다.</span>
+<b>English</b><span>주민세 means resident tax.</span>
+<b>नेपाली</b><span>주민세 भनेको बासिन्दा कर हो।</span></div></div><div class="word"><span class="num">28</span> <b>야간 근로 수당</b> <button onclick="speak('야간 근로 수당')">🔊</button>
+<div class="en">night work allowance</div><div class="ne">रात्रि काम भत्ता</div>
+<div class="def"><b>한국어</b><span>야간 근로 수당 — 야간 근로 수당 입니다.</span>
+<b>English</b><span>야간 근로 수당 means night work allowance.</span>
+<b>नेपाली</b><span>야간 근로 수당 भनेको रात्रि काम भत्ता हो।</span></div></div><div class="word"><span class="num">29</span> <b>국민연금</b> <button onclick="speak('국민연금')">🔊</button>
+<div class="en">national pension</div><div class="ne">राष्ट्रिय पेन्सन</div>
+<div class="def"><b>한국어</b><span>국민연금 — 국민연금 입니다.</span>
+<b>English</b><span>국민연금 means national pension.</span>
+<b>नेपाली</b><span>국민연금 भनेको राष्ट्रिय पेन्सन हो।</span></div></div><div class="word"><span class="num">30</span> <b>휴일 근로 수당</b> <button onclick="speak('휴일 근로 수당')">🔊</button>
+<div class="en">holiday pay</div><div class="ne">बिदा काम भत्ता</div>
+<div class="def"><b>한국어</b><span>휴일 근로 수당 — 휴일 근로 수당 입니다.</span>
+<b>English</b><span>휴일 근로 수당 means holiday pay.</span>
+<b>नेपाली</b><span>휴일 근로 수당 भनेको बिदा काम भत्ता हो।</span></div></div><div class="word"><span class="num">31</span> <b>건강보험</b> <button onclick="speak('건강보험')">🔊</button>
+<div class="en">health insurance</div><div class="ne">स्वास्थ्य बीमा</div>
+<div class="def"><b>한국어</b><span>건강보험 — 건강보험 입니다.</span>
+<b>English</b><span>건강보험 means health insurance.</span>
+<b>नेपाली</b><span>건강보험 भनेको स्वास्थ्य बीमा हो।</span></div></div><div class="word"><span class="num">32</span> <b>식대</b> <button onclick="speak('식대')">🔊</button>
+<div class="en">meal expense</div><div class="ne">खाना खर्च</div>
+<div class="def"><b>한국어</b><span>식대 — 식대 입니다.</span>
+<b>English</b><span>식대 means meal expense.</span>
+<b>नेपाली</b><span>식대 भनेको खाना खर्च हो।</span></div></div><div class="word"><span class="num">33</span> <b>고용보험</b> <button onclick="speak('고용보험')">🔊</button>
+<div class="en">employment insurance</div><div class="ne">रोजगार बीमा</div>
+<div class="def"><b>한국어</b><span>고용보험 — 고용보험 입니다.</span>
+<b>English</b><span>고용보험 means employment insurance.</span>
+<b>नेपाली</b><span>고용보험 भनेको रोजगार बीमा हो।</span></div></div><div class="word"><span class="num">34</span> <b>상여금</b> <button onclick="speak('상여금')">🔊</button>
+<div class="en">bonus</div><div class="ne">बोनस</div>
+<div class="def"><b>한국어</b><span>상여금 — 표준근로계약서에서 본 금액과 달랐지요? 곧 설날이라서 상여금이 나와서 그래요.</span>
+<b>English</b><span>상여금 means bonus.</span>
+<b>नेपाली</b><span>상여금 भनेको बोनस हो।</span></div></div><div class="word"><span class="num">35</span> <b>연말정산 환급</b> <button onclick="speak('연말정산 환급')">🔊</button>
+<div class="en">year-end tax refund</div><div class="ne">वर्षान्त कर फिर्ता</div>
+<div class="def"><b>한국어</b><span>연말정산 환급 — 그리고 다음 달에도 월급이 많을 거예요. 보통 2월에 연말정산 환급금이 들어오거든요.</span>
+<b>English</b><span>연말정산 환급 means year-end tax refund.</span>
+<b>नेपाली</b><span>연말정산 환급 भनेको वर्षान्त कर फिर्ता हो।</span></div></div><div class="word"><span class="num">36</span> <b>지급액 합계</b> <button onclick="speak('지급액 합계')">🔊</button>
+<div class="en">total payment</div><div class="ne">कुल भुक्तानी</div>
+<div class="def"><b>한국어</b><span>지급액 합계 — 지급액 합계 입니다.</span>
+<b>English</b><span>지급액 합계 means total payment.</span>
+<b>नेपाली</b><span>지급액 합계 भनेको कुल भुक्तानी हो।</span></div></div><div class="word"><span class="num">37</span> <b>공제액 합계</b> <button onclick="speak('공제액 합계')">🔊</button>
+<div class="en">total deductible</div><div class="ne">कुल कटौती</div>
+<div class="def"><b>한국어</b><span>공제액 합계 — 공제액 합계 입니다.</span>
+<b>English</b><span>공제액 합계 means total deductible.</span>
+<b>नेपाली</b><span>공제액 합계 भनेको कुल कटौती हो।</span></div></div><div class="word"><span class="num">38</span> <b>실수령액</b> <button onclick="speak('실수령액')">🔊</button>
+<div class="en">net pay</div><div class="ne">खुद तलब</div>
+<div class="def"><b>한국어</b><span>실수령액 — 실수령액 입니다.</span>
+<b>English</b><span>실수령액 means net pay.</span>
+<b>नेपाली</b><span>실수령액 भनेको खुद तलब हो।</span></div></div><div class="word"><span class="num">39</span> <b>실제로</b> <button onclick="speak('실제로')">🔊</button>
+<div class="en">in reality</div><div class="ne">वास्तवमा</div>
+<div class="def"><b>한국어</b><span>실제로 — 실제로 입니다.</span>
+<b>English</b><span>실제로 means in reality.</span>
+<b>नेपाली</b><span>실제로 भनेको वास्तवमा हो।</span></div></div><div class="word"><span class="num">40</span> <b>세금</b> <button onclick="speak('세금')">🔊</button>
+<div class="en">tax</div><div class="ne">कर</div>
+<div class="def"><b>한국어</b><span>세금 — 세금 입니다.</span>
+<b>English</b><span>세금 means tax.</span>
+<b>नेपाली</b><span>세금 भनेको कर हो।</span></div></div><div class="word"><span class="num">41</span> <b>보험</b> <button onclick="speak('보험')">🔊</button>
+<div class="en">insurance</div><div class="ne">बीमा</div>
+<div class="def"><b>한국어</b><span>보험 — 보험 입니다.</span>
+<b>English</b><span>보험 means insurance.</span>
+<b>नेपाली</b><span>보험 भनेको बीमा हो।</span></div></div><div class="word"><span class="num">42</span> <b>금액</b> <button onclick="speak('금액')">🔊</button>
+<div class="en">amount</div><div class="ne">रकम</div>
+<div class="def"><b>한국어</b><span>금액 — 표준근로계약서에서 본 금액과 달랐지요? 곧 설날이라서 상여금이 나와서 그래요.</span>
+<b>English</b><span>금액 means amount.</span>
+<b>नेपाली</b><span>금액 भनेको रकम हो।</span></div></div><div class="word"><span class="num">43</span> <b>떨어지다</b> <button onclick="speak('떨어지다')">🔊</button>
+<div class="en">to run out (of)</div><div class="ne">सकिनु</div>
+<div class="def"><b>한국어</b><span>떨어지다 — 떨어지다 입니다.</span>
+<b>English</b><span>떨어지다 means to run out (of).</span>
+<b>नेपाली</b><span>떨어지다 भनेको सकिनु हो।</span></div></div><div class="word"><span class="num">44</span> <b>에 대해서</b> <button onclick="speak('에 대해서')">🔊</button>
+<div class="en">‘에 대해서’ is used with a noun to indicate that the noun refers to an action is being done similar to &#x27;about&#x27;.</div><div class="ne">‘에 대해서’ नामसँग प्रयोग हुन्छ र त्यो नामले जनाएको विषयबारे काम भइरहेको जनाउँछ, ‘बारेमा’ जस्तै।</div>
+<div class="def"><b>한국어</b><span>에 대해서 — 에 대해서 입니다.</span>
+<b>English</b><span>에 대해서 means ‘에 대해서’ is used with a noun to indicate that the noun refers to an action is being done similar to &#x27;about&#x27;..</span>
+<b>नेपाली</b><span>에 대해서 भनेको ‘에 대해서’ नामसँग प्रयोग हुन्छ र त्यो नामले जनाएको विषयबारे काम भइरहेको जनाउँछ, ‘बारेमा’ जस्तै। हो।</span></div></div></div></div><script>function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}</script><footer>HangulMate · Korean · English · नेपाली · EPS-TOPIK students ko lagi</footer></body></html>

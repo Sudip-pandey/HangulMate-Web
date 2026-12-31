@@ -1,0 +1,282 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Chapter 5 Meaning · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+
+
+
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px;align-items:stretch}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word .num{display:inline-block;background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:999px;padding:4px 12px;font-size:15px;vertical-align:middle}
+.word>b{font-size:28px;vertical-align:middle;margin:0 6px}
+.word button{display:inline-block;width:auto;max-width:54px;border:1px solid #ddd6fe;background:#f5f3ff;border-radius:999px;padding:6px 12px;cursor:pointer;font-size:16px;vertical-align:middle}
+.word .en{color:#475569;margin-top:8px;font-size:16px}
+.word .ne{color:#9f1239;font-weight:700;font-size:17px;margin-top:2px}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;font-size:15px;line-height:1.65;align-items:start}
+.def b{color:#312e81;font-size:14px;font-weight:800;white-space:nowrap;padding-top:2px}
+.def span{min-width:0;overflow-wrap:break-word}
+@media(max-width:700px){.wordgrid{grid-template-columns:1fr}}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="band" style="background:#ffe4e6"><div class="band-in"><span class="badge">HangulMate</span><h1>Chapter 5 Meaning</h1><p>날짜와 요일 · 58 words · explanation</p><div class="ko">뜻</div></div></div><div class="wrap"><input class="search" placeholder="Search Korean / English / नेपाली" oninput="document.querySelectorAll('.word').forEach(r=>r.style.display=r.textContent.toLowerCase().includes(this.value.toLowerCase())?'block':'none')"><div class="wordgrid"><div class="word"><span class="num">1</span> <b>월요일</b> <button onclick="speak('월요일')">🔊</button>
+<div class="en">MONDAY</div><div class="ne">सोमबार</div>
+<div class="def"><b>한국어</b><span>월요일 — 월요일 입니다.</span>
+<b>English</b><span>월요일 means MONDAY.</span>
+<b>नेपाली</b><span>월요일 भनेको सोमबार हो।</span></div></div><div class="word"><span class="num">2</span> <b>화요일</b> <button onclick="speak('화요일')">🔊</button>
+<div class="en">TUESDAY</div><div class="ne">मङ्गलबार</div>
+<div class="def"><b>한국어</b><span>화요일 — 화요일 입니다.</span>
+<b>English</b><span>화요일 means TUESDAY.</span>
+<b>नेपाली</b><span>화요일 भनेको मङ्गलबार हो।</span></div></div><div class="word"><span class="num">3</span> <b>수요일</b> <button onclick="speak('수요일')">🔊</button>
+<div class="en">WEDNESDAY</div><div class="ne">बुधबार</div>
+<div class="def"><b>한국어</b><span>수요일 — 수요일 입니다.</span>
+<b>English</b><span>수요일 means WEDNESDAY.</span>
+<b>नेपाली</b><span>수요일 भनेको बुधबार हो।</span></div></div><div class="word"><span class="num">4</span> <b>목요일</b> <button onclick="speak('목요일')">🔊</button>
+<div class="en">THURSDAY</div><div class="ne">बिहीबार</div>
+<div class="def"><b>한국어</b><span>목요일 — 목요일 입니다.</span>
+<b>English</b><span>목요일 means THURSDAY.</span>
+<b>नेपाली</b><span>목요일 भनेको बिहीबार हो।</span></div></div><div class="word"><span class="num">5</span> <b>금요일</b> <button onclick="speak('금요일')">🔊</button>
+<div class="en">FRIDAY</div><div class="ne">शुक्रबार</div>
+<div class="def"><b>한국어</b><span>금요일 — 금요일 입니다.</span>
+<b>English</b><span>금요일 means FRIDAY.</span>
+<b>नेपाली</b><span>금요일 भनेको शुक्रबार हो।</span></div></div><div class="word"><span class="num">6</span> <b>토요일</b> <button onclick="speak('토요일')">🔊</button>
+<div class="en">SATURDAY</div><div class="ne">शनिबार</div>
+<div class="def"><b>한국어</b><span>토요일 — 토요일에 한국어를 공부해요. 일요일에 운동해요.</span>
+<b>English</b><span>토요일 means SATURDAY.</span>
+<b>नेपाली</b><span>토요일 भनेको शनिबार हो।</span></div></div><div class="word"><span class="num">7</span> <b>일요일</b> <button onclick="speak('일요일')">🔊</button>
+<div class="en">SUNDAY</div><div class="ne">आइतबार</div>
+<div class="def"><b>한국어</b><span>일요일 — 토요일에 한국어를 공부해요. 일요일에 운동해요.</span>
+<b>English</b><span>일요일 means SUNDAY.</span>
+<b>नेपाली</b><span>일요일 भनेको आइतबार हो।</span></div></div><div class="word"><span class="num">8</span> <b>어제</b> <button onclick="speak('어제')">🔊</button>
+<div class="en">yesterday</div><div class="ne">हिजो</div>
+<div class="def"><b>한국어</b><span>어제 — 어제 입니다.</span>
+<b>English</b><span>어제 means yesterday.</span>
+<b>नेपाली</b><span>어제 भनेको हिजो हो।</span></div></div><div class="word"><span class="num">9</span> <b>오늘</b> <button onclick="speak('오늘')">🔊</button>
+<div class="en">today</div><div class="ne">आज</div>
+<div class="def"><b>한국어</b><span>오늘 — 오늘은 뭐 해요?</span>
+<b>English</b><span>오늘 means today.</span>
+<b>नेपाली</b><span>오늘 भनेको आज हो।</span></div></div><div class="word"><span class="num">10</span> <b>내일</b> <button onclick="speak('내일')">🔊</button>
+<div class="en">tomorrow</div><div class="ne">भोलि</div>
+<div class="def"><b>한국어</b><span>내일 — 내일 입니다.</span>
+<b>English</b><span>내일 means tomorrow.</span>
+<b>नेपाली</b><span>내일 भनेको भोलि हो।</span></div></div><div class="word"><span class="num">11</span> <b>평일</b> <button onclick="speak('평일')">🔊</button>
+<div class="en">weekday</div><div class="ne">कार्यदिन</div>
+<div class="def"><b>한국어</b><span>평일 — 평일 입니다.</span>
+<b>English</b><span>평일 means weekday.</span>
+<b>नेपाली</b><span>평일 भनेको कार्यदिन हो।</span></div></div><div class="word"><span class="num">12</span> <b>주말</b> <button onclick="speak('주말')">🔊</button>
+<div class="en">weekend</div><div class="ne">सप्ताहन्त</div>
+<div class="def"><b>한국어</b><span>주말 — 푸캄 씨, 주말에 뭐 해요?</span>
+<b>English</b><span>주말 means weekend.</span>
+<b>नेपाली</b><span>주말 भनेको सप्ताहन्त हो।</span></div></div><div class="word"><span class="num">13</span> <b>매일</b> <button onclick="speak('매일')">🔊</button>
+<div class="en">everyday</div><div class="ne">हरेक दिन</div>
+<div class="def"><b>한국어</b><span>매일 — 푸캄 씨는 매일 한국어를 배워요?</span>
+<b>English</b><span>매일 means everyday.</span>
+<b>नेपाली</b><span>매일 भनेको हरेक दिन हो।</span></div></div><div class="word"><span class="num">14</span> <b>&#x27;무슨&#x27;은 명사 앞에 쓰여 그 명사와 관련된 모르는 것에 대해 물을 때 사용한다.</b> <button onclick="speak('&#x27;무슨&#x27;은 명사 앞에 쓰여 그 명사와 관련된 모르는 것에 대해 물을 때 사용한다.')">🔊</button>
+<div class="en">‘무슨’ is used before a noun to ask about something related to that noun that is unknown.</div><div class="ne">‘무슨’ अज्ञात कुराबारे सोध्न नामअगाडि प्रयोग गरिन्छ।</div>
+<div class="def"><b>한국어</b><span>&#x27;무슨&#x27;은 명사 앞에 쓰여 그 명사와 관련된 모르는 것에 대해 물을 때 사용한다. — &#x27;무슨&#x27;은 명사 앞에 쓰여 그 명사와 관련된 모르는 것에 대해 물을 때 사용한다. 입니다.</span>
+<b>English</b><span>&#x27;무슨&#x27;은 명사 앞에 쓰여 그 명사와 관련된 모르는 것에 대해 물을 때 사용한다. means ‘무슨’ is used before a noun to ask about something related to that noun that is unknown..</span>
+<b>नेपाली</b><span>&#x27;무슨&#x27;은 명사 앞에 쓰여 그 명사와 관련된 모르는 것에 대해 물을 때 사용한다. भनेको ‘무슨’ अज्ञात कुराबारे सोध्न नामअगाडि प्रयोग गरिन्छ। हो।</span></div></div><div class="word"><span class="num">15</span> <b>그림을 보고 대화를 완성하세요.</b> <button onclick="speak('그림을 보고 대화를 완성하세요.')">🔊</button>
+<div class="en">Look at the pictures and complete the conversations.</div><div class="ne">चित्र हेरेर कुराकानी पूरा गर्नुहोस्।</div>
+<div class="def"><b>한국어</b><span>그림을 보고 대화를 완성하세요. — 그림을 보고 대화를 완성하세요. 입니다.</span>
+<b>English</b><span>그림을 보고 대화를 완성하세요. means Look at the pictures and complete the conversations..</span>
+<b>नेपाली</b><span>그림을 보고 대화를 완성하세요. भनेको चित्र हेरेर कुराकानी पूरा गर्नुहोस्। हो।</span></div></div><div class="word"><span class="num">16</span> <b>지난달</b> <button onclick="speak('지난달')">🔊</button>
+<div class="en">last month</div><div class="ne">गत महिना</div>
+<div class="def"><b>한국어</b><span>지난달 — 지난달 입니다.</span>
+<b>English</b><span>지난달 means last month.</span>
+<b>नेपाली</b><span>지난달 भनेको गत महिना हो।</span></div></div><div class="word"><span class="num">17</span> <b>이번 달</b> <button onclick="speak('이번 달')">🔊</button>
+<div class="en">this month</div><div class="ne">यो महिना</div>
+<div class="def"><b>한국어</b><span>이번 달 — 이번 달 입니다.</span>
+<b>English</b><span>이번 달 means this month.</span>
+<b>नेपाली</b><span>이번 달 भनेको यो महिना हो।</span></div></div><div class="word"><span class="num">18</span> <b>다음 달</b> <button onclick="speak('다음 달')">🔊</button>
+<div class="en">next month</div><div class="ne">अर्को महिना</div>
+<div class="def"><b>한국어</b><span>다음 달 — 다음 달 입니다.</span>
+<b>English</b><span>다음 달 means next month.</span>
+<b>नेपाली</b><span>다음 달 भनेको अर्को महिना हो।</span></div></div><div class="word"><span class="num">19</span> <b>월</b> <button onclick="speak('월')">🔊</button>
+<div class="en">month</div><div class="ne">महिना</div>
+<div class="def"><b>한국어</b><span>월 — 5월 20일이에요.</span>
+<b>English</b><span>월 means month.</span>
+<b>नेपाली</b><span>월 भनेको महिना हो।</span></div></div><div class="word"><span class="num">20</span> <b>1월</b> <button onclick="speak('1월')">🔊</button>
+<div class="en">January</div><div class="ne">जनवरी</div>
+<div class="def"><b>한국어</b><span>1월 — 1월 입니다.</span>
+<b>English</b><span>1월 means January.</span>
+<b>नेपाली</b><span>1월 भनेको जनवरी हो।</span></div></div><div class="word"><span class="num">21</span> <b>2월</b> <button onclick="speak('2월')">🔊</button>
+<div class="en">February</div><div class="ne">फेब्रुअरी</div>
+<div class="def"><b>한국어</b><span>2월 — 2월 입니다.</span>
+<b>English</b><span>2월 means February.</span>
+<b>नेपाली</b><span>2월 भनेको फेब्रुअरी हो।</span></div></div><div class="word"><span class="num">22</span> <b>3월</b> <button onclick="speak('3월')">🔊</button>
+<div class="en">March</div><div class="ne">मार्च</div>
+<div class="def"><b>한국어</b><span>3월 — 3월 입니다.</span>
+<b>English</b><span>3월 means March.</span>
+<b>नेपाली</b><span>3월 भनेको मार्च हो।</span></div></div><div class="word"><span class="num">23</span> <b>4월</b> <button onclick="speak('4월')">🔊</button>
+<div class="en">April</div><div class="ne">अप्रिल</div>
+<div class="def"><b>한국어</b><span>4월 — 4월 입니다.</span>
+<b>English</b><span>4월 means April.</span>
+<b>नेपाली</b><span>4월 भनेको अप्रिल हो।</span></div></div><div class="word"><span class="num">24</span> <b>5월</b> <button onclick="speak('5월')">🔊</button>
+<div class="en">May</div><div class="ne">मे</div>
+<div class="def"><b>한국어</b><span>5월 — 5월 20일이에요.</span>
+<b>English</b><span>5월 means May.</span>
+<b>नेपाली</b><span>5월 भनेको मे हो।</span></div></div><div class="word"><span class="num">25</span> <b>6월</b> <button onclick="speak('6월')">🔊</button>
+<div class="en">June</div><div class="ne">जुन</div>
+<div class="def"><b>한국어</b><span>6월 — 6월 입니다.</span>
+<b>English</b><span>6월 means June.</span>
+<b>नेपाली</b><span>6월 भनेको जुन हो।</span></div></div><div class="word"><span class="num">26</span> <b>7월</b> <button onclick="speak('7월')">🔊</button>
+<div class="en">July</div><div class="ne">जुलाइ</div>
+<div class="def"><b>한국어</b><span>7월 — 7월 입니다.</span>
+<b>English</b><span>7월 means July.</span>
+<b>नेपाली</b><span>7월 भनेको जुलाइ हो।</span></div></div><div class="word"><span class="num">27</span> <b>8월</b> <button onclick="speak('8월')">🔊</button>
+<div class="en">August</div><div class="ne">अगस्ट</div>
+<div class="def"><b>한국어</b><span>8월 — 8월 입니다.</span>
+<b>English</b><span>8월 means August.</span>
+<b>नेपाली</b><span>8월 भनेको अगस्ट हो।</span></div></div><div class="word"><span class="num">28</span> <b>9월</b> <button onclick="speak('9월')">🔊</button>
+<div class="en">September</div><div class="ne">सेप्टेम्बर</div>
+<div class="def"><b>한국어</b><span>9월 — 9월 입니다.</span>
+<b>English</b><span>9월 means September.</span>
+<b>नेपाली</b><span>9월 भनेको सेप्टेम्बर हो।</span></div></div><div class="word"><span class="num">29</span> <b>10월</b> <button onclick="speak('10월')">🔊</button>
+<div class="en">October</div><div class="ne">अक्टोबर</div>
+<div class="def"><b>한국어</b><span>10월 — 10월 입니다.</span>
+<b>English</b><span>10월 means October.</span>
+<b>नेपाली</b><span>10월 भनेको अक्टोबर हो।</span></div></div><div class="word"><span class="num">30</span> <b>11월</b> <button onclick="speak('11월')">🔊</button>
+<div class="en">November</div><div class="ne">नोभेम्बर</div>
+<div class="def"><b>한국어</b><span>11월 — 11월 입니다.</span>
+<b>English</b><span>11월 means November.</span>
+<b>नेपाली</b><span>11월 भनेको नोभेम्बर हो।</span></div></div><div class="word"><span class="num">31</span> <b>12월</b> <button onclick="speak('12월')">🔊</button>
+<div class="en">December</div><div class="ne">डिसेम्बर</div>
+<div class="def"><b>한국어</b><span>12월 — 12월 입니다.</span>
+<b>English</b><span>12월 means December.</span>
+<b>नेपाली</b><span>12월 भनेको डिसेम्बर हो।</span></div></div><div class="word"><span class="num">32</span> <b>일</b> <button onclick="speak('일')">🔊</button>
+<div class="en">day</div><div class="ne">दिन</div>
+<div class="def"><b>한국어</b><span>일 — 토요일에 한국어를 공부해요. 일요일에 운동해요.</span>
+<b>English</b><span>일 means day.</span>
+<b>नेपाली</b><span>일 भनेको दिन हो।</span></div></div><div class="word"><span class="num">33</span> <b>지난주</b> <button onclick="speak('지난주')">🔊</button>
+<div class="en">last week</div><div class="ne">गत हप्ता</div>
+<div class="def"><b>한국어</b><span>지난주 — 지난주 입니다.</span>
+<b>English</b><span>지난주 means last week.</span>
+<b>नेपाली</b><span>지난주 भनेको गत हप्ता हो।</span></div></div><div class="word"><span class="num">34</span> <b>이번 주</b> <button onclick="speak('이번 주')">🔊</button>
+<div class="en">this week</div><div class="ne">यो हप्ता</div>
+<div class="def"><b>한국어</b><span>이번 주 — 이번 주 입니다.</span>
+<b>English</b><span>이번 주 means this week.</span>
+<b>नेपाली</b><span>이번 주 भनेको यो हप्ता हो।</span></div></div><div class="word"><span class="num">35</span> <b>다음 주</b> <button onclick="speak('다음 주')">🔊</button>
+<div class="en">next week</div><div class="ne">अर्को हप्ता</div>
+<div class="def"><b>한국어</b><span>다음 주 — 다음 주 입니다.</span>
+<b>English</b><span>다음 주 means next week.</span>
+<b>नेपाली</b><span>다음 주 भनेको अर्को हप्ता हो।</span></div></div><div class="word"><span class="num">36</span> <b>숫자</b> <button onclick="speak('숫자')">🔊</button>
+<div class="en">numbers</div><div class="ne">सङ्ख्या</div>
+<div class="def"><b>한국어</b><span>숫자 — 숫자 입니다.</span>
+<b>English</b><span>숫자 means numbers.</span>
+<b>नेपाली</b><span>숫자 भनेको सङ्ख्या हो।</span></div></div><div class="word"><span class="num">37</span> <b>일</b> <button onclick="speak('일')">🔊</button>
+<div class="en">one</div><div class="ne">एक</div>
+<div class="def"><b>한국어</b><span>일 — 토요일에 한국어를 공부해요. 일요일에 운동해요.</span>
+<b>English</b><span>일 means one.</span>
+<b>नेपाली</b><span>일 भनेको एक हो।</span></div></div><div class="word"><span class="num">38</span> <b>이</b> <button onclick="speak('이')">🔊</button>
+<div class="en">two</div><div class="ne">दुई</div>
+<div class="def"><b>한국어</b><span>이 — 낱말의 첫음절 이외의 &#x27;ㅢ&#x27;는 [의] 또는 [이]로 발음한다. 조사 &#x27;의&#x27;는 [의] 또는 [에]로 발음한다.</span>
+<b>English</b><span>이 means two.</span>
+<b>नेपाली</b><span>이 भनेको दुई हो।</span></div></div><div class="word"><span class="num">39</span> <b>삼</b> <button onclick="speak('삼')">🔊</button>
+<div class="en">three</div><div class="ne">तीन</div>
+<div class="def"><b>한국어</b><span>삼 — 삼 입니다.</span>
+<b>English</b><span>삼 means three.</span>
+<b>नेपाली</b><span>삼 भनेको तीन हो।</span></div></div><div class="word"><span class="num">40</span> <b>사</b> <button onclick="speak('사')">🔊</button>
+<div class="en">four</div><div class="ne">चार</div>
+<div class="def"><b>한국어</b><span>사 — 낱말의 첫음절 이외의 &#x27;ㅢ&#x27;는 [의] 또는 [이]로 발음한다. 조사 &#x27;의&#x27;는 [의] 또는 [에]로 발음한다.</span>
+<b>English</b><span>사 means four.</span>
+<b>नेपाली</b><span>사 भनेको चार हो।</span></div></div><div class="word"><span class="num">41</span> <b>오</b> <button onclick="speak('오')">🔊</button>
+<div class="en">five</div><div class="ne">पाँच</div>
+<div class="def"><b>한국어</b><span>오 — 오늘은 뭐 해요?</span>
+<b>English</b><span>오 means five.</span>
+<b>नेपाली</b><span>오 भनेको पाँच हो।</span></div></div><div class="word"><span class="num">42</span> <b>육</b> <button onclick="speak('육')">🔊</button>
+<div class="en">six</div><div class="ne">छ</div>
+<div class="def"><b>한국어</b><span>육 — 육 입니다.</span>
+<b>English</b><span>육 means six.</span>
+<b>नेपाली</b><span>육 भनेको छ हो।</span></div></div><div class="word"><span class="num">43</span> <b>칠</b> <button onclick="speak('칠')">🔊</button>
+<div class="en">seven</div><div class="ne">सात</div>
+<div class="def"><b>한국어</b><span>칠 — 칠 입니다.</span>
+<b>English</b><span>칠 means seven.</span>
+<b>नेपाली</b><span>칠 भनेको सात हो।</span></div></div><div class="word"><span class="num">44</span> <b>팔</b> <button onclick="speak('팔')">🔊</button>
+<div class="en">eight</div><div class="ne">आठ</div>
+<div class="def"><b>한국어</b><span>팔 — 팔 입니다.</span>
+<b>English</b><span>팔 means eight.</span>
+<b>नेपाली</b><span>팔 भनेको आठ हो।</span></div></div><div class="word"><span class="num">45</span> <b>구</b> <button onclick="speak('구')">🔊</button>
+<div class="en">nine</div><div class="ne">नौ</div>
+<div class="def"><b>한국어</b><span>구 — 친구가 기숙사에 왔어요.</span>
+<b>English</b><span>구 means nine.</span>
+<b>नेपाली</b><span>구 भनेको नौ हो।</span></div></div><div class="word"><span class="num">46</span> <b>십</b> <button onclick="speak('십')">🔊</button>
+<div class="en">ten</div><div class="ne">दश</div>
+<div class="def"><b>한국어</b><span>십 — 십 입니다.</span>
+<b>English</b><span>십 means ten.</span>
+<b>नेपाली</b><span>십 भनेको दश हो।</span></div></div><div class="word"><span class="num">47</span> <b>이십</b> <button onclick="speak('이십')">🔊</button>
+<div class="en">twenty</div><div class="ne">बीस</div>
+<div class="def"><b>한국어</b><span>이십 — 이십 입니다.</span>
+<b>English</b><span>이십 means twenty.</span>
+<b>नेपाली</b><span>이십 भनेको बीस हो।</span></div></div><div class="word"><span class="num">48</span> <b>삼십</b> <button onclick="speak('삼십')">🔊</button>
+<div class="en">thirty</div><div class="ne">तीस</div>
+<div class="def"><b>한국어</b><span>삼십 — 삼십 입니다.</span>
+<b>English</b><span>삼십 means thirty.</span>
+<b>नेपाली</b><span>삼십 भनेको तीस हो।</span></div></div><div class="word"><span class="num">49</span> <b>작년</b> <button onclick="speak('작년')">🔊</button>
+<div class="en">last year</div><div class="ne">गत वर्ष</div>
+<div class="def"><b>한국어</b><span>작년 — 작년 입니다.</span>
+<b>English</b><span>작년 means last year.</span>
+<b>नेपाली</b><span>작년 भनेको गत वर्ष हो।</span></div></div><div class="word"><span class="num">50</span> <b>올해</b> <button onclick="speak('올해')">🔊</button>
+<div class="en">this year</div><div class="ne">यो वर्ष</div>
+<div class="def"><b>한국어</b><span>올해 — 올해 입니다.</span>
+<b>English</b><span>올해 means this year.</span>
+<b>नेपाली</b><span>올해 भनेको यो वर्ष हो।</span></div></div><div class="word"><span class="num">51</span> <b>내년</b> <button onclick="speak('내년')">🔊</button>
+<div class="en">next year</div><div class="ne">अर्को वर्ष</div>
+<div class="def"><b>한국어</b><span>내년 — 내년 입니다.</span>
+<b>English</b><span>내년 means next year.</span>
+<b>नेपाली</b><span>내년 भनेको अर्को वर्ष हो।</span></div></div><div class="word"><span class="num">52</span> <b>언제</b> <button onclick="speak('언제')">🔊</button>
+<div class="en">when</div><div class="ne">कहिले</div>
+<div class="def"><b>한국어</b><span>언제 — 생일이 언제예요?</span>
+<b>English</b><span>언제 means when.</span>
+<b>नेपाली</b><span>언제 भनेको कहिले हो।</span></div></div><div class="word"><span class="num">53</span> <b>생일</b> <button onclick="speak('생일')">🔊</button>
+<div class="en">birthday</div><div class="ne">जन्मदिन</div>
+<div class="def"><b>한국어</b><span>생일 — 생일이 언제예요?</span>
+<b>English</b><span>생일 means birthday.</span>
+<b>नेपाली</b><span>생일 भनेको जन्मदिन हो।</span></div></div><div class="word"><span class="num">54</span> <b>친구</b> <button onclick="speak('친구')">🔊</button>
+<div class="en">friend</div><div class="ne">साथी</div>
+<div class="def"><b>한국어</b><span>친구 — 친구가 기숙사에 왔어요.</span>
+<b>English</b><span>친구 means friend.</span>
+<b>नेपाली</b><span>친구 भनेको साथी हो।</span></div></div><div class="word"><span class="num">55</span> <b>케이크</b> <button onclick="speak('케이크')">🔊</button>
+<div class="en">cake</div><div class="ne">केक</div>
+<div class="def"><b>한국어</b><span>케이크 — 케이크를 먹었어요.</span>
+<b>English</b><span>케이크 means cake.</span>
+<b>नेपाली</b><span>케이크 भनेको केक हो।</span></div></div><div class="word"><span class="num">56</span> <b>미역국</b> <button onclick="speak('미역국')">🔊</button>
+<div class="en">seaweed soup</div><div class="ne">समुन्द्री झारको सुप</div>
+<div class="def"><b>한국어</b><span>미역국 — 미역국 입니다.</span>
+<b>English</b><span>미역국 means seaweed soup.</span>
+<b>नेपाली</b><span>미역국 भनेको समुन्द्री झारको सुप हो।</span></div></div><div class="word"><span class="num">57</span> <b>&#x27;언제, 몇 월, 며칠&#x27;은 시간이나 날짜를 물을 때 사용한다.</b> <button onclick="speak('&#x27;언제, 몇 월, 며칠&#x27;은 시간이나 날짜를 물을 때 사용한다.')">🔊</button>
+<div class="en">‘언제,’ ‘몇 월,’ ‘며칠’ are used to ask about the time or the date.</div><div class="ne">‘언제, 몇 월, 며칠’ समय वा मिति सोध्न प्रयोग गरिन्छ।</div>
+<div class="def"><b>한국어</b><span>&#x27;언제, 몇 월, 며칠&#x27;은 시간이나 날짜를 물을 때 사용한다. — &#x27;언제, 몇 월, 며칠&#x27;은 시간이나 날짜를 물을 때 사용한다. 입니다.</span>
+<b>English</b><span>&#x27;언제, 몇 월, 며칠&#x27;은 시간이나 날짜를 물을 때 사용한다. means ‘언제,’ ‘몇 월,’ ‘며칠’ are used to ask about the time or the date..</span>
+<b>नेपाली</b><span>&#x27;언제, 몇 월, 며칠&#x27;은 시간이나 날짜를 물을 때 사용한다. भनेको ‘언제, 몇 월, 며칠’ समय वा मिति सोध्न प्रयोग गरिन्छ। हो।</span></div></div><div class="word"><span class="num">58</span> <b>그림을 보고 대화를 완성하세요.</b> <button onclick="speak('그림을 보고 대화를 완성하세요.')">🔊</button>
+<div class="en">Look at the pictures and complete the conversations.</div><div class="ne">चित्र हेरेर कुराकानी पूरा गर्नुहोस्।</div>
+<div class="def"><b>한국어</b><span>그림을 보고 대화를 완성하세요. — 그림을 보고 대화를 완성하세요. 입니다.</span>
+<b>English</b><span>그림을 보고 대화를 완성하세요. means Look at the pictures and complete the conversations..</span>
+<b>नेपाली</b><span>그림을 보고 대화를 완성하세요. भनेको चित्र हेरेर कुराकानी पूरा गर्नुहोस्। हो।</span></div></div></div></div><script>function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}</script><footer>HangulMate · Korean · English · नेपाली · EPS-TOPIK students ko lagi</footer></body></html>

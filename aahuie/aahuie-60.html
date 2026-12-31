@@ -1,0 +1,266 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>chapter 60 어휘 · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word>b{font-size:28px}.word .en{color:#475569}.word .ne{color:#9f1239;font-weight:700}
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.crumb{color:#64748b;margin:18px 0}.crumb a{color:#312e81;font-weight:700;text-decoration:none}
+.head{display:flex;gap:18px;align-items:center}.tileword{background:#e0f2fe;color:#0369a1;font-size:30px;font-weight:900;border-radius:20px;padding:22px}
+.head h1{font-size:42px;margin:0}.head p{color:#64748b;margin:4px 0}
+.searchwrap{display:flex;gap:14px;align-items:center}.searchwrap input{max-width:560px}
+.word{position:relative}.word .spk{position:absolute;top:18px;right:18px;background:#ede9fe;border:0;border-radius:12px;padding:10px 12px;cursor:pointer}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;line-height:1.65;align-items:start}
+.def b{font-size:13px}.def .ko{color:#0f172a}.def .en2{color:#475569}.def .ne2{color:#9f1239}
+.gear{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:#4c1d95;color:#fff;border:0;font-size:26px;cursor:pointer;z-index:20}
+dialog{border:0;border-radius:22px;padding:28px;max-width:420px;width:90%}dialog label{display:block;margin:12px 0;font-weight:700}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="wrap"><div class="crumb"><a href="aahuie.html">Aahuie</a> / <a href="aahuie-book.html">book 어휘</a> / chapter 60</div>
+<div class="head"><div class="tileword">단어</div><div><h1>chapter 60</h1><p>40 words · ⚙ for meaning and text size</p></div></div>
+
+<div class="searchwrap"><input class="search" id="q" placeholder="Search Korean, English or Nepali"><span id="found"></span></div>
+<div class="wordgrid"><div class="word"><button class="spk" onclick="speak('보험에 가입하다')">🔊</button>
+<span class="num">1</span> <b>보험에 가입하다</b>
+<div class="en">to sign up for insurance</div><div class="ne">बीमामा सहभागी हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">보험에 가입하다</span>
+<b>English</b><span class="en2">to sign up for insurance</span>
+<b>नेपाली</b><span class="ne2">보험에 가입하다: बीमामा सहभागी हुनु - भविष्यमा हुन सक्ने जोखिमबाट बच्न बीमा कम्पनीसँग सम्झौता गरी बीमा योजनामा सामेल हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('보험료를 내다/납입하다')">🔊</button>
+<span class="num">2</span> <b>보험료를 내다/납입하다</b>
+<div class="en">to pay insurance premiums</div><div class="ne">बीमा प्रिमियम तिर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">작은 규모로 물건을 펼쳐 놓고 파는 집.</span>
+<b>English</b><span class="en2">A place where products are displayed and sold on a small scale.</span>
+<b>नेपाली</b><span class="ne2">보험료를 내다/납입하다: बीमा प्रिमियम तिर्नु - बीमा सेवा प्राप्त गर्नका लागि निश्चित समयमा बीमा कम्पनीलाई बुझाउनुपर्ने रकम।</span></div></div><div class="word"><button class="spk" onclick="speak('보험금을 청구하다')">🔊</button>
+<span class="num">3</span> <b>보험금을 청구하다</b>
+<div class="en">to claim insurance benefits</div><div class="ne">बीमा लाभ दाबी गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">보험금을 청구하다</span>
+<b>English</b><span class="en2">to claim insurance benefits</span>
+<b>नेपाली</b><span class="ne2">보험금을 청구하다: बीमा लाभ दाबी गर्नु - बीमा सम्झौता अनुसार दुर्घटना वा क्षति भएपछि बीमा कम्पनीबाट पाउनुपर्ने रकम माग गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('지급 심사를 받다')">🔊</button>
+<span class="num">4</span> <b>지급 심사를 받다</b>
+<div class="en">to go through review</div><div class="ne">भुक्तानी समीक्षा हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">지급 심사를 받다</span>
+<b>English</b><span class="en2">to go through review</span>
+<b>नेपाली</b><span class="ne2">지급 심사를 받다: भुक्तानी समीक्षा हुनु - बीमा दाबी गरिएको रकम भुक्तानी दिनुअघि सम्बन्धित निकायबाट गरिने जाँच वा मूल्याङ्कन प्रक्रिया।</span></div></div><div class="word"><button class="spk" onclick="speak('보험금을 받다/타다')">🔊</button>
+<span class="num">5</span> <b>보험금을 받다/타다</b>
+<div class="en">to receive/collect insurance benefits</div><div class="ne">बीमा लाभ पाउनु/लिनु</div>
+<div class="def"><b>한국어</b><span class="ko">작은 규모로 물건을 펼쳐 놓고 파는 집.</span>
+<b>English</b><span class="en2">A place where products are displayed and sold on a small scale.</span>
+<b>नेपाली</b><span class="ne2">보험금을 받다/타다: बीमा लाभ पाउनु/लिनु - बीमा दाबी स्वीकृत भएपछि बीमा कम्पनीबाट प्राप्त हुने क्षतिपूर्ति वा रकम।</span></div></div><div class="word"><button class="spk" onclick="speak('휴업 급여')">🔊</button>
+<span class="num">6</span> <b>휴업 급여</b>
+<div class="en">temporary layoff benefits</div><div class="ne">अस्थायी बन्द लाभ</div>
+<div class="def"><b>한국어</b><span class="ko">휴업 급여</span>
+<b>English</b><span class="en2">temporary layoff benefits</span>
+<b>नेपाली</b><span class="ne2">휴업 급여: अस्थायी बन्द लाभ - कामको सिलसिलामा चोटपटक वा बिरामी भई काम गर्न नसक्दा उपचार अवधिभर पाउने आर्थिक सहायता।</span></div></div><div class="word"><button class="spk" onclick="speak('장해 보상금')">🔊</button>
+<span class="num">7</span> <b>장해 보상금</b>
+<div class="en">disability compensation</div><div class="ne">अपाङ्गता क्षतिपूर्ति</div>
+<div class="def"><b>한국어</b><span class="ko">장해 보상금</span>
+<b>English</b><span class="en2">disability compensation</span>
+<b>नेपाली</b><span class="ne2">장해 보상금: अपाङ्गता क्षतिपूर्ति - कामको क्रममा भएको दुर्घटनाका कारण शरीरमा स्थायी रूपमा अपाङ्गता भएमा दिइने क्षतिपूर्ति।</span></div></div><div class="word"><button class="spk" onclick="speak('국민연금')">🔊</button>
+<span class="num">8</span> <b>국민연금</b>
+<div class="en">National Pension</div><div class="ne">राष्ट्रिय पेन्सन</div>
+<div class="def"><b>한국어</b><span class="ko">국민이 나이가 들어 퇴직하거나 질병 등의 이유로 소득을 얻을 능력이 없어졌을 때 국가가 일정한 소득으로 노후를 보장하는 제도.</span>
+<b>English</b><span class="en2">A system in which the government guarantees retirement with a certain amount of income when citizens become old and no longer have the ability to earn income due to retirement or illness.</span>
+<b>नेपाली</b><span class="ne2">국민연금: राष्ट्रिय पेन्सन - नागरिकहरू वृद्ध भएपछि वा बिरामीका कारण काम गर्न नसक्ने अवस्थामा सरकारले निश्चित आम्दानीको ग्यारेन्टी गर्ने प्रणाली।</span></div></div><div class="word"><button class="spk" onclick="speak('건강보험')">🔊</button>
+<span class="num">9</span> <b>건강보험</b>
+<div class="en">Health Insurance</div><div class="ne">स्वास्थ्य बीमा</div>
+<div class="def"><b>한국어</b><span class="ko">질병이나 사고 등으로 치료를 받았을 때, 치료를 위해 사용된 비용 등을 보상해 주는 보험.</span>
+<b>English</b><span class="en2">Insurance that compensates for the costs incurred for treatment when you receive treatment for an illness or accident.</span>
+<b>नेपाली</b><span class="ne2">건강보험: स्वास्थ्य बीमा - बिरामी पर्दा वा दुर्घटना हुँदा उपचारका लागि लाग्ने खर्चको क्षतिपूर्ति दिने बीमा प्रणाली।</span></div></div><div class="word"><button class="spk" onclick="speak('고용보험')">🔊</button>
+<span class="num">10</span> <b>고용보험</b>
+<div class="en">Employment Insurance</div><div class="ne">रोजगार बीमा</div>
+<div class="def"><b>한국어</b><span class="ko">고용보험</span>
+<b>English</b><span class="en2">employment insurance</span>
+<b>नेपाली</b><span class="ne2">고용보험: रोजगार बीमा - कामदारहरू बेरोजगार हुँदा वा काम छोड्नुपर्ने अवस्थामा आर्थिक सहयोग प्रदान गर्ने बीमा प्रणाली।</span></div></div><div class="word"><button class="spk" onclick="speak('산재보험')">🔊</button>
+<span class="num">11</span> <b>산재보험</b>
+<div class="en">Industrial Accident Compensation Insurance</div><div class="ne">औद्योगिक दुर्घटना क्षतिपूर्ति बीमा</div>
+<div class="def"><b>한국어</b><span class="ko">산재보험</span>
+<b>English</b><span class="en2">accident compensation insurance</span>
+<b>नेपाली</b><span class="ne2">산재보험: औद्योगिक दुर्घटना क्षतिपूर्ति बीमा - कामको सिलसिलामा हुने दुर्घटना वा रोगको उपचार र क्षतिपूर्तिका लागि गरिने अनिवार्य बीमा।</span></div></div><div class="word"><button class="spk" onclick="speak('4대 사회보험')">🔊</button>
+<span class="num">12</span> <b>4대 사회보험</b>
+<div class="en">Four Major Social Insurances</div><div class="ne">चार प्रमुख सामाजिक बीमा</div>
+<div class="def"><b>한국어</b><span class="ko">4대 사회보험</span>
+<b>English</b><span class="en2">4대 사회보험 means Four Major Social Insurances.</span>
+<b>नेपाली</b><span class="ne2">4대 사회보험: चार प्रमुख सामाजिक बीमा - राष्ट्रद्वारा सञ्चालित चारवटा मुख्य सामाजिक सुरक्षा योजनाहरू (पेन्सन, स्वास्थ्य, रोजगार, र औद्योगिक दुर्घटना बीमा)।</span></div></div><div class="word"><button class="spk" onclick="speak('입증')">🔊</button>
+<span class="num">13</span> <b>입증</b>
+<div class="en">proof</div><div class="ne">प्रमाण</div>
+<div class="def"><b>한국어</b><span class="ko">증거를 들어서 어떤 사실을 증명함. 예: 객관적인 입증이 없는 그의 주장은 공허한 말장난에 지나지 않았다.</span>
+<b>English</b><span class="en2">Proving a certain fact by presenting proof.</span>
+<b>नेपाली</b><span class="ne2">입증: प्रमाण - कुनै तथ्य वा कुरा सत्य हो भनी प्रमाणित गर्नका लागि प्रमाण वा आधार प्रस्तुत गर्ने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('의료비')">🔊</button>
+<span class="num">14</span> <b>의료비</b>
+<div class="en">medical expenses</div><div class="ne">चिकित्सा खर्च</div>
+<div class="def"><b>한국어</b><span class="ko">상처나 병을 치료하는 데 드는 돈.</span>
+<b>English</b><span class="en2">Money spent in curing an injury or disease.</span>
+<b>नेपाली</b><span class="ne2">의료비: चिकित्सा खर्च - चोटपटक वा रोगको उपचार गर्दा लाग्ने वा खर्च गरिने रकम।</span></div></div><div class="word"><button class="spk" onclick="speak('누구나')">🔊</button>
+<span class="num">15</span> <b>누구나</b>
+<div class="en">anyone</div><div class="ne">जोकोही</div>
+<div class="def"><b>한국어</b><span class="ko">누구나</span>
+<b>English</b><span class="en2">누구나 means anyone.</span>
+<b>नेपाली</b><span class="ne2">누구나: जोकोही - कुनै पनि व्यक्ति वा सबै मानिसहरूलाई जनाउने शब्द।</span></div></div><div class="word"><button class="spk" onclick="speak('혜택')">🔊</button>
+<span class="num">16</span> <b>혜택</b>
+<div class="en">benefit</div><div class="ne">लाभ</div>
+<div class="def"><b>한국어</b><span class="ko">제도나 환경, 다른 사람 등으로부터 받는 도움이나 이익. 예: 미용 목적의 성형 수술을 할 때에는 의료 보험 혜택을 받을 수 없다.</span>
+<b>English</b><span class="en2">Help or benefit from an institution or environment, or another person. </span>
+<b>नेपाली</b><span class="ne2">혜택: कुनै संस्था, वातावरण वा अन्य व्यक्तिबाट प्राप्त हुने सहयोग वा लाभ।</span></div></div><div class="word"><button class="spk" onclick="speak('병원비')">🔊</button>
+<span class="num">17</span> <b>병원비</b>
+<div class="en">medical bills</div><div class="ne">अस्पताल खर्च</div>
+<div class="def"><b>한국어</b><span class="ko">병원을 이용하는 데에 드는 비용.</span>
+<b>English</b><span class="en2">Cost of using the hospital.</span>
+<b>नेपाली</b><span class="ne2">병원비: अस्पताल प्रयोग गरे बापत लाग्ने खर्च।</span></div></div><div class="word"><button class="spk" onclick="speak('사업주')">🔊</button>
+<span class="num">18</span> <b>사업주</b>
+<div class="en">employer</div><div class="ne">रोजगारदाता</div>
+<div class="def"><b>한국어</b><span class="ko">사업의 소유주. 예: 그 회사는 미국인이 사업주이다.</span>
+<b>English</b><span class="en2">The owner of a business.</span>
+<b>नेपाली</b><span class="ne2">사업주: व्यवसायको मालिक वा रोजगारदाता।</span></div></div><div class="word"><button class="spk" onclick="speak('체하다')">🔊</button>
+<span class="num">19</span> <b>체하다</b>
+<div class="en">to feel indigestion</div><div class="ne">अपच हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">먹은 음식이 잘 소화되지 않아 배 속에 답답하게 남아 있다. 예: 지수는 점심 먹은 것이 체해서 저녁 내내 토했다.</span>
+<b>English</b><span class="en2">To feel heavy on the stomach due to difficulty in digesting food.</span>
+<b>नेपाली</b><span class="ne2">체하다: खाना पच्न गाह्रो भएर पेट भारी भएको महसुस हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('입원하다')">🔊</button>
+<span class="num">20</span> <b>입원하다</b>
+<div class="en">to be hospitalized</div><div class="ne">अस्पताल भर्ना हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">병을 고치기 위해 일정 기간 병원에 들어가 지내다.</span>
+<b>English</b><span class="en2">To stay in a hospital for a certain period of time to have one&#x27;s disease treated.</span>
+<b>नेपाली</b><span class="ne2">입원하다: रोगको उपचार गराउनका लागि निश्चित समयावधिसम्म अस्पतालमा बस्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('질병')">🔊</button>
+<span class="num">21</span> <b>질병</b>
+<div class="en">illness</div><div class="ne">रोग</div>
+<div class="def"><b>한국어</b><span class="ko">몸에 생기는 온갖 병. 예: 비위생적인 환경에서 생활하면 질병에 걸리기 쉽다.</span>
+<b>English</b><span class="en2">Diseases of the body.</span>
+<b>नेपाली</b><span class="ne2">질병: शरीरमा लाग्ने विभिन्न प्रकारका रोगहरू।</span></div></div><div class="word"><button class="spk" onclick="speak('상해')">🔊</button>
+<span class="num">22</span> <b>상해</b>
+<div class="en">injury</div><div class="ne">चोट</div>
+<div class="def"><b>한국어</b><span class="ko">상해</span>
+<b>English</b><span class="en2">The act of doing harm to another person&#x27;s body by injuring it.</span>
+<b>नेपाली</b><span class="ne2">상해: अर्को व्यक्तिको शरीरलाई चोट पुर्याएर हानि गर्ने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('장애')">🔊</button>
+<span class="num">23</span> <b>장애</b>
+<div class="en">disability</div><div class="ne">अपाङ्गता</div>
+<div class="def"><b>한국어</b><span class="ko">가로막아서 어떤 일을 하는 데 거슬리거나 방해가 됨. 또는 그런 일이나 물건. 예: 지수의 소심한 성격은 친구를 사귀는 데 장애가 되었다.</span>
+<b>English</b><span class="en2">The act of getting in one&#x27;s way and hindering or impeding one&#x27;s work, or such hindrance or something that serves as a hindrance.</span>
+<b>नेपाली</b><span class="ne2">장해: कसैको काममा बाधा पुर्याउने काम, वा त्यस्तो बाधा वा बाधाको रूपमा काम गर्ने कुरा।</span></div></div><div class="word"><button class="spk" onclick="speak('사망')">🔊</button>
+<span class="num">24</span> <b>사망</b>
+<div class="en">death</div><div class="ne">मृत्यु</div>
+<div class="def"><b>한국어</b><span class="ko">사람이 죽음. 예: 경찰은 침몰 사고로 인한 정확한 사망 인원을 조사하고 있다.</span>
+<b>English</b><span class="en2">A state in which a person dies. </span>
+<b>नेपाली</b><span class="ne2">사망: मानिसको जीवन समाप्त हुने अवस्था अर्थात् मृत्यु।</span></div></div><div class="word"><button class="spk" onclick="speak('재해')">🔊</button>
+<span class="num">25</span> <b>재해</b>
+<div class="en">disaster</div><div class="ne">विपत्ति</div>
+<div class="def"><b>한국어</b><span class="ko">뜻하지 않게 일어난 불행한 사고나 지진, 홍수, 태풍 등의 자연 현상으로 인한 피해. 예: 회사는 지진으로 인해 재해를 입은 공장 복구에 돌입했다.</span>
+<b>English</b><span class="en2">Damage caused by an unexpected and unfortunate accident or a natural phenomenon such as earthquake, flood, typhoon, etc.</span>
+<b>नेपाली</b><span class="ne2">재해: अचानक हुने दुर्भाग्यपूर्ण दुर्घटना वा भूकम्प, बाढी, आँधीजस्ता प्राकृतिक प्रकोपबाट हुने क्षति।</span></div></div><div class="word"><button class="spk" onclick="speak('체불 임금')">🔊</button>
+<span class="num">26</span> <b>체불 임금</b>
+<div class="en">unpaid wages</div><div class="ne">नपाएको तलब</div>
+<div class="def"><b>한국어</b><span class="ko">체불 임금</span>
+<b>English</b><span class="en2">unpaid wages</span>
+<b>नेपाली</b><span class="ne2">체불 임금: काम गरेर पनि समयमा भुक्तानी नपाएको तलब।</span></div></div><div class="word"><button class="spk" onclick="speak('퇴직금')">🔊</button>
+<span class="num">27</span> <b>퇴직금</b>
+<div class="en">severance pay</div><div class="ne">अवकाश भत्ता</div>
+<div class="def"><b>한국어</b><span class="ko">직장을 그만두는 사람에게 일하던 곳에서 주는 돈. 예: 민준이는 퇴직금을 한 푼도 못 받고 직장에서 쫓겨났다.</span>
+<b>English</b><span class="en2">The money that an employer gives to a person who resigns from a job.</span>
+<b>नेपाली</b><span class="ne2">퇴직금: रोजगारदाताले जागिरबाट राजीनामा दिने वा छाड्ने व्यक्तिलाई दिने रकम।</span></div></div><div class="word"><button class="spk" onclick="speak('벌금')">🔊</button>
+<span class="num">28</span> <b>벌금</b>
+<div class="en">fine</div><div class="ne">जरिवाना</div>
+<div class="def"><b>한국어</b><span class="ko">규칙을 어겼을 때 벌로 내게 하는 돈. 예: 그는 모임에 늦은 벌로 오천 원의 벌금을 냈다.</span>
+<b>English</b><span class="en2">A monetary penalty imposed on a person who violates a rule. </span>
+<b>नेपाली</b><span class="ne2">벌금: नियम उल्लङ्घन गर्ने व्यक्तिलाई लगाइने आर्थिक दण्ड वा जरिवाना।</span></div></div><div class="word"><button class="spk" onclick="speak('출국만기보험')">🔊</button>
+<span class="num">29</span> <b>출국만기보험</b>
+<div class="en">Departure Guarantee Insurance</div><div class="ne">प्रस्थान ग्यारेन्टी बीमा</div>
+<div class="def"><b>한국어</b><span class="ko">출국만기보험</span>
+<b>English</b><span class="en2">departure guarantee insurance</span>
+<b>नेपाली</b><span class="ne2">출국만기보험: विदेशी कामदारहरू देश फर्किने बेलामा पाउने रकमको लागि गरिने प्रस्थान ग्यारेन्टी बीमा।</span></div></div><div class="word"><button class="spk" onclick="speak('귀국비용보험')">🔊</button>
+<span class="num">30</span> <b>귀국비용보험</b>
+<div class="en">Return Cost Insurance</div><div class="ne">फिर्ती खर्च बीमा</div>
+<div class="def"><b>한국어</b><span class="ko">귀국비용보험</span>
+<b>English</b><span class="en2">return cost insurance</span>
+<b>नेपाली</b><span class="ne2">귀국비용보험: काम सकेर आफ्नो देश फर्किंदा लाग्ने हवाइ भाडा वा फिर्ती खर्चको लागि गरिने बीमा।</span></div></div><div class="word"><button class="spk" onclick="speak('임금체불보증보험')">🔊</button>
+<span class="num">31</span> <b>임금체불보증보험</b>
+<div class="en">Pay Guarantee Insurance</div><div class="ne">तलब ग्यारेन्टी बीमा</div>
+<div class="def"><b>한국어</b><span class="ko">임금체불보증보험</span>
+<b>English</b><span class="en2">pay guarantee insurance</span>
+<b>नेपाली</b><span class="ne2">임금체불보증보험: αφ్नो तलब नपाउने जोखिमबाट बच्नका लागि मालिकको तर्फबाट गरिने तलब ग्यारेन्टी बीमा।</span></div></div><div class="word"><button class="spk" onclick="speak('상해보험')">🔊</button>
+<span class="num">32</span> <b>상해보험</b>
+<div class="en">Personal Injury Insurance</div><div class="ne">व्यक्तिगत चोट बीमा</div>
+<div class="def"><b>한국어</b><span class="ko">상해보험</span>
+<b>English</b><span class="en2">personal injury insurance</span>
+<b>नेपाली</b><span class="ne2">상해보험: दुर्घटना वा चोटपटक लाग्दा क्षतिपूर्ति पाउनका लागि गरिने व्यक्तिगत चोट बीमा।</span></div></div><div class="word"><button class="spk" onclick="speak('외국인 근로자 전용 보험')">🔊</button>
+<span class="num">33</span> <b>외국인 근로자 전용 보험</b>
+<div class="en">Insurance Exclusive to Foreign Workers</div><div class="ne">विदेशी कामदारका लागि मात्र बीमा</div>
+<div class="def"><b>한국어</b><span class="ko">외국인 근로자 전용 보험</span>
+<b>English</b><span class="en2">외국인 근로자 전용 보험 means Insurance Exclusive to Foreign Workers.</span>
+<b>नेपाली</b><span class="ne2">외국인 근로자 전용 보험: विदेशी कामदारहरूका लागि मात्र विशेष रूपमा तयार पारिएको बीमा योजना।</span></div></div><div class="word"><button class="spk" onclick="speak('일시금')">🔊</button>
+<span class="num">34</span> <b>일시금</b>
+<div class="en">lump sum</div><div class="ne">एकमुष्ट रकम</div>
+<div class="def"><b>한국어</b><span class="ko">일시금</span>
+<b>English</b><span class="en2">lump sum</span>
+<b>नेपाली</b><span class="ne2">일시금: विभिन्न किस्तामा नभई एकै पटकमा दिने वा लिने एकमुष्ट रकम।</span></div></div><div class="word"><button class="spk" onclick="speak('진단서')">🔊</button>
+<span class="num">35</span> <b>진단서</b>
+<div class="en">medical certificate</div><div class="ne">चिकित्सा प्रमाणपत्र</div>
+<div class="def"><b>한국어</b><span class="ko">의사가 환자를 검사하여 건강 상태를 판단한 결과를 적은 증명서. 예: 지수는 의사에게서 긍정적인 진단서를 받았다.</span>
+<b>English</b><span class="en2">A certificate giving details of a patient&#x27;s health after a doctor examines him/her. </span>
+<b>नेपाली</b><span class="ne2">진단서: डाक्टरले बिरामीको परीक्षण गरेपछि स्वास्थ्य अवस्थाको विवरण दिने आधिकारिक प्रमाणपत्र।</span></div></div><div class="word"><button class="spk" onclick="speak('보험 약정')">🔊</button>
+<span class="num">36</span> <b>보험 약정</b>
+<div class="en">insurance contract</div><div class="ne">बीमा सम्झौता</div>
+<div class="def"><b>한국어</b><span class="ko">보험 약정</span>
+<b>English</b><span class="en2">insurance contract</span>
+<b>नेपाली</b><span class="ne2">보험 약정: बीमा कम्पनी र बीमित व्यक्तिबीच हुने नियम र सर्तहरूको बीमा सम्झौता।</span></div></div><div class="word"><button class="spk" onclick="speak('부담없다')">🔊</button>
+<span class="num">37</span> <b>부담없다</b>
+<div class="en">to be burden-free</div><div class="ne">भारमुक्त हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">부담없다</span>
+<b>English</b><span class="en2">To be burden-free</span>
+<b>नेपाली</b><span class="ne2">부담없다: आर्थिक वा मानसिक रूपमा कुनै पनि किसिमको भार वा चिन्ता नहुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('체결하다')">🔊</button>
+<span class="num">38</span> <b>체결하다</b>
+<div class="en">to conclude</div><div class="ne">सम्झौता गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">계약이나 조약 등을 맺다.</span>
+<b>English</b><span class="en2">To settle a contract, treaty, etc.</span>
+<b>नेपाली</b><span class="ne2">체결하다: बाँध्नु/कस्नु; कुनै पनि वस्तु वा संरचनाका भागहरूलाई एकआपसमा बलियोसँग जोड्ने वा कस्ने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('사고 입증 서류')">🔊</button>
+<span class="num">39</span> <b>사고 입증 서류</b>
+<div class="en">accident proof document</div><div class="ne">दुर्घटना प्रमाण कागजात</div>
+<div class="def"><b>한국어</b><span class="ko">사고 입증 서류</span>
+<b>English</b><span class="en2">accident proof document</span>
+<b>नेपाली</b><span class="ne2">사고 입증 서류: दुर्घटना भएको घटनालाई प्रमाणित गर्न पेश गरिने आवश्यक प्रमाण कागजात।</span></div></div><div class="word"><button class="spk" onclick="speak('출국예정사실 확인서')">🔊</button>
+<span class="num">40</span> <b>출국예정사실 확인서</b>
+<div class="en">certificate of expected departure</div><div class="ne">अपेक्षित प्रस्थान प्रमाणपत्र</div>
+<div class="def"><b>한국어</b><span class="ko">출국예정사실 확인서</span>
+<b>English</b><span class="en2">certificate of expected departure</span>
+<b>नेपाली</b><span class="ne2">출국예정사실 확인서: विदेश वा आफ्नै देश फर्कन लागेको कुरालाई पुष्टि गर्ने अपेक्षित प्रस्थान प्रमाणपत्र।</span></div></div></div></div>
+<button class="gear" onclick="document.getElementById('set').showModal()">⚙</button>
+<dialog id="set"><h3>Settings · सेटिङ</h3>
+<label><input type="checkbox" checked onchange="toggle('.ne',this.checked)"> Show meaning</label>
+<label><input type="checkbox" checked onchange="toggle('.en',this.checked)"> Show English</label>
+<label><input type="checkbox" checked onchange="toggle('.def',this.checked)"> Show details</label>
+<p>Text size <button onclick="ts(-10)">A−</button> <span id="tsp">100%</span> <button onclick="ts(10)">A+</button></p>
+<p>가나다 abc कखग</p><button onclick="location.reload()">Reset</button>
+<button onclick="document.getElementById('set').close()">Close</button></dialog>
+<script>
+function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}
+function toggle(sel,show){document.querySelectorAll(sel).forEach(e=>e.style.display=show?'':'none');}
+let size=100;function ts(d){size+=d;document.getElementById('tsp').textContent=size+'%';document.querySelector('.wordgrid').style.fontSize=size+'%';}
+document.getElementById('q').addEventListener('input',e=>{let n=0;document.querySelectorAll('.word').forEach(r=>{const ok=r.textContent.toLowerCase().includes(e.target.value.toLowerCase());r.style.display=ok?'block':'none';if(ok)n++;});document.getElementById('found').textContent=e.target.value?n+' found':'';});
+</script><footer>HangulMate · Korean · English · नेपाली</footer></body></html>

@@ -1,0 +1,297 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>chapter 38 어휘 · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word>b{font-size:28px}.word .en{color:#475569}.word .ne{color:#9f1239;font-weight:700}
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.crumb{color:#64748b;margin:18px 0}.crumb a{color:#312e81;font-weight:700;text-decoration:none}
+.head{display:flex;gap:18px;align-items:center}.tileword{background:#e0f2fe;color:#0369a1;font-size:30px;font-weight:900;border-radius:20px;padding:22px}
+.head h1{font-size:42px;margin:0}.head p{color:#64748b;margin:4px 0}
+.searchwrap{display:flex;gap:14px;align-items:center}.searchwrap input{max-width:560px}
+.word{position:relative}.word .spk{position:absolute;top:18px;right:18px;background:#ede9fe;border:0;border-radius:12px;padding:10px 12px;cursor:pointer}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;line-height:1.65;align-items:start}
+.def b{font-size:13px}.def .ko{color:#0f172a}.def .en2{color:#475569}.def .ne2{color:#9f1239}
+.gear{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:#4c1d95;color:#fff;border:0;font-size:26px;cursor:pointer;z-index:20}
+dialog{border:0;border-radius:22px;padding:28px;max-width:420px;width:90%}dialog label{display:block;margin:12px 0;font-weight:700}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="wrap"><div class="crumb"><a href="aahuie.html">Aahuie</a> / <a href="aahuie-book.html">book 어휘</a> / chapter 38</div>
+<div class="head"><div class="tileword">단어</div><div><h1>chapter 38</h1><p>46 words · ⚙ for meaning and text size</p></div></div>
+
+<div class="searchwrap"><input class="search" id="q" placeholder="Search Korean, English or Nepali"><span id="found"></span></div>
+<div class="wordgrid"><div class="word"><button class="spk" onclick="speak('플라이어')">🔊</button>
+<span class="num">1</span> <b>플라이어</b>
+<div class="en">pliers</div><div class="ne">प्लायर्स</div>
+<div class="def"><b>한국어</b><span class="ko">플라이어</span>
+<b>English</b><span class="en2">pliers</span>
+<b>नेपाली</b><span class="ne2">플라이어 | प्लायर्स | तार काट्न, बटार्न वा वस्तुहरू समात्न प्रयोग गरिने एक प्रकारको औजार।</span></div></div><div class="word"><button class="spk" onclick="speak('롱 노즈 플라이어')">🔊</button>
+<span class="num">2</span> <b>롱 노즈 플라이어</b>
+<div class="en">long-nosed pliers</div><div class="ne">लामो नाके प्लायर्स</div>
+<div class="def"><b>한국어</b><span class="ko">롱 노즈 플라이어</span>
+<b>English</b><span class="en2">long-nosed pliers</span>
+<b>नेपाली</b><span class="ne2">롱 노즈 플라이어 | लामो नाके प्लायर्स | अगाडिको भाग लामो र तिखो भएको प्लायर्स, जुन साँघुरो ठाउँमा काम गर्न प्रयोग गरिन्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('펜치')">🔊</button>
+<span class="num">3</span> <b>펜치</b>
+<div class="en">pincers</div><div class="ne">पिन्चर (चिम्टा)</div>
+<div class="def"><b>한국어</b><span class="ko">손에 쥐고 철사를 끊거나 구부리거나 하는 데에 쓰는 도구.</span>
+<b>English</b><span class="en2">An hand tool used to cut or bend steel wires.</span>
+<b>नेपाली</b><span class="ne2">펜치 | पिन्चर (चिम्टा) | फलामका तारहरू काट्न वा बटार्न प्रयोग गरिने हातले चलाउने औजार।</span></div></div><div class="word"><button class="spk" onclick="speak('니퍼')">🔊</button>
+<span class="num">4</span> <b>니퍼</b>
+<div class="en">nippers</div><div class="ne">निपर</div>
+<div class="def"><b>한국어</b><span class="ko">니퍼</span>
+<b>English</b><span class="en2">nippers</span>
+<b>नेपाली</b><span class="ne2">니퍼 | निपर | तार वा साना धातुका टुक्राहरू काट्नका लागि विशेष रूपमा बनाइएको औजार।</span></div></div><div class="word"><button class="spk" onclick="speak('스패너')">🔊</button>
+<span class="num">5</span> <b>스패너</b>
+<div class="en">wrench</div><div class="ne">रिन्च (स्प्यानर)</div>
+<div class="def"><b>한국어</b><span class="ko">스패너</span>
+<b>English</b><span class="en2">spanner</span>
+<b>नेपाली</b><span class="ne2">스패너 | रिन्च (स्प्यानर) | नट र बोल्टलाई कस्न वा खोल्न प्रयोग गरिने औजार।</span></div></div><div class="word"><button class="spk" onclick="speak('멍키 스패너')">🔊</button>
+<span class="num">6</span> <b>멍키 스패너</b>
+<div class="en">adjustable wrench</div><div class="ne">मिलाउन मिल्ने रिन्च</div>
+<div class="def"><b>한국어</b><span class="ko">멍키 스패너</span>
+<b>English</b><span class="en2">adjustable wrench</span>
+<b>नेपाली</b><span class="ne2">멍키 스패너 | मिलाउन मिल्ने रिन्च | नटको आकार अनुसार मुखको चौडाइ घटाउन वा बढाउन मिल्ने रिन्च।</span></div></div><div class="word"><button class="spk" onclick="speak('토크 렌치')">🔊</button>
+<span class="num">7</span> <b>토크 렌치</b>
+<div class="en">torque wrench</div><div class="ne">टर्क रिन्च</div>
+<div class="def"><b>한국어</b><span class="ko">토크 렌치</span>
+<b>English</b><span class="en2">torque wrench</span>
+<b>नेपाली</b><span class="ne2">토크 렌치 | टर्क रिन्च | नट वा बोल्टलाई तोकिएको निश्चित बल (टर्क) मा कस्न प्रयोग गरिने औजार।</span></div></div><div class="word"><button class="spk" onclick="speak('육각 렌치')">🔊</button>
+<span class="num">8</span> <b>육각 렌치</b>
+<div class="en">hex key</div><div class="ne">हेक्स कुञ्जी</div>
+<div class="def"><b>한국어</b><span class="ko">육각 렌치</span>
+<b>English</b><span class="en2">hex key</span>
+<b>नेपाली</b><span class="ne2">육각 렌치 | हेक्स कुञ्जी | छ कुने (हेक्सागोनल) प्वाल भएको बोल्ट खोल्न वा कस्न प्रयोग गरिने &#x27;L&#x27; आकारको औजार।</span></div></div><div class="word"><button class="spk" onclick="speak('파이프 렌치')">🔊</button>
+<span class="num">9</span> <b>파이프 렌치</b>
+<div class="en">pipe wrench</div><div class="ne">पाइप रिन्च</div>
+<div class="def"><b>한국어</b><span class="ko">파이프 렌치</span>
+<b>English</b><span class="en2">pipe wrench</span>
+<b>नेपाली</b><span class="ne2">파이프 렌치 | पाइप रिन्च | पाइप वा गोलो आकारका वस्तुहरूलाई समातेर घुमाउन प्रयोग गरिने बलियो औजार।</span></div></div><div class="word"><button class="spk" onclick="speak('볼트')">🔊</button>
+<span class="num">10</span> <b>볼트</b>
+<div class="en">bolt</div><div class="ne">बोल्ट</div>
+<div class="def"><b>한국어</b><span class="ko">볼트</span>
+<b>English</b><span class="en2">A screw with a hexagonal or square head, which is used to fasten two things together.</span>
+<b>नेपाली</b><span class="ne2">볼트 | बोल्ट | दुईवटा वस्तुहरूलाई जोड्न प्रयोग गरिने छ कुने वा चार कुने टाउको भएको फलामे किला।</span></div></div><div class="word"><button class="spk" onclick="speak('너트')">🔊</button>
+<span class="num">11</span> <b>너트</b>
+<div class="en">nut</div><div class="ne">नट</div>
+<div class="def"><b>한국어</b><span class="ko">볼트에 끼워서 기계 부품 등을 고정시키는 데 쓰는 쇠로 만든 도구.</span>
+<b>English</b><span class="en2">An iron implement used with a bolt, to join machine parts, etc.</span>
+<b>नेपाली</b><span class="ne2">너트 | नट | बोल्टसँग मिलाएर मेसिनका पार्टपुर्जाहरू जोड्न प्रयोग गरिने बीचमा प्वाल भएको फलामे वस्तु।</span></div></div><div class="word"><button class="spk" onclick="speak('나사못')">🔊</button>
+<span class="num">12</span> <b>나사못</b>
+<div class="en">screw</div><div class="ne">स्क्रु</div>
+<div class="def"><b>한국어</b><span class="ko">못 표면에는 나선형으로 빙빙 돌아가며 홈이 나 있고, 못 머리에는 드라이버로 돌려 박을 수 있도록 홈이 나 있는 못.</span>
+<b>English</b><span class="en2">A nail with a spiral thread on its shaft, and whose head has a nick in it for a screw-driver to use.  </span>
+<b>नेपाली</b><span class="ne2">나사못 | स्क्रु | घुमाउरो चुरा भएको किला, जसलाई स्क्रु-ड्राइभरको सहायताले काठ वा अन्य वस्तुमा गाडिन्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('조이다')">🔊</button>
+<span class="num">13</span> <b>조이다</b>
+<div class="en">to tighten</div><div class="ne">कस्नु</div>
+<div class="def"><b>한국어</b><span class="ko">하루 종일 허리가 조이는 치마를 입고 있었더니 소화가 잘 안 된다.</span>
+<b>English</b><span class="en2">To twist or pull something loose or lax to become firm or tightened, or to become that way. For an occupied space or place to become smaller, or to become that way.</span>
+<b>नेपाली</b><span class="ne2">조이다 | कस्नु | खुकुलो भएको वस्तुलाई घुमाएर वा तानेर बलियो बनाउनु, वा कुनै ठाउँलाई साँघुरो बनाउनु।</span></div></div><div class="word"><button class="spk" onclick="speak('풀다')">🔊</button>
+<span class="num">14</span> <b>풀다</b>
+<div class="en">to loosen</div><div class="ne">खुकुलो पार्नु</div>
+<div class="def"><b>한국어</b><span class="ko">매이거나 묶이거나 얽힌 것을 원래의 상태로 되게 하다. 예: 김 형사는 밥을 먹을 동안에 죄인들의 수갑을 잠시 풀어 주었다.</span>
+<b>English</b><span class="en2">To return what has been tied, bound, or twisted back to its original state.</span>
+<b>नेपाली</b><span class="ne2">풀다 | खुकुलो पार्नु | बाँधिएको, गाँठो परेको वा बटारिएको वस्तुलाई फुकालेर पहिलेकै अवस्थामा ल्याउनु।</span></div></div><div class="word"><button class="spk" onclick="speak('상태')">🔊</button>
+<span class="num">15</span> <b>상태</b>
+<div class="en">condition</div><div class="ne">अवस्था</div>
+<div class="def"><b>한국어</b><span class="ko">할머니의 건강 상태가 호전되어서 퇴원하실 수 있게 되었다.</span>
+<b>English</b><span class="en2">The look or situation of an object or phenomenon.</span>
+<b>नेपाली</b><span class="ne2">상태 | अवस्था | कुनै वस्तु वा घटनाको वर्तमान स्वरूप, स्थिति वा हालको अवस्था।</span></div></div><div class="word"><button class="spk" onclick="speak('확인하다')">🔊</button>
+<span class="num">16</span> <b>확인하다</b>
+<div class="en">to confirm</div><div class="ne">पुष्टि गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">확인하다</span>
+<b>English</b><span class="en2">To confirm Corroborate</span>
+<b>नेपाली</b><span class="ne2">확인하다 | पुष्टि गर्नु | कुनै कुरा सही छ वा छैन भनी जाँच्नु वा पक्का गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('조립하다')">🔊</button>
+<span class="num">17</span> <b>조립하다</b>
+<div class="en">to assemble</div><div class="ne">जोड्नु</div>
+<div class="def"><b>한국어</b><span class="ko">여러 부품을 일정한 방식으로 짜 맞추어 하나의 물건으로 만들다.</span>
+<b>English</b><span class="en2">To put together components in a certain way to make them into a single item.</span>
+<b>नेपाली</b><span class="ne2">조립하다 | जोड्नु | विभिन्न भाग वा टुक्राहरूलाई मिलाएर एउटा पूर्ण वस्तु तयार पार्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('단단하다')">🔊</button>
+<span class="num">18</span> <b>단단하다</b>
+<div class="en">to be solid</div><div class="ne">बलियो हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">사물이 어떤 힘에 의해 모양이 변하지 않을 정도로 딱딱하다. 예: 단단한 유리는 떨어져도 잘 깨어지지 않는다.</span>
+<b>English</b><span class="en2">An object being hard enough not to be changed by a certain force.</span>
+<b>नेपाली</b><span class="ne2">단단하다 | बलियो हुनु | कुनै वस्तु बाह्य बलले सजिलै नबदलिने गरी कडा वा मजबुत हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('파손되다')">🔊</button>
+<span class="num">19</span> <b>파손되다</b>
+<div class="en">to be damaged</div><div class="ne">क्षति हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">깨어져 못 쓰게 되다.</span>
+<b>English</b><span class="en2">For something to be broken and become useless.</span>
+<b>नेपाली</b><span class="ne2">파손되다: कुनै वस्तु भाँचिएर वा बिग्रिएर काम न लाग्ने अवस्थामा हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('느슨하다')">🔊</button>
+<span class="num">20</span> <b>느슨하다</b>
+<div class="en">to be loose</div><div class="ne">खुकुलो हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">잡아매거나 묶은 끈, 매듭 등이 살짝 풀어져 헐겁다. 예: 아버지는 느슨하게 풀린 허리띠를 꽉 조여 매셨다.</span>
+<b>English</b><span class="en2">Being in a loose state because a tied string, knot, etc., has come slightly undone.</span>
+<b>नेपाली</b><span class="ne2">느슨하다: बाँधिएको डोरी वा गाँठो अलि फुटेर खुकुलो अवस्थामा हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('고정하다')">🔊</button>
+<span class="num">21</span> <b>고정하다</b>
+<div class="en">to make something fixed</div><div class="ne">स्थिर गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">한번 정한 내용을 변경하지 않다.</span>
+<b>English</b><span class="en2">Not to change something once decided.</span>
+<b>नेपाली</b><span class="ne2">고정하다: एक पटक निर्णय गरिसकेको कुरालाई फेरि परिवर्तन नगर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('조절하다')">🔊</button>
+<span class="num">22</span> <b>조절하다</b>
+<div class="en">to control</div><div class="ne">नियन्त्रण/मिलाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">조절하다</span>
+<b>English</b><span class="en2">To regulate Tune</span>
+<b>नेपाली</b><span class="ne2">조절하다: कुनै कुरालाई मिलाउनु, नियन्त्रण गर्नु वा सन्तुलनमा ल्याउनु।</span></div></div><div class="word"><button class="spk" onclick="speak('철사')">🔊</button>
+<span class="num">23</span> <b>철사</b>
+<div class="en">wire</div><div class="ne">तार</div>
+<div class="def"><b>한국어</b><span class="ko">쇠로 만든 가는 줄.</span>
+<b>English</b><span class="en2">A slender strand of metal.</span>
+<b>नेपाली</b><span class="ne2">철사: धातुको पातलो तार।</span></div></div><div class="word"><button class="spk" onclick="speak('힘')">🔊</button>
+<span class="num">24</span> <b>힘</b>
+<div class="en">strength</div><div class="ne">बल</div>
+<div class="def"><b>한국어</b><span class="ko">사람이나 동물이 스스로 움직이거나 다른 사물을 움직이게 하는 근육 작용. 예: 우리 형은 팔 힘이 세서 어떤 무거운 물건도 잘 들어 올린다.</span>
+<b>English</b><span class="en2">The force of muscles with which a person or an animal moves or which makes something move.</span>
+<b>नेपाली</b><span class="ne2">힘: मानिस वा जनावरले कुनै वस्तुलाई चलाउन वा चल्न प्रयोग गर्ने मांसपेशीहरूको शक्ति।</span></div></div><div class="word"><button class="spk" onclick="speak('분해하다')">🔊</button>
+<span class="num">25</span> <b>분해하다</b>
+<div class="en">to disassemble</div><div class="ne">खोल्नु (छुट्याउनु)</div>
+<div class="def"><b>한국어</b><span class="ko">여러 부분으로 이루어진 것을 그 부분이나 성분으로 따로따로 나누다.</span>
+<b>English</b><span class="en2">To separate something comprised of several parts into those parts.</span>
+<b>नेपाली</b><span class="ne2">분해하다: धेरै भागहरू मिलेर बनेको कुनै वस्तुलाई ती छुट्टाछुट्टै भागहरूमा छुट्याउनु।</span></div></div><div class="word"><button class="spk" onclick="speak('일자 드라이버')">🔊</button>
+<span class="num">26</span> <b>일자 드라이버</b>
+<div class="en">flat-head screwdriver</div><div class="ne">सिधा स्क्रुड्राइभर</div>
+<div class="def"><b>한국어</b><span class="ko">일자 드라이버</span>
+<b>English</b><span class="en2">flat-head screwdriver</span>
+<b>नेपाली</b><span class="ne2">일자 드라이버: तेसो वा सिधा मुख भएको स्क्रू कसेर वा खोलेर काम गर्ने औजार।</span></div></div><div class="word"><button class="spk" onclick="speak('십자드라이버')">🔊</button>
+<span class="num">27</span> <b>십자드라이버</b>
+<div class="en">phillips screwdriver</div><div class="ne">क्रस स्क्रुड्राइभर</div>
+<div class="def"><b>한국어</b><span class="ko">나사를 조이거나 빼는 데 쓰는, 끝이 십자(十) 모양으로 생긴 연장.</span>
+<b>English</b><span class="en2">An implement whose end looks like a cross, used to tighten or loosen a screw.</span>
+<b>नेपाली</b><span class="ne2">십자드라이버: टुप्पो क्रस (+) आकारको जस्तो देखिने, स्क्रू कस्न वा खोल्न प्रयोग गरिने औजार।</span></div></div><div class="word"><button class="spk" onclick="speak('베어링')">🔊</button>
+<span class="num">28</span> <b>베어링</b>
+<div class="en">bearings</div><div class="ne">बेयरिङ</div>
+<div class="def"><b>한국어</b><span class="ko">베어링</span>
+<b>English</b><span class="en2">bearing</span>
+<b>नेपाली</b><span class="ne2">베어링: घुम्ने भागलाई सजिलैसँग चलाउन र घर्षण कम गर्न मद्दत गर्ने मेसिनको भाग (बेयरिङ)।</span></div></div><div class="word"><button class="spk" onclick="speak('기어')">🔊</button>
+<span class="num">29</span> <b>기어</b>
+<div class="en">gear</div><div class="ne">गियर</div>
+<div class="def"><b>한국어</b><span class="ko">자동차나 기계 등의 속도나 운동 방향을 바꾸는 장치.</span>
+<b>English</b><span class="en2">A device that changes the speed or direction of a car or machine.</span>
+<b>नेपाली</b><span class="ne2">기어: गाडी वा मेसिनको गति वा दिशा परिवर्तन गर्ने यन्त्र।</span></div></div><div class="word"><button class="spk" onclick="speak('코일 스프링')">🔊</button>
+<span class="num">30</span> <b>코일 스프링</b>
+<div class="en">coil spring</div><div class="ne">क्वाइल स्प्रिङ</div>
+<div class="def"><b>한국어</b><span class="ko">코일 스프링</span>
+<b>English</b><span class="en2">coil spring</span>
+<b>नेपाली</b><span class="ne2">코일 스프링: σ-आकारमा बेरिएको वा कुण्डल गरिएको छरिएको शक्तिलाई थाम्न वा फर्काउन प्रयोग हुने स्प्रिङ।</span></div></div><div class="word"><button class="spk" onclick="speak('풀러')">🔊</button>
+<span class="num">31</span> <b>풀러</b>
+<div class="en">puller</div><div class="ne">पुलर</div>
+<div class="def"><b>한국어</b><span class="ko">풀러</span>
+<b>English</b><span class="en2">Puller</span>
+<b>नेपाली</b><span class="ne2">풀러: मेसिनका पार्टपुर्जा वा बेयरिङलाई सुरक्षित रूपमा बाहिर निकाल्न प्रयोग गरिने औजार (पुलर)।</span></div></div><div class="word"><button class="spk" onclick="speak('수준기')">🔊</button>
+<span class="num">32</span> <b>수준기</b>
+<div class="en">level instrument</div><div class="ne">लेभल नाप्ने यन्त्र</div>
+<div class="def"><b>한국어</b><span class="ko">수준기</span>
+<b>English</b><span class="en2">Level instrument</span>
+<b>नेपाली</b><span class="ne2">수수준기: सतह वा जमिन तेसो वा समतल छ कि छैन भनेर जाँच्ने यन्त्र (लेभल नाप्ने यन्त्र)।</span></div></div><div class="word"><button class="spk" onclick="speak('육각형')">🔊</button>
+<span class="num">33</span> <b>육각형</b>
+<div class="en">hexagon</div><div class="ne">षट्भुज</div>
+<div class="def"><b>한국어</b><span class="ko">여섯 개의 선분으로 둘러싸인 평면 도형.</span>
+<b>English</b><span class="en2">A two-dimensional object whose rim consists of six line segments.</span>
+<b>नेपाली</b><span class="ne2">육각형: छ वटा रेखाखण्डहरूले घेरिएको द्विविधायुक्त (दुई आयाम भएको) समतल आकृतिको वस्तु।</span></div></div><div class="word"><button class="spk" onclick="speak('사각형')">🔊</button>
+<span class="num">34</span> <b>사각형</b>
+<div class="en">quadrilateral</div><div class="ne">चतुर्भुज</div>
+<div class="def"><b>한국어</b><span class="ko">네 개의 선분으로 둘러싸이고 네 개의 각이 있는 평면 도형. 예: 사각형 종이를 접으면 배나 비행기 모양도 만들 수 있다.</span>
+<b>English</b><span class="en2">A plane figure that has four line segments and four angles. </span>
+<b>नेपाली</b><span class="ne2">사각형: चारवटा रेखाखण्ड र चारवटा कोणहरू भएको समतल आकृति।</span></div></div><div class="word"><button class="spk" onclick="speak('원형')">🔊</button>
+<span class="num">35</span> <b>원형</b>
+<div class="en">circle</div><div class="ne">गोलो</div>
+<div class="def"><b>한국어</b><span class="ko">처음 생긴 대로의 모양이나 형태. 예: 뜻하지 않은 산불로 절의 원형이 손상되었다.</span>
+<b>English</b><span class="en2">The first shape or form of something.</span>
+<b>नेपाली</b><span class="ne2">원형: कुनै पनि कुराको सुरुवाती आकार वा रूप।</span></div></div><div class="word"><button class="spk" onclick="speak('마모되다')">🔊</button>
+<span class="num">36</span> <b>마모되다</b>
+<div class="en">to be worn down</div><div class="ne">खिइनु</div>
+<div class="def"><b>한국어</b><span class="ko">마찰이 일어난 부분이 닳아서 작아지거나 없어지다.</span>
+<b>English</b><span class="en2">For a part of something to get smaller or worn out after being repeatedly rubbed against something else.</span>
+<b>नेपाली</b><span class="ne2">마모되다: कुनै वस्तु अर्को वस्तुसँग निरन्तर घोटिएर त्यसको भाग खिइँदै वा सानो हुँदै जानु।</span></div></div><div class="word"><button class="spk" onclick="speak('교체하다')">🔊</button>
+<span class="num">37</span> <b>교체하다</b>
+<div class="en">to substitute</div><div class="ne">साट्नु</div>
+<div class="def"><b>한국어</b><span class="ko">특정한 역할을 하던 사람이나 사물, 제도 등을 다른 사람, 사물, 제도 등으로 바꾸다.</span>
+<b>English</b><span class="en2">To replace a person, object, system, etc., in a certain role with another person, object, system, etc.</span>
+<b>नेपाली</b><span class="ne2">교체하다: कुनै निश्चित भूमिकामा रहेको व्यक्ति, वस्तु वा प्रणालीलाई अर्को व्यक्ति, वस्तु वा प्रणालीद्वारा फेर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('생기다')">🔊</button>
+<span class="num">38</span> <b>생기다</b>
+<div class="en">to be formed</div><div class="ne">बन्नु</div>
+<div class="def"><b>한국어</b><span class="ko">초등학교가 집 앞에 새로 생겼다.</span>
+<b>English</b><span class="en2">For something that did not exist to come into existence. For something that was not owned by someone to come to be owned by him/her.</span>
+<b>नेपाली</b><span class="ne2">생기다: अस्तित्वमा नरहेको कुरा नयाँ रूपमा उत्पन्न हुनु, वा कोहीसँग नभएको कुरा प्राप्त हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('없어지다')">🔊</button>
+<span class="num">39</span> <b>없어지다</b>
+<div class="en">to disappear</div><div class="ne">हराउनु</div>
+<div class="def"><b>한국어</b><span class="ko">약을 먹고 푹 쉬었더니 몸살 기운이 서서히 없어졌다.</span>
+<b>English</b><span class="en2">For a certain thing, symptom, etc., to not appear anymore. For a person, object, phenomenon, etc., to not occupy or exist in a certain place or space anymore.</span>
+<b>नेपाली</b><span class="ne2">없어지다: कुनै वस्तु, लक्षण आदि अबदेखि नदेखिनु, वा कोही व्यक्ति, वस्तु वा घटना कुनै निश्चित ठाउँमा नरहनु।</span></div></div><div class="word"><button class="spk" onclick="speak('경사')">🔊</button>
+<span class="num">40</span> <b>경사</b>
+<div class="en">slope</div><div class="ne">भिरालो</div>
+<div class="def"><b>한국어</b><span class="ko">바닥이 평평하지 않고 기울어진 부분, 또는 그런 상태나 정도. 예: 내가 자주 가는 산은 경사가 완만해서 쉽게 오를 수 있다.</span>
+<b>English</b><span class="en2">An area where the ground is inclined, or the state or degree of being slanted.
+</span>
+<b>नेपाली</b><span class="ne2">경사: जमिनको सतह ढल्केको ठाउँ, वा ढल्किएको अवस्था वा डिग्री।</span></div></div><div class="word"><button class="spk" onclick="speak('해결')">🔊</button>
+<span class="num">41</span> <b>해결</b>
+<div class="en">solution</div><div class="ne">समाधान</div>
+<div class="def"><b>한국어</b><span class="ko">사건이나 문제, 일 등을 잘 처리해 끝을 냄. 예: 두 나라 사이에는 해결이 어려운 외교 문제가 걸려 있었다.</span>
+<b>English</b><span class="en2">An act of handling and finishing a case, problem, or task, etc., successfully. </span>
+<b>नेपाली</b><span class="ne2">해결: कुनै मामिला, समस्या वा कामलाई सफलतापूर्वक टुङ्ग्याउने वा गर्ने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('자석')">🔊</button>
+<span class="num">42</span> <b>자석</b>
+<div class="en">magnet</div><div class="ne">चुम्बक</div>
+<div class="def"><b>한국어</b><span class="ko">쇠붙이를 끌어당기는 힘을 띤 물체.</span>
+<b>English</b><span class="en2">An object that has the property of attracting iron.</span>
+<b>नेपाली</b><span class="ne2">자석: फलामलाई आफूतिर आकर्षित गर्ने गुण भएको वस्तु (चुम्बक)।</span></div></div><div class="word"><button class="spk" onclick="speak('가져오다')">🔊</button>
+<span class="num">43</span> <b>가져오다</b>
+<div class="en">to bring</div><div class="ne">ल्याउनु</div>
+<div class="def"><b>한국어</b><span class="ko">김 부장은 사원들에게 결제 서류를 자기에게 가져오라고 지시했다.</span>
+<b>English</b><span class="en2">To bring an object from one place to another place. To bring along an object.</span>
+<b>नेपाली</b><span class="ne2">가져오다: कुनै वस्तुलाई एक ठाउँबाट अर्को ठाउँमा बोकेर ल्याउनु, वा साथमा लिएर आउनु।</span></div></div><div class="word"><button class="spk" onclick="speak('평평하다')">🔊</button>
+<span class="num">44</span> <b>평평하다</b>
+<div class="en">to be flat</div><div class="ne">समतल हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">바닥이 고르고 넓게 퍼져 있다. 예: 경기를 앞둔 선수들은 운동장을 평평하게 골랐다.</span>
+<b>English</b><span class="en2">A floor being even and widely spread.</span>
+<b>नेपाली</b><span class="ne2">평평하다: समतल हुनु - भुइँ वा सतह खाल्डाखुल्डी नभई चारैतिर बराबर र फैलिएको हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('축')">🔊</button>
+<span class="num">45</span> <b>축</b>
+<div class="en">shaft</div><div class="ne">धुरा</div>
+<div class="def"><b>한국어</b><span class="ko">제사 때에 읽어 신령에게 알리는 글.</span>
+<b>English</b><span class="en2">A text offered and recited for a deity during the ancestral rites. </span>
+<b>नेपाली</b><span class="ne2">축: धुरा - पितृकार्य वा पूजाआजाको समयमा देवतालाई अर्पण गरिने र वाचन गरिने पाठ वा मन्त्र।</span></div></div><div class="word"><button class="spk" onclick="speak('돌아가다')">🔊</button>
+<span class="num">46</span> <b>돌아가다</b>
+<div class="en">to rotate</div><div class="ne">घुम्नु</div>
+<div class="def"><b>한국어</b><span class="ko">물체가 한 점을 중심으로 하여 원을 그리면서 움직이다. 예: 바람이 불자 창가에 세워 둔 바람개비가 돌아가기 시작했다.</span>
+<b>English</b><span class="en2">For an object to move in a circle around a point.</span>
+<b>नेपाली</b><span class="ne2">돌아가다: घुम्नु - कुनै वस्तु एउटा बिन्दुलाई केन्द्र मानेर त्यसको वरिपरि गोलाकार रूपमा गति गर्नु।</span></div></div></div></div>
+<button class="gear" onclick="document.getElementById('set').showModal()">⚙</button>
+<dialog id="set"><h3>Settings · सेटिङ</h3>
+<label><input type="checkbox" checked onchange="toggle('.ne',this.checked)"> Show meaning</label>
+<label><input type="checkbox" checked onchange="toggle('.en',this.checked)"> Show English</label>
+<label><input type="checkbox" checked onchange="toggle('.def',this.checked)"> Show details</label>
+<p>Text size <button onclick="ts(-10)">A−</button> <span id="tsp">100%</span> <button onclick="ts(10)">A+</button></p>
+<p>가나다 abc कखग</p><button onclick="location.reload()">Reset</button>
+<button onclick="document.getElementById('set').close()">Close</button></dialog>
+<script>
+function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}
+function toggle(sel,show){document.querySelectorAll(sel).forEach(e=>e.style.display=show?'':'none');}
+let size=100;function ts(d){size+=d;document.getElementById('tsp').textContent=size+'%';document.querySelector('.wordgrid').style.fontSize=size+'%';}
+document.getElementById('q').addEventListener('input',e=>{let n=0;document.querySelectorAll('.word').forEach(r=>{const ok=r.textContent.toLowerCase().includes(e.target.value.toLowerCase());r.style.display=ok?'block':'none';if(ok)n++;});document.getElementById('found').textContent=e.target.value?n+' found':'';});
+</script><footer>HangulMate · Korean · English · नेपाली</footer></body></html>

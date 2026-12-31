@@ -1,0 +1,256 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>chapter 18 어휘 · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word>b{font-size:28px}.word .en{color:#475569}.word .ne{color:#9f1239;font-weight:700}
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.crumb{color:#64748b;margin:18px 0}.crumb a{color:#312e81;font-weight:700;text-decoration:none}
+.head{display:flex;gap:18px;align-items:center}.tileword{background:#e0f2fe;color:#0369a1;font-size:30px;font-weight:900;border-radius:20px;padding:22px}
+.head h1{font-size:42px;margin:0}.head p{color:#64748b;margin:4px 0}
+.searchwrap{display:flex;gap:14px;align-items:center}.searchwrap input{max-width:560px}
+.word{position:relative}.word .spk{position:absolute;top:18px;right:18px;background:#ede9fe;border:0;border-radius:12px;padding:10px 12px;cursor:pointer}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;line-height:1.65;align-items:start}
+.def b{font-size:13px}.def .ko{color:#0f172a}.def .en2{color:#475569}.def .ne2{color:#9f1239}
+.gear{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:#4c1d95;color:#fff;border:0;font-size:26px;cursor:pointer;z-index:20}
+dialog{border:0;border-radius:22px;padding:28px;max-width:420px;width:90%}dialog label{display:block;margin:12px 0;font-weight:700}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="wrap"><div class="crumb"><a href="aahuie.html">Aahuie</a> / <a href="aahuie-book.html">book 어휘</a> / chapter 18</div>
+<div class="head"><div class="tileword">단어</div><div><h1>chapter 18</h1><p>38 words · ⚙ for meaning and text size</p></div></div>
+
+<div class="searchwrap"><input class="search" id="q" placeholder="Search Korean, English or Nepali"><span id="found"></span></div>
+<div class="wordgrid"><div class="word"><button class="spk" onclick="speak('실내')">🔊</button>
+<span class="num">1</span> <b>실내</b>
+<div class="en">indoors</div><div class="ne">घरभित्र</div>
+<div class="def"><b>한국어</b><span class="ko">방이나 건물 등의 안. 예: 여름철 실내 온도를 적절하게 유지해 주세요.</span>
+<b>English</b><span class="en2">The inside of a room, building, etc.</span>
+<b>नेपाली</b><span class="ne2">실내: कुनै पनि कोठा, घर वा ठूला भवनहरूको चार पर्खालभित्रको भित्री भाग।</span></div></div><div class="word"><button class="spk" onclick="speak('독서하다')">🔊</button>
+<span class="num">2</span> <b>독서하다</b>
+<div class="en">to read(books)</div><div class="ne">किताब पढ्नु</div>
+<div class="def"><b>한국어</b><span class="ko">책을 읽다.</span>
+<b>English</b><span class="en2">To read a book.</span>
+<b>नेपाली</b><span class="ne2">독서하다: ज्ञान आर्जन गर्ने वा आनन्द लिने उद्देश्यले कुनै पनि पुस्तक वा ग्रन्थहरू अध्ययन गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('외국어를 배우다')">🔊</button>
+<span class="num">3</span> <b>외국어를 배우다</b>
+<div class="en">to learn a foreign language</div><div class="ne">विदेशी भाषा सिक्नु</div>
+<div class="def"><b>한국어</b><span class="ko">외국어를 배우다</span>
+<b>English</b><span class="en2">to learn a foreign language</span>
+<b>नेपाली</b><span class="ne2">외국어를 배우다: आफ्नो देशको बाहेक अन्य कुनै पनि विदेशी राष्ट्रको भाषा सिक्ने वा अध्ययन गर्ने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('음악을 듣다')">🔊</button>
+<span class="num">4</span> <b>음악을 듣다</b>
+<div class="en">to listen to music</div><div class="ne">संगीत सुन्नु</div>
+<div class="def"><b>한국어</b><span class="ko">음악을 듣다</span>
+<b>English</b><span class="en2">to listen to music</span>
+<b>नेपाली</b><span class="ne2">음악을 듣다: विभिन्न किसिमका बाजागाजा र स्वरहरू मिलेर बनेका सुमधुर धुनहरू कानले सुन्ने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('노래하다')">🔊</button>
+<span class="num">5</span> <b>노래하다</b>
+<div class="en">to sing</div><div class="ne">गीत गाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">노래하다</span>
+<b>English</b><span class="en2">to sing</span>
+<b>नेपाली</b><span class="ne2">노래하다: मुखबाट विभिन्न लय र ताल मिलाएर सुरीलो आवाजमा गीत गाउने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('영화를 보다')">🔊</button>
+<span class="num">6</span> <b>영화를 보다</b>
+<div class="en">to watch movies</div><div class="ne">फिल्म हेर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">영화를 보다</span>
+<b>English</b><span class="en2">to watch movies</span>
+<b>नेपाली</b><span class="ne2">영화를 보다: ठूला पर्दा वा स्क्रिनमा देखाइने चलचित्र वा कथाहरू मनोरञ्जनका लागि हेर्ने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('그림을 그리다')">🔊</button>
+<span class="num">7</span> <b>그림을 그리다</b>
+<div class="en">to draw</div><div class="ne">चित्र कोर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">그림을 그리다</span>
+<b>English</b><span class="en2">to draw</span>
+<b>नेपाली</b><span class="ne2">그림을 그리다: कागत वा क्यानभासमा रङ, पेन्सिल वा ब्रसको प्रयोग गरेर विभिन्न आकृतिहरू उतार्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('기타를 치다')">🔊</button>
+<span class="num">8</span> <b>기타를 치다</b>
+<div class="en">to play the guitar</div><div class="ne">गिटार बजाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">기타를 치다</span>
+<b>English</b><span class="en2">to play the guitar</span>
+<b>नेपाली</b><span class="ne2">기타를 치다: तार भएको सङ्गीत यन्त्र गिटारलाई हातले औँलाहरू चलाएर विभिन्न धुनहरू निकाल्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('피아노를 치다')">🔊</button>
+<span class="num">9</span> <b>피아노를 치다</b>
+<div class="en">to play the piano</div><div class="ne">पियानो बजाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">피아노를 치다</span>
+<b>English</b><span class="en2">to play the piano</span>
+<b>नेपाली</b><span class="ne2">피아노를 치다: किबोर्ड भएका कालो र सेतो चाबीहरू थिचेर पियानो नामक बाजा बजाउने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('춤을 추다')">🔊</button>
+<span class="num">10</span> <b>춤을 추다</b>
+<div class="en">to dance</div><div class="ne">नाच्नु</div>
+<div class="def"><b>한국어</b><span class="ko">춤을 추다</span>
+<b>English</b><span class="en2">to dance</span>
+<b>नेपाली</b><span class="ne2">춤을 추다: सङ्गीतको ताल र लय अनुसार शरीरका विभिन्न अङ्गहरूलाई मिलाएर छमछम नाच्ने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('실외')">🔊</button>
+<span class="num">11</span> <b>실외</b>
+<div class="en">outdoors</div><div class="ne">बाहिर</div>
+<div class="def"><b>한국어</b><span class="ko">방이나 건물 등의 밖. 예: 아이들은 햇살이 가득한 실외에서 공놀이를 하였다.</span>
+<b>English</b><span class="en2">The outside of a room, building, etc.</span>
+<b>नेपाली</b><span class="ne2">실외: कुनै पनि कोठा, भवन वा चार पर्खालभित्रको घेराभन्दा बाहिर खुला ठाउँ हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('낚시하다')">🔊</button>
+<span class="num">12</span> <b>낚시하다</b>
+<div class="en">to fish</div><div class="ne">माछा मार्नु</div>
+<div class="def"><b>한국어</b><span class="ko">물고기를 낚는 데 쓰는 도구를 사용해 물고기를 잡다.</span>
+<b>English</b><span class="en2">To catch fish by using a tool for fishing.</span>
+<b>नेपाली</b><span class="ne2">낚시하다: विभिन्न औजार वा बल्छिको प्रयोग गरेर पानीमा रहेका माछा पक्रने वा मार्ने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('여행하다')">🔊</button>
+<span class="num">13</span> <b>여행하다</b>
+<div class="en">to travel</div><div class="ne">भ्रमण गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">집을 떠나 다른 지방이나 나라를 두루 구경하며 다니다.</span>
+<b>English</b><span class="en2">To leave home and travel around other regions or countries.</span>
+<b>नेपाली</b><span class="ne2">여행하다: आफ्नो घर वा स्थायी बसोबासबाट टाढा गएर अन्य नयाँ ठाउँ वा देशहरूको भ्रमण गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('등산하다')">🔊</button>
+<span class="num">14</span> <b>등산하다</b>
+<div class="en">to hike</div><div class="ne">पहाड चढ्नु</div>
+<div class="def"><b>한국어</b><span class="ko">운동이나 놀이 등의 목적으로 산에 올라가다.</span>
+<b>English</b><span class="en2">To climb a mountain with the purpose of exercising, amusement, etc.</span>
+<b>नेपाली</b><span class="ne2">등산하다: स्वास्थ्यका लागि व्यायाम गर्ने वा रमाइलो गर्ने उद्देश्यले कुनै पहाडको टाकुरामा उक्लिने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('사진을 찍다')">🔊</button>
+<span class="num">15</span> <b>사진을 찍다</b>
+<div class="en">to take photos</div><div class="ne">तस्बिर खिच्नु</div>
+<div class="def"><b>한국어</b><span class="ko">사진을 찍다</span>
+<b>English</b><span class="en2">to take photos</span>
+<b>नेपाली</b><span class="ne2">사진을 찍다: क्यामेरा वा मोबाइलको लेन्स प्रयोग गरेर कुनै पनि दृश्य वा व्यक्तिको तस्बिर कैद गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('운동 경기를 보다')">🔊</button>
+<span class="num">16</span> <b>운동 경기를 보다</b>
+<div class="en">to watch sports</div><div class="ne">खेलकुद हेर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">운동 경기를 보다</span>
+<b>English</b><span class="en2">to watch sports</span>
+<b>नेपाली</b><span class="ne2">운동 경기를 보다: विभिन्न प्रकारका शारीरिक खेलकुद प्रतियोगिताहरू प्रत्यक्ष वा अप्रत्यक्ष रूपमा हेर्ने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('콘서트를 보다')">🔊</button>
+<span class="num">17</span> <b>콘서트를 보다</b>
+<div class="en">to go to concerts</div><div class="ne">कन्सर्ट हेर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">콘서트를 보다</span>
+<b>English</b><span class="en2">to go to concerts</span>
+<b>नेपाली</b><span class="ne2">콘서트를 보다: सङ्गीतकार वा गायकहरूको सांगीतिक प्रस्तुति हेर्न तथा सुन्न कन्सर्टमा जाने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('힘들다')">🔊</button>
+<span class="num">18</span> <b>힘들다</b>
+<div class="en">to be difficult</div><div class="ne">गाह्रो हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">지수는 너무 오래 걸어서 힘들다고 투덜댔다.</span>
+<b>English</b><span class="en2">Requiring much power or effort. Difficult or tough to do a certain act.</span>
+<b>नेपाली</b><span class="ne2">힘들다: धेरै शक्ति वा प्रयास आवश्यक पर्ने। कुनै निश्चित काम गर्न गाह्रो वा कठिन हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('살다')">🔊</button>
+<span class="num">19</span> <b>살다</b>
+<div class="en">to live</div><div class="ne">बस्नु</div>
+<div class="def"><b>한국어</b><span class="ko">생명을 지니고 있다. 예: 그들은 건강하게 오래오래 살았다.</span>
+<b>English</b><span class="en2">To be alive.</span>
+<b>नेपाली</b><span class="ne2">살다: जीवित रहनु वा जीवन बिताउनु।</span></div></div><div class="word"><button class="spk" onclick="speak('자주')">🔊</button>
+<span class="num">20</span> <b>자주</b>
+<div class="en">often</div><div class="ne">प्रायः</div>
+<div class="def"><b>한국어</b><span class="ko">같은 일이 되풀이되는 간격이 짧게. 예: 우리 할아버지는 전통적이고 한국적인 것을 좋아하시기 때문에 자주 한복을 입으신다.</span>
+<b>English</b><span class="en2">In the state of something being repeated at short intervals.</span>
+<b>नेपाली</b><span class="ne2">자주: छोटो अन्तरालमा कुनै कुरा बारम्बार दोвоर्‍याइने अवस्थामा।</span></div></div><div class="word"><button class="spk" onclick="speak('인터넷')">🔊</button>
+<span class="num">21</span> <b>인터넷</b>
+<div class="en">internet</div><div class="ne">इन्टरनेट</div>
+<div class="def"><b>한국어</b><span class="ko">전 세계의 컴퓨터가 서로 정보를 교환할 수 있도록 연결된 하나의 거대한 컴퓨터 통신망. 예: 나는 인터넷으로 버스 노선과 시간표를 알아보았다.</span>
+<b>English</b><span class="en2">A single, large computer network that connects computers around the world to allow them to exchange information. </span>
+<b>नेपाली</b><span class="ne2">인터넷: विश्वभरका कम्प्युटरहरूलाई जोडेर उनीहरूबीच सूचना आदानप्रदान गर्न अनुमति दिने एउटा ठूलो कम्प्युटर सञ्जाल।</span></div></div><div class="word"><button class="spk" onclick="speak('주로')">🔊</button>
+<span class="num">22</span> <b>주로</b>
+<div class="en">mainly</div><div class="ne">मुख्यतया</div>
+<div class="def"><b>한국어</b><span class="ko">기본이나 중심이 되게. 예: 혼자 살다 보니 아침 식사는 주로 간단하게 빵이나 과일을 먹는 편이다.</span>
+<b>English</b><span class="en2">In a manner of serving as a basis or center.</span>
+<b>नेपाली</b><span class="ne2">주로: आधार वा केन्द्रको रूपमा रहने तरिकाले, मुख्यतया।</span></div></div><div class="word"><button class="spk" onclick="speak('하다')">🔊</button>
+<span class="num">23</span> <b>하다</b>
+<div class="en">to do</div><div class="ne">गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">어떤 행동이나 동작, 활동 등을 행하다. 예: 학생은 선생님의 질문에 대답을 했다.</span>
+<b>English</b><span class="en2">To perform a certain move, action, activity, etc.</span>
+<b>नेपाली</b><span class="ne2">하다 | गर्नु | कुनै निश्चित चाल, कार्य, गतिविधि आदि प्रदर्शन गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('축구')">🔊</button>
+<span class="num">24</span> <b>축구</b>
+<div class="en">soccer</div><div class="ne">फुटबल</div>
+<div class="def"><b>한국어</b><span class="ko">11명이 한 팀이 되어 주로 발로 공을 차서 상대편의 골에 공을 많이 넣으면 이기는 운동 경기. 예: 그는 자기 앞가림을 할 줄 모르는 바보 축구이다.</span>
+<b>English</b><span class="en2">A sports game in which 11 people form a team and the goal is to score as many balls into the opposing team&#x27;s goal as possible by mainly kicking the ball with their feet.</span>
+<b>नेपाली</b><span class="ne2">축구: ११ जनाको एक टोली बन्ने र मुख्यतया खुट्टाले बललाई हानेर विपक्षीको जालीमा सकेसम्म धेरै गोल गर्ने खेल।</span></div></div><div class="word"><button class="spk" onclick="speak('농구')">🔊</button>
+<span class="num">25</span> <b>농구</b>
+<div class="en">basketball</div><div class="ne">बास्केटबल</div>
+<div class="def"><b>한국어</b><span class="ko">다섯 명씩 두 편으로 나뉘어, 상대방의 바구니에 공을 던져 넣어 얻은 점수로 겨루는 운동 경기. 예: 보통 키가 큰 사람들이 농구를 할 때 유리하다.</span>
+<b>English</b><span class="en2">An athletic event in which five players are divided into two teams and compete for points by throwing a ball into the opponent&#x27;s basket.</span>
+<b>नेपाली</b><span class="ne2">농구: पाँच-पाँच जनाको दुई टोलीमा विभाजन भई विपक्षीको बास्केटमा बल फालेर अंकका लागि प्रतिस्पर्धा गर्ने खेल।</span></div></div><div class="word"><button class="spk" onclick="speak('야구')">🔊</button>
+<span class="num">26</span> <b>야구</b>
+<div class="en">baseball</div><div class="ne">बेसबल</div>
+<div class="def"><b>한국어</b><span class="ko">아홉 명씩으로 이루어진 두 팀이 공격과 수비를 번갈아 하며, 상대 선수가 던진 공을 방망이로 치고 경기장을 돌아 점수를 내는 운동 경기. 예: 아빠는 야구 중계를 보느라고 텔레비전을 독차지하셨다.</span>
+<b>English</b><span class="en2">A game played by two opposing teams of nine people, taking turns batting and fielding, in which the hitter scores points by hitting a ball thrown by the pitcher with a bat and then running around the field of four bases.  </span>
+<b>नेपाली</b><span class="ne2">야구: नौ-नौ जनाको दुई टोलीबीच ब्याटिङ र फिल्डिङ पालैपालो खेल्ने खेल, जसमा ब्याट्सम्यानले पिचरले फालेको बललाई ब्याटले हानेर चारवटा बेसहरू वरिपरि दौडिएर अंक प्राप्त गर्दछ।</span></div></div><div class="word"><button class="spk" onclick="speak('수영')">🔊</button>
+<span class="num">27</span> <b>수영</b>
+<div class="en">swimming</div><div class="ne">पौडी</div>
+<div class="def"><b>한국어</b><span class="ko">물속을 헤엄침. 예: 수영을 못하는 승규는 물속에 빠지는 것을 가장 두려워한다.</span>
+<b>English</b><span class="en2">Swimming in the water.</span>
+<b>नेपाली</b><span class="ne2">수영: पानीमा पौडी खेल्ने काम।</span></div></div><div class="word"><button class="spk" onclick="speak('조깅')">🔊</button>
+<span class="num">28</span> <b>조깅</b>
+<div class="en">jogging</div><div class="ne">जोगिङ</div>
+<div class="def"><b>한국어</b><span class="ko">건강을 유지하기 위해 알맞은 속도로 천천히 달리는 운동. 예: 승규는 아침마다 조깅을 하고 학교에 온다.</span>
+<b>English</b><span class="en2">Exercise of running slowly at an appropriate speed to maintain health.</span>
+<b>नेपाली</b><span class="ne2">조깅: स्वास्थ्य कायम राख्नका लागि उपयुक्त गतिमा बिस्तारै दौडिने व्यायाम।</span></div></div><div class="word"><button class="spk" onclick="speak('치다')">🔊</button>
+<span class="num">29</span> <b>치다</b>
+<div class="en">to hit</div><div class="ne">हान्नु</div>
+<div class="def"><b>한국어</b><span class="ko">손이나 다른 물건이 무엇에 세게 부딪치게 하다. 예: 이렇게 비바람이 칠 때 바다낚시를 나가는 것은 위험하다.</span>
+<b>English</b><span class="en2">To cause the hand or an object to bump hard against something.</span>
+<b>नेपाली</b><span class="ne2">치다: हात वा कुनै वस्तुलाई कडासँग ठोक्काउनु।</span></div></div><div class="word"><button class="spk" onclick="speak('테니스')">🔊</button>
+<span class="num">30</span> <b>테니스</b>
+<div class="en">tennis</div><div class="ne">टेनिस</div>
+<div class="def"><b>한국어</b><span class="ko">그물을 사이에 두고 라켓으로 공을 주고받는 운동 경기. 예: 나는 취미 활동으로 테니스를 즐긴다.</span>
+<b>English</b><span class="en2">A sports game in which players compete as they send and receive a ball over a net installed in the center, using rackets.</span>
+<b>नेपाली</b><span class="ne2">테니스: बीचमा राखिएको जालीको वारपार र्‍याकेट प्रयोग गरेर बल आदानप्रदान गर्दै खेलाडीहरूबीच प्रतिस्पर्धा हुने खेल।</span></div></div><div class="word"><button class="spk" onclick="speak('배드민턴')">🔊</button>
+<span class="num">31</span> <b>배드민턴</b>
+<div class="en">badminton</div><div class="ne">बैडमिन्टन</div>
+<div class="def"><b>한국어</b><span class="ko">그물을 사이에 두고 라켓으로 깃털이 달린 공을 쳐서 상대편과 주고 받는 운동 경기. 예: 우리 부모님은 아침마다 공원에서 배드민턴을 치신다.</span>
+<b>English</b><span class="en2">A game in which a ball with feathers is exchanged across a net using rackets.</span>
+<b>नेपाली</b><span class="ne2">배드민턴: र्‍याकेट प्रयोग गरी जालीको वारपार प्वाँख भएको बल खेल्ने खेल।</span></div></div><div class="word"><button class="spk" onclick="speak('볼링')">🔊</button>
+<span class="num">32</span> <b>볼링</b>
+<div class="en">bowling</div><div class="ne">बलिङ</div>
+<div class="def"><b>한국어</b><span class="ko">크고 무거운 공을 굴려 약 이십 미터 앞에 세워져 있는 열 개의 핀을 쓰러뜨리는 실내 운동 경기. 예: 우리는 오랜만에 모여 볼링을 즐겼다.</span>
+<b>English</b><span class="en2">An indoor sport game in which a player rolls a large, heavy ball down a twenty-meter lane to knock down ten pins.</span>
+<b>नेपाली</b><span class="ne2">볼링: बीस मिटर लामो लेनमा एउटा ठूलो र भारी बल गुडाएर दशवटा पिनहरू ढलाउने भित्री खेल।</span></div></div><div class="word"><button class="spk" onclick="speak('골프')">🔊</button>
+<span class="num">33</span> <b>골프</b>
+<div class="en">golf</div><div class="ne">गोल्फ</div>
+<div class="def"><b>한국어</b><span class="ko">그는 모든 운동을 좋아하지만 그 중에서도 특히 골프를 좋아한다.</span>
+<b>English</b><span class="en2">A game played on a vast meadow with many holes, in which one hits a ball with a long stick and puts it into a hole.</span>
+<b>नेपाली</b><span class="ne2">골프: धेरै प्वालहरू भएको ठूलो घाँसे मैदानमा लामो लठ्ठीले बल हानेर प्वालमा खसाल्ने खेल।</span></div></div><div class="word"><button class="spk" onclick="speak('타다')">🔊</button>
+<span class="num">34</span> <b>타다</b>
+<div class="en">to ride</div><div class="ne">चढ्नु</div>
+<div class="def"><b>한국어</b><span class="ko">불이 붙은 성냥은 금세 검게 탔다.</span>
+<b>English</b><span class="en2">For a fire to be ignited or spread, due to embers or heat. For one’s skin to be exposed to the sunlight for a long time and for it to turn dark.</span>
+<b>नेपाली</b><span class="ne2">타다 | आगो सल्किनु, तातो वा अङ्गारका कारण आगो फैलिनु, अथवा लामो समयसम्म घाममा छाला पर्दा कालो हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('스케이트')">🔊</button>
+<span class="num">35</span> <b>스케이트</b>
+<div class="en">skate</div><div class="ne">स्केट</div>
+<div class="def"><b>한국어</b><span class="ko">얼음 위에서 타는, 신발 바닥에 쇠 날을 붙인 운동기구. 예: 저는 지난 주말에 동생과 함께 스케이트를 타러 다녀왔어요.</span>
+<b>English</b><span class="en2">An exercise apparatus for ice skating, made by attaching a metal blade to the soles of shoes.</span>
+<b>नेपाली</b><span class="ne2">스케이트: जुत्ताको तलकुट्टामा धातुको ब्लेड जोडेर बरफमा चिप्लिने खेलकुद उपकरण।</span></div></div><div class="word"><button class="spk" onclick="speak('스키')">🔊</button>
+<span class="num">36</span> <b>스키</b>
+<div class="en">ski</div><div class="ne">स्की</div>
+<div class="def"><b>한국어</b><span class="ko">나는 겨울 운동을 하기 위해 스키를 하나 장만했다.</span>
+<b>English</b><span class="en2">A long, narrow apparatus made of wood or plastic, allowing a rider to glide on snow. A sport in which participants glide on snow, wearing long, narrow blades made of wood or plastic.</span>
+<b>नेपाली</b><span class="ne2">스키: काठ वा प्लास्टिकबाट बनेको लामो, साँघुरो उपकरण, जसले हिउँमा चिप्लन मद्दत गर्छ। हिउँमा लामो र साँघुरो ब्लेड लगाएर चिप्लने खेल।</span></div></div><div class="word"><button class="spk" onclick="speak('자전거')">🔊</button>
+<span class="num">37</span> <b>자전거</b>
+<div class="en">bicycle</div><div class="ne">साइकल</div>
+<div class="def"><b>한국어</b><span class="ko">사람이 올라타고 두 발로 발판을 밟아 바퀴를 굴려서 나아가는 탈것. 예: 자전거를 탑니다.</span>
+<b>English</b><span class="en2">A vehicle that is moved by a person riding on it, who rolls its wheels by pushing pedals with his/her feet. Example: I ride a bicycle.</span>
+<b>नेपाली</b><span class="ne2">자전거 | खुट्टाले पेडल थिचेर पाङ्ग्रा घुमाई मानिस आफैले चलाएर अगाडि बढाउने सवारी साधन। उदाहरण: साइकल चढ्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('동호회')">🔊</button>
+<span class="num">38</span> <b>동호회</b>
+<div class="en">club</div><div class="ne">क्लब</div>
+<div class="def"><b>한국어</b><span class="ko">나는 산악 동호회 사람들과 함께 한 달에 한 번씩 등산을 한다.</span>
+<b>English</b><span class="en2">A gathering of people who enjoy the same hobby.</span>
+<b>नेपाली</b><span class="ne2">동호회: एउटै किसिमको शोख वा रुचि भएका मानिसहरूको जमघट।</span></div></div></div></div>
+<button class="gear" onclick="document.getElementById('set').showModal()">⚙</button>
+<dialog id="set"><h3>Settings · सेटिङ</h3>
+<label><input type="checkbox" checked onchange="toggle('.ne',this.checked)"> Show meaning</label>
+<label><input type="checkbox" checked onchange="toggle('.en',this.checked)"> Show English</label>
+<label><input type="checkbox" checked onchange="toggle('.def',this.checked)"> Show details</label>
+<p>Text size <button onclick="ts(-10)">A−</button> <span id="tsp">100%</span> <button onclick="ts(10)">A+</button></p>
+<p>가나다 abc कखग</p><button onclick="location.reload()">Reset</button>
+<button onclick="document.getElementById('set').close()">Close</button></dialog>
+<script>
+function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}
+function toggle(sel,show){document.querySelectorAll(sel).forEach(e=>e.style.display=show?'':'none');}
+let size=100;function ts(d){size+=d;document.getElementById('tsp').textContent=size+'%';document.querySelector('.wordgrid').style.fontSize=size+'%';}
+document.getElementById('q').addEventListener('input',e=>{let n=0;document.querySelectorAll('.word').forEach(r=>{const ok=r.textContent.toLowerCase().includes(e.target.value.toLowerCase());r.style.display=ok?'block':'none';if(ok)n++;});document.getElementById('found').textContent=e.target.value?n+' found':'';});
+</script><footer>HangulMate · Korean · English · नेपाली</footer></body></html>

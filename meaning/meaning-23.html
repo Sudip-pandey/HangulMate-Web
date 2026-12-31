@@ -1,0 +1,186 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Chapter 23 Meaning · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+
+
+
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px;align-items:stretch}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word .num{display:inline-block;background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:999px;padding:4px 12px;font-size:15px;vertical-align:middle}
+.word>b{font-size:28px;vertical-align:middle;margin:0 6px}
+.word button{display:inline-block;width:auto;max-width:54px;border:1px solid #ddd6fe;background:#f5f3ff;border-radius:999px;padding:6px 12px;cursor:pointer;font-size:16px;vertical-align:middle}
+.word .en{color:#475569;margin-top:8px;font-size:16px}
+.word .ne{color:#9f1239;font-weight:700;font-size:17px;margin-top:2px}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;font-size:15px;line-height:1.65;align-items:start}
+.def b{color:#312e81;font-size:14px;font-weight:800;white-space:nowrap;padding-top:2px}
+.def span{min-width:0;overflow-wrap:break-word}
+@media(max-width:700px){.wordgrid{grid-template-columns:1fr}}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="band" style="background:#ffe4e6"><div class="band-in"><span class="badge">HangulMate</span><h1>Chapter 23 Meaning</h1><p>우체국 · 34 words · explanation</p><div class="ko">뜻</div></div></div><div class="wrap"><input class="search" placeholder="Search Korean / English / नेपाली" oninput="document.querySelectorAll('.word').forEach(r=>r.style.display=r.textContent.toLowerCase().includes(this.value.toLowerCase())?'block':'none')"><div class="wordgrid"><div class="word"><span class="num">1</span> <b>편지 봉투</b> <button onclick="speak('편지 봉투')">🔊</button>
+<div class="en">letter envelope</div><div class="ne">चिठीको खाम</div>
+<div class="def"><b>한국어</b><span>편지 봉투 — 편지 봉투 입니다.</span>
+<b>English</b><span>편지 봉투 means letter envelope.</span>
+<b>नेपाली</b><span>편지 봉투 भनेको चिठीको खाम हो।</span></div></div><div class="word"><span class="num">2</span> <b>보내는 사람/발신인</b> <button onclick="speak('보내는 사람/발신인')">🔊</button>
+<div class="en">sender</div><div class="ne">पठाउने व्यक्ति</div>
+<div class="def"><b>한국어</b><span>보내는 사람/발신인 — 보내는 사람/발신인 입니다.</span>
+<b>English</b><span>보내는 사람/발신인 means sender.</span>
+<b>नेपाली</b><span>보내는 사람/발신인 भनेको पठाउने व्यक्ति हो।</span></div></div><div class="word"><span class="num">3</span> <b>우표</b> <button onclick="speak('우표')">🔊</button>
+<div class="en">stamp</div><div class="ne">हुलाक टिकट</div>
+<div class="def"><b>한국어</b><span>우표 — 우표 입니다.</span>
+<b>English</b><span>우표 means stamp.</span>
+<b>नेपाली</b><span>우표 भनेको हुलाक टिकट हो।</span></div></div><div class="word"><span class="num">4</span> <b>주소</b> <button onclick="speak('주소')">🔊</button>
+<div class="en">address</div><div class="ne">ठेगाना</div>
+<div class="def"><b>한국어</b><span>주소 — 네, 여기 주소하고 전화번호 좀 써 주세요.</span>
+<b>English</b><span>주소 means address.</span>
+<b>नेपाली</b><span>주소 भनेको ठेगाना हो।</span></div></div><div class="word"><span class="num">5</span> <b>받는 사람/수취인</b> <button onclick="speak('받는 사람/수취인')">🔊</button>
+<div class="en">recipient</div><div class="ne">पाउने व्यक्ति</div>
+<div class="def"><b>한국어</b><span>받는 사람/수취인 — 받는 사람/수취인 입니다.</span>
+<b>English</b><span>받는 사람/수취인 means recipient.</span>
+<b>नेपाली</b><span>받는 사람/수취인 भनेको पाउने व्यक्ति हो।</span></div></div><div class="word"><span class="num">6</span> <b>우편번호</b> <button onclick="speak('우편번호')">🔊</button>
+<div class="en">post code</div><div class="ne">हुलाक कोड</div>
+<div class="def"><b>한국어</b><span>우편번호 — 우편번호 입니다.</span>
+<b>English</b><span>우편번호 means post code.</span>
+<b>नेपाली</b><span>우편번호 भनेको हुलाक कोड हो।</span></div></div><div class="word"><span class="num">7</span> <b>우편물</b> <button onclick="speak('우편물')">🔊</button>
+<div class="en">mail</div><div class="ne">हुलाक</div>
+<div class="def"><b>한국어</b><span>우편물 — 우편물 입니다.</span>
+<b>English</b><span>우편물 means mail.</span>
+<b>नेपाली</b><span>우편물 भनेको हुलाक हो।</span></div></div><div class="word"><span class="num">8</span> <b>일반 우편</b> <button onclick="speak('일반 우편')">🔊</button>
+<div class="en">standard mail</div><div class="ne">साधारण हुलाक</div>
+<div class="def"><b>한국어</b><span>일반 우편 — 일반 우편 입니다.</span>
+<b>English</b><span>일반 우편 means standard mail.</span>
+<b>नेपाली</b><span>일반 우편 भनेको साधारण हुलाक हो।</span></div></div><div class="word"><span class="num">9</span> <b>등기 우편</b> <button onclick="speak('등기 우편')">🔊</button>
+<div class="en">registered mail</div><div class="ne">दर्ता हुलाक</div>
+<div class="def"><b>한국어</b><span>등기 우편 — 등기 우편 입니다.</span>
+<b>English</b><span>등기 우편 means registered mail.</span>
+<b>नेपाली</b><span>등기 우편 भनेको दर्ता हुलाक हो।</span></div></div><div class="word"><span class="num">10</span> <b>국내 소포</b> <button onclick="speak('국내 소포')">🔊</button>
+<div class="en">domestic package</div><div class="ne">स्वदेशी पार्सल</div>
+<div class="def"><b>한국어</b><span>국내 소포 — 국내 소포 입니다.</span>
+<b>English</b><span>국내 소포 means domestic package.</span>
+<b>नेपाली</b><span>국내 소포 भनेको स्वदेशी पार्सल हो।</span></div></div><div class="word"><span class="num">11</span> <b>국제 우편</b> <button onclick="speak('국제 우편')">🔊</button>
+<div class="en">international mail</div><div class="ne">अन्तर्राष्ट्रिय हुलाक</div>
+<div class="def"><b>한국어</b><span>국제 우편 — 국제 우편 입니다.</span>
+<b>English</b><span>국제 우편 means international mail.</span>
+<b>नेपाली</b><span>국제 우편 भनेको अन्तर्राष्ट्रिय हुलाक हो।</span></div></div><div class="word"><span class="num">12</span> <b>우체통</b> <button onclick="speak('우체통')">🔊</button>
+<div class="en">mailbox</div><div class="ne">हुलाक बाकस</div>
+<div class="def"><b>한국어</b><span>우체통 — 우체통 입니다.</span>
+<b>English</b><span>우체통 means mailbox.</span>
+<b>नेपाली</b><span>우체통 भनेको हुलाक बाकस हो।</span></div></div><div class="word"><span class="num">13</span> <b>택배</b> <button onclick="speak('택배')">🔊</button>
+<div class="en">package delivery service</div><div class="ne">पार्सल डेलिभरी सेवा</div>
+<div class="def"><b>한국어</b><span>택배 — 택배 입니다.</span>
+<b>English</b><span>택배 means package delivery service.</span>
+<b>नेपाली</b><span>택배 भनेको पार्सल डेलिभरी सेवा हो।</span></div></div><div class="word"><span class="num">14</span> <b>등기 소포</b> <button onclick="speak('등기 소포')">🔊</button>
+<div class="en">registered package</div><div class="ne">दर्ता पार्सल</div>
+<div class="def"><b>한국어</b><span>등기 소포 — 등기 소포 입니다.</span>
+<b>English</b><span>등기 소포 means registered package.</span>
+<b>नेपाली</b><span>등기 소포 भनेको दर्ता पार्सल हो।</span></div></div><div class="word"><span class="num">15</span> <b>익일 특급</b> <button onclick="speak('익일 특급')">🔊</button>
+<div class="en">next-day delivery</div><div class="ne">भोलिपल्ट डेलिभरी</div>
+<div class="def"><b>한국어</b><span>익일 특급 — 일반 소포는 보통 3일이 걸리는데 익일 특급으로 보내면 내일 도착해요. 어떻게 보낼까요?</span>
+<b>English</b><span>익일 특급 means next-day delivery.</span>
+<b>नेपाली</b><span>익일 특급 भनेको भोलिपल्ट डेलिभरी हो।</span></div></div><div class="word"><span class="num">16</span> <b>일반 소포</b> <button onclick="speak('일반 소포')">🔊</button>
+<div class="en">regular package</div><div class="ne">साधारण पार्सल</div>
+<div class="def"><b>한국어</b><span>일반 소포 — 일반 소포는 보통 3일이 걸리는데 익일 특급으로 보내면 내일 도착해요. 어떻게 보낼까요?</span>
+<b>English</b><span>일반 소포 means regular package.</span>
+<b>नेपाली</b><span>일반 소포 भनेको साधारण पार्सल हो।</span></div></div><div class="word"><span class="num">17</span> <b>항공 우편</b> <button onclick="speak('항공 우편')">🔊</button>
+<div class="en">air mail</div><div class="ne">हवाई डाक</div>
+<div class="def"><b>한국어</b><span>항공 우편 — 무게가 4kg이니까 일반 항공 우편으로 보내면 27,000원이고 EMS로 보내면 34,000원이에요.</span>
+<b>English</b><span>항공 우편 means air mail.</span>
+<b>नेपाली</b><span>항공 우편 भनेको हवाई डाक हो।</span></div></div><div class="word"><span class="num">18</span> <b>선박 우편</b> <button onclick="speak('선박 우편')">🔊</button>
+<div class="en">surface mail</div><div class="ne">जहाज हुलाक</div>
+<div class="def"><b>한국어</b><span>선박 우편 — 선박 우편 입니다.</span>
+<b>English</b><span>선박 우편 means surface mail.</span>
+<b>नेपाली</b><span>선박 우편 भनेको जहाज हुलाक हो।</span></div></div><div class="word"><span class="num">19</span> <b>국제 특급 우편(EMS)</b> <button onclick="speak('국제 특급 우편(EMS)')">🔊</button>
+<div class="en">Express Mail Service (EMS)</div><div class="ne">द्रुत हुलाक सेवा (EMS)</div>
+<div class="def"><b>한국어</b><span>국제 특급 우편(EMS) — 국제 특급 우편(EMS) 입니다.</span>
+<b>English</b><span>국제 특급 우편(EMS) means Express Mail Service (EMS).</span>
+<b>नेपाली</b><span>국제 특급 우편(EMS) भनेको द्रुत हुलाक सेवा (EMS) हो।</span></div></div><div class="word"><span class="num">20</span> <b>하루</b> <button onclick="speak('하루')">🔊</button>
+<div class="en">one day</div><div class="ne">एक दिन</div>
+<div class="def"><b>한국어</b><span>하루 — 하루 입니다.</span>
+<b>English</b><span>하루 means one day.</span>
+<b>नेपाली</b><span>하루 भनेको एक दिन हो।</span></div></div><div class="word"><span class="num">21</span> <b>이틀</b> <button onclick="speak('이틀')">🔊</button>
+<div class="en">two days</div><div class="ne">दुई दिन</div>
+<div class="def"><b>한국어</b><span>이틀 — 이틀 입니다.</span>
+<b>English</b><span>이틀 means two days.</span>
+<b>नेपाली</b><span>이틀 भनेको दुई दिन हो।</span></div></div><div class="word"><span class="num">22</span> <b>사흘</b> <button onclick="speak('사흘')">🔊</button>
+<div class="en">three days</div><div class="ne">तीन दिन</div>
+<div class="def"><b>한국어</b><span>사흘 — 사흘 입니다.</span>
+<b>English</b><span>사흘 means three days.</span>
+<b>नेपाली</b><span>사흘 भनेको तीन दिन हो।</span></div></div><div class="word"><span class="num">23</span> <b>나흘</b> <button onclick="speak('나흘')">🔊</button>
+<div class="en">four days</div><div class="ne">चार दिन</div>
+<div class="def"><b>한국어</b><span>나흘 — 나흘 입니다.</span>
+<b>English</b><span>나흘 means four days.</span>
+<b>नेपाली</b><span>나흘 भनेको चार दिन हो।</span></div></div><div class="word"><span class="num">24</span> <b>알맞은 것을 골라 문장을 완성하세요.</b> <button onclick="speak('알맞은 것을 골라 문장을 완성하세요.')">🔊</button>
+<div class="en">Complete the sentences with the correct options.</div><div class="ne">सही विकल्प छानी वाक्यहरू पूरा गर्नुहोस्।</div>
+<div class="def"><b>한국어</b><span>알맞은 것을 골라 문장을 완성하세요. — 알맞은 것을 골라 문장을 완성하세요. 입니다.</span>
+<b>English</b><span>알맞은 것을 골라 문장을 완성하세요. means Complete the sentences with the correct options..</span>
+<b>नेपाली</b><span>알맞은 것을 골라 문장을 완성하세요. भनेको सही विकल्प छानी वाक्यहरू पूरा गर्नुहोस्। हो।</span></div></div><div class="word"><span class="num">25</span> <b>부치다</b> <button onclick="speak('부치다')">🔊</button>
+<div class="en">to send</div><div class="ne">पठाउनु</div>
+<div class="def"><b>한국어</b><span>부치다 — 부치다 입니다.</span>
+<b>English</b><span>부치다 means to send.</span>
+<b>नेपाली</b><span>부치다 भनेको पठाउनु हो।</span></div></div><div class="word"><span class="num">26</span> <b>배송하다</b> <button onclick="speak('배송하다')">🔊</button>
+<div class="en">to deliver</div><div class="ne">डेलिभरी गर्नु</div>
+<div class="def"><b>한국어</b><span>배송하다 — 배송하다 입니다.</span>
+<b>English</b><span>배송하다 means to deliver.</span>
+<b>नेपाली</b><span>배송하다 भनेको डेलिभरी गर्नु हो।</span></div></div><div class="word"><span class="num">27</span> <b>받다</b> <button onclick="speak('받다')">🔊</button>
+<div class="en">to receive</div><div class="ne">पाउनु</div>
+<div class="def"><b>한국어</b><span>받다 — 받다 입니다.</span>
+<b>English</b><span>받다 means to receive.</span>
+<b>नेपाली</b><span>받다 भनेको पाउनु हो।</span></div></div><div class="word"><span class="num">28</span> <b>주소를 쓰다</b> <button onclick="speak('주소를 쓰다')">🔊</button>
+<div class="en">to write an address</div><div class="ne">ठेगाना लेख्नु</div>
+<div class="def"><b>한국어</b><span>주소를 쓰다 — 주소를 쓰다 입니다.</span>
+<b>English</b><span>주소를 쓰다 means to write an address.</span>
+<b>नेपाली</b><span>주소를 쓰다 भनेको ठेगाना लेख्नु हो।</span></div></div><div class="word"><span class="num">29</span> <b>포장하다</b> <button onclick="speak('포장하다')">🔊</button>
+<div class="en">to pack</div><div class="ne">प्याक गर्नु</div>
+<div class="def"><b>한국어</b><span>포장하다 — 포장하다 입니다.</span>
+<b>English</b><span>포장하다 means to pack.</span>
+<b>नेपाली</b><span>포장하다 भनेको प्याक गर्नु हो।</span></div></div><div class="word"><span class="num">30</span> <b>요금을 내다</b> <button onclick="speak('요금을 내다')">🔊</button>
+<div class="en">to pay a fee</div><div class="ne">शुल्क तिर्नु</div>
+<div class="def"><b>한국어</b><span>요금을 내다 — 요금을 내다 입니다.</span>
+<b>English</b><span>요금을 내다 means to pay a fee.</span>
+<b>नेपाली</b><span>요금을 내다 भनेको शुल्क तिर्नु हो।</span></div></div><div class="word"><span class="num">31</span> <b>킬로그램(kg)</b> <button onclick="speak('킬로그램(kg)')">🔊</button>
+<div class="en">kilogram (kg)</div><div class="ne">किलोग्राम (kg)</div>
+<div class="def"><b>한국어</b><span>킬로그램(kg) — 킬로그램(kg) 입니다.</span>
+<b>English</b><span>킬로그램(kg) means kilogram (kg).</span>
+<b>नेपाली</b><span>킬로그램(kg) भनेको किलोग्राम (kg) हो।</span></div></div><div class="word"><span class="num">32</span> <b>저울에 올리다</b> <button onclick="speak('저울에 올리다')">🔊</button>
+<div class="en">to place on a scale</div><div class="ne">तराजुमा राख्नु</div>
+<div class="def"><b>한국어</b><span>저울에 올리다 — 저울에 올리다 입니다.</span>
+<b>English</b><span>저울에 올리다 means to place on a scale.</span>
+<b>नेपाली</b><span>저울에 올리다 भनेको तराजुमा राख्नु हो।</span></div></div><div class="word"><span class="num">33</span> <b>무게를 재다</b> <button onclick="speak('무게를 재다')">🔊</button>
+<div class="en">to weigh</div><div class="ne">तौलनु</div>
+<div class="def"><b>한국어</b><span>무게를 재다 — 무게를 재다 입니다.</span>
+<b>English</b><span>무게를 재다 means to weigh.</span>
+<b>नेपाली</b><span>무게를 재다 भनेको तौलनु हो।</span></div></div><div class="word"><span class="num">34</span> <b>그림을 보고 [보기]와 같이 대화를 완성하세요.</b> <button onclick="speak('그림을 보고 [보기]와 같이 대화를 완성하세요.')">🔊</button>
+<div class="en">Look at the pictures and complete the conversations as shown in the example.</div><div class="ne">चित्र हेरेर उदाहरणमा जस्तै कुराकानी पूरा गर्नुहोस्।</div>
+<div class="def"><b>한국어</b><span>그림을 보고 [보기]와 같이 대화를 완성하세요. — 그림을 보고 [보기]와 같이 대화를 완성하세요. 입니다.</span>
+<b>English</b><span>그림을 보고 [보기]와 같이 대화를 완성하세요. means Look at the pictures and complete the conversations as shown in the example..</span>
+<b>नेपाली</b><span>그림을 보고 [보기]와 같이 대화를 완성하세요. भनेको चित्र हेरेर उदाहरणमा जस्तै कुराकानी पूरा गर्नुहोस्। हो।</span></div></div></div></div><script>function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}</script><footer>HangulMate · Korean · English · नेपाली · EPS-TOPIK students ko lagi</footer></body></html>

@@ -1,0 +1,214 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Chapter 27 Meaning · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+
+
+
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px;align-items:stretch}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word .num{display:inline-block;background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:999px;padding:4px 12px;font-size:15px;vertical-align:middle}
+.word>b{font-size:28px;vertical-align:middle;margin:0 6px}
+.word button{display:inline-block;width:auto;max-width:54px;border:1px solid #ddd6fe;background:#f5f3ff;border-radius:999px;padding:6px 12px;cursor:pointer;font-size:16px;vertical-align:middle}
+.word .en{color:#475569;margin-top:8px;font-size:16px}
+.word .ne{color:#9f1239;font-weight:700;font-size:17px;margin-top:2px}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;font-size:15px;line-height:1.65;align-items:start}
+.def b{color:#312e81;font-size:14px;font-weight:800;white-space:nowrap;padding-top:2px}
+.def span{min-width:0;overflow-wrap:break-word}
+@media(max-width:700px){.wordgrid{grid-template-columns:1fr}}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="band" style="background:#ffe4e6"><div class="band-in"><span class="badge">HangulMate</span><h1>Chapter 27 Meaning</h1><p>한국의 기념일 · 41 words · explanation</p><div class="ko">뜻</div></div></div><div class="wrap"><input class="search" placeholder="Search Korean / English / नेपाली" oninput="document.querySelectorAll('.word').forEach(r=>r.style.display=r.textContent.toLowerCase().includes(this.value.toLowerCase())?'block':'none')"><div class="wordgrid"><div class="word"><span class="num">1</span> <b>국경일</b> <button onclick="speak('국경일')">🔊</button>
+<div class="en">national holidays</div><div class="ne">राष्ट्रिय बिदाहरू</div>
+<div class="def"><b>한국어</b><span>국경일 — 국경일 입니다.</span>
+<b>English</b><span>국경일 means national holidays.</span>
+<b>नेपाली</b><span>국경일 भनेको राष्ट्रिय बिदाहरू हो।</span></div></div><div class="word"><span class="num">2</span> <b>삼일절</b> <button onclick="speak('삼일절')">🔊</button>
+<div class="en">Independence Movement Day</div><div class="ne">स्वतन्त्रता आन्दोलन दिवस</div>
+<div class="def"><b>한국어</b><span>삼일절 — 삼일절 입니다.</span>
+<b>English</b><span>삼일절 means Independence Movement Day.</span>
+<b>नेपाली</b><span>삼일절 भनेको स्वतन्त्रता आन्दोलन दिवस हो।</span></div></div><div class="word"><span class="num">3</span> <b>광복절</b> <button onclick="speak('광복절')">🔊</button>
+<div class="en">National Liberation Day</div><div class="ne">राष्ट्रिय मुक्ति दिवस</div>
+<div class="def"><b>한국어</b><span>광복절 — 광복절 입니다.</span>
+<b>English</b><span>광복절 means National Liberation Day.</span>
+<b>नेपाली</b><span>광복절 भनेको राष्ट्रिय मुक्ति दिवस हो।</span></div></div><div class="word"><span class="num">4</span> <b>개천절</b> <button onclick="speak('개천절')">🔊</button>
+<div class="en">National Foundation Day</div><div class="ne">राष्ट्रिय स्थापना दिवस</div>
+<div class="def"><b>한국어</b><span>개천절 — 개천절 입니다.</span>
+<b>English</b><span>개천절 means National Foundation Day.</span>
+<b>नेपाली</b><span>개천절 भनेको राष्ट्रिय स्थापना दिवस हो।</span></div></div><div class="word"><span class="num">5</span> <b>한글날</b> <button onclick="speak('한글날')">🔊</button>
+<div class="en">Hangeul Day</div><div class="ne">हाङ्गुल दिवस</div>
+<div class="def"><b>한국어</b><span>한글날 — 한글날 입니다.</span>
+<b>English</b><span>한글날 means Hangeul Day.</span>
+<b>नेपाली</b><span>한글날 भनेको हाङ्गुल दिवस हो।</span></div></div><div class="word"><span class="num">6</span> <b>기념일</b> <button onclick="speak('기념일')">🔊</button>
+<div class="en">commemorative days</div><div class="ne">स्मरण दिवसहरू</div>
+<div class="def"><b>한국어</b><span>기념일 — 기념일 입니다.</span>
+<b>English</b><span>기념일 means commemorative days.</span>
+<b>नेपाली</b><span>기념일 भनेको स्मरण दिवसहरू हो।</span></div></div><div class="word"><span class="num">7</span> <b>근로자의 날</b> <button onclick="speak('근로자의 날')">🔊</button>
+<div class="en">Labor Day</div><div class="ne">मजदुर दिवस</div>
+<div class="def"><b>한국어</b><span>근로자의 날 — 근로자의 날 입니다.</span>
+<b>English</b><span>근로자의 날 means Labor Day.</span>
+<b>नेपाली</b><span>근로자의 날 भनेको मजदुर दिवस हो।</span></div></div><div class="word"><span class="num">8</span> <b>어린이날</b> <button onclick="speak('어린이날')">🔊</button>
+<div class="en">Children’s Day</div><div class="ne">बाल दिवस</div>
+<div class="def"><b>한국어</b><span>어린이날 — 어린이날 입니다.</span>
+<b>English</b><span>어린이날 means Children’s Day.</span>
+<b>नेपाली</b><span>어린이날 भनेको बाल दिवस हो।</span></div></div><div class="word"><span class="num">9</span> <b>어버이날</b> <button onclick="speak('어버이날')">🔊</button>
+<div class="en">Parent’s Day</div><div class="ne">अभिभावक दिवस</div>
+<div class="def"><b>한국어</b><span>어버이날 — 미안해요. 내일이 어버이날이라서 선물 사러 가야 해요.</span>
+<b>English</b><span>어버이날 means Parent’s Day.</span>
+<b>नेपाली</b><span>어버이날 भनेको अभिभावक दिवस हो।</span></div></div><div class="word"><span class="num">10</span> <b>스승의 날</b> <button onclick="speak('스승의 날')">🔊</button>
+<div class="en">Teacher’s Day</div><div class="ne">शिक्षक दिवस</div>
+<div class="def"><b>한국어</b><span>스승의 날 — 스승의 날 입니다.</span>
+<b>English</b><span>스승의 날 means Teacher’s Day.</span>
+<b>नेपाली</b><span>스승의 날 भनेको शिक्षक दिवस हो।</span></div></div><div class="word"><span class="num">11</span> <b>기념하다</b> <button onclick="speak('기념하다')">🔊</button>
+<div class="en">to commemorate</div><div class="ne">स्मरण गर्नु</div>
+<div class="def"><b>한국어</b><span>기념하다 — 기념하다 입니다.</span>
+<b>English</b><span>기념하다 means to commemorate.</span>
+<b>नेपाली</b><span>기념하다 भनेको स्मरण गर्नु हो।</span></div></div><div class="word"><span class="num">12</span> <b>국기를 달다</b> <button onclick="speak('국기를 달다')">🔊</button>
+<div class="en">to raise the national flag</div><div class="ne">राष्ट्रिय झण्डा फहराउनु</div>
+<div class="def"><b>한국어</b><span>국기를 달다 — 국기를 달다 입니다.</span>
+<b>English</b><span>국기를 달다 means to raise the national flag.</span>
+<b>नेपाली</b><span>국기를 달다 भनेको राष्ट्रिय झण्डा फहराउनु हो।</span></div></div><div class="word"><span class="num">13</span> <b>행사를 하다</b> <button onclick="speak('행사를 하다')">🔊</button>
+<div class="en">to hold an event</div><div class="ne">कार्यक्रम आयोजना गर्नु</div>
+<div class="def"><b>한국어</b><span>행사를 하다 — 행사를 하다 입니다.</span>
+<b>English</b><span>행사를 하다 means to hold an event.</span>
+<b>नेपाली</b><span>행사를 하다 भनेको कार्यक्रम आयोजना गर्नु हो।</span></div></div><div class="word"><span class="num">14</span> <b>꽃을 달아 드리다</b> <button onclick="speak('꽃을 달아 드리다')">🔊</button>
+<div class="en">to pin on a flower</div><div class="ne">फूल लगाइदिनु</div>
+<div class="def"><b>한국어</b><span>꽃을 달아 드리다 — 꽃을 달아 드리다 입니다.</span>
+<b>English</b><span>꽃을 달아 드리다 means to pin on a flower.</span>
+<b>नेपाली</b><span>꽃을 달아 드리다 भनेको फूल लगाइदिनु हो।</span></div></div><div class="word"><span class="num">15</span> <b>마음을 전하다</b> <button onclick="speak('마음을 전하다')">🔊</button>
+<div class="en">to express one’s heart</div><div class="ne">आफ्नो मनको भावना व्यक्त गर्नु</div>
+<div class="def"><b>한국어</b><span>마음을 전하다 — 마음을 전하다 입니다.</span>
+<b>English</b><span>마음을 전하다 means to express one’s heart.</span>
+<b>नेपाली</b><span>마음을 전하다 भनेको आफ्नो मनको भावना व्यक्त गर्नु हो।</span></div></div><div class="word"><span class="num">16</span> <b>선물을 주다/드리다</b> <button onclick="speak('선물을 주다/드리다')">🔊</button>
+<div class="en">to give a gift</div><div class="ne">उपहार दिनु</div>
+<div class="def"><b>한국어</b><span>선물을 주다/드리다 — 선물을 주다/드리다 입니다.</span>
+<b>English</b><span>선물을 주다/드리다 means to give a gift.</span>
+<b>नेपाली</b><span>선물을 주다/드리다 भनेको उपहार दिनु हो।</span></div></div><div class="word"><span class="num">17</span> <b>이날</b> <button onclick="speak('이날')">🔊</button>
+<div class="en">this day</div><div class="ne">यो दिन</div>
+<div class="def"><b>한국어</b><span>이날 — 미안해요. 내일이 어버이날이라서 선물 사러 가야 해요.</span>
+<b>English</b><span>이날 means this day.</span>
+<b>नेपाली</b><span>이날 भनेको यो दिन हो।</span></div></div><div class="word"><span class="num">18</span> <b>감사</b> <button onclick="speak('감사')">🔊</button>
+<div class="en">gratitude</div><div class="ne">कृतज्ञता</div>
+<div class="def"><b>한국어</b><span>감사 — 어버이날은 부모님께 감사의 마음을 전하는 날이에요.</span>
+<b>English</b><span>감사 means gratitude.</span>
+<b>नेपाली</b><span>감사 भनेको कृतज्ञता हो।</span></div></div><div class="word"><span class="num">19</span> <b>어리다</b> <button onclick="speak('어리다')">🔊</button>
+<div class="en">to be young</div><div class="ne">सानो उमेरको हुनु</div>
+<div class="def"><b>한국어</b><span>어리다 — 어리다 입니다.</span>
+<b>English</b><span>어리다 means to be young.</span>
+<b>नेपाली</b><span>어리다 भनेको सानो उमेरको हुनु हो।</span></div></div><div class="word"><span class="num">20</span> <b>조카</b> <button onclick="speak('조카')">🔊</button>
+<div class="en">niece/nephew</div><div class="ne">भान्जा/भतिजा</div>
+<div class="def"><b>한국어</b><span>조카 — 조카 입니다.</span>
+<b>English</b><span>조카 means niece/nephew.</span>
+<b>नेपाली</b><span>조카 भनेको भान्जा/भतिजा हो।</span></div></div><div class="word"><span class="num">21</span> <b>독립</b> <button onclick="speak('독립')">🔊</button>
+<div class="en">independence</div><div class="ne">स्वतन्त्रता</div>
+<div class="def"><b>한국어</b><span>독립 — 독립 입니다.</span>
+<b>English</b><span>독립 means independence.</span>
+<b>नेपाली</b><span>독립 भनेको स्वतन्त्रता हो।</span></div></div><div class="word"><span class="num">22</span> <b>돌</b> <button onclick="speak('돌')">🔊</button>
+<div class="en">first birthday</div><div class="ne">पहिलो जन्मदिन</div>
+<div class="def"><b>한국어</b><span>돌 — 자야 씨, 돌잔치에 가 봤어요?</span>
+<b>English</b><span>돌 means first birthday.</span>
+<b>नेपाली</b><span>돌 भनेको पहिलो जन्मदिन हो।</span></div></div><div class="word"><span class="num">23</span> <b>환갑/회갑</b> <button onclick="speak('환갑/회갑')">🔊</button>
+<div class="en">60th birthday</div><div class="ne">६०औँ जन्मदिन</div>
+<div class="def"><b>한국어</b><span>환갑/회갑 — 환갑/회갑 입니다.</span>
+<b>English</b><span>환갑/회갑 means 60th birthday.</span>
+<b>नेपाली</b><span>환갑/회갑 भनेको ६०औँ जन्मदिन हो।</span></div></div><div class="word"><span class="num">24</span> <b>칠순</b> <button onclick="speak('칠순')">🔊</button>
+<div class="en">70th birthday</div><div class="ne">७०औँ जन्मदिन</div>
+<div class="def"><b>한국어</b><span>칠순 — 칠순 입니다.</span>
+<b>English</b><span>칠순 means 70th birthday.</span>
+<b>नेपाली</b><span>칠순 भनेको ७०औँ जन्मदिन हो।</span></div></div><div class="word"><span class="num">25</span> <b>결혼식</b> <button onclick="speak('결혼식')">🔊</button>
+<div class="en">wedding ceremony</div><div class="ne">विवाह समारोह</div>
+<div class="def"><b>한국어</b><span>결혼식 — 결혼식 입니다.</span>
+<b>English</b><span>결혼식 means wedding ceremony.</span>
+<b>नेपाली</b><span>결혼식 भनेको विवाह समारोह हो।</span></div></div><div class="word"><span class="num">26</span> <b>축의금</b> <button onclick="speak('축의금')">🔊</button>
+<div class="en">congratulatory money</div><div class="ne">बधाई रकम</div>
+<div class="def"><b>한국어</b><span>축의금 — 축의금 입니다.</span>
+<b>English</b><span>축의금 means congratulatory money.</span>
+<b>नेपाली</b><span>축의금 भनेको बधाई रकम हो।</span></div></div><div class="word"><span class="num">27</span> <b>장례식</b> <button onclick="speak('장례식')">🔊</button>
+<div class="en">funeral</div><div class="ne">अन्त्येष्टि</div>
+<div class="def"><b>한국어</b><span>장례식 — 장례식 입니다.</span>
+<b>English</b><span>장례식 means funeral.</span>
+<b>नेपाली</b><span>장례식 भनेको अन्त्येष्टि हो।</span></div></div><div class="word"><span class="num">28</span> <b>조의금</b> <button onclick="speak('조의금')">🔊</button>
+<div class="en">condolence money</div><div class="ne">समवेदना रकम</div>
+<div class="def"><b>한국어</b><span>조의금 — 조의금 입니다.</span>
+<b>English</b><span>조의금 means condolence money.</span>
+<b>नेपाली</b><span>조의금 भनेको समवेदना रकम हो।</span></div></div><div class="word"><span class="num">29</span> <b>초대하다</b> <button onclick="speak('초대하다')">🔊</button>
+<div class="en">to invite</div><div class="ne">निमन्त्रणा गर्नु</div>
+<div class="def"><b>한국어</b><span>초대하다 — 초대하다 입니다.</span>
+<b>English</b><span>초대하다 means to invite.</span>
+<b>नेपाली</b><span>초대하다 भनेको निमन्त्रणा गर्नु हो।</span></div></div><div class="word"><span class="num">30</span> <b>초대를 받다</b> <button onclick="speak('초대를 받다')">🔊</button>
+<div class="en">to be invited</div><div class="ne">निमन्त्रणा पाउनु</div>
+<div class="def"><b>한국어</b><span>초대를 받다 — 초대를 받다 입니다.</span>
+<b>English</b><span>초대를 받다 means to be invited.</span>
+<b>नेपाली</b><span>초대를 받다 भनेको निमन्त्रणा पाउनु हो।</span></div></div><div class="word"><span class="num">31</span> <b>참석하다</b> <button onclick="speak('참석하다')">🔊</button>
+<div class="en">to attend</div><div class="ne">सहभागी हुनु</div>
+<div class="def"><b>한국어</b><span>참석하다 — 참석하다 입니다.</span>
+<b>English</b><span>참석하다 means to attend.</span>
+<b>नेपाली</b><span>참석하다 भनेको सहभागी हुनु हो।</span></div></div><div class="word"><span class="num">32</span> <b>축하하다</b> <button onclick="speak('축하하다')">🔊</button>
+<div class="en">to congratulate</div><div class="ne">बधाई दिनु</div>
+<div class="def"><b>한국어</b><span>축하하다 — 축하하다 입니다.</span>
+<b>English</b><span>축하하다 means to congratulate.</span>
+<b>नेपाली</b><span>축하하다 भनेको बधाई दिनु हो।</span></div></div><div class="word"><span class="num">33</span> <b>동료</b> <button onclick="speak('동료')">🔊</button>
+<div class="en">colleague</div><div class="ne">सहकर्मी</div>
+<div class="def"><b>한국어</b><span>동료 — 네, 동료의 아기 돌잔치에 가 봤어요.</span>
+<b>English</b><span>동료 means colleague.</span>
+<b>नेपाली</b><span>동료 भनेको सहकर्मी हो।</span></div></div><div class="word"><span class="num">34</span> <b>잔치</b> <button onclick="speak('잔치')">🔊</button>
+<div class="en">party</div><div class="ne">पार्टी</div>
+<div class="def"><b>한국어</b><span>잔치 — 자야 씨, 돌잔치에 가 봤어요?</span>
+<b>English</b><span>잔치 means party.</span>
+<b>नेपाली</b><span>잔치 भनेको पार्टी हो।</span></div></div><div class="word"><span class="num">35</span> <b>돌잔치</b> <button onclick="speak('돌잔치')">🔊</button>
+<div class="en">first birthday party</div><div class="ne">पहिलो जन्मदिनको पार्टी</div>
+<div class="def"><b>한국어</b><span>돌잔치 — 자야 씨, 돌잔치에 가 봤어요?</span>
+<b>English</b><span>돌잔치 means first birthday party.</span>
+<b>नेपाली</b><span>돌잔치 भनेको पहिलो जन्मदिनको पार्टी हो।</span></div></div><div class="word"><span class="num">36</span> <b>아기</b> <button onclick="speak('아기')">🔊</button>
+<div class="en">baby</div><div class="ne">बच्चा</div>
+<div class="def"><b>한국어</b><span>아기 — 네, 동료의 아기 돌잔치에 가 봤어요.</span>
+<b>English</b><span>아기 means baby.</span>
+<b>नेपाली</b><span>아기 भनेको बच्चा हो।</span></div></div><div class="word"><span class="num">37</span> <b>첫 번째</b> <button onclick="speak('첫 번째')">🔊</button>
+<div class="en">first</div><div class="ne">पहिलो</div>
+<div class="def"><b>한국어</b><span>첫 번째 — 가족과 친구들이 아기의 첫 번째 생일을 축하하고 같이 밥도 먹어요.</span>
+<b>English</b><span>첫 번째 means first.</span>
+<b>नेपाली</b><span>첫 번째 भनेको पहिलो हो।</span></div></div><div class="word"><span class="num">38</span> <b>장난감</b> <button onclick="speak('장난감')">🔊</button>
+<div class="en">toy</div><div class="ne">खेलौना</div>
+<div class="def"><b>한국어</b><span>장난감 — 저는 아기 옷하고 장난감을 사 줬는데 금반지를 주는 사람들도 있었어요.</span>
+<b>English</b><span>장난감 means toy.</span>
+<b>नेपाली</b><span>장난감 भनेको खेलौना हो।</span></div></div><div class="word"><span class="num">39</span> <b>금반지</b> <button onclick="speak('금반지')">🔊</button>
+<div class="en">gold ring</div><div class="ne">सुनको औँठी</div>
+<div class="def"><b>한국어</b><span>금반지 — 저는 아기 옷하고 장난감을 사 줬는데 금반지를 주는 사람들도 있었어요.</span>
+<b>English</b><span>금반지 means gold ring.</span>
+<b>नेपाली</b><span>금반지 भनेको सुनको औँठी हो।</span></div></div><div class="word"><span class="num">40</span> <b>아직</b> <button onclick="speak('아직')">🔊</button>
+<div class="en">not yet</div><div class="ne">अझै छैन</div>
+<div class="def"><b>한국어</b><span>아직 — 아직 입니다.</span>
+<b>English</b><span>아직 means not yet.</span>
+<b>नेपाली</b><span>아직 भनेको अझै छैन हो।</span></div></div><div class="word"><span class="num">41</span> <b>집들이</b> <button onclick="speak('집들이')">🔊</button>
+<div class="en">housewarming party</div><div class="ne">गृहप्रवेश पार्टी</div>
+<div class="def"><b>한국어</b><span>집들이 — 집들이 입니다.</span>
+<b>English</b><span>집들이 means housewarming party.</span>
+<b>नेपाली</b><span>집들이 भनेको गृहप्रवेश पार्टी हो।</span></div></div></div></div><script>function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}</script><footer>HangulMate · Korean · English · नेपाली · EPS-TOPIK students ko lagi</footer></body></html>

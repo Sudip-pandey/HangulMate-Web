@@ -1,0 +1,296 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>chapter 55 어휘 · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word>b{font-size:28px}.word .en{color:#475569}.word .ne{color:#9f1239;font-weight:700}
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.crumb{color:#64748b;margin:18px 0}.crumb a{color:#312e81;font-weight:700;text-decoration:none}
+.head{display:flex;gap:18px;align-items:center}.tileword{background:#e0f2fe;color:#0369a1;font-size:30px;font-weight:900;border-radius:20px;padding:22px}
+.head h1{font-size:42px;margin:0}.head p{color:#64748b;margin:4px 0}
+.searchwrap{display:flex;gap:14px;align-items:center}.searchwrap input{max-width:560px}
+.word{position:relative}.word .spk{position:absolute;top:18px;right:18px;background:#ede9fe;border:0;border-radius:12px;padding:10px 12px;cursor:pointer}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;line-height:1.65;align-items:start}
+.def b{font-size:13px}.def .ko{color:#0f172a}.def .en2{color:#475569}.def .ne2{color:#9f1239}
+.gear{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:#4c1d95;color:#fff;border:0;font-size:26px;cursor:pointer;z-index:20}
+dialog{border:0;border-radius:22px;padding:28px;max-width:420px;width:90%}dialog label{display:block;margin:12px 0;font-weight:700}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="wrap"><div class="crumb"><a href="aahuie.html">Aahuie</a> / <a href="aahuie-book.html">book 어휘</a> / chapter 55</div>
+<div class="head"><div class="tileword">단어</div><div><h1>chapter 55</h1><p>46 words · ⚙ for meaning and text size</p></div></div>
+
+<div class="searchwrap"><input class="search" id="q" placeholder="Search Korean, English or Nepali"><span id="found"></span></div>
+<div class="wordgrid"><div class="word"><button class="spk" onclick="speak('공통 안전 장비')">🔊</button>
+<span class="num">1</span> <b>공통 안전 장비</b>
+<div class="en">general safety equipment</div><div class="ne">सामान्य सुरक्षा उपकरण</div>
+<div class="def"><b>한국어</b><span class="ko">공통 안전 장비</span>
+<b>English</b><span class="en2">general safety equipment</span>
+<b>नेपाली</b><span class="ne2">공통 안전 장비: कार्यस्थलमा जुनसुकै प्रकारको काम गर्दा पनि सामान्य सुरक्षाका लागि आवश्यक पर्ने आधारभूत उपकरणहरू।</span></div></div><div class="word"><button class="spk" onclick="speak('안전모')">🔊</button>
+<span class="num">2</span> <b>안전모</b>
+<div class="en">safety helmet</div><div class="ne">सुरक्षा हेल्मेट</div>
+<div class="def"><b>한국어</b><span class="ko">공장이나 공사장 또는 운동 경기장 등에서 머리를 보호하기 위하여 쓰는 모자.</span>
+<b>English</b><span class="en2">A hat or helmet worn to protect one&#x27;s head, in a factory, construction site, sports field, etc.</span>
+<b>नेपाली</b><span class="ne2">안전모: निर्माण क्षेत्र, कारखाना वा अन्य जोखिमपूर्ण स्थानमा टाउकोमा खस्न सक्ने वस्तुहरूबाट बचाउन लगाइने कडा टोपी वा हेल्मेट।</span></div></div><div class="word"><button class="spk" onclick="speak('안전장갑')">🔊</button>
+<span class="num">3</span> <b>안전장갑</b>
+<div class="en">safety gloves</div><div class="ne">सुरक्षा पन्जा</div>
+<div class="def"><b>한국어</b><span class="ko">안전장갑</span>
+<b>English</b><span class="en2">safety gloves</span>
+<b>नेपाली</b><span class="ne2">안전장갑: हातलाई चोटपटक, रसायन, तातो वा तिखो वस्तुहरूबाट जोगाउनका लागि काम गर्दा लगाइने विशेष पन्जा।</span></div></div><div class="word"><button class="spk" onclick="speak('작업복')">🔊</button>
+<span class="num">4</span> <b>작업복</b>
+<div class="en">work clothes</div><div class="ne">कामका लुगा</div>
+<div class="def"><b>한국어</b><span class="ko">일을 할 때에 입는 옷.</span>
+<b>English</b><span class="en2">Clothes worn when one does work.</span>
+<b>नेपाली</b><span class="ne2">작업복: काम गर्दा लगाइने विशेष पोसाक।</span></div></div><div class="word"><button class="spk" onclick="speak('안전화')">🔊</button>
+<span class="num">5</span> <b>안전화</b>
+<div class="en">safety shoes</div><div class="ne">सुरक्षा जुत्ता</div>
+<div class="def"><b>한국어</b><span class="ko">공장이나 공사 현장 등에서 발을 보호하기 위하여 신는 신발.</span>
+<b>English</b><span class="en2">The shoes worn in a factory or construction site, to protect the feet of workers.</span>
+<b>नेपाली</b><span class="ne2">안전화: कारखाना वा निर्माण स्थलमा काम गर्ने व्यक्तिको खुट्टालाई खस्ने वस्तु वा अन्य चोटपटकबाट जोगाउनका लागि बनाइएको विशेष जुत्ता।</span></div></div><div class="word"><button class="spk" onclick="speak('안전대')">🔊</button>
+<span class="num">6</span> <b>안전대</b>
+<div class="en">safety harness</div><div class="ne">सुरक्षा हार्नेस</div>
+<div class="def"><b>한국어</b><span class="ko">안전대</span>
+<b>English</b><span class="en2">safety belt</span>
+<b>नेपाली</b><span class="ne2">안전대: अग्लो स्थानमा काम गर्दा खस्नबाट बच्नका लागि शरीरमा बाँधिने सुरक्षा बेल्ट वा हार्नेस।</span></div></div><div class="word"><button class="spk" onclick="speak('특화 안전 장비')">🔊</button>
+<span class="num">7</span> <b>특화 안전 장비</b>
+<div class="en">specialized safety equipment</div><div class="ne">विशेष सुरक्षा उपकरण</div>
+<div class="def"><b>한국어</b><span class="ko">특화 안전 장비</span>
+<b>English</b><span class="en2">specialized safety equipment</span>
+<b>नेपाली</b><span class="ne2">특화 안전 장비: विशिष्ट प्रकारको काम वा विशेष जोखिमपूर्ण वातावरणमा सुरक्षाका लागि प्रयोग गरिने विशेष उपकरणहरू।</span></div></div><div class="word"><button class="spk" onclick="speak('농약 방제복')">🔊</button>
+<span class="num">8</span> <b>농약 방제복</b>
+<div class="en">pesticide protection suit</div><div class="ne">विषादी सुरक्षा पोसाक</div>
+<div class="def"><b>한국어</b><span class="ko">농약 방제복</span>
+<b>English</b><span class="en2">pesticide protection suit</span>
+<b>नेपाली</b><span class="ne2">농약 방제복: बालीनालीमा विषादी छर्किँदा शरीरमा विषादी पर्न नदिनका लागि लगाइने विशेष सुरक्षात्मक पोसाक।</span></div></div><div class="word"><button class="spk" onclick="speak('축산 작업복')">🔊</button>
+<span class="num">9</span> <b>축산 작업복</b>
+<div class="en">livestock work clothes</div><div class="ne">पशुपालन कामका लुगा</div>
+<div class="def"><b>한국어</b><span class="ko">축산 작업복</span>
+<b>English</b><span class="en2">livestock work clothes</span>
+<b>नेपाली</b><span class="ne2">축산 작업복: पशुपालन वा गाईवस्तुको हेरचाह गर्ने काम गर्दा फोहोर वा संक्रमणबाट बच्नका लागि लगाइने विशेष लुगा।</span></div></div><div class="word"><button class="spk" onclick="speak('안면 보호구')">🔊</button>
+<span class="num">10</span> <b>안면 보호구</b>
+<div class="en">face protection equipment</div><div class="ne">अनुहार सुरक्षा उपकरण</div>
+<div class="def"><b>한국어</b><span class="ko">안면 보호구</span>
+<b>English</b><span class="en2">face protection equipment</span>
+<b>नेपाली</b><span class="ne2">안면 보호구: काम गर्दा उड्ने धुलो, छिटा वा अन्य हानिकारक वस्तुहरूबाट अनुहारलाई जोगाउन प्रयोग गरिने सुरक्षा उपकरण।</span></div></div><div class="word"><button class="spk" onclick="speak('용접면')">🔊</button>
+<span class="num">11</span> <b>용접면</b>
+<div class="en">welding face shield</div><div class="ne">वेल्डिङ अनुहार ढाल</div>
+<div class="def"><b>한국어</b><span class="ko">용접면</span>
+<b>English</b><span class="en2">welding face shield</span>
+<b>नेपाली</b><span class="ne2">용접면: वेल्डिङ गर्दा निस्कने तीव्र प्रकाश र झिल्काहरूबाट अनुहार र आँखालाई जोगाउन प्रयोग गरिने सुरक्षा ढाल।</span></div></div><div class="word"><button class="spk" onclick="speak('보안경')">🔊</button>
+<span class="num">12</span> <b>보안경</b>
+<div class="en">safety goggles</div><div class="ne">सुरक्षा चस्मा</div>
+<div class="def"><b>한국어</b><span class="ko">눈을 보호하기 위하여 쓰는 안경.</span>
+<b>English</b><span class="en2">Glasses worn to protect the eyes. </span>
+<b>नेपाली</b><span class="ne2">보안경: काम गर्दा आँखामा धुलो, कण वा हानिकारक पदार्थ पर्न नदिनका लागि लगाइने सुरक्षा चस्मा।</span></div></div><div class="word"><button class="spk" onclick="speak('방진 마스크')">🔊</button>
+<span class="num">13</span> <b>방진 마스크</b>
+<div class="en">dust mask</div><div class="ne">धुलो मास्क</div>
+<div class="def"><b>한국어</b><span class="ko">방진 마스크</span>
+<b>English</b><span class="en2">dust mask</span>
+<b>नेपाली</b><span class="ne2">방진 마스크: श्वासप्रश्वासको माध्यमबाट फोक्सोमा धुलो वा हानिकारक कणहरू पस्न नदिनका लागि नाक र मुखमा लगाइने मास्क।</span></div></div><div class="word"><button class="spk" onclick="speak('방독 마스크')">🔊</button>
+<span class="num">14</span> <b>방독 마스크</b>
+<div class="en">gas mask</div><div class="ne">ग्यास मास्क</div>
+<div class="def"><b>한국어</b><span class="ko">방독 마스크</span>
+<b>English</b><span class="en2">gas mask</span>
+<b>नेपाली</b><span class="ne2">방독 마스크: हानिकारक ग्यास वा रसायनको बाफबाट बच्नका लागि श्वासप्रश्वास प्रणालीलाई जोगाउन प्रयोग गरिने विशेष मास्क।</span></div></div><div class="word"><button class="spk" onclick="speak('송기 마스크')">🔊</button>
+<span class="num">15</span> <b>송기 마스크</b>
+<div class="en">air supply mask</div><div class="ne">हावा आपूर्ति मास्क</div>
+<div class="def"><b>한국어</b><span class="ko">송기 마스크</span>
+<b>English</b><span class="en2">air supply mask</span>
+<b>नेपाली</b><span class="ne2">송기 마스크: अक्सिजन कम भएको वा विषाक्त ग्यास भएको ठाउँमा बाहिरबाट शुद्ध हावा आपूर्ति गरेर लगाइने मास्क।</span></div></div><div class="word"><button class="spk" onclick="speak('귀마개')">🔊</button>
+<span class="num">16</span> <b>귀마개</b>
+<div class="en">earplugs</div><div class="ne">कान टाल्ने</div>
+<div class="def"><b>한국어</b><span class="ko">소리가 들리지 않도록 하거나 물이 들어가지 않도록 하기 위해 귀를 막는 물건.</span>
+<b>English</b><span class="en2">An object worn in the ears to block sound or water.</span>
+<b>नेपाली</b><span class="ne2">귀마개: चर्को आवाज वा पानी कानभित्र पस्न नदिनका लागि कानको प्वालमा हालिने सुरक्षा उपकरण।</span></div></div><div class="word"><button class="spk" onclick="speak('귀덮개')">🔊</button>
+<span class="num">17</span> <b>귀덮개</b>
+<div class="en">earmuffs</div><div class="ne">कान ढाक्ने</div>
+<div class="def"><b>한국어</b><span class="ko">귀덮개</span>
+<b>English</b><span class="en2">earmuffs</span>
+<b>नेपाली</b><span class="ne2">귀덮개: चर्को आवाजबाट कानलाई जोगाउनका लागि कानको बाहिरी भागलाई पूर्ण रूपमा ढाक्ने गरी लगाइने सुरक्षा उपकरण।</span></div></div><div class="word"><button class="spk" onclick="speak('진행하다')">🔊</button>
+<span class="num">18</span> <b>진행하다</b>
+<div class="en">to proceed</div><div class="ne">अगाडि बढ्नु</div>
+<div class="def"><b>한국어</b><span class="ko">앞으로 나아가다.</span>
+<b>English</b><span class="en2">To move forward.</span>
+<b>नेपाली</b><span class="ne2">진행하다: कुनै काम, योजना वा प्रक्रियालाई निरन्तरता दिँदै अगाडि बढाउने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('무릎보호대')">🔊</button>
+<span class="num">19</span> <b>무릎보호대</b>
+<div class="en">knee pad</div><div class="ne">घुँडा प्याड</div>
+<div class="def"><b>한국어</b><span class="ko">무릎보호대</span>
+<b>English</b><span class="en2">knee pad</span>
+<b>नेपाली</b><span class="ne2">무릎보호대: घुँडा टेकेर काम गर्दा वा घुँडामा चोट लाग्न सक्ने जोखिम भएको अवस्थामा घुँडालाई जोगाउन लगाइने प्याड।</span></div></div><div class="word"><button class="spk" onclick="speak('구명조끼')">🔊</button>
+<span class="num">20</span> <b>구명조끼</b>
+<div class="en">life jacket</div><div class="ne">लाइफ ज्याकेट</div>
+<div class="def"><b>한국어</b><span class="ko">사람이 물에 빠져도 물에 뜰 수 있도록 만들어 입는 조끼.</span>
+<b>English</b><span class="en2">A vest for a person to wear in order to float when he/she falls in the water.</span>
+<b>नेपाली</b><span class="ne2">구명조끼: पानीमा खस्दा वा डुब्दा व्यक्तिलाई पानीमाथि तैरिन मद्दत गर्नका लागि लगाइने लाइफ ज्याकेट।</span></div></div><div class="word"><button class="spk" onclick="speak('오븐 장갑')">🔊</button>
+<span class="num">21</span> <b>오븐 장갑</b>
+<div class="en">oven mitts</div><div class="ne">ओभन पन्जा</div>
+<div class="def"><b>한국어</b><span class="ko">오븐 장갑</span>
+<b>English</b><span class="en2">oven mitts</span>
+<b>नेपाली</b><span class="ne2">오븐 장갑: ओभनमा तातो भाँडाकुँडा समात्दा हातलाई पोल्नबाट बचाउन प्रयोग गरिने बाक्लो पन्जा।</span></div></div><div class="word"><button class="spk" onclick="speak('절단방지 장갑')">🔊</button>
+<span class="num">22</span> <b>절단방지 장갑</b>
+<div class="en">cut-resistant gloves</div><div class="ne">काट्न प्रतिरोधी पन्जा</div>
+<div class="def"><b>한국어</b><span class="ko">절단방지 장갑</span>
+<b>English</b><span class="en2">cut-resistant gloves</span>
+<b>नेपाली</b><span class="ne2">절단방지 장갑: धारिलो वस्तु वा मेसिनले काट्दा हातमा चोट लाग्न नदिन विशेष सामग्रीबाट बनाइएको पन्जा।</span></div></div><div class="word"><button class="spk" onclick="speak('방수 앞치마')">🔊</button>
+<span class="num">23</span> <b>방수 앞치마</b>
+<div class="en">waterproof apron</div><div class="ne">पानी नछिर्ने एप्रोन</div>
+<div class="def"><b>한국어</b><span class="ko">방수 앞치마</span>
+<b>English</b><span class="en2">waterproof apron</span>
+<b>नेपाली</b><span class="ne2">방수 앞치마: काम गर्दा पानी वा तरल पदार्थले लुगा भिज्न नदिन प्रयोग गरिने पानी नछिर्ने एप्रोन।</span></div></div><div class="word"><button class="spk" onclick="speak('LED 램프')">🔊</button>
+<span class="num">24</span> <b>LED 램프</b>
+<div class="en">LED lamp</div><div class="ne">LED बत्ती</div>
+<div class="def"><b>한국어</b><span class="ko">LED 램프</span>
+<b>English</b><span class="en2">LED 램프 means LED lamp.</span>
+<b>नेपाली</b><span class="ne2">LED 램프: कम बिजुली खपत गर्ने र धेरै उज्यालो दिने आधुनिक प्रविधिको बत्ती।</span></div></div><div class="word"><button class="spk" onclick="speak('절연용 보호구')">🔊</button>
+<span class="num">25</span> <b>절연용 보호구</b>
+<div class="en">insulating protective gear</div><div class="ne">विद्युत्-रोधी सुरक्षा उपकरण</div>
+<div class="def"><b>한국어</b><span class="ko">절연용 보호구</span>
+<b>English</b><span class="en2">insulating protective gear</span>
+<b>नेपाली</b><span class="ne2">절연용 보호구: विद्युतीय काम गर्दा करेन्ट लाग्नबाट बच्न शरीरको सुरक्षाका लागि प्रयोग गरिने उपकरण।</span></div></div><div class="word"><button class="spk" onclick="speak('전기가 몸으로 흐르는 것을 막아 주는 장비')">🔊</button>
+<span class="num">26</span> <b>전기가 몸으로 흐르는 것을 막아 주는 장비</b>
+<div class="en">equipment that prevents electricity from flowing through the body</div><div class="ne">शरीरमा बिजुली बग्न रोक्ने उपकरण</div>
+<div class="def"><b>한국어</b><span class="ko">전기가 몸으로 흐르는 것을 막아 주는 장비</span>
+<b>English</b><span class="en2">전기가 몸으로 흐르는 것을 막아 주는 장비 means equipment that prevents electricity from flowing through the body.</span>
+<b>नेपाली</b><span class="ne2">전기가 몸으로 흐르는 것을 막아 주는 장비: विद्युतीय प्रवाह शरीरमा प्रवेश गर्न नदिई करेन्टको झट्काबाट बचाउने सुरक्षा उपकरण।</span></div></div><div class="word"><button class="spk" onclick="speak('절연 안전모')">🔊</button>
+<span class="num">27</span> <b>절연 안전모</b>
+<div class="en">insulating helmet</div><div class="ne">विद्युत्-रोधी हेल्मेट</div>
+<div class="def"><b>한국어</b><span class="ko">절연 안전모</span>
+<b>English</b><span class="en2">insulating helmet</span>
+<b>नेपाली</b><span class="ne2">절연 안전모: विद्युतीय काम गर्दा टाउकोमा करेन्ट लाग्न वा चोट लाग्नबाट बचाउने विशेष हेल्मेट।</span></div></div><div class="word"><button class="spk" onclick="speak('절연 장화')">🔊</button>
+<span class="num">28</span> <b>절연 장화</b>
+<div class="en">insulating boots</div><div class="ne">विद्युत्-रोधी बुट</div>
+<div class="def"><b>한국어</b><span class="ko">절연 장화</span>
+<b>English</b><span class="en2">insulating boots</span>
+<b>नेपाली</b><span class="ne2">절연 장화: विद्युतीय काम गर्दा जमिनबाट शरीरमा करेन्ट प्रवाह हुन नदिन प्रयोग गरिने विशेष बुट।</span></div></div><div class="word"><button class="spk" onclick="speak('절연 장갑')">🔊</button>
+<span class="num">29</span> <b>절연 장갑</b>
+<div class="en">insulating gloves</div><div class="ne">विद्युत्-रोधी पन्जा</div>
+<div class="def"><b>한국어</b><span class="ko">절연 장갑</span>
+<b>English</b><span class="en2">insulating gloves</span>
+<b>नेपाली</b><span class="ne2">절연 장갑: विद्युतीय उपकरण चलाउँदा हातमा करेन्ट लाग्न नदिन प्रयोग गरिने विद्युत्-रोधी पन्जा।</span></div></div><div class="word"><button class="spk" onclick="speak('방열 보호구')">🔊</button>
+<span class="num">30</span> <b>방열 보호구</b>
+<div class="en">heat-resistant protective equipment</div><div class="ne">ताप-प्रतिरोधी सुरक्षा उपकरण</div>
+<div class="def"><b>한국어</b><span class="ko">방열 보호구</span>
+<b>English</b><span class="en2">heat-resistant protective equipment</span>
+<b>नेपाली</b><span class="ne2">방열 보호구: उच्च तापक्रम वा आगोको काम गर्दा शरीरलाई डढ्न वा पोल्नबाट बचाउने सुरक्षा उपकरण।</span></div></div><div class="word"><button class="spk" onclick="speak('뜨거운 열로부터 몸을 보호하는 장비')">🔊</button>
+<span class="num">31</span> <b>뜨거운 열로부터 몸을 보호하는 장비</b>
+<div class="en">equipment that protects the body from extreme heat</div><div class="ne">अत्यधिक तापबाट शरीर जोगाउने उपकरण</div>
+<div class="def"><b>한국어</b><span class="ko">뜨거운 열로부터 몸을 보호하는 장비</span>
+<b>English</b><span class="en2">뜨거운 열로부터 몸을 보호하는 장비 means equipment that protects the body from extreme heat.</span>
+<b>नेपाली</b><span class="ne2">뜨거운 열로부터 몸을 보호하는 장비: भट्टी वा आगोको काम गर्दा अत्यधिक तापबाट शरीरलाई जोगाउन प्रयोग गरिने विशेष उपकरण।</span></div></div><div class="word"><button class="spk" onclick="speak('위생 보호구')">🔊</button>
+<span class="num">32</span> <b>위생 보호구</b>
+<div class="en">hygiene protective equipment</div><div class="ne">स्वच्छता सुरक्षा उपकरण</div>
+<div class="def"><b>한국어</b><span class="ko">위생 보호구</span>
+<b>English</b><span class="en2">hygiene protective equipment</span>
+<b>नेपाली</b><span class="ne2">위생 보호구: काम गर्दा शरीरमा फोहोर वा कीटाणुहरू नलागोस् र कार्यस्थल सफा रहोस् भनी लगाइने सुरक्षा सामग्री।</span></div></div><div class="word"><button class="spk" onclick="speak('나쁜 물질이 몸에 닿지 않고 작업물이 깨끗하게 유지되도록 하는 장비')">🔊</button>
+<span class="num">33</span> <b>나쁜 물질이 몸에 닿지 않고 작업물이 깨끗하게 유지되도록 하는 장비</b>
+<div class="en">equipment that prevents contaminants from touching the worker&#x27;s body and keeps the work materials clean</div><div class="ne">फोहोर कामदारको शरीरमा छुन रोक्ने र कार्य सामग्री सफा राख्ने उपकरण</div>
+<div class="def"><b>한국어</b><span class="ko">나쁜 물질이 몸에 닿지 않고 작업물이 깨끗하게 유지되도록 하는 장비</span>
+<b>English</b><span class="en2">나쁜 물질이 몸에 닿지 않고 작업물이 깨끗하게 유지되도록 하는 장비 means equipment that prevents contaminants from touching the worker&#x27;s body and keeps the work materials clean.</span>
+<b>नेपाली</b><span class="ne2">나쁜 물질이 몸에 닿지 않고 작업물이 깨끗하게 유지되도록 하는 장비: हानिकारक पदार्थहरू शरीरमा पर्न नदिने र काम गरिरहेको वस्तुलाई स्वच्छ राख्न प्रयोग गरिने उपकरण।</span></div></div><div class="word"><button class="spk" onclick="speak('방열두건')">🔊</button>
+<span class="num">34</span> <b>방열두건</b>
+<div class="en">heat-resistant hood</div><div class="ne">ताप-प्रतिरोधी हुड</div>
+<div class="def"><b>한국어</b><span class="ko">방열두건</span>
+<b>English</b><span class="en2">heat-resistant hood</span>
+<b>नेपाली</b><span class="ne2">방열두건: उच्च तापक्रममा काम गर्दा टाउको र अनुहारलाई तातोबाट जोगाउन लगाइने विशेष हुड।</span></div></div><div class="word"><button class="spk" onclick="speak('방열자켓')">🔊</button>
+<span class="num">35</span> <b>방열자켓</b>
+<div class="en">heat-resistant jacket</div><div class="ne">ताप-प्रतिरोधी ज्याकेट</div>
+<div class="def"><b>한국어</b><span class="ko">방열자켓</span>
+<b>English</b><span class="en2">방열자켓 means heat-resistant jacket.</span>
+<b>नेपाली</b><span class="ne2">방열자켓: उच्च तापक्रम वा आगोको काम गर्दा शरीरको माथिल्लो भागलाई तातोबाट जोगाउन लगाइने ज्याकेट।</span></div></div><div class="word"><button class="spk" onclick="speak('방열바지')">🔊</button>
+<span class="num">36</span> <b>방열바지</b>
+<div class="en">heat-resistant pants</div><div class="ne">ताप-प्रतिरोधी प्यान्ट</div>
+<div class="def"><b>한국어</b><span class="ko">방열바지</span>
+<b>English</b><span class="en2">방열바지 means heat-resistant pants.</span>
+<b>नेपाली</b><span class="ne2">방열바지: उच्च तापक्रम वा आगोको काम गर्दा खुट्टालाई तातोबाट जोगाउन लगाइने विशेष प्यान्ट।</span></div></div><div class="word"><button class="spk" onclick="speak('방열장갑')">🔊</button>
+<span class="num">37</span> <b>방열장갑</b>
+<div class="en">heat-resistant gloves</div><div class="ne">ताप-प्रतिरोधी पन्जा</div>
+<div class="def"><b>한국어</b><span class="ko">방열장갑</span>
+<b>English</b><span class="en2">heat-resistant gloves</span>
+<b>नेपाली</b><span class="ne2">방열장갑: तातो वस्तुहरू समात्दा हातलाई पोल्नबाट जोगाउन प्रयोग गरिने ताप-प्रतिरोधी पन्जा।</span></div></div><div class="word"><button class="spk" onclick="speak('방열장화')">🔊</button>
+<span class="num">38</span> <b>방열장화</b>
+<div class="en">heat-resistant boots</div><div class="ne">ताप-प्रतिरोधी बुट</div>
+<div class="def"><b>한국어</b><span class="ko">방열장화</span>
+<b>English</b><span class="en2">heat-resistant boots</span>
+<b>नेपाली</b><span class="ne2">방열장화: उच्च तापक्रम भएको भुइँमा हिँड्दा वा काम गर्दा खुट्टालाई तातोबाट जोगाउन लगाइने बुट।</span></div></div><div class="word"><button class="spk" onclick="speak('위생복')">🔊</button>
+<span class="num">39</span> <b>위생복</b>
+<div class="en">sanitary clothing</div><div class="ne">स्वच्छता लुगा</div>
+<div class="def"><b>한국어</b><span class="ko">위생을 지키기 위해 겉에 덧입는 옷.</span>
+<b>English</b><span class="en2">A garment worn over another&#x27;s clothes for hygiene. </span>
+<b>नेपाली</b><span class="ne2">위생복: खाद्य वा औषधि उद्योगमा काम गर्दा शरीरको फोहोर वा कीटाणु उत्पादनमा पर्न नदिन लगाइने विशेष लुगा।</span></div></div><div class="word"><button class="spk" onclick="speak('위생장갑')">🔊</button>
+<span class="num">40</span> <b>위생장갑</b>
+<div class="en">sanitary gloves</div><div class="ne">स्वच्छता पन्जा</div>
+<div class="def"><b>한국어</b><span class="ko">위생장갑</span>
+<b>English</b><span class="en2">sanitary gloves</span>
+<b>नेपाली</b><span class="ne2">위생장갑: काम गर्दा हातबाट कीटाणु वा फोहोर वस्तुमा नसारियोस् भनी लगाइने सफा पन्जा।</span></div></div><div class="word"><button class="spk" onclick="speak('위생장화')">🔊</button>
+<span class="num">41</span> <b>위생장화</b>
+<div class="en">sanitary boots</div><div class="ne">स्वच्छता बुट</div>
+<div class="def"><b>한국어</b><span class="ko">위생장화</span>
+<b>English</b><span class="en2">sanitary boots</span>
+<b>नेपाली</b><span class="ne2">위생장화: कार्यस्थलमा फोहोर वा कीटाणु नफैलियोस् भनी खुट्टामा लगाइने विशेष सफा बुट।</span></div></div><div class="word"><button class="spk" onclick="speak('위생모')">🔊</button>
+<span class="num">42</span> <b>위생모</b>
+<div class="en">sanitary hat</div><div class="ne">स्वच्छता टोपी</div>
+<div class="def"><b>한국어</b><span class="ko">위생모</span>
+<b>English</b><span class="en2">sanitary hat</span>
+<b>नेपाली</b><span class="ne2">위생모: काम गर्दा टाउकोको कपाल वा फोहोर वस्तुमा नझरोस् भनी लगाइने सफा टोपी।</span></div></div><div class="word"><button class="spk" onclick="speak('위생마스크')">🔊</button>
+<span class="num">43</span> <b>위생마스크</b>
+<div class="en">sanitary mask</div><div class="ne">स्वच्छता मास्क</div>
+<div class="def"><b>한국어</b><span class="ko">위생마스크</span>
+<b>English</b><span class="en2">sanitary mask</span>
+<b>नेपाली</b><span class="ne2">위생마스크: श्वासप्रश्वासबाट कीटाणु वा फोहोर वस्तुमा नसारियोस् भनी मुख र नाक छोप्न लगाइने मास्क।</span></div></div><div class="word"><button class="spk" onclick="speak('열처리 작업')">🔊</button>
+<span class="num">44</span> <b>열처리 작업</b>
+<div class="en">heat treatment</div><div class="ne">ताप उपचार</div>
+<div class="def"><b>한국어</b><span class="ko">열처리 작업</span>
+<b>English</b><span class="en2">heat treatment</span>
+<b>नेपाली</b><span class="ne2">열처리 작업: धातुलाई बलियो वा लचिलो बनाउनका लागि निश्चित तापक्रममा तताउने र चिसो पार्ने प्रक्रिया।</span></div></div><div class="word"><button class="spk" onclick="speak('화상을 입다')">🔊</button>
+<span class="num">45</span> <b>화상을 입다</b>
+<div class="en">to get burned</div><div class="ne">पोल्नु</div>
+<div class="def"><b>한국어</b><span class="ko">화상을 입다</span>
+<b>English</b><span class="en2">to get burned</span>
+<b>नेपाली</b><span class="ne2">화상을 입다: तातो वस्तु, आगो, वा रसायनको सम्पर्कमा आएर छाला वा शरीरको भाग डढ्नु वा पोल्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('평소')">🔊</button>
+<span class="num">46</span> <b>평소</b>
+<div class="en">usual</div><div class="ne">सामान्य</div>
+<div class="def"><b>한국어</b><span class="ko">특별한 일이 없는 보통 때. 예: 평소에 운동을 많이 하는 승규는 남들보다 건강한 편이다.</span>
+<b>English</b><span class="en2">Ordinary times in which nothing special is happening.</span>
+<b>नेपाली</b><span class="ne2">평소: सामान्य समय, जतिबेला कुनै विशेष घटना भइरहेको हुँदैन।</span></div></div></div></div>
+<button class="gear" onclick="document.getElementById('set').showModal()">⚙</button>
+<dialog id="set"><h3>Settings · सेटिङ</h3>
+<label><input type="checkbox" checked onchange="toggle('.ne',this.checked)"> Show meaning</label>
+<label><input type="checkbox" checked onchange="toggle('.en',this.checked)"> Show English</label>
+<label><input type="checkbox" checked onchange="toggle('.def',this.checked)"> Show details</label>
+<p>Text size <button onclick="ts(-10)">A−</button> <span id="tsp">100%</span> <button onclick="ts(10)">A+</button></p>
+<p>가나다 abc कखग</p><button onclick="location.reload()">Reset</button>
+<button onclick="document.getElementById('set').close()">Close</button></dialog>
+<script>
+function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}
+function toggle(sel,show){document.querySelectorAll(sel).forEach(e=>e.style.display=show?'':'none');}
+let size=100;function ts(d){size+=d;document.getElementById('tsp').textContent=size+'%';document.querySelector('.wordgrid').style.fontSize=size+'%';}
+document.getElementById('q').addEventListener('input',e=>{let n=0;document.querySelectorAll('.word').forEach(r=>{const ok=r.textContent.toLowerCase().includes(e.target.value.toLowerCase());r.style.display=ok?'block':'none';if(ok)n++;});document.getElementById('found').textContent=e.target.value?n+' found':'';});
+</script><footer>HangulMate · Korean · English · नेपाली</footer></body></html>

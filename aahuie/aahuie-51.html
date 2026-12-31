@@ -1,0 +1,291 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>chapter 51 어휘 · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word>b{font-size:28px}.word .en{color:#475569}.word .ne{color:#9f1239;font-weight:700}
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.crumb{color:#64748b;margin:18px 0}.crumb a{color:#312e81;font-weight:700;text-decoration:none}
+.head{display:flex;gap:18px;align-items:center}.tileword{background:#e0f2fe;color:#0369a1;font-size:30px;font-weight:900;border-radius:20px;padding:22px}
+.head h1{font-size:42px;margin:0}.head p{color:#64748b;margin:4px 0}
+.searchwrap{display:flex;gap:14px;align-items:center}.searchwrap input{max-width:560px}
+.word{position:relative}.word .spk{position:absolute;top:18px;right:18px;background:#ede9fe;border:0;border-radius:12px;padding:10px 12px;cursor:pointer}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;line-height:1.65;align-items:start}
+.def b{font-size:13px}.def .ko{color:#0f172a}.def .en2{color:#475569}.def .ne2{color:#9f1239}
+.gear{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:#4c1d95;color:#fff;border:0;font-size:26px;cursor:pointer;z-index:20}
+dialog{border:0;border-radius:22px;padding:28px;max-width:420px;width:90%}dialog label{display:block;margin:12px 0;font-weight:700}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="wrap"><div class="crumb"><a href="aahuie.html">Aahuie</a> / <a href="aahuie-book.html">book 어휘</a> / chapter 51</div>
+<div class="head"><div class="tileword">단어</div><div><h1>chapter 51</h1><p>45 words · ⚙ for meaning and text size</p></div></div>
+
+<div class="searchwrap"><input class="search" id="q" placeholder="Search Korean, English or Nepali"><span id="found"></span></div>
+<div class="wordgrid"><div class="word"><button class="spk" onclick="speak('비품실/린넨실(리넨실)')">🔊</button>
+<span class="num">1</span> <b>비품실/린넨실(리넨실)</b>
+<div class="en">supply room/linen room</div><div class="ne">सामान कोठा/लिनेन कोठा</div>
+<div class="def"><b>한국어</b><span class="ko">비품실/린넨실(리넨실)</span>
+<b>English</b><span class="en2">비품실/린넨실(리넨실) means supply room/linen room.</span>
+<b>नेपाली</b><span class="ne2">비품실/린넨실(리넨실): सामान कोठा/लिनेन कोठा, होटल वा कार्यालयमा आवश्यक पर्ने सामान वा ओछ्यानका कपडाहरू राख्ने कोठा।</span></div></div><div class="word"><button class="spk" onclick="speak('청소도구함')">🔊</button>
+<span class="num">2</span> <b>청소도구함</b>
+<div class="en">cleaning tool box</div><div class="ne">सरसफाइ औजार बाकस</div>
+<div class="def"><b>한국어</b><span class="ko">청소도구함</span>
+<b>English</b><span class="en2">Cleaning tool box</span>
+<b>नेपाली</b><span class="ne2">청소도구함: सरसफाइ औजार बाकस, कुचो, पुछ्ने कपडा जस्ता सरसफाइका सामानहरू राख्ने बाकस वा दराज।</span></div></div><div class="word"><button class="spk" onclick="speak('방향제')">🔊</button>
+<span class="num">3</span> <b>방향제</b>
+<div class="en">air freshener</div><div class="ne">एयर फ्रेसनर</div>
+<div class="def"><b>한국어</b><span class="ko">방향제</span>
+<b>English</b><span class="en2">Air freshener</span>
+<b>नेपाली</b><span class="ne2">방향제: एयर फ्रेसनर, कोठा वा वातावरणमा सुगन्ध फैलाउन प्रयोग गरिने पदार्थ।</span></div></div><div class="word"><button class="spk" onclick="speak('마른걸레')">🔊</button>
+<span class="num">4</span> <b>마른걸레</b>
+<div class="en">dry cloth</div><div class="ne">सुक्खा कपडा</div>
+<div class="def"><b>한국어</b><span class="ko">마른걸레</span>
+<b>English</b><span class="en2">Dry cloth</span>
+<b>नेपाली</b><span class="ne2">마른걸레: सुक्खा कपडा, भिजाएको नभई सुख्खा अवस्थामा रहेको कपडा जसले धुलो पुछ्न प्रयोग गरिन्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('목욕 가운')">🔊</button>
+<span class="num">5</span> <b>목욕 가운</b>
+<div class="en">bathrobe</div><div class="ne">बाथरोब</div>
+<div class="def"><b>한국어</b><span class="ko">목욕 가운</span>
+<b>English</b><span class="en2">bathrobe</span>
+<b>नेपाली</b><span class="ne2">목욕 가운: बाथरोब, नुहाइसकेपछि वा नुहाउनु अघि शरीरमा लगाइने खुकुलो कपडा।</span></div></div><div class="word"><button class="spk" onclick="speak('플러그를 꽂다/빼다')">🔊</button>
+<span class="num">6</span> <b>플러그를 꽂다/빼다</b>
+<div class="en">to plug in/ unplug a plug</div><div class="ne">प्लग जोड्नु/खोल्नु</div>
+<div class="def"><b>한국어</b><span class="ko">플러그를 꽂다/빼다</span>
+<b>English</b><span class="en2">플러그를 꽂다/빼다 means to plug in/ unplug a plug.</span>
+<b>नेपाली</b><span class="ne2">플러그를 꽂다/빼다: प्लग जोड्नु/खोल्नु, विद्युतीय उपकरणको प्लगलाई सकेटमा जोड्नु वा सकेटबाट बाहिर निकाल्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('수건')">🔊</button>
+<span class="num">7</span> <b>수건</b>
+<div class="en">towel</div><div class="ne">तौलिया</div>
+<div class="def"><b>한국어</b><span class="ko">몸, 얼굴, 손의 물기를 닦는 데 쓰는 천. 예: 지수는 세수를 하고 수건으로 얼굴을 닦으며 방으로 들어왔다.</span>
+<b>English</b><span class="en2">A cloth used to wipe the water off the body, face and hand.</span>
+<b>नेपाली</b><span class="ne2">수건 | शरीर, अनुहार र हातको पानी पुछ्न प्रयोग गरिने कपडा।</span></div></div><div class="word"><button class="spk" onclick="speak('대걸레')">🔊</button>
+<span class="num">8</span> <b>대걸레</b>
+<div class="en">mop</div><div class="ne">मप</div>
+<div class="def"><b>한국어</b><span class="ko">긴 막대 자루가 달린 걸레.</span>
+<b>English</b><span class="en2">A wet cloth fastened to a long stick for cleaning floors.</span>
+<b>नेपाली</b><span class="ne2">대걸레 | भुइँ सफा गर्नको लागि लामो लट्ठीमा बाँधिएको भिजेको कपडा।</span></div></div><div class="word"><button class="spk" onclick="speak('시트')">🔊</button>
+<span class="num">9</span> <b>시트</b>
+<div class="en">bed sheet</div><div class="ne">बिछ्यौना चादर</div>
+<div class="def"><b>한국어</b><span class="ko">시트</span>
+<b>English</b><span class="en2">Bed sheet</span>
+<b>नेपाली</b><span class="ne2">시트 | ओछ्यानमा ओछ्याउने कपडा वा चादर।</span></div></div><div class="word"><button class="spk" onclick="speak('하우스키핑 카트')">🔊</button>
+<span class="num">10</span> <b>하우스키핑 카트</b>
+<div class="en">housekeeping cart</div><div class="ne">हाउसकिपिङ कार्ट</div>
+<div class="def"><b>한국어</b><span class="ko">하우스키핑 카트</span>
+<b>English</b><span class="en2">housekeeping cart</span>
+<b>नेपाली</b><span class="ne2">하우스키핑 카트 | होटलको सरसफाइ र व्यवस्थापनका सामग्रीहरू ओसार्न प्रयोग गरिने गाडी।</span></div></div><div class="word"><button class="spk" onclick="speak('소모품/어메니티')">🔊</button>
+<span class="num">11</span> <b>소모품/어메니티</b>
+<div class="en">consumable/amenity</div><div class="ne">उपभोग्य वस्तु/सुविधा सामग्री</div>
+<div class="def"><b>한국어</b><span class="ko">소모품/어메니티</span>
+<b>English</b><span class="en2">소모품/어메니티 means consumable/amenity.</span>
+<b>नेपाली</b><span class="ne2">소모품/어메니티 | उपभोग्य वस्तु वा होटलले पाहुनाहरूलाई नि:शुल्क प्रदान गर्ने सुविधा सामग्रीहरू।</span></div></div><div class="word"><button class="spk" onclick="speak('마스터키를 대다/빼다')">🔊</button>
+<span class="num">12</span> <b>마스터키를 대다/빼다</b>
+<div class="en">to tap/remove a master key</div><div class="ne">मास्टर कुञ्जी छुवाउनु/निकाल्नु</div>
+<div class="def"><b>한국어</b><span class="ko">작은 규모로 물건을 펼쳐 놓고 파는 집.</span>
+<b>English</b><span class="en2">A place where products are displayed and sold on a small scale.</span>
+<b>नेपाली</b><span class="ne2">마스터키를 대다/빼다 | सबै ढोका खोल्न सक्ने मास्टर साँचो छुवाउनु वा निकाल्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('손잡이')">🔊</button>
+<span class="num">13</span> <b>손잡이</b>
+<div class="en">handle</div><div class="ne">ह्यान्डल</div>
+<div class="def"><b>한국어</b><span class="ko">어떤 물건을 손으로 잡기 쉽게 만들어 붙인 부분. 예: 우리 오빠의 책상 서랍은 손잡이가 빠져서 열기 힘들었다.</span>
+<b>English</b><span class="en2">The part attached to an object that enables a person to hold it easily.</span>
+<b>नेपाली</b><span class="ne2">손잡이 | कुनै वस्तु सजिलै समात्न सकियोस् भनेर त्यसमा जडान गरिएको भाग।</span></div></div><div class="word"><button class="spk" onclick="speak('샴푸')">🔊</button>
+<span class="num">14</span> <b>샴푸</b>
+<div class="en">shampoo</div><div class="ne">स्याम्पु</div>
+<div class="def"><b>한국어</b><span class="ko">머리를 감는 데 쓰는 액체 비누. 예: 민준이는 머리를 감기 위해 물을 적신 머리에 샴푸를 묻혔다.</span>
+<b>English</b><span class="en2">Liquid soap used for washing one&#x27;s hair.</span>
+<b>नेपाली</b><span class="ne2">샴푸 | कपाल धुनका लागि प्रयोग गरिने झोल साबुन।</span></div></div><div class="word"><button class="spk" onclick="speak('린스')">🔊</button>
+<span class="num">15</span> <b>린스</b>
+<div class="en">(hair) conditioner</div><div class="ne">(कपाल) कन्डिसनर</div>
+<div class="def"><b>한국어</b><span class="ko">샴푸로 머리를 감고 나서 헹굴 때 머릿결을 부드럽게 하고 윤기를 내기 위해 쓰는 세제. 또는 그것으로 머리를 헹구는 일.</span>
+<b>English</b><span class="en2">Conditioner; a cleanser used to soften and add shine to hair used after shampooing, or the act of rinsing.</span>
+<b>नेपाली</b><span class="ne2">린스 | स्याम्पु लगाएपछि कपाललाई नरम र चम्किलो बनाउन प्रयोग गरिने कन्डिसनर।</span></div></div><div class="word"><button class="spk" onclick="speak('바디워시')">🔊</button>
+<span class="num">16</span> <b>바디워시</b>
+<div class="en">body wash</div><div class="ne">बडी वास</div>
+<div class="def"><b>한국어</b><span class="ko">→ 보디 워시</span>
+<b>English</b><span class="en2">body wash</span>
+<b>नेपाली</b><span class="ne2">바디워시 | नुहाउने, शरीर सफा गर्न प्रयोग गरिने झोल साबुन।</span></div></div><div class="word"><button class="spk" onclick="speak('비누')">🔊</button>
+<span class="num">17</span> <b>비누</b>
+<div class="en">soap</div><div class="ne">साबुन</div>
+<div class="def"><b>한국어</b><span class="ko">물을 묻혀서 거품을 내어 몸이나 옷에 묻은 때를 씻는 데 쓰는 물건. 예: 나는 여행을 가려고 비누, 치약, 칫솔, 수건 같은 세면도구를 챙겼다.</span>
+<b>English</b><span class="en2">A substance that one uses for removing dirt on the body or clothing by lathering with water. </span>
+<b>नेपाली</b><span class="ne2">비누 | पानीमा फेन निकालेर शरीर वा कपडाको मैलो हटाउन प्रयोग गरिने वस्तु।</span></div></div><div class="word"><button class="spk" onclick="speak('치약')">🔊</button>
+<span class="num">18</span> <b>치약</b>
+<div class="en">toothpaste</div><div class="ne">दन्तमञ्जन</div>
+<div class="def"><b>한국어</b><span class="ko">이를 닦는 데 쓰는 약. 예: 그는 방금 막 양치를 했는지 입에서 향긋한 치약 냄새가 났다.</span>
+<b>English</b><span class="en2">Substance that is used to brush one&#x27;s teeth.</span>
+<b>नेपाली</b><span class="ne2">치약 | दाँत माझ्नका लागि प्रयोग गरिने मञ्जन।</span></div></div><div class="word"><button class="spk" onclick="speak('칫솔')">🔊</button>
+<span class="num">19</span> <b>칫솔</b>
+<div class="en">toothbrush</div><div class="ne">दाँत ब्रस</div>
+<div class="def"><b>한국어</b><span class="ko">이를 닦는 데 쓰는 솔. 예: 나는 이를 닦으려고 칫솔과 치약을 들고 화장실로 갔다.</span>
+<b>English</b><span class="en2">A brush that is used to clean one&#x27;s teeth.</span>
+<b>नेपाली</b><span class="ne2">칫솔 | दाँत सफा गर्न प्रयोग गरिने ब्रस।</span></div></div><div class="word"><button class="spk" onclick="speak('생수')">🔊</button>
+<span class="num">20</span> <b>생수</b>
+<div class="en">bottled water</div><div class="ne">बोतलको पानी</div>
+<div class="def"><b>한국어</b><span class="ko">끓이거나 소독하지 않은 자연 상태의 맑은 물. 예: 약수터에서 떠 마시는 생수 한 잔에 등산의 피로도 잊게 되었다.</span>
+<b>English</b><span class="en2">Clear water in its natural state without being boiled or sterilized.</span>
+<b>नेपाली</b><span class="ne2">생수 | उमालेको वा कीटाणुशोधन नगरिएको प्राकृतिक रूपमै सफा पिउने पानी।</span></div></div><div class="word"><button class="spk" onclick="speak('수거함')">🔊</button>
+<span class="num">21</span> <b>수거함</b>
+<div class="en">collection bin</div><div class="ne">सङ्कलन बाकस</div>
+<div class="def"><b>한국어</b><span class="ko">수거함</span>
+<b>English</b><span class="en2">Collection bin</span>
+<b>नेपाली</b><span class="ne2">수거함 | प्रयोग भएका वा फोहोर वस्तुहरू जम्मा गर्ने बाकस।</span></div></div><div class="word"><button class="spk" onclick="speak('전화선')">🔊</button>
+<span class="num">22</span> <b>전화선</b>
+<div class="en">phone cord</div><div class="ne">फोन तार</div>
+<div class="def"><b>한국어</b><span class="ko">전화선</span>
+<b>English</b><span class="en2">A cable through which electric current is sent to a fixed-line phone to enable conversation.</span>
+<b>नेपाली</b><span class="ne2">전화선 | ल्यान्डलाइन फोनमा कुराकानी गर्नका लागि बिजुली प्रवाह गरिने तार।</span></div></div><div class="word"><button class="spk" onclick="speak('객실')">🔊</button>
+<span class="num">23</span> <b>객실</b>
+<div class="en">guest room</div><div class="ne">अतिथि कोठा</div>
+<div class="def"><b>한국어</b><span class="ko">찾아온 손님을 거처하게 하거나 대접할 수 있도록 한 방. 예: 아버지는 어젯밤 늦게 찾아온 손님과 객실에서 밀담을 나눴다.</span>
+<b>English</b><span class="en2">A room where a guest or visitor stays or is entertained.</span>
+<b>नेपाली</b><span class="ne2">객실 | पाहुना वा आगन्तुकहरू बस्ने वा मनोरञ्जन गर्ने कोठा।</span></div></div><div class="word"><button class="spk" onclick="speak('전동식')">🔊</button>
+<span class="num">24</span> <b>전동식</b>
+<div class="en">motor operated</div><div class="ne">मोटरचालित</div>
+<div class="def"><b>한국어</b><span class="ko">전동식</span>
+<b>English</b><span class="en2">Motor operated</span>
+<b>नेपाली</b><span class="ne2">전동식 | बिजुलीको मोटरबाट सञ्चालित हुने प्रणाली।</span></div></div><div class="word"><button class="spk" onclick="speak('커튼을 치다')">🔊</button>
+<span class="num">25</span> <b>커튼을 치다</b>
+<div class="en">to draw the curtains</div><div class="ne">पर्दा तान्नु</div>
+<div class="def"><b>한국어</b><span class="ko">커튼을 치다</span>
+<b>English</b><span class="en2">to draw the curtains</span>
+<b>नेपाली</b><span class="ne2">커튼을 치다 | कोठामा उज्यालो वा बाहिरी नजर रोक्न पर्दा तान्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('전등')">🔊</button>
+<span class="num">26</span> <b>전등</b>
+<div class="en">light</div><div class="ne">बत्ती</div>
+<div class="def"><b>한국어</b><span class="ko">전기로 불을 밝히는 등. 예: 전등을 켭니다.</span>
+<b>English</b><span class="en2">A light bulb that is powered by electricity. Example: I turn on the light.</span>
+<b>नेपाली</b><span class="ne2">전등 | बिजुलीबाट चल्ने प्रकाश दिने बत्ती। उदाहरण: बत्ती बाल्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('스위치를 켜다/끄다')">🔊</button>
+<span class="num">27</span> <b>스위치를 켜다/끄다</b>
+<div class="en">to turn on/off the switch</div><div class="ne">स्विच खोल्नु/बन्द गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">작은 규모로 물건을 펼쳐 놓고 파는 집.</span>
+<b>English</b><span class="en2">A place where products are displayed and sold on a small scale.</span>
+<b>नेपाली</b><span class="ne2">스위치를 켜다/끄다 | बत्ती वा मेसिन सञ्चालन गर्न स्विच अन वा अफ गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('화장대')">🔊</button>
+<span class="num">28</span> <b>화장대</b>
+<div class="en">dressing table</div><div class="ne">ड्रेसिङ टेबल</div>
+<div class="def"><b>한국어</b><span class="ko">거울이 달려 있으며 화장품을 올려놓거나 넣어 두는, 화장할 때에 쓰는 가구. 예: 어머니는 아침에 화장대에 앉아 화장을 하셨다.</span>
+<b>English</b><span class="en2">A mirrored piece of funiture for putting on make-up, where one can place or store one&#x27;s cosmetics.  </span>
+<b>नेपाली</b><span class="ne2">화장대 | शृङ्गार गर्न र सौन्दर्य प्रसाधनहरू राख्न वा भण्डार गर्न ऐना भएको फर्निचर।</span></div></div><div class="word"><button class="spk" onclick="speak('시트를 교체하다')">🔊</button>
+<span class="num">29</span> <b>시트를 교체하다</b>
+<div class="en">to change the sheets</div><div class="ne">चादर फेर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">시트를 교체하다</span>
+<b>English</b><span class="en2">to change the sheets</span>
+<b>नेपाली</b><span class="ne2">시트를 교체하다 | ओछ्यानको मैलो चादर फेरेर सफा चादर लगाउनु।</span></div></div><div class="word"><button class="spk" onclick="speak('객실 전화기')">🔊</button>
+<span class="num">30</span> <b>객실 전화기</b>
+<div class="en">room phone</div><div class="ne">कोठाको फोन</div>
+<div class="def"><b>한국어</b><span class="ko">객실 전화기</span>
+<b>English</b><span class="en2">room phone</span>
+<b>नेपाली</b><span class="ne2">객실 전화기 | होटलको कोठाभित्र राखिएको टेलिफोन यन्त्र।</span></div></div><div class="word"><button class="spk" onclick="speak('이불보')">🔊</button>
+<span class="num">31</span> <b>이불보</b>
+<div class="en">duvet cover</div><div class="ne">डुभेट कभर</div>
+<div class="def"><b>한국어</b><span class="ko">이불을 덮거나 싸는 큰 천이나 보자기.</span>
+<b>English</b><span class="en2">A large cloth or wrapping cloth for covering or wrapping bedclothes. </span>
+<b>नेपाली</b><span class="ne2">이불보 | ओछ्यानको डसना वा सिरक छोप्ने वा बेर्ने ठूलो कपडा वा खोल।</span></div></div><div class="word"><button class="spk" onclick="speak('얼룩')">🔊</button>
+<span class="num">32</span> <b>얼룩</b>
+<div class="en">stain</div><div class="ne">दाग</div>
+<div class="def"><b>한국어</b><span class="ko">본바탕에 다른 색깔의 점이나 줄 등이 섞인 자국. 예: 흰 바탕에 갈색 얼룩이 있는 고양이가 나를 따라왔다.</span>
+<b>English</b><span class="en2">A mark on a background, made up of spots or streaks different in color from the background.</span>
+<b>नेपाली</b><span class="ne2">얼룩: पृष्ठभूमिको रङभन्दा फरक रङका धब्बाहरू वा धर्साहरू मिलेर बनेको पृष्ठभूमिमा देखिएको दाग।</span></div></div><div class="word"><button class="spk" onclick="speak('침대보')">🔊</button>
+<span class="num">33</span> <b>침대보</b>
+<div class="en">bed sheet</div><div class="ne">बिछ्यौना चादर</div>
+<div class="def"><b>한국어</b><span class="ko">침대보</span>
+<b>English</b><span class="en2">A wide cloth used to cover a bed.</span>
+<b>नेपाली</b><span class="ne2">침대보: ओछ्यानलाई छोप्न प्रयोग गरिने फराकिलो कपडा।</span></div></div><div class="word"><button class="spk" onclick="speak('쓰레기를 줍다')">🔊</button>
+<span class="num">34</span> <b>쓰레기를 줍다</b>
+<div class="en">to pick up trash</div><div class="ne">फोहोर टिप्नु</div>
+<div class="def"><b>한국어</b><span class="ko">쓰레기를 줍다</span>
+<b>English</b><span class="en2">to pick up trash</span>
+<b>नेपाली</b><span class="ne2">쓰레기를 줍다: फोहोर उठाउनु।</span></div></div><div class="word"><button class="spk" onclick="speak('미니바')">🔊</button>
+<span class="num">35</span> <b>미니바</b>
+<div class="en">mini bar</div><div class="ne">मिनी बार</div>
+<div class="def"><b>한국어</b><span class="ko">미니바</span>
+<b>English</b><span class="en2">Mini bar</span>
+<b>नेपाली</b><span class="ne2">미니바: होटलको कोठामा राखिएको सानो बार जसमा विभिन्न प्रकारका पेय पदार्थ र खाजाहरू हुन्छन्।</span></div></div><div class="word"><button class="spk" onclick="speak('객실 용품')">🔊</button>
+<span class="num">36</span> <b>객실 용품</b>
+<div class="en">room amenities</div><div class="ne">कोठाका सुविधा सामग्री</div>
+<div class="def"><b>한국어</b><span class="ko">객실 용품</span>
+<b>English</b><span class="en2">room amenities</span>
+<b>नेपाली</b><span class="ne2">객실 용품: होटलको कोठामा पाहुनाहरूको सुविधाका लागि उपलब्ध गराइएका विभिन्न सामग्री तथा सुविधाहरू।</span></div></div><div class="word"><button class="spk" onclick="speak('스낵')">🔊</button>
+<span class="num">37</span> <b>스낵</b>
+<div class="en">snacks</div><div class="ne">खाजा</div>
+<div class="def"><b>한국어</b><span class="ko">가볍게 먹는 간단한 식사나 간식.</span>
+<b>English</b><span class="en2">A light meal or snack.</span>
+<b>नेपाली</b><span class="ne2">스낵: मुख्य खानाबाहेक खाइने हल्का खाना वा नास्ता।</span></div></div><div class="word"><button class="spk" onclick="speak('DND 카드')">🔊</button>
+<span class="num">38</span> <b>DND 카드</b>
+<div class="en">do not disturb card</div><div class="ne">‘बाधा नदिनुहोस्’ कार्ड</div>
+<div class="def"><b>한국어</b><span class="ko">DND 카드</span>
+<b>English</b><span class="en2">DND 카드 means do not disturb card.</span>
+<b>नेपाली</b><span class="ne2">DND 카드: &#x27;बाधा नदिनुहोस्&#x27; कार्ड जसले कोठाभित्र कोही नआओस् वा सफा नगरियोस् भनेर ढोकामा झुण्ड्याइन्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('메이드 보고서')">🔊</button>
+<span class="num">39</span> <b>메이드 보고서</b>
+<div class="en">maid report</div><div class="ne">मेड रिपोर्ट</div>
+<div class="def"><b>한국어</b><span class="ko">메이드 보고서</span>
+<b>English</b><span class="en2">maid report</span>
+<b>नेपाली</b><span class="ne2">메이드 보고서: होटलको कोठाको सरसफाइ र अवस्थाको बारेमा मेडल वा सफाइकर्मीले तयार पार्ने प्रतिवेदन।</span></div></div><div class="word"><button class="spk" onclick="speak('메이크업 카드')">🔊</button>
+<span class="num">40</span> <b>메이크업 카드</b>
+<div class="en">makeup card</div><div class="ne">मेकअप कार्ड</div>
+<div class="def"><b>한국어</b><span class="ko">메이크업 카드</span>
+<b>English</b><span class="en2">makeup card</span>
+<b>नेपाली</b><span class="ne2">메이크업 카드: कोठा सफा गरिदिन अनुरोध गर्नका लागि ढोकामा झुण्ड्याइने कार्ड।</span></div></div><div class="word"><button class="spk" onclick="speak('가져다 놓다')">🔊</button>
+<span class="num">41</span> <b>가져다 놓다</b>
+<div class="en">to place/put down</div><div class="ne">राख्नु/थन्क्याउनु</div>
+<div class="def"><b>한국어</b><span class="ko">가져다 놓다</span>
+<b>English</b><span class="en2">to place/put down</span>
+<b>नेपाली</b><span class="ne2">가져다 놓다: कुनै वस्तुलाई ल्याएर उपयुक्त ठाउँमा राख्नु वा थन्क्याउनु।</span></div></div><div class="word"><button class="spk" onclick="speak('리모컨')">🔊</button>
+<span class="num">42</span> <b>리모컨</b>
+<div class="en">remote control</div><div class="ne">रिमोट कन्ट्रोल</div>
+<div class="def"><b>한국어</b><span class="ko">텔레비전, 비디오 등의 가전제품을 멀리서 조종할 수 있는 장치. 예: 비디오에서 재미없는 부분이 나오자 나는 리모컨으로 그 부분을 빨리 돌려 버렸다.</span>
+<b>English</b><span class="en2">A device that controls home appliances such as the television, video player, etc., from a distance.</span>
+<b>नेपाली</b><span class="ne2">리모컨: टाढैबाट टेलिभिजन, भिडियो प्लेयर लगायतका घरायसी उपकरणहरूलाई नियन्त्रण गर्न प्रयोग गरिने यन्त्र।</span></div></div><div class="word"><button class="spk" onclick="speak('헤어드라이어')">🔊</button>
+<span class="num">43</span> <b>헤어드라이어</b>
+<div class="en">hair dryer</div><div class="ne">हेयर ड्रायर</div>
+<div class="def"><b>한국어</b><span class="ko">찬 바람이나 더운 바람이 나와 머리를 말리거나 매만지는 데 쓰는 기구.</span>
+<b>English</b><span class="en2">An electrical tool used for drying or styling one&#x27;s wet hair. </span>
+<b>नेपाली</b><span class="ne2">헤어드라이어: भिजेको कपाल सुकाउन वा स्टाइल गर्न प्रयोग गरिने विद्युतीय यन्त्र।</span></div></div><div class="word"><button class="spk" onclick="speak('슬리퍼')">🔊</button>
+<span class="num">44</span> <b>슬리퍼</b>
+<div class="en">slippers</div><div class="ne">चप्पल</div>
+<div class="def"><b>한국어</b><span class="ko">발의 뒤꿈치에 닿는 부분이 없이 발끝만 꿰게 되어 있는 신발. 예: 나는 회사에 출근하면 책상 밑에 있는 슬리퍼로 갈아 신고 편하게 근무를 본다.</span>
+<b>English</b><span class="en2">A shoe made without the part that touches the heel, so that it covers only the front part of the foot.</span>
+<b>नेपाली</b><span class="ne2">슬리퍼 | कुर्कुच्चातिरको भाग नभएको र खुट्टाको अगाडिको भाग मात्र छोप्ने चप्पल।</span></div></div><div class="word"><button class="spk" onclick="speak('옷걸이')">🔊</button>
+<span class="num">45</span> <b>옷걸이</b>
+<div class="en">hanger</div><div class="ne">ह्याङ्गर</div>
+<div class="def"><b>한국어</b><span class="ko">그녀는 남편이 벗어 놓은 양복 재킷을 옷걸이에 걸어 정리했다.</span>
+<b>English</b><span class="en2">An object on which clothes can be hung.</span>
+<b>नेपाली</b><span class="ne2">옷걸이: कपडालाई चाउरी पर्न नदिन र झुण्ड्याएर राख्न प्रयोग गरिने वस्तु।</span></div></div></div></div>
+<button class="gear" onclick="document.getElementById('set').showModal()">⚙</button>
+<dialog id="set"><h3>Settings · सेटिङ</h3>
+<label><input type="checkbox" checked onchange="toggle('.ne',this.checked)"> Show meaning</label>
+<label><input type="checkbox" checked onchange="toggle('.en',this.checked)"> Show English</label>
+<label><input type="checkbox" checked onchange="toggle('.def',this.checked)"> Show details</label>
+<p>Text size <button onclick="ts(-10)">A−</button> <span id="tsp">100%</span> <button onclick="ts(10)">A+</button></p>
+<p>가나다 abc कखग</p><button onclick="location.reload()">Reset</button>
+<button onclick="document.getElementById('set').close()">Close</button></dialog>
+<script>
+function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}
+function toggle(sel,show){document.querySelectorAll(sel).forEach(e=>e.style.display=show?'':'none');}
+let size=100;function ts(d){size+=d;document.getElementById('tsp').textContent=size+'%';document.querySelector('.wordgrid').style.fontSize=size+'%';}
+document.getElementById('q').addEventListener('input',e=>{let n=0;document.querySelectorAll('.word').forEach(r=>{const ok=r.textContent.toLowerCase().includes(e.target.value.toLowerCase());r.style.display=ok?'block':'none';if(ok)n++;});document.getElementById('found').textContent=e.target.value?n+' found':'';});
+</script><footer>HangulMate · Korean · English · नेपाली</footer></body></html>

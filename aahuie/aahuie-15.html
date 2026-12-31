@@ -1,0 +1,231 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>chapter 15 어휘 · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word>b{font-size:28px}.word .en{color:#475569}.word .ne{color:#9f1239;font-weight:700}
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.crumb{color:#64748b;margin:18px 0}.crumb a{color:#312e81;font-weight:700;text-decoration:none}
+.head{display:flex;gap:18px;align-items:center}.tileword{background:#e0f2fe;color:#0369a1;font-size:30px;font-weight:900;border-radius:20px;padding:22px}
+.head h1{font-size:42px;margin:0}.head p{color:#64748b;margin:4px 0}
+.searchwrap{display:flex;gap:14px;align-items:center}.searchwrap input{max-width:560px}
+.word{position:relative}.word .spk{position:absolute;top:18px;right:18px;background:#ede9fe;border:0;border-radius:12px;padding:10px 12px;cursor:pointer}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;line-height:1.65;align-items:start}
+.def b{font-size:13px}.def .ko{color:#0f172a}.def .en2{color:#475569}.def .ne2{color:#9f1239}
+.gear{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:#4c1d95;color:#fff;border:0;font-size:26px;cursor:pointer;z-index:20}
+dialog{border:0;border-radius:22px;padding:28px;max-width:420px;width:90%}dialog label{display:block;margin:12px 0;font-weight:700}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="wrap"><div class="crumb"><a href="aahuie.html">Aahuie</a> / <a href="aahuie-book.html">book 어휘</a> / chapter 15</div>
+<div class="head"><div class="tileword">단어</div><div><h1>chapter 15</h1><p>33 words · ⚙ for meaning and text size</p></div></div>
+
+<div class="searchwrap"><input class="search" id="q" placeholder="Search Korean, English or Nepali"><span id="found"></span></div>
+<div class="wordgrid"><div class="word"><button class="spk" onclick="speak('입다')">🔊</button>
+<span class="num">1</span> <b>입다</b>
+<div class="en">to wear (clothes)</div><div class="ne">लुगा लगाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">옷을 몸에 걸치거나 두르다. 예: 그는 검정 바지에 하얀 와이셔츠를 입고 있었다.</span>
+<b>English</b><span class="en2">To hang or drape clothes on or around one&#x27;s body.</span>
+<b>नेपाली</b><span class="ne2">입다 | शरीरमा वा शरीरको वरिपरि लुगा लगाउनु वा ओढ्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('청바지')">🔊</button>
+<span class="num">2</span> <b>청바지</b>
+<div class="en">jeans</div><div class="ne">जिन्स</div>
+<div class="def"><b>한국어</b><span class="ko">질긴 무명으로 만든 푸른색 바지. 예: 하얀 티셔츠와 청바지를 입은 남편의 모습이 참 멋있다.</span>
+<b>English</b><span class="en2">A pair of blue pants made of strong cotton.</span>
+<b>नेपाली</b><span class="ne2">청바지 | बलियो सुती कपडाबाट बनाइने नीलो रङको पाइन्ट वा जिन्स।</span></div></div><div class="word"><button class="spk" onclick="speak('티셔츠')">🔊</button>
+<span class="num">3</span> <b>티셔츠</b>
+<div class="en">t-shirt</div><div class="ne">टि-सर्ट</div>
+<div class="def"><b>한국어</b><span class="ko">선수들이 입고 있는 얇은 티셔츠는 금세 땀으로 젖었다.</span>
+<b>English</b><span class="en2">A short-sleeved shirt that looks like the letter &#x27;T&#x27;.</span>
+<b>नेपाली</b><span class="ne2">티셔츠 | &#x27;टी&#x27; अक्षरको आकार जस्तो देखिने बाहुला नभएको वा छोटो बाहुला भएको सर्ट।</span></div></div><div class="word"><button class="spk" onclick="speak('잠바(점퍼)')">🔊</button>
+<span class="num">4</span> <b>잠바(점퍼)</b>
+<div class="en">jacket</div><div class="ne">ज्याकेट</div>
+<div class="def"><b>한국어</b><span class="ko">잠바(점퍼)</span>
+<b>English</b><span class="en2">잠바(점퍼) means jacket.</span>
+<b>नेपाली</b><span class="ne2">잠바(점퍼) | माथिल्लो शरीरमा लगाइने हल्का र न्यानो ज्याकेट।</span></div></div><div class="word"><button class="spk" onclick="speak('원피스')">🔊</button>
+<span class="num">5</span> <b>원피스</b>
+<div class="en">dress</div><div class="ne">ड्रेस</div>
+<div class="def"><b>한국어</b><span class="ko">윗옷과 치마가 하나로 붙어 있는 여자 겉옷. 예: 아이가 원피스를 벗으니 바로 수영복 차림이 됐다.</span>
+<b>English</b><span class="en2">A woman&#x27;s outer garment made of one piece. </span>
+<b>नेपाली</b><span class="ne2">원피스 | माथिल्लो र तल्लो भाग जोडिएको महिलाहरूले लगाउने एकै किसिमको पहिरन वा ड्रेस।</span></div></div><div class="word"><button class="spk" onclick="speak('치마')">🔊</button>
+<span class="num">6</span> <b>치마</b>
+<div class="en">skirt</div><div class="ne">स्कर्ट</div>
+<div class="def"><b>한국어</b><span class="ko">지수가 짧은 치마를 입고 나오자 엄마는 당장 갈아입고 나가라고 했다.</span>
+<b>English</b><span class="en2">An outer lower garment that doesn&#x27;t have pant legs, usually worn by women.</span>
+<b>नेपाली</b><span class="ne2">치마 | पाइन्ट जस्तो दुईवटा खुट्टाको भाग नभएको, सामान्यतया महिलाहरूले कम्मरमुनि लगाउने स्कर्ट।</span></div></div><div class="word"><button class="spk" onclick="speak('반바지')">🔊</button>
+<span class="num">7</span> <b>반바지</b>
+<div class="en">shorts</div><div class="ne">छोटो पाइन्ट</div>
+<div class="def"><b>한국어</b><span class="ko">길이가 무릎 위나 무릎 정도까지 내려오는 짧은 바지. 예: 민준은 더운 여름날 시원하게 반팔 티와 반바지를 입었다.</span>
+<b>English</b><span class="en2">Short trousers that end at the knee or above.</span>
+<b>नेपाली</b><span class="ne2">반바지 | घुँडासम्म वा घुँडाभन्दा माथिसम्म मात्र आउने छोटो पाइन्ट।</span></div></div><div class="word"><button class="spk" onclick="speak('신다')">🔊</button>
+<span class="num">8</span> <b>신다</b>
+<div class="en">to wear (shoes)</div><div class="ne">जुत्ता लगाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">신발이나 양말 등의 속으로 발을 넣어 발의 전부나 일부를 덮다. 예: 아버지는 바쁘다며 구두를 대충 구겨 신고는 서둘러 집을 나섰다.</span>
+<b>English</b><span class="en2">To put one&#x27;s feet into a pair of shoes, socks, etc., and cover the whole or a part of the feet with them.</span>
+<b>नेपाली</b><span class="ne2">신다 | खुट्टामा जुत्ता, मोजा आदि घुसाएर पूरै वा केही भाग छोप्ने गरी लगाउनु।</span></div></div><div class="word"><button class="spk" onclick="speak('운동화')">🔊</button>
+<span class="num">9</span> <b>운동화</b>
+<div class="en">sneakers</div><div class="ne">खेलकुद जुत्ता</div>
+<div class="def"><b>한국어</b><span class="ko">운동을 할 때 신도록 만든 신발. 예: 멋있는 구두보다 편한 운동화가 활동하기에 좋다.</span>
+<b>English</b><span class="en2">Shoes worn when doing an exercise. </span>
+<b>नेपाली</b><span class="ne2">운동화 | खेलकुद खेल्दा वा व्यायाम गर्दा लगाइने आरामदायी जुत्ता।</span></div></div><div class="word"><button class="spk" onclick="speak('슬리퍼')">🔊</button>
+<span class="num">10</span> <b>슬리퍼</b>
+<div class="en">slippers</div><div class="ne">चप्पल</div>
+<div class="def"><b>한국어</b><span class="ko">발의 뒤꿈치에 닿는 부분이 없이 발끝만 꿰게 되어 있는 신발. 예: 나는 회사에 출근하면 책상 밑에 있는 슬리퍼로 갈아 신고 편하게 근무를 본다.</span>
+<b>English</b><span class="en2">A shoe made without the part that touches the heel, so that it covers only the front part of the foot.</span>
+<b>नेपाली</b><span class="ne2">슬리퍼 | कुर्कुच्चातिरको भाग नभएको र खुट्टाको अगाडिको भाग मात्र छोप्ने चप्पल।</span></div></div><div class="word"><button class="spk" onclick="speak('구두')">🔊</button>
+<span class="num">11</span> <b>구두</b>
+<div class="en">(formal) shoes</div><div class="ne">(औपचारिक) जुत्ता</div>
+<div class="def"><b>한국어</b><span class="ko">새로 산 구두가 좀 작은지 발이 꽉 껴서 아프다.</span>
+<b>English</b><span class="en2">Dress shoes made of leather or synthetic leather, worn with a suit.</span>
+<b>नेपाली</b><span class="ne2">구두 | सुट वा औपचारिक पहिरनसाँथ लगाइने छाला वा कृत्रिम छालाबाट बनेको औपचारिक जुत्ता।</span></div></div><div class="word"><button class="spk" onclick="speak('양말')">🔊</button>
+<span class="num">12</span> <b>양말</b>
+<div class="en">socks</div><div class="ne">मोजा</div>
+<div class="def"><b>한국어</b><span class="ko">아이는 색이 다른 양말을 짝짝이로 신고 있었다.</span>
+<b>English</b><span class="en2">A thing made of thread or cloth, worn on the foot to cover it or protect it from cold.</span>
+<b>नेपाली</b><span class="ne2">양말 | खुट्टालाई ढाक्न र चिसोबाट बचाउनको लागि धागो वा कपडाबाट बनेको वस्तु, मोजा।</span></div></div><div class="word"><button class="spk" onclick="speak('장화')">🔊</button>
+<span class="num">13</span> <b>장화</b>
+<div class="en">rain boots</div><div class="ne">रेन बुट</div>
+<div class="def"><b>한국어</b><span class="ko">주로 비나 눈이 올 때 신는, 목이 길게 올라오는 신발.</span>
+<b>English</b><span class="en2">A shoe with a high ankle that is worn primarily in rain or snow.</span>
+<b>नेपाली</b><span class="ne2">장화 | मुख्यतया वर्षा वा हिउँ पर्दा लगाइने घुडाहरूतिर अग्लो भाग भएको रेन बुट।</span></div></div><div class="word"><button class="spk" onclick="speak('쓰다')">🔊</button>
+<span class="num">14</span> <b>쓰다</b>
+<div class="en">to wear (on the head)</div><div class="ne">टोपी लगाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">연필이나 펜 등의 필기도구로 종이 등에 획을 그어서 일정한 글자를 적다. 예: 아이는 새로 산 공책의 앞에 자기 이름을 썼다.</span>
+<b>English</b><span class="en2">To write some letters by drawing strokes on paper with a writing instrument such as a pencil, pen, etc.</span>
+<b>नेपाली</b><span class="ne2">쓰다 | पेन्सिल, पेन जस्ता लेख्ने औजार प्रयोग गरेर कागजमा अक्षरहरू लेख्नु वा टाउकोमा टोपी लगाउनु।</span></div></div><div class="word"><button class="spk" onclick="speak('안경')">🔊</button>
+<span class="num">15</span> <b>안경</b>
+<div class="en">glasses</div><div class="ne">चस्मा</div>
+<div class="def"><b>한국어</b><span class="ko">시력이 나쁜 눈을 잘 볼 수 있게 하거나 바람, 햇빛 등으로부터 지키기 위해서 눈에 쓰는 물건. 예: 안경을 씁니다.</span>
+<b>English</b><span class="en2">An object worn over the eyes to help those with poor eyesight see better or to protect them from wind, sunlight, etc. Example: I wear glasses.</span>
+<b>नेपाली</b><span class="ne2">안경 | चश्मा | कमजोर दृष्ट भएकाहरूलाई राम्ररी हेर्न मद्दत गर्न वा हावा, घाम आदिबाट बचाउन आँखामा लगाइने वस्तु। उदाहरण: चस्मा लगाउँछु।</span></div></div><div class="word"><button class="spk" onclick="speak('선글라스')">🔊</button>
+<span class="num">16</span> <b>선글라스</b>
+<div class="en">sunglasses</div><div class="ne">सनग्लास</div>
+<div class="def"><b>한국어</b><span class="ko">햇빛에 눈이 부신 승규는 선글라스를 썼다.</span>
+<b>English</b><span class="en2">Colored glasses worn to protect one&#x27;s eyes from strong sunlight or dress oneself up.</span>
+<b>नेपाली</b><span class="ne2">선글라스 | कँसिलो घामबाट आँखाहरूलाई बचाउन वा फेसनको लागि लगाइने रङयुक्त चस्मा।</span></div></div><div class="word"><button class="spk" onclick="speak('모자')">🔊</button>
+<span class="num">17</span> <b>모자</b>
+<div class="en">cap</div><div class="ne">टोपी</div>
+<div class="def"><b>한국어</b><span class="ko">모자를 씁니다.</span>
+<b>English</b><span class="en2">Mother and son. Example: I wear a hat.</span>
+<b>नेपाली</b><span class="ne2">모자 | घाम वा चिसोबाट बच्न तथा सजावटका लागि टाउकोमा लगाउने टोपी। उदाहरण: टोपी लगाउँछु।</span></div></div><div class="word"><button class="spk" onclick="speak('빨간색')">🔊</button>
+<span class="num">18</span> <b>빨간색</b>
+<div class="en">red</div><div class="ne">रातो</div>
+<div class="def"><b>한국어</b><span class="ko">잘 익은 사과나 고추와 같은 색. 예: 가을이 되자 나뭇잎이 빨간색으로 곱게 물들었다.</span>
+<b>English</b><span class="en2">The same color as a ripe apple or red pepper.</span>
+<b>नेपाली</b><span class="ne2">빨간색 | पाकेको स्याउ वा रातो खुर्सानीको जस्तै गाढा रातो रङ।</span></div></div><div class="word"><button class="spk" onclick="speak('주황색')">🔊</button>
+<span class="num">19</span> <b>주황색</b>
+<div class="en">orange</div><div class="ne">सुन्तला रङ</div>
+<div class="def"><b>한국어</b><span class="ko">빨간색과 노란색이 섞인 색. 예: 올 봄에는 주황색과 노란색이 유행할 전망이다.</span>
+<b>English</b><span class="en2">A mixed color of red and yellow.</span>
+<b>नेपाली</b><span class="ne2">주황색: रातो र पहेँलो रङ मिसाएर बनेको रङ।</span></div></div><div class="word"><button class="spk" onclick="speak('노란색')">🔊</button>
+<span class="num">20</span> <b>노란색</b>
+<div class="en">yellow</div><div class="ne">पहेँलो</div>
+<div class="def"><b>한국어</b><span class="ko">맛있는 바나나는 껍질이 선명한 노란색이다.</span>
+<b>English</b><span class="en2">The color of a chick or banana.</span>
+<b>नेपाली</b><span class="ne2">노란색: चल्ला वा केराको जस्तो रङ।</span></div></div><div class="word"><button class="spk" onclick="speak('초록색')">🔊</button>
+<span class="num">21</span> <b>초록색</b>
+<div class="en">green</div><div class="ne">हरियो</div>
+<div class="def"><b>한국어</b><span class="ko">노란색과 파란색의 중간색으로, 짙은 풀과 같은 색. 예: 초록색은 사람의 눈을 편안하게 해주는 색이라고 한다.</span>
+<b>English</b><span class="en2">The color of dark grass, between blue and yellow.</span>
+<b>नेपाली</b><span class="ne2">초록색: गाढा घाँसको रङ, जुन नीलो र पहेँलो रङको बीचमा हुन्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('하늘색')">🔊</button>
+<span class="num">22</span> <b>하늘색</b>
+<div class="en">sky blue</div><div class="ne">आकाशे नीलो</div>
+<div class="def"><b>한국어</b><span class="ko">파란색과 흰색의 중간색으로, 맑은 하늘의 빛깔과 같은 색. 예: 어머니는 하늘색 벽지를 사용해 아이들의 방을 밝게 꾸며 주었다.</span>
+<b>English</b><span class="en2">Blue-white in the middle, like the color of a clear sky.</span>
+<b>नेपाली</b><span class="ne2">하늘색: सफा आकाशको रङजस्तै बीचको भागमा निलो र सेतो मिसिएको रङ।</span></div></div><div class="word"><button class="spk" onclick="speak('파란색')">🔊</button>
+<span class="num">23</span> <b>파란색</b>
+<div class="en">blue</div><div class="ne">नीलो</div>
+<div class="def"><b>한국어</b><span class="ko">맑은 하늘이나 바다와 같은 색. 예: 가을이 되니 하늘은 한층 깨끗하고 맑은 파란색을 띤다.</span>
+<b>English</b><span class="en2">The color of a clear sky or sea.</span>
+<b>नेपाली</b><span class="ne2">파란색: सफा आकाश वा समुद्रको जस्तो रङ।</span></div></div><div class="word"><button class="spk" onclick="speak('보라색')">🔊</button>
+<span class="num">24</span> <b>보라색</b>
+<div class="en">violet</div><div class="ne">बैजनी</div>
+<div class="def"><b>한국어</b><span class="ko">하늘에 뜬 무지개의 안쪽에는 보라색이 있고 바깥쪽에는 빨간색이 있었다.</span>
+<b>English</b><span class="en2">A mixed color of red and blue.</span>
+<b>नेपाली</b><span class="ne2">보라색: रातो र नीलो रङ मिसाएर बनेको रङ।</span></div></div><div class="word"><button class="spk" onclick="speak('분홍색')">🔊</button>
+<span class="num">25</span> <b>분홍색</b>
+<div class="en">pink</div><div class="ne">गुलाबी</div>
+<div class="def"><b>한국어</b><span class="ko">빨간색과 흰색의 중간색. 예: 유민이는 양 볼에 분홍색 화장품을 발라 화사해 보였다.</span>
+<b>English</b><span class="en2">A mixed color of white and red.</span>
+<b>नेपाली</b><span class="ne2">분홍색: सेतो र रातो रङ मिसाएर बनेको रङ।</span></div></div><div class="word"><button class="spk" onclick="speak('회색')">🔊</button>
+<span class="num">26</span> <b>회색</b>
+<div class="en">gray</div><div class="ne">खरानी रङ</div>
+<div class="def"><b>한국어</b><span class="ko">검은색과 흰색의 중간색으로, 재의 빛깔과 같은 색. 예: 법당 안에 회색 승복을 입은 승려들이 모여 있었다.</span>
+<b>English</b><span class="en2">Black-white in the middle, similar to the color of ash.</span>
+<b>नेपाली</b><span class="ne2">회색: खरानीको रङ जस्तै कालो र सेतोको बीचको रङ।</span></div></div><div class="word"><button class="spk" onclick="speak('까만색')">🔊</button>
+<span class="num">27</span> <b>까만색</b>
+<div class="en">black</div><div class="ne">कालो</div>
+<div class="def"><b>한국어</b><span class="ko">빛이 없을 때의 밤하늘이나 먹과 같은 색. 예: 어두운 색을 좋아하신다면 까만색 자동차를 선택해 보세요.</span>
+<b>English</b><span class="en2">A dark black color like a night sky with no light or black ink.</span>
+<b>नेपाली</b><span class="ne2">까만색: कुनै उज्यालो नभएको रातको आकाश वा कालो मसीजस्तै गाढा कालो रङ।</span></div></div><div class="word"><button class="spk" onclick="speak('하얀색')">🔊</button>
+<span class="num">28</span> <b>하얀색</b>
+<div class="en">white</div><div class="ne">सेतो</div>
+<div class="def"><b>한국어</b><span class="ko">눈이나 우유와 같은 색. 예: 눈이 내린 거리는 온통 하얀색 세상이었다.</span>
+<b>English</b><span class="en2">The color of snow or milk.</span>
+<b>नेपाली</b><span class="ne2">하얀색: हिउँ वा दूधको जस्तो रङ।</span></div></div><div class="word"><button class="spk" onclick="speak('갈색')">🔊</button>
+<span class="num">29</span> <b>갈색</b>
+<div class="en">brown</div><div class="ne">खैरो</div>
+<div class="def"><b>한국어</b><span class="ko">검은색과 주황색의 중간색으로, 마른 나뭇잎과 같은 색. 예: 커피를 쏟아 흰 치마가 갈색으로 얼룩이 졌다.</span>
+<b>English</b><span class="en2">The color of a fallen leaf, similar to dark yellow.</span>
+<b>नेपाली</b><span class="ne2">갈색: झरेको पातको रङ, जुन गाढा पहेँलो रङसँग मिल्दोजुल्दो हुन्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('쇼핑몰')">🔊</button>
+<span class="num">30</span> <b>쇼핑몰</b>
+<div class="en">shopping mall</div><div class="ne">सपिङ मल</div>
+<div class="def"><b>한국어</b><span class="ko">여러 가지 물건을 파는 상점들이 모여 있는 곳.</span>
+<b>English</b><span class="en2">A place where stores that sell a variety of goods are concentrated.</span>
+<b>नेपाली</b><span class="ne2">쇼핑몰: विभिन्न प्रकारका सामानहरू बिक्री गर्ने पसलहरू एकै ठाउँमा केन्द्रित भएको ठाउँ।</span></div></div><div class="word"><button class="spk" onclick="speak('결혼식')">🔊</button>
+<span class="num">31</span> <b>결혼식</b>
+<div class="en">wedding</div><div class="ne">विवाह</div>
+<div class="def"><b>한국어</b><span class="ko">결혼식이 끝나고 예식장 근처에 있는 식당에서 피로연이 열렸다.</span>
+<b>English</b><span class="en2">A ceremony announcing the legal matrimony of a man and woman of legal age.</span>
+<b>नेपाली</b><span class="ne2">결혼식: उमेर पुगेका स्त्री र पुरुषको कानुनी रूपमा वैवाहिक सम्बन्ध जोडिएको घोषणा गर्ने समारोह।</span></div></div><div class="word"><button class="spk" onclick="speak('밝다')">🔊</button>
+<span class="num">32</span> <b>밝다</b>
+<div class="en">to be bright</div><div class="ne">उज्यालो हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">어둠이 없어지고 환하게 되다. 예: 밤새 과제를 하다보니 창문 밖이 밝아 있었다.</span>
+<b>English</b><span class="en2">To become light after dark.</span>
+<b>नेपाली</b><span class="ne2">밝다: अँध्यारो पछि उज्यालो हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('어둡다')">🔊</button>
+<span class="num">33</span> <b>어둡다</b>
+<div class="en">to be dark</div><div class="ne">अँध्यारो हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">지수는 어두운 방 안에서 바닥을 더듬거리며 손전등을 찾았다.</span>
+<b>English</b><span class="en2">Not bright due to the lack of light. Carrying deepness and heaviness in color.</span>
+<b>नेपाली</b><span class="ne2">어둡다: उज्यालोको कमीले गर्दा उज्यालो नहुनु। रङमा गहिराइ र भारीपन बोकेको हुनु।</span></div></div></div></div>
+<button class="gear" onclick="document.getElementById('set').showModal()">⚙</button>
+<dialog id="set"><h3>Settings · सेटिङ</h3>
+<label><input type="checkbox" checked onchange="toggle('.ne',this.checked)"> Show meaning</label>
+<label><input type="checkbox" checked onchange="toggle('.en',this.checked)"> Show English</label>
+<label><input type="checkbox" checked onchange="toggle('.def',this.checked)"> Show details</label>
+<p>Text size <button onclick="ts(-10)">A−</button> <span id="tsp">100%</span> <button onclick="ts(10)">A+</button></p>
+<p>가나다 abc कखग</p><button onclick="location.reload()">Reset</button>
+<button onclick="document.getElementById('set').close()">Close</button></dialog>
+<script>
+function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}
+function toggle(sel,show){document.querySelectorAll(sel).forEach(e=>e.style.display=show?'':'none');}
+let size=100;function ts(d){size+=d;document.getElementById('tsp').textContent=size+'%';document.querySelector('.wordgrid').style.fontSize=size+'%';}
+document.getElementById('q').addEventListener('input',e=>{let n=0;document.querySelectorAll('.word').forEach(r=>{const ok=r.textContent.toLowerCase().includes(e.target.value.toLowerCase());r.style.display=ok?'block':'none';if(ok)n++;});document.getElementById('found').textContent=e.target.value?n+' found':'';});
+</script><footer>HangulMate · Korean · English · नेपाली</footer></body></html>

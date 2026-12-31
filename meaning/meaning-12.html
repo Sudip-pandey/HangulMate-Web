@@ -1,0 +1,206 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Chapter 12 Meaning · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+
+
+
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px;align-items:stretch}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word .num{display:inline-block;background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:999px;padding:4px 12px;font-size:15px;vertical-align:middle}
+.word>b{font-size:28px;vertical-align:middle;margin:0 6px}
+.word button{display:inline-block;width:auto;max-width:54px;border:1px solid #ddd6fe;background:#f5f3ff;border-radius:999px;padding:6px 12px;cursor:pointer;font-size:16px;vertical-align:middle}
+.word .en{color:#475569;margin-top:8px;font-size:16px}
+.word .ne{color:#9f1239;font-weight:700;font-size:17px;margin-top:2px}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;font-size:15px;line-height:1.65;align-items:start}
+.def b{color:#312e81;font-size:14px;font-weight:800;white-space:nowrap;padding-top:2px}
+.def span{min-width:0;overflow-wrap:break-word}
+@media(max-width:700px){.wordgrid{grid-template-columns:1fr}}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="band" style="background:#ffe4e6"><div class="band-in"><span class="badge">HangulMate</span><h1>Chapter 12 Meaning</h1><p>대중교통 · 39 words · explanation</p><div class="ko">뜻</div></div></div><div class="wrap"><input class="search" placeholder="Search Korean / English / नेपाली" oninput="document.querySelectorAll('.word').forEach(r=>r.style.display=r.textContent.toLowerCase().includes(this.value.toLowerCase())?'block':'none')"><div class="wordgrid"><div class="word"><span class="num">1</span> <b>타다</b> <button onclick="speak('타다')">🔊</button>
+<div class="en">to ride</div><div class="ne">चढ्नु</div>
+<div class="def"><b>한국어</b><span>타다 — 타다 입니다.</span>
+<b>English</b><span>타다 means to ride.</span>
+<b>नेपाली</b><span>타다 भनेको चढ्नु हो।</span></div></div><div class="word"><span class="num">2</span> <b>마을버스</b> <button onclick="speak('마을버스')">🔊</button>
+<div class="en">local bus</div><div class="ne">स्थानीय बस</div>
+<div class="def"><b>한국어</b><span>마을버스 — 마을버스 입니다.</span>
+<b>English</b><span>마을버스 means local bus.</span>
+<b>नेपाली</b><span>마을버스 भनेको स्थानीय बस हो।</span></div></div><div class="word"><span class="num">3</span> <b>시내버스</b> <button onclick="speak('시내버스')">🔊</button>
+<div class="en">city bus</div><div class="ne">सहरको बस</div>
+<div class="def"><b>한국어</b><span>시내버스 — 시내버스 입니다.</span>
+<b>English</b><span>시내버스 means city bus.</span>
+<b>नेपाली</b><span>시내버스 भनेको सहरको बस हो।</span></div></div><div class="word"><span class="num">4</span> <b>시외/고속버스</b> <button onclick="speak('시외/고속버스')">🔊</button>
+<div class="en">intercity/express bus</div><div class="ne">अन्तर-सहर/एक्सप्रेस बस</div>
+<div class="def"><b>한국어</b><span>시외/고속버스 — 시외/고속버스 입니다.</span>
+<b>English</b><span>시외/고속버스 means intercity/express bus.</span>
+<b>नेपाली</b><span>시외/고속버스 भनेको अन्तर-सहर/एक्सप्रेस बस हो।</span></div></div><div class="word"><span class="num">5</span> <b>택시</b> <button onclick="speak('택시')">🔊</button>
+<div class="en">taxi</div><div class="ne">ट्याक्सी</div>
+<div class="def"><b>한국어</b><span>택시 — 택시 입니다.</span>
+<b>English</b><span>택시 means taxi.</span>
+<b>नेपाली</b><span>택시 भनेको ट्याक्सी हो।</span></div></div><div class="word"><span class="num">6</span> <b>기차</b> <button onclick="speak('기차')">🔊</button>
+<div class="en">train</div><div class="ne">रेल</div>
+<div class="def"><b>한국어</b><span>기차 — 기차 입니다.</span>
+<b>English</b><span>기차 means train.</span>
+<b>नेपाली</b><span>기차 भनेको रेल हो।</span></div></div><div class="word"><span class="num">7</span> <b>KTX (고속 열차)</b> <button onclick="speak('KTX (고속 열차)')">🔊</button>
+<div class="en">high-speed train</div><div class="ne">द्रुत रेल</div>
+<div class="def"><b>한국어</b><span>KTX (고속 열차) — KTX (고속 열차) 입니다.</span>
+<b>English</b><span>KTX (고속 열차) means high-speed train.</span>
+<b>नेपाली</b><span>KTX (고속 열차) भनेको द्रुत रेल हो।</span></div></div><div class="word"><span class="num">8</span> <b>지하철</b> <button onclick="speak('지하철')">🔊</button>
+<div class="en">subway</div><div class="ne">मेट्रो रेल</div>
+<div class="def"><b>한국어</b><span>지하철 — 지하철 입니다.</span>
+<b>English</b><span>지하철 means subway.</span>
+<b>नेपाली</b><span>지하철 भनेको मेट्रो रेल हो।</span></div></div><div class="word"><span class="num">9</span> <b>비행기</b> <button onclick="speak('비행기')">🔊</button>
+<div class="en">airplane</div><div class="ne">हवाई जहाज</div>
+<div class="def"><b>한국어</b><span>비행기 — 비행기 입니다.</span>
+<b>English</b><span>비행기 means airplane.</span>
+<b>नेपाली</b><span>비행기 भनेको हवाई जहाज हो।</span></div></div><div class="word"><span class="num">10</span> <b>배</b> <button onclick="speak('배')">🔊</button>
+<div class="en">ship</div><div class="ne">जहाज</div>
+<div class="def"><b>한국어</b><span>배 — 배 입니다.</span>
+<b>English</b><span>배 means ship.</span>
+<b>नेपाली</b><span>배 भनेको जहाज हो।</span></div></div><div class="word"><span class="num">11</span> <b>자전거</b> <button onclick="speak('자전거')">🔊</button>
+<div class="en">bicycle</div><div class="ne">साइकल</div>
+<div class="def"><b>한국어</b><span>자전거 — 자전거 입니다.</span>
+<b>English</b><span>자전거 means bicycle.</span>
+<b>नेपाली</b><span>자전거 भनेको साइकल हो।</span></div></div><div class="word"><span class="num">12</span> <b>오토바이</b> <button onclick="speak('오토바이')">🔊</button>
+<div class="en">motorcycle</div><div class="ne">मोटरसाइकल</div>
+<div class="def"><b>한국어</b><span>오토바이 — 오토바이 입니다.</span>
+<b>English</b><span>오토바이 means motorcycle.</span>
+<b>नेपाली</b><span>오토바이 भनेको मोटरसाइकल हो।</span></div></div><div class="word"><span class="num">13</span> <b>버스 정류장</b> <button onclick="speak('버스 정류장')">🔊</button>
+<div class="en">bus stop</div><div class="ne">बस स्टप</div>
+<div class="def"><b>한국어</b><span>버스 정류장 — 회사 앞 버스 정류장에서 100번 버스를 타세요.</span>
+<b>English</b><span>버스 정류장 means bus stop.</span>
+<b>नेपाली</b><span>버스 정류장 भनेको बस स्टप हो।</span></div></div><div class="word"><span class="num">14</span> <b>버스 터미널</b> <button onclick="speak('버스 터미널')">🔊</button>
+<div class="en">bus terminal</div><div class="ne">बस टर्मिनल</div>
+<div class="def"><b>한국어</b><span>버스 터미널 — 버스 터미널 입니다.</span>
+<b>English</b><span>버스 터미널 means bus terminal.</span>
+<b>नेपाली</b><span>버스 터미널 भनेको बस टर्मिनल हो।</span></div></div><div class="word"><span class="num">15</span> <b>기차역</b> <button onclick="speak('기차역')">🔊</button>
+<div class="en">train station</div><div class="ne">रेल स्टेसन</div>
+<div class="def"><b>한국어</b><span>기차역 — 기차역 입니다.</span>
+<b>English</b><span>기차역 means train station.</span>
+<b>नेपाली</b><span>기차역 भनेको रेल स्टेसन हो।</span></div></div><div class="word"><span class="num">16</span> <b>지하철역</b> <button onclick="speak('지하철역')">🔊</button>
+<div class="en">subway station</div><div class="ne">मेट्रो स्टेसन</div>
+<div class="def"><b>한국어</b><span>지하철역 — 지하철역 입니다.</span>
+<b>English</b><span>지하철역 means subway station.</span>
+<b>नेपाली</b><span>지하철역 भनेको मेट्रो स्टेसन हो।</span></div></div><div class="word"><span class="num">17</span> <b>공항</b> <button onclick="speak('공항')">🔊</button>
+<div class="en">airport</div><div class="ne">विमानस्थल</div>
+<div class="def"><b>한국어</b><span>공항 — 내일 공항에 가야 돼요. 회사에서 공항까지 어떻게 가요?</span>
+<b>English</b><span>공항 means airport.</span>
+<b>नेपाली</b><span>공항 भनेको विमानस्थल हो।</span></div></div><div class="word"><span class="num">18</span> <b>어떻게</b> <button onclick="speak('어떻게')">🔊</button>
+<div class="en">how</div><div class="ne">कसरी</div>
+<div class="def"><b>한국어</b><span>어떻게 — 내일 공항에 가야 돼요. 회사에서 공항까지 어떻게 가요?</span>
+<b>English</b><span>어떻게 means how.</span>
+<b>नेपाली</b><span>어떻게 भनेको कसरी हो।</span></div></div><div class="word"><span class="num">19</span> <b>번</b> <button onclick="speak('번')">🔊</button>
+<div class="en">times</div><div class="ne">पटक</div>
+<div class="def"><b>한국어</b><span>번 — 몇 번 버스를 타야 돼요?</span>
+<b>English</b><span>번 means times.</span>
+<b>नेपाली</b><span>번 भनेको पटक हो।</span></div></div><div class="word"><span class="num">20</span> <b>얼마나</b> <button onclick="speak('얼마나')">🔊</button>
+<div class="en">how much</div><div class="ne">कति</div>
+<div class="def"><b>한국어</b><span>얼마나 — 공항까지 버스로 얼마나 걸려요?</span>
+<b>English</b><span>얼마나 means how much.</span>
+<b>नेपाली</b><span>얼마나 भनेको कति हो।</span></div></div><div class="word"><span class="num">21</span> <b>걸리다</b> <button onclick="speak('걸리다')">🔊</button>
+<div class="en">to take (time)</div><div class="ne">समय लाग्नु</div>
+<div class="def"><b>한국어</b><span>걸리다 — 걸리다 입니다.</span>
+<b>English</b><span>걸리다 means to take (time).</span>
+<b>नेपाली</b><span>걸리다 भनेको समय लाग्नु हो।</span></div></div><div class="word"><span class="num">22</span> <b>트럭</b> <button onclick="speak('트럭')">🔊</button>
+<div class="en">truck</div><div class="ne">ट्रक</div>
+<div class="def"><b>한국어</b><span>트럭 — 트럭 입니다.</span>
+<b>English</b><span>트럭 means truck.</span>
+<b>नेपाली</b><span>트럭 भनेको ट्रक हो।</span></div></div><div class="word"><span class="num">23</span> <b>쯤</b> <button onclick="speak('쯤')">🔊</button>
+<div class="en">about/approximately</div><div class="ne">लगभग</div>
+<div class="def"><b>한국어</b><span>쯤 — 1시간쯤 걸려요.</span>
+<b>English</b><span>쯤 means about/approximately.</span>
+<b>नेपाली</b><span>쯤 भनेको लगभग हो।</span></div></div><div class="word"><span class="num">24</span> <b>타고 가다</b> <button onclick="speak('타고 가다')">🔊</button>
+<div class="en">to go by (mode of transportation)</div><div class="ne">(यातायातको साधन चढेर) जानु</div>
+<div class="def"><b>한국어</b><span>타고 가다 — 타고 가다 입니다.</span>
+<b>English</b><span>타고 가다 means to go by (mode of transportation).</span>
+<b>नेपाली</b><span>타고 가다 भनेको (यातायातको साधन चढेर) जानु हो।</span></div></div><div class="word"><span class="num">25</span> <b>타고 오다</b> <button onclick="speak('타고 오다')">🔊</button>
+<div class="en">to come by (mode of transportation)</div><div class="ne">(यातायातको साधन चढेर) आउनु</div>
+<div class="def"><b>한국어</b><span>타고 오다 — 타고 오다 입니다.</span>
+<b>English</b><span>타고 오다 means to come by (mode of transportation).</span>
+<b>नेपाली</b><span>타고 오다 भनेको (यातायातको साधन चढेर) आउनु हो।</span></div></div><div class="word"><span class="num">26</span> <b>걸어가다</b> <button onclick="speak('걸어가다')">🔊</button>
+<div class="en">to go on foot</div><div class="ne">हिँडेर जानु</div>
+<div class="def"><b>한국어</b><span>걸어가다 — 걸어가다 입니다.</span>
+<b>English</b><span>걸어가다 means to go on foot.</span>
+<b>नेपाली</b><span>걸어가다 भनेको हिँडेर जानु हो।</span></div></div><div class="word"><span class="num">27</span> <b>걸어오다</b> <button onclick="speak('걸어오다')">🔊</button>
+<div class="en">to come on foot</div><div class="ne">हिँडेर आउनु</div>
+<div class="def"><b>한국어</b><span>걸어오다 — 걸어오다 입니다.</span>
+<b>English</b><span>걸어오다 means to come on foot.</span>
+<b>नेपाली</b><span>걸어오다 भनेको हिँडेर आउनु हो।</span></div></div><div class="word"><span class="num">28</span> <b>내리다</b> <button onclick="speak('내리다')">🔊</button>
+<div class="en">to get off</div><div class="ne">(सवारी साधनबाट) ओर्लनु</div>
+<div class="def"><b>한국어</b><span>내리다 — 내리다 입니다.</span>
+<b>English</b><span>내리다 means to get off.</span>
+<b>नेपाली</b><span>내리다 भनेको (सवारी साधनबाट) ओर्लनु हो।</span></div></div><div class="word"><span class="num">29</span> <b>갈아타다/환승하다</b> <button onclick="speak('갈아타다/환승하다')">🔊</button>
+<div class="en">to transfer (bus/train/subway)</div><div class="ne">सवारी साधन फेर्नु</div>
+<div class="def"><b>한국어</b><span>갈아타다/환승하다 — 갈아타다/환승하다 입니다.</span>
+<b>English</b><span>갈아타다/환승하다 means to transfer (bus/train/subway).</span>
+<b>नेपाली</b><span>갈아타다/환승하다 भनेको सवारी साधन फेर्नु हो।</span></div></div><div class="word"><span class="num">30</span> <b>지나다</b> <button onclick="speak('지나다')">🔊</button>
+<div class="en">to pass</div><div class="ne">पार गर्नु</div>
+<div class="def"><b>한국어</b><span>지나다 — 지나다 입니다.</span>
+<b>English</b><span>지나다 means to pass.</span>
+<b>नेपाली</b><span>지나다 भनेको पार गर्नु हो।</span></div></div><div class="word"><span class="num">31</span> <b>걷다</b> <button onclick="speak('걷다')">🔊</button>
+<div class="en">to walk</div><div class="ne">हिँड्नु</div>
+<div class="def"><b>한국어</b><span>걷다 — 걷다 입니다.</span>
+<b>English</b><span>걷다 means to walk.</span>
+<b>नेपाली</b><span>걷다 भनेको हिँड्नु हो।</span></div></div><div class="word"><span class="num">32</span> <b>출근 시간</b> <button onclick="speak('출근 시간')">🔊</button>
+<div class="en">work start time</div><div class="ne">काम सुरु हुने समय</div>
+<div class="def"><b>한국어</b><span>출근 시간 — 출근 시간 입니다.</span>
+<b>English</b><span>출근 시간 means work start time.</span>
+<b>नेपाली</b><span>출근 시간 भनेको काम सुरु हुने समय हो।</span></div></div><div class="word"><span class="num">33</span> <b>퇴근 시간</b> <button onclick="speak('퇴근 시간')">🔊</button>
+<div class="en">work end time</div><div class="ne">काम सकिने समय</div>
+<div class="def"><b>한국어</b><span>퇴근 시간 — 늦어서 미안해요. 퇴근 시간이라서 차가 조금 막혔어요.</span>
+<b>English</b><span>퇴근 시간 means work end time.</span>
+<b>नेपाली</b><span>퇴근 시간 भनेको काम सकिने समय हो।</span></div></div><div class="word"><span class="num">34</span> <b>출퇴근 시간</b> <button onclick="speak('출퇴근 시간')">🔊</button>
+<div class="en">rush hour</div><div class="ne">व्यस्त समय</div>
+<div class="def"><b>한국어</b><span>출퇴근 시간 — 출퇴근 시간 입니다.</span>
+<b>English</b><span>출퇴근 시간 means rush hour.</span>
+<b>नेपाली</b><span>출퇴근 시간 भनेको व्यस्त समय हो।</span></div></div><div class="word"><span class="num">35</span> <b>차가 막히다</b> <button onclick="speak('차가 막히다')">🔊</button>
+<div class="en">to have a traffic jam</div><div class="ne">यातायात जाम हुनु</div>
+<div class="def"><b>한국어</b><span>차가 막히다 — 차가 막히다 입니다.</span>
+<b>English</b><span>차가 막히다 means to have a traffic jam.</span>
+<b>नेपाली</b><span>차가 막히다 भनेको यातायात जाम हुनु हो।</span></div></div><div class="word"><span class="num">36</span> <b>가깝다</b> <button onclick="speak('가깝다')">🔊</button>
+<div class="en">to be close</div><div class="ne">नजिक हुनु</div>
+<div class="def"><b>한국어</b><span>가깝다 — 가깝다 입니다.</span>
+<b>English</b><span>가깝다 means to be close.</span>
+<b>नेपाली</b><span>가깝다 भनेको नजिक हुनु हो।</span></div></div><div class="word"><span class="num">37</span> <b>멀다</b> <button onclick="speak('멀다')">🔊</button>
+<div class="en">to be far</div><div class="ne">टाढा हुनु</div>
+<div class="def"><b>한국어</b><span>멀다 — 멀다 입니다.</span>
+<b>English</b><span>멀다 means to be far.</span>
+<b>नेपाली</b><span>멀다 भनेको टाढा हुनु हो।</span></div></div><div class="word"><span class="num">38</span> <b>늦다</b> <button onclick="speak('늦다')">🔊</button>
+<div class="en">to be late</div><div class="ne">ढिलो हुनु</div>
+<div class="def"><b>한국어</b><span>늦다 — 늦다 입니다.</span>
+<b>English</b><span>늦다 means to be late.</span>
+<b>नेपाली</b><span>늦다 भनेको ढिलो हुनु हो।</span></div></div><div class="word"><span class="num">39</span> <b>미안하다</b> <button onclick="speak('미안하다')">🔊</button>
+<div class="en">to be sorry</div><div class="ne">दुःख लाग्नु</div>
+<div class="def"><b>한국어</b><span>미안하다 — 미안하다 입니다.</span>
+<b>English</b><span>미안하다 means to be sorry.</span>
+<b>नेपाली</b><span>미안하다 भनेको दुःख लाग्नु हो।</span></div></div></div></div><script>function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}</script><footer>HangulMate · Korean · English · नेपाली · EPS-TOPIK students ko lagi</footer></body></html>

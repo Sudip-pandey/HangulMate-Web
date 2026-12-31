@@ -1,0 +1,174 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Chapter 20 Meaning · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+
+
+
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px;align-items:stretch}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word .num{display:inline-block;background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:999px;padding:4px 12px;font-size:15px;vertical-align:middle}
+.word>b{font-size:28px;vertical-align:middle;margin:0 6px}
+.word button{display:inline-block;width:auto;max-width:54px;border:1px solid #ddd6fe;background:#f5f3ff;border-radius:999px;padding:6px 12px;cursor:pointer;font-size:16px;vertical-align:middle}
+.word .en{color:#475569;margin-top:8px;font-size:16px}
+.word .ne{color:#9f1239;font-weight:700;font-size:17px;margin-top:2px}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;font-size:15px;line-height:1.65;align-items:start}
+.def b{color:#312e81;font-size:14px;font-weight:800;white-space:nowrap;padding-top:2px}
+.def span{min-width:0;overflow-wrap:break-word}
+@media(max-width:700px){.wordgrid{grid-template-columns:1fr}}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="band" style="background:#ffe4e6"><div class="band-in"><span class="badge">HangulMate</span><h1>Chapter 20 Meaning</h1><p>인터넷과 스마트폰 · 31 words · explanation</p><div class="ko">뜻</div></div></div><div class="wrap"><input class="search" placeholder="Search Korean / English / नेपाली" oninput="document.querySelectorAll('.word').forEach(r=>r.style.display=r.textContent.toLowerCase().includes(this.value.toLowerCase())?'block':'none')"><div class="wordgrid"><div class="word"><span class="num">1</span> <b>인터넷</b> <button onclick="speak('인터넷')">🔊</button>
+<div class="en">internet</div><div class="ne">इन्टरनेट</div>
+<div class="def"><b>한국어</b><span>인터넷 — 인터넷 입니다.</span>
+<b>English</b><span>인터넷 means internet.</span>
+<b>नेपाली</b><span>인터넷 भनेको इन्टरनेट हो।</span></div></div><div class="word"><span class="num">2</span> <b>웹사이트</b> <button onclick="speak('웹사이트')">🔊</button>
+<div class="en">website</div><div class="ne">वेबसाइट</div>
+<div class="def"><b>한국어</b><span>웹사이트 — 웹사이트 입니다.</span>
+<b>English</b><span>웹사이트 means website.</span>
+<b>नेपाली</b><span>웹사이트 भनेको वेबसाइट हो।</span></div></div><div class="word"><span class="num">3</span> <b>홈페이지</b> <button onclick="speak('홈페이지')">🔊</button>
+<div class="en">homepage</div><div class="ne">होमपेज</div>
+<div class="def"><b>한국어</b><span>홈페이지 — 홈페이지 입니다.</span>
+<b>English</b><span>홈페이지 means homepage.</span>
+<b>नेपाली</b><span>홈페이지 भनेको होमपेज हो।</span></div></div><div class="word"><span class="num">4</span> <b>블로그</b> <button onclick="speak('블로그')">🔊</button>
+<div class="en">blog</div><div class="ne">ब्लग</div>
+<div class="def"><b>한국어</b><span>블로그 — 왕민: 블로그에 글을 쓰고 있어요.</span>
+<b>English</b><span>블로그 means blog.</span>
+<b>नेपाली</b><span>블로그 भनेको ब्लग हो।</span></div></div><div class="word"><span class="num">5</span> <b>이메일</b> <button onclick="speak('이메일')">🔊</button>
+<div class="en">e-mail</div><div class="ne">इमेल</div>
+<div class="def"><b>한국어</b><span>이메일 — 이메일 입니다.</span>
+<b>English</b><span>이메일 means e-mail.</span>
+<b>नेपाली</b><span>이메일 भनेको इमेल हो।</span></div></div><div class="word"><span class="num">6</span> <b>검색</b> <button onclick="speak('검색')">🔊</button>
+<div class="en">search</div><div class="ne">खोज</div>
+<div class="def"><b>한국어</b><span>검색 — 검색 입니다.</span>
+<b>English</b><span>검색 means search.</span>
+<b>नेपाली</b><span>검색 भनेको खोज हो।</span></div></div><div class="word"><span class="num">7</span> <b>채팅</b> <button onclick="speak('채팅')">🔊</button>
+<div class="en">chatting</div><div class="ne">च्याटिङ</div>
+<div class="def"><b>한국어</b><span>채팅 — 채팅 입니다.</span>
+<b>English</b><span>채팅 means chatting.</span>
+<b>नेपाली</b><span>채팅 भनेको च्याटिङ हो।</span></div></div><div class="word"><span class="num">8</span> <b>화상 채팅</b> <button onclick="speak('화상 채팅')">🔊</button>
+<div class="en">video chat</div><div class="ne">भिडियो च्याट</div>
+<div class="def"><b>한국어</b><span>화상 채팅 — 화상 채팅 입니다.</span>
+<b>English</b><span>화상 채팅 means video chat.</span>
+<b>नेपाली</b><span>화상 채팅 भनेको भिडियो च्याट हो।</span></div></div><div class="word"><span class="num">9</span> <b>회원 가입/회원 탈퇴</b> <button onclick="speak('회원 가입/회원 탈퇴')">🔊</button>
+<div class="en">sign up/delete one’s account</div><div class="ne">खाता खोल्नु/हटाउनु</div>
+<div class="def"><b>한국어</b><span>회원 가입/회원 탈퇴 — 회원 가입/회원 탈퇴 입니다.</span>
+<b>English</b><span>회원 가입/회원 탈퇴 means sign up/delete one’s account.</span>
+<b>नेपाली</b><span>회원 가입/회원 탈퇴 भनेको खाता खोल्नु/हटाउनु हो।</span></div></div><div class="word"><span class="num">10</span> <b>아이디/비밀번호</b> <button onclick="speak('아이디/비밀번호')">🔊</button>
+<div class="en">ID/password</div><div class="ne">आईडी/पासवर्ड</div>
+<div class="def"><b>한국어</b><span>아이디/비밀번호 — 아이디/비밀번호 입니다.</span>
+<b>English</b><span>아이디/비밀번호 means ID/password.</span>
+<b>नेपाली</b><span>아이디/비밀번호 भनेको आईडी/पासवर्ड हो।</span></div></div><div class="word"><span class="num">11</span> <b>로그인/로그아웃</b> <button onclick="speak('로그인/로그아웃')">🔊</button>
+<div class="en">log in/log out</div><div class="ne">लग इन/लग आउट</div>
+<div class="def"><b>한국어</b><span>로그인/로그아웃 — 로그인/로그아웃 입니다.</span>
+<b>English</b><span>로그인/로그아웃 means log in/log out.</span>
+<b>नेपाली</b><span>로그인/로그아웃 भनेको लग इन/लग आउट हो।</span></div></div><div class="word"><span class="num">12</span> <b>인터넷 카페</b> <button onclick="speak('인터넷 카페')">🔊</button>
+<div class="en">internet cafe</div><div class="ne">इन्टरनेट क्याफे</div>
+<div class="def"><b>한국어</b><span>인터넷 카페 — 인터넷 카페 입니다.</span>
+<b>English</b><span>인터넷 카페 means internet cafe.</span>
+<b>नेपाली</b><span>인터넷 카페 भनेको इन्टरनेट क्याफे हो।</span></div></div><div class="word"><span class="num">13</span> <b>글</b> <button onclick="speak('글')">🔊</button>
+<div class="en">post</div><div class="ne">पोस्ट</div>
+<div class="def"><b>한국어</b><span>글 — 왕민: 블로그에 글을 쓰고 있어요.</span>
+<b>English</b><span>글 means post.</span>
+<b>नेपाली</b><span>글 भनेको पोस्ट हो।</span></div></div><div class="word"><span class="num">14</span> <b>쓰다</b> <button onclick="speak('쓰다')">🔊</button>
+<div class="en">to write</div><div class="ne">लेख्नु</div>
+<div class="def"><b>한국어</b><span>쓰다 — 쓰다 입니다.</span>
+<b>English</b><span>쓰다 means to write.</span>
+<b>नेपाली</b><span>쓰다 भनेको लेख्नु हो।</span></div></div><div class="word"><span class="num">15</span> <b>보내다</b> <button onclick="speak('보내다')">🔊</button>
+<div class="en">to send</div><div class="ne">पठाउनु</div>
+<div class="def"><b>한국어</b><span>보내다 — 보내다 입니다.</span>
+<b>English</b><span>보내다 means to send.</span>
+<b>नेपाली</b><span>보내다 भनेको पठाउनु हो।</span></div></div><div class="word"><span class="num">16</span> <b>스마트폰</b> <button onclick="speak('스마트폰')">🔊</button>
+<div class="en">smartphone</div><div class="ne">स्मार्टफोन</div>
+<div class="def"><b>한국어</b><span>스마트폰 — 스마트폰 입니다.</span>
+<b>English</b><span>스마트폰 means smartphone.</span>
+<b>नेपाली</b><span>스마트폰 भनेको स्मार्टफोन हो।</span></div></div><div class="word"><span class="num">17</span> <b>애플리케이션(앱)</b> <button onclick="speak('애플리케이션(앱)')">🔊</button>
+<div class="en">phone application (app)</div><div class="ne">फोन एप्लिकेसन (एप)</div>
+<div class="def"><b>한국어</b><span>애플리케이션(앱) — 애플리케이션(앱) 입니다.</span>
+<b>English</b><span>애플리케이션(앱) means phone application (app).</span>
+<b>नेपाली</b><span>애플리케이션(앱) भनेको फोन एप्लिकेसन (एप) हो।</span></div></div><div class="word"><span class="num">18</span> <b>에스엔에스(SNS)</b> <button onclick="speak('에스엔에스(SNS)')">🔊</button>
+<div class="en">social media, social networking service (SNS)</div><div class="ne">सामाजिक सञ्जाल (SNS)</div>
+<div class="def"><b>한국어</b><span>에스엔에스(SNS) — 에스엔에스(SNS) 입니다.</span>
+<b>English</b><span>에스엔에스(SNS) means social media, social networking service (SNS).</span>
+<b>नेपाली</b><span>에스엔에스(SNS) भनेको सामाजिक सञ्जाल (SNS) हो।</span></div></div><div class="word"><span class="num">19</span> <b>모바일 메신저</b> <button onclick="speak('모바일 메신저')">🔊</button>
+<div class="en">mobile messenger</div><div class="ne">मोबाइल म्यासेन्जर</div>
+<div class="def"><b>한국어</b><span>모바일 메신저 — 모바일 메신저 입니다.</span>
+<b>English</b><span>모바일 메신저 means mobile messenger.</span>
+<b>नेपाली</b><span>모바일 메신저 भनेको मोबाइल म्यासेन्जर हो।</span></div></div><div class="word"><span class="num">20</span> <b>이모티콘</b> <button onclick="speak('이모티콘')">🔊</button>
+<div class="en">emoticon</div><div class="ne">इमोटिकन</div>
+<div class="def"><b>한국어</b><span>이모티콘 — 이모티콘 입니다.</span>
+<b>English</b><span>이모티콘 means emoticon.</span>
+<b>नेपाली</b><span>이모티콘 भनेको इमोटिकन हो।</span></div></div><div class="word"><span class="num">21</span> <b>와이파이</b> <button onclick="speak('와이파이')">🔊</button>
+<div class="en">wifi</div><div class="ne">वाइफाइ</div>
+<div class="def"><b>한국어</b><span>와이파이 — 와이파이 입니다.</span>
+<b>English</b><span>와이파이 means wifi.</span>
+<b>नेपाली</b><span>와이파이 भनेको वाइफाइ हो।</span></div></div><div class="word"><span class="num">22</span> <b>메시지를 보내다</b> <button onclick="speak('메시지를 보내다')">🔊</button>
+<div class="en">to send a message</div><div class="ne">सन्देश पठाउनु</div>
+<div class="def"><b>한국어</b><span>메시지를 보내다 — 메시지를 보내다 입니다.</span>
+<b>English</b><span>메시지를 보내다 means to send a message.</span>
+<b>नेपाली</b><span>메시지를 보내다 भनेको सन्देश पठाउनु हो।</span></div></div><div class="word"><span class="num">23</span> <b>메시지를 확인하다</b> <button onclick="speak('메시지를 확인하다')">🔊</button>
+<div class="en">to check a message</div><div class="ne">सन्देश हेर्नु</div>
+<div class="def"><b>한국어</b><span>메시지를 확인하다 — 메시지를 확인하다 입니다.</span>
+<b>English</b><span>메시지를 확인하다 means to check a message.</span>
+<b>नेपाली</b><span>메시지를 확인하다 भनेको सन्देश हेर्नु हो।</span></div></div><div class="word"><span class="num">24</span> <b>댓글을 달다</b> <button onclick="speak('댓글을 달다')">🔊</button>
+<div class="en">to post a comment</div><div class="ne">कमेन्ट लेख्नु</div>
+<div class="def"><b>한국어</b><span>댓글을 달다 — 댓글을 달다 입니다.</span>
+<b>English</b><span>댓글을 달다 means to post a comment.</span>
+<b>नेपाली</b><span>댓글을 달다 भनेको कमेन्ट लेख्नु हो।</span></div></div><div class="word"><span class="num">25</span> <b>올리다/업로드하다</b> <button onclick="speak('올리다/업로드하다')">🔊</button>
+<div class="en">to upload</div><div class="ne">अपलोड गर्नु</div>
+<div class="def"><b>한국어</b><span>올리다/업로드하다 — 올리다/업로드하다 입니다.</span>
+<b>English</b><span>올리다/업로드하다 means to upload.</span>
+<b>नेपाली</b><span>올리다/업로드하다 भनेको अपलोड गर्नु हो।</span></div></div><div class="word"><span class="num">26</span> <b>내려받다/다운로드하다</b> <button onclick="speak('내려받다/다운로드하다')">🔊</button>
+<div class="en">to download</div><div class="ne">डाउनलोड गर्नु</div>
+<div class="def"><b>한국어</b><span>내려받다/다운로드하다 — 내려받다/다운로드하다 입니다.</span>
+<b>English</b><span>내려받다/다운로드하다 means to download.</span>
+<b>नेपाली</b><span>내려받다/다운로드하다 भनेको डाउनलोड गर्नु हो।</span></div></div><div class="word"><span class="num">27</span> <b>저장하다</b> <button onclick="speak('저장하다')">🔊</button>
+<div class="en">to save</div><div class="ne">सेभ गर्नु</div>
+<div class="def"><b>한국어</b><span>저장하다 — 저장하다 입니다.</span>
+<b>English</b><span>저장하다 means to save.</span>
+<b>नेपाली</b><span>저장하다 भनेको सेभ गर्नु हो।</span></div></div><div class="word"><span class="num">28</span> <b>맛집</b> <button onclick="speak('맛집')">🔊</button>
+<div class="en">famous restaurant</div><div class="ne">प्रसिद्ध रेस्टुरेन्ट</div>
+<div class="def"><b>한국어</b><span>맛집 — 닛차난: 저는 주로 맛집 사진을 올려요. 이게 제 SNS예요.</span>
+<b>English</b><span>맛집 means famous restaurant.</span>
+<b>नेपाली</b><span>맛집 भनेको प्रसिद्ध रेस्टुरेन्ट हो।</span></div></div><div class="word"><span class="num">29</span> <b>가르치다</b> <button onclick="speak('가르치다')">🔊</button>
+<div class="en">to teach</div><div class="ne">सिकाउनु</div>
+<div class="def"><b>한국어</b><span>가르치다 — 가르치다 입니다.</span>
+<b>English</b><span>가르치다 means to teach.</span>
+<b>नेपाली</b><span>가르치다 भनेको सिकाउनु हो।</span></div></div><div class="word"><span class="num">30</span> <b>보이다</b> <button onclick="speak('보이다')">🔊</button>
+<div class="en">to show</div><div class="ne">देखाउनु</div>
+<div class="def"><b>한국어</b><span>보이다 — 보이다 입니다.</span>
+<b>English</b><span>보이다 means to show.</span>
+<b>नेपाली</b><span>보이다 भनेको देखाउनु हो।</span></div></div><div class="word"><span class="num">31</span> <b>이야기하다</b> <button onclick="speak('이야기하다')">🔊</button>
+<div class="en">to talk</div><div class="ne">कुरा गर्नु</div>
+<div class="def"><b>한국어</b><span>이야기하다 — 이야기하다 입니다.</span>
+<b>English</b><span>이야기하다 means to talk.</span>
+<b>नेपाली</b><span>이야기하다 भनेको कुरा गर्नु हो।</span></div></div></div></div><script>function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}</script><footer>HangulMate · Korean · English · नेपाली · EPS-TOPIK students ko lagi</footer></body></html>

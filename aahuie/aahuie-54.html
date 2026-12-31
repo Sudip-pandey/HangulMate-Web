@@ -1,0 +1,237 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>chapter 54 어휘 · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word>b{font-size:28px}.word .en{color:#475569}.word .ne{color:#9f1239;font-weight:700}
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.crumb{color:#64748b;margin:18px 0}.crumb a{color:#312e81;font-weight:700;text-decoration:none}
+.head{display:flex;gap:18px;align-items:center}.tileword{background:#e0f2fe;color:#0369a1;font-size:30px;font-weight:900;border-radius:20px;padding:22px}
+.head h1{font-size:42px;margin:0}.head p{color:#64748b;margin:4px 0}
+.searchwrap{display:flex;gap:14px;align-items:center}.searchwrap input{max-width:560px}
+.word{position:relative}.word .spk{position:absolute;top:18px;right:18px;background:#ede9fe;border:0;border-radius:12px;padding:10px 12px;cursor:pointer}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;line-height:1.65;align-items:start}
+.def b{font-size:13px}.def .ko{color:#0f172a}.def .en2{color:#475569}.def .ne2{color:#9f1239}
+.gear{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:#4c1d95;color:#fff;border:0;font-size:26px;cursor:pointer;z-index:20}
+dialog{border:0;border-radius:22px;padding:28px;max-width:420px;width:90%}dialog label{display:block;margin:12px 0;font-weight:700}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="wrap"><div class="crumb"><a href="aahuie.html">Aahuie</a> / <a href="aahuie-book.html">book 어휘</a> / chapter 54</div>
+<div class="head"><div class="tileword">단어</div><div><h1>chapter 54</h1><p>34 words · ⚙ for meaning and text size</p></div></div>
+
+<div class="searchwrap"><input class="search" id="q" placeholder="Search Korean, English or Nepali"><span id="found"></span></div>
+<div class="wordgrid"><div class="word"><button class="spk" onclick="speak('흡연이나 음식을 섭취하지 않다')">🔊</button>
+<span class="num">1</span> <b>흡연이나 음식을 섭취하지 않다</b>
+<div class="en">to not smoke or eat</div><div class="ne">धूम्रपान नगर्नु वा नखानु</div>
+<div class="def"><b>한국어</b><span class="ko">흡연이나 음식을 섭취하지 않다</span>
+<b>English</b><span class="en2">흡연이나 음식을 섭취하지 않다 means to not smoke or eat.</span>
+<b>नेपाली</b><span class="ne2">흡연이나 음식을 섭취하지 않다: धूम्रपान नगर्नु वा नखानु। तोकिएको ठाउँमा चुरोट पिउन वा खानेकुरा खान निषेध गरिएको छ।</span></div></div><div class="word"><button class="spk" onclick="speak('환기 장치를 켜다')">🔊</button>
+<span class="num">2</span> <b>환기 장치를 켜다</b>
+<div class="en">to turn on the ventilation system</div><div class="ne">भेन्टिलेसन प्रणाली खोल्नु</div>
+<div class="def"><b>한국어</b><span class="ko">환기 장치를 켜다</span>
+<b>English</b><span class="en2">to turn on the ventilation system</span>
+<b>नेपाली</b><span class="ne2">환기 장치를 켜다: भेन्टिलेसन प्रणाली खोल्नु। हावा आवतजावत गराउने मेसिन वा पंखालाई अन गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('개인 보호구를 착용하다')">🔊</button>
+<span class="num">3</span> <b>개인 보호구를 착용하다</b>
+<div class="en">to wear personal protective equipment</div><div class="ne">व्यक्तिगत सुरक्षा उपकरण लगाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">개인 보호구를 착용하다</span>
+<b>English</b><span class="en2">to wear personal protective equipment</span>
+<b>नेपाली</b><span class="ne2">개인 보호구를 착용하다: व्यक्तिगत सुरक्षा उपकरण लगाउनु। काम गर्दा आफूलाई सुरक्षित राख्न आवश्यक पर्ने हेलमेट, पन्जा, चश्मा आदि लगाउनु।</span></div></div><div class="word"><button class="spk" onclick="speak('출입 금지 장소에 들어가지 않다')">🔊</button>
+<span class="num">4</span> <b>출입 금지 장소에 들어가지 않다</b>
+<div class="en">to not enter restricted areas</div><div class="ne">प्रतिबन्धित क्षेत्रमा प्रवेश नगर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">출입 금지 장소에 들어가지 않다</span>
+<b>English</b><span class="en2">to not enter restricted areas</span>
+<b>नेपाली</b><span class="ne2">출입 금지: प्रतिबन्धित क्षेत्रमा प्रवेश नगर्नु - कुनै पनि व्यक्तिलाई प्रवेश गर्न निषेध गरिएको ठाउँमा नजानु।</span></div></div><div class="word"><button class="spk" onclick="speak('작업 후 샤워하다')">🔊</button>
+<span class="num">5</span> <b>작업 후 샤워하다</b>
+<div class="en">to shower after work</div><div class="ne">कामपछि नुहाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">작업 후 샤워하다</span>
+<b>English</b><span class="en2">작업 후 샤워하다 means to shower after work.</span>
+<b>नेपाली</b><span class="ne2">작업 후 샤워하다: कामपछि नुहाउनु - काम सकिएपछि शरीरमा लागेको फोहोर वा रासायनिक पदार्थ पखाल्नका लागि नुहाउने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('화학물질')">🔊</button>
+<span class="num">6</span> <b>화학물질</b>
+<div class="en">chemical substances</div><div class="ne">रासायनिक पदार्थ</div>
+<div class="def"><b>한국어</b><span class="ko">화학물질</span>
+<b>English</b><span class="en2">Chemical substances</span>
+<b>नेपाली</b><span class="ne2">화학물질: रासायनिक पदार्थ - विभिन्न औद्योगिक वा वैज्ञानिक प्रक्रियाहरूमा प्रयोग गरिने वा उत्पादन गरिने पदार्थहरू।</span></div></div><div class="word"><button class="spk" onclick="speak('석면')">🔊</button>
+<span class="num">7</span> <b>석면</b>
+<div class="en">asbestos</div><div class="ne">एस्बेस्टोस</div>
+<div class="def"><b>한국어</b><span class="ko">산성이나 염기성에 강하고 열과 전기가 잘 통하지 않아 불과 열, 전류 등을 막는 재료로 쓰이는 광물.</span>
+<b>English</b><span class="en2">A mineral that is highly resistant to acidity and alkalinity and cannot transmit heat and electricity properly so that it is used as a material to resist fire, heat, electricity, etc.</span>
+<b>नेपाली</b><span class="ne2">석면: एस्बेस्टोस - एसिड र क्षार प्रतिरोधी, ताप र बिजुलीको कुचालक एक प्रकारको खनिज पदार्थ, जसलाई आगो र तापबाट बच्न प्रयोग गरिन्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('밀폐 공간')">🔊</button>
+<span class="num">8</span> <b>밀폐 공간</b>
+<div class="en">confined spaces</div><div class="ne">बन्द साँघुरा ठाउँ</div>
+<div class="def"><b>한국어</b><span class="ko">밀폐 공간</span>
+<b>English</b><span class="en2">밀폐 공간 means confined spaces.</span>
+<b>नेपाली</b><span class="ne2">밀폐 공간: बन्द साँघुरा ठाउँ - हावाको आवतजावत कम हुने र मानिसलाई आवतजावत गर्न वा काम गर्न कठिन हुने बन्द वा साँघुरो ठाउँ।</span></div></div><div class="word"><button class="spk" onclick="speak('소음')">🔊</button>
+<span class="num">9</span> <b>소음</b>
+<div class="en">noise</div><div class="ne">हल्ला</div>
+<div class="def"><b>한국어</b><span class="ko">불쾌하고 시끄러운 소리. 예: 유민이네 집은 기찻길 옆이어서 소음이 심하다.</span>
+<b>English</b><span class="en2">An unpleasant, loud sound.</span>
+<b>नेपाली</b><span class="ne2">소음: हल्ला - कानलाई अप्रिय लाग्ने र धेरै ठूलो आवाज, जसले मानिसको स्वास्थ्यमा असर पार्न सक्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('귀마개를 착용하다')">🔊</button>
+<span class="num">10</span> <b>귀마개를 착용하다</b>
+<div class="en">to wear earplugs</div><div class="ne">कान टाल्ने लगाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">귀마개를 착용하다</span>
+<b>English</b><span class="en2">to wear earplugs</span>
+<b>नेपाली</b><span class="ne2">귀마개를 착용하다: कान टाल्ने लगाउनु - ठूलो आवाजबाट कानलाई जोगाउनका लागि कानमा लगाइने सुरक्षात्मक उपकरणको प्रयोग गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('산소 부족 시 작업을 중단하고 대피하다')">🔊</button>
+<span class="num">11</span> <b>산소 부족 시 작업을 중단하고 대피하다</b>
+<div class="en">to stop work and evacuate in the case of insufficient oxygen</div><div class="ne">अक्सिजन अपुग हुँदा काम रोकेर बाहिर निस्कनु</div>
+<div class="def"><b>한국어</b><span class="ko">산소 부족 시 작업을 중단하고 대피하다</span>
+<b>English</b><span class="en2">to stop work and evacuate in the case of insufficient oxygen</span>
+<b>नेपाली</b><span class="ne2">산소 부족 시 작업을 중단하고 대피하다: अक्सिजन अपुग हुँदा काम रोकेर बाहिर निस्कनु - काम गर्ने ठाउँमा अक्सिजनको मात्रा कम भएमा तुरुन्त काम बन्द गरी सुरक्षित स्थानमा जानु।</span></div></div><div class="word"><button class="spk" onclick="speak('수칙을 지키다')">🔊</button>
+<span class="num">12</span> <b>수칙을 지키다</b>
+<div class="en">to follow the rules</div><div class="ne">नियम पालना गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">수칙을 지키다</span>
+<b>English</b><span class="en2">to follow the rules</span>
+<b>नेपाली</b><span class="ne2">수칙을 지키다: नियम पालना गर्नु - तोकिएका सुरक्षा नियम वा कार्यविधिहरूलाई पूर्ण रूपमा मान्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('수칙을 어기다')">🔊</button>
+<span class="num">13</span> <b>수칙을 어기다</b>
+<div class="en">to break the rules</div><div class="ne">नियम तोड्नु</div>
+<div class="def"><b>한국어</b><span class="ko">수칙을 어기다</span>
+<b>English</b><span class="en2">to break the rules</span>
+<b>नेपाली</b><span class="ne2">수칙을 어기다: नियम तोड्नु - तोकिएका सुरक्षा नियम वा कार्यविधिहरूको पालना नगर्नु वा उल्लंघन गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('정비, 수리, 교체 작업')">🔊</button>
+<span class="num">14</span> <b>정비, 수리, 교체 작업</b>
+<div class="en">maintenance, repairs, and replacements</div><div class="ne">मर्मतसम्भार, मर्मत र प्रतिस्थापन</div>
+<div class="def"><b>한국어</b><span class="ko">정비, 수리, 교체 작업</span>
+<b>English</b><span class="en2">정비, 수리, 교체 작업 means maintenance, repairs, and replacements.</span>
+<b>नेपाली</b><span class="ne2">정비, 수리, 교체 작업: मर्मतसम्भार, मर्मत र प्रतिस्थापन - मेसिन वा उपकरणहरूलाई राम्रो अवस्थामा राख्न गरिने जाँच, बिग्रिएको कुरा बनाउने र पुराना पार्टपुर्जा फेर्ने काम।</span></div></div><div class="word"><button class="spk" onclick="speak('끼일 수 있는 곳')">🔊</button>
+<span class="num">15</span> <b>끼일 수 있는 곳</b>
+<div class="en">places where hands or feet could be trapped</div><div class="ne">हात वा खुट्टा च्यापिन सक्ने ठाउँ</div>
+<div class="def"><b>한국어</b><span class="ko">끼일 수 있는 곳</span>
+<b>English</b><span class="en2">places where hands or feet could be trapped</span>
+<b>नेपाली</b><span class="ne2">끼일 수 있는 곳: हात वा खुट्टा च्यापिन सक्ने ठाउँ - मेसिनका भागहरू वा अन्य वस्तुहरूका बीचमा हात, खुट्टा वा शरीरको कुनै भाग च्यापिन सक्ने जोखिमपूर्ण ठाउँ।</span></div></div><div class="word"><button class="spk" onclick="speak('안전보건교육 실시')">🔊</button>
+<span class="num">16</span> <b>안전보건교육 실시</b>
+<div class="en">implementation of safety and health prevention education</div><div class="ne">सुरक्षा र स्वास्थ्य रोकथाम शिक्षा सञ्चालन</div>
+<div class="def"><b>한국어</b><span class="ko">안전보건교육 실시</span>
+<b>English</b><span class="en2">implementation of safety and health prevention education</span>
+<b>नेपाली</b><span class="ne2">안전보건교육 실시: सुरक्षा र स्वास्थ्य रोकथाम शिक्षा सञ्चालन - कामदारहरूलाई कार्यस्थलमा हुने दुर्घटनाबाट बच्न र स्वास्थ्य जोगाउन दिइने तालिम वा जानकारी।</span></div></div><div class="word"><button class="spk" onclick="speak('방호덮개 설치')">🔊</button>
+<span class="num">17</span> <b>방호덮개 설치</b>
+<div class="en">installation of protective covers</div><div class="ne">सुरक्षा आवरण जडान</div>
+<div class="def"><b>한국어</b><span class="ko">방호덮개 설치</span>
+<b>English</b><span class="en2">installation of protective covers</span>
+<b>नेपाली</b><span class="ne2">방호덮개 설치: सुरक्षा आवरण जडान - मेसिनका खतरनाक भागहरूलाई छोप्न वा मानिसलाई चोट लाग्नबाट जोगाउन राखिने सुरक्षात्मक ढाक।</span></div></div><div class="word"><button class="spk" onclick="speak('점검, 수리 중 전원 차단')">🔊</button>
+<span class="num">18</span> <b>점검, 수리 중 전원 차단</b>
+<div class="en">power cut-off during inspection or repair</div><div class="ne">निरीक्षण वा मर्मतका बेला बिजुली काट्ने</div>
+<div class="def"><b>한국어</b><span class="ko">점검, 수리 중 전원 차단</span>
+<b>English</b><span class="en2">점검, 수리 중 전원 차단 means power cut-off during inspection or repair.</span>
+<b>नेपाली</b><span class="ne2">점검, 수리 중 전원 차단: निरीक्षण वा मर्मतका बेला बिजुली काट्ने - मेसिन जाँच गर्दा वा मर्मत गर्दा अचानक मेसिन चल्न नपाओस् भनेर बिजुलीको आपूर्ति बन्द गर्ने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('안전장치 해체 금지')">🔊</button>
+<span class="num">19</span> <b>안전장치 해체 금지</b>
+<div class="en">dismantling of safety devices prohibited</div><div class="ne">सुरक्षा उपकरण खोल्न निषेध</div>
+<div class="def"><b>한국어</b><span class="ko">안전장치 해체 금지</span>
+<b>English</b><span class="en2">안전장치 해체 금지 means dismantling of safety devices prohibited.</span>
+<b>नेपाली</b><span class="ne2">안전장치 해체 금지: सुरक्षा उपकरण खोल्न निषेध - मेसिनमा जडान गरिएका सुरक्षात्मक उपकरणहरूलाई हटाउन वा निष्क्रिय पार्न नपाइने नियम।</span></div></div><div class="word"><button class="spk" onclick="speak('스위치 잠금장치 설치')">🔊</button>
+<span class="num">20</span> <b>스위치 잠금장치 설치</b>
+<div class="en">installation of switch locking device</div><div class="ne">स्विच लक गर्ने उपकरण जडान</div>
+<div class="def"><b>한국어</b><span class="ko">스위치 잠금장치 설치</span>
+<b>English</b><span class="en2">installation of switch locking device</span>
+<b>नेपाली</b><span class="ne2">스위치 잠금장치 설치: स्विच लक गर्ने उपकरण जडान - मेसिनको स्विचलाई कसैले चलाउन नसकोस् भनेर ताल्चा वा लक लगाउने उपकरणको प्रयोग।</span></div></div><div class="word"><button class="spk" onclick="speak('동작 중인 기계에 접근 금지')">🔊</button>
+<span class="num">21</span> <b>동작 중인 기계에 접근 금지</b>
+<div class="en">approaching running machinery prohibited</div><div class="ne">चलिरहेको मेसिन नजिक जान निषेध</div>
+<div class="def"><b>한국어</b><span class="ko">동작 중인 기계에 접근 금지</span>
+<b>English</b><span class="en2">동작 중인 기계에 접근 금지 means approaching running machinery prohibited.</span>
+<b>नेपाली</b><span class="ne2">동작 중인 기계에 접근 금지: चलिरहेको मेसिन नजिक जान निषेध - मेसिन चलिरहेको अवस्थामा दुर्घटना हुन सक्ने भएकाले त्यसको नजिक जान नपाइने नियम।</span></div></div><div class="word"><button class="spk" onclick="speak('안전보건표지판 설치 등 작업 수칙 준수')">🔊</button>
+<span class="num">22</span> <b>안전보건표지판 설치 등 작업 수칙 준수</b>
+<div class="en">adherence to work regulations such as the installation of safety sign</div><div class="ne">सुरक्षा चिह्न जडानजस्ता कार्य नियमको पालना</div>
+<div class="def"><b>한국어</b><span class="ko">안전보건표지판 설치 등 작업 수칙 준수</span>
+<b>English</b><span class="en2">adherence to work regulations such as the installation of safety sign</span>
+<b>नेपाली</b><span class="ne2">안전보건표지판 설치 등 작업 수칙 준수: सुरक्षा चिह्न जडानजस्ता कार्य नियमको पालना - कार्यस्थलमा सुरक्षाका लागि राखिएका संकेतहरूलाई मान्ने र तोकिएका नियमहरू पालना गर्ने।</span></div></div><div class="word"><button class="spk" onclick="speak('떨어질 수 있는 곳')">🔊</button>
+<span class="num">23</span> <b>떨어질 수 있는 곳</b>
+<div class="en">places one could fall</div><div class="ne">लड्न सक्ने ठाउँ</div>
+<div class="def"><b>한국어</b><span class="ko">떨어질 수 있는 곳</span>
+<b>English</b><span class="en2">places one could fall</span>
+<b>नेपाली</b><span class="ne2">떨어질 수 있는 곳: लड्न सक्ने ठाउँ - अग्लो स्थान वा खुला भागबाट मानिस तल खस्न सक्ने जोखिम भएको ठाउँ।</span></div></div><div class="word"><button class="spk" onclick="speak('개인 보호구 착용')">🔊</button>
+<span class="num">24</span> <b>개인 보호구 착용</b>
+<div class="en">wearing personal protective equipment</div><div class="ne">व्यक्तिगत सुरक्षा उपकरण लगाउने</div>
+<div class="def"><b>한국어</b><span class="ko">개인 보호구 착용</span>
+<b>English</b><span class="en2">wearing personal protective equipment</span>
+<b>नेपाली</b><span class="ne2">개인 보호구 착용: व्यक्तिगत सुरक्षा उपकरण लगाउने - काम गर्दा शरीरलाई चोटपटकबाट जोगाउन प्रयोग गरिने हेल्मेट, पन्जा, चस्मा आदि लगाउने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('작업 발판, 안전 난간 설치')">🔊</button>
+<span class="num">25</span> <b>작업 발판, 안전 난간 설치</b>
+<div class="en">installation of work platforms, safety rails</div><div class="ne">कार्य मञ्च, सुरक्षा रेलिङ जडान</div>
+<div class="def"><b>한국어</b><span class="ko">작업 발판, 안전 난간 설치</span>
+<b>English</b><span class="en2">작업 발판, 안전 난간 설치 means installation of work platforms, safety rails.</span>
+<b>नेपाली</b><span class="ne2">작업 발판, 안전 난간 설치: कार्य मञ्च, सुरक्षा रेलिङ जडान - अग्लो ठाउँमा काम गर्दा उभिनका लागि बनाइएको मञ्च र खस्नबाट जोगाउन छेउमा लगाइने बार।</span></div></div><div class="word"><button class="spk" onclick="speak('안전모: 추락, 물체 낙하 위험 작업')">🔊</button>
+<span class="num">26</span> <b>안전모: 추락, 물체 낙하 위험 작업</b>
+<div class="en">safety helmet: for work with risk of fall or falling objects</div><div class="ne">सुरक्षा हेल्मेट: लड्ने वा वस्तु खस्ने जोखिम भएको कामका लागि</div>
+<div class="def"><b>한국어</b><span class="ko">안전모: 추락, 물체 낙하 위험 작업</span>
+<b>English</b><span class="en2">안전모: 추락, 물체 낙하 위험 작업 means safety helmet: for work with risk of fall or falling objects.</span>
+<b>नेपाली</b><span class="ne2">안전모: 추락, 물체 낙하 위험 작업: सुरक्षा हेल्मेट: लड्ने वा वस्तु खस्ने जोखिम भएको कामका लागि - अग्लो ठाउँबाट खस्दा वा माथिबाट वस्तु खस्दा टाउकोमा चोट लाग्नबाट जोगाउन लगाइने टोपी।</span></div></div><div class="word"><button class="spk" onclick="speak('개구부 방호덮개 설치')">🔊</button>
+<span class="num">27</span> <b>개구부 방호덮개 설치</b>
+<div class="en">installation of protective covers on openings</div><div class="ne">खुला ठाउँमा सुरक्षा आवरण जडान</div>
+<div class="def"><b>한국어</b><span class="ko">개구부 방호덮개 설치</span>
+<b>English</b><span class="en2">installation of protective covers on openings</span>
+<b>नेपाली</b><span class="ne2">개구부 방호덮개 설치: खुला ठाउँमा सुरक्षा आवरण जडान - भुइँ वा भित्तामा रहेका खुला प्वालहरूमा मानिस वा वस्तु खस्न नदिन राखिने सुरक्षात्मक ढाक।</span></div></div><div class="word"><button class="spk" onclick="speak('안전대: 추락 위험이 있는 작업')">🔊</button>
+<span class="num">28</span> <b>안전대: 추락 위험이 있는 작업</b>
+<div class="en">safety harness: for work with fall hazards</div><div class="ne">सुरक्षा हार्नेस: लड्ने जोखिम भएको कामका लागि</div>
+<div class="def"><b>한국어</b><span class="ko">안전대: 추락 위험이 있는 작업</span>
+<b>English</b><span class="en2">안전대: 추락 위험이 있는 작업 means safety harness: for work with fall hazards.</span>
+<b>नेपाली</b><span class="ne2">안전대: 추락 위험이 있는 작업: सुरक्षा हार्नेस: लड्ने जोखिम भएको कामका लागि - अग्लो ठाउँमा काम गर्दा खस्नबाट जोगाउन शरीरमा बाँधिने डोरी वा सुरक्षा बेल्ट।</span></div></div><div class="word"><button class="spk" onclick="speak('안전대 착용')">🔊</button>
+<span class="num">29</span> <b>안전대 착용</b>
+<div class="en">safety harness use</div><div class="ne">सुरक्षा हार्नेस प्रयोग</div>
+<div class="def"><b>한국어</b><span class="ko">안전대 착용</span>
+<b>English</b><span class="en2">safety harness use</span>
+<b>नेपाली</b><span class="ne2">안전대 착용: काम गर्दा खस्नबाट बच्नका लागि प्रयोग गरिने सुरक्षा हार्नेस वा बेल्ट लगाउने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('안전화: 물체 낙하, 끼임 위험 작업')">🔊</button>
+<span class="num">30</span> <b>안전화: 물체 낙하, 끼임 위험 작업</b>
+<div class="en">safety shoes: for work with risk of falling objects or trapping hazards</div><div class="ne">सुरक्षा जुत्ता: वस्तु खस्ने वा च्यापिने जोखिम भएको कामका लागि</div>
+<div class="def"><b>한국어</b><span class="ko">안전화: 물체 낙하, 끼임 위험 작업</span>
+<b>English</b><span class="en2">안전화: 물체 낙하, 끼임 위험 작업 means safety shoes: for work with risk of falling objects or trapping hazards.</span>
+<b>नेपाली</b><span class="ne2">안전화: वस्तु खस्ने, तिखो वस्तुले घोच्ने वा मेसिनमा च्यापिने जस्ता जोखिमपूर्ण कार्यस्थलमा खुट्टाको सुरक्षाका लागि लगाइने विशेष जुत्ता।</span></div></div><div class="word"><button class="spk" onclick="speak('사고를 막다')">🔊</button>
+<span class="num">31</span> <b>사고를 막다</b>
+<div class="en">to prevent accidents</div><div class="ne">दुर्घटना रोक्नु</div>
+<div class="def"><b>한국어</b><span class="ko">사고를 막다</span>
+<b>English</b><span class="en2">to prevent accidents</span>
+<b>नेपाली</b><span class="ne2">사고를 막다: कुनै पनि अप्रिय घटना वा दुर्घटना हुन नदिनका लागि आवश्यक सावधानी अपनाउने वा पूर्वतयारी गर्ने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('사고를 줄이다')">🔊</button>
+<span class="num">32</span> <b>사고를 줄이다</b>
+<div class="en">to reduce accidents</div><div class="ne">दुर्घटना घटाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">사고를 줄이다</span>
+<b>English</b><span class="en2">to reduce accidents</span>
+<b>नेपाली</b><span class="ne2">사고를 줄이다: कार्यस्थलमा हुने दुर्घटनाहरूको संख्या वा गम्भीरतालाई कम गर्नका लागि सुरक्षा उपायहरू अपनाउने प्रक्रिया।</span></div></div><div class="word"><button class="spk" onclick="speak('조작하다')">🔊</button>
+<span class="num">33</span> <b>조작하다</b>
+<div class="en">to operate</div><div class="ne">सञ्चालन गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">어떤 일을 사실인 것처럼 꾸며서 만들다.</span>
+<b>English</b><span class="en2">To make up something as if it were true.</span>
+<b>नेपाली</b><span class="ne2">조작하다: कुनै मेसिन, उपकरण वा प्रणालीलाई निश्चित उद्देश्यका लागि चलाउने वा नियन्त्रण गर्ने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('반드시')">🔊</button>
+<span class="num">34</span> <b>반드시</b>
+<div class="en">absolutely</div><div class="ne">अवश्य</div>
+<div class="def"><b>한국어</b><span class="ko">틀림없이 꼭. 예: 민준은 정확한 사람이라 약속 시간은 반드시 지킨다.</span>
+<b>English</b><span class="en2">Surely.
+</span>
+<b>नेपाली</b><span class="ne2">반드시: कुनै पनि काम वा कुरा कुनै पनि हालतमा, नछुटाई वा अनिवार्य रूपमा गर्नुपर्ने अवस्था।</span></div></div></div></div>
+<button class="gear" onclick="document.getElementById('set').showModal()">⚙</button>
+<dialog id="set"><h3>Settings · सेटिङ</h3>
+<label><input type="checkbox" checked onchange="toggle('.ne',this.checked)"> Show meaning</label>
+<label><input type="checkbox" checked onchange="toggle('.en',this.checked)"> Show English</label>
+<label><input type="checkbox" checked onchange="toggle('.def',this.checked)"> Show details</label>
+<p>Text size <button onclick="ts(-10)">A−</button> <span id="tsp">100%</span> <button onclick="ts(10)">A+</button></p>
+<p>가나다 abc कखग</p><button onclick="location.reload()">Reset</button>
+<button onclick="document.getElementById('set').close()">Close</button></dialog>
+<script>
+function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}
+function toggle(sel,show){document.querySelectorAll(sel).forEach(e=>e.style.display=show?'':'none');}
+let size=100;function ts(d){size+=d;document.getElementById('tsp').textContent=size+'%';document.querySelector('.wordgrid').style.fontSize=size+'%';}
+document.getElementById('q').addEventListener('input',e=>{let n=0;document.querySelectorAll('.word').forEach(r=>{const ok=r.textContent.toLowerCase().includes(e.target.value.toLowerCase());r.style.display=ok?'block':'none';if(ok)n++;});document.getElementById('found').textContent=e.target.value?n+' found':'';});
+</script><footer>HangulMate · Korean · English · नेपाली</footer></body></html>

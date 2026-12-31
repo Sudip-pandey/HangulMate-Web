@@ -1,0 +1,247 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>chapter 13 어휘 · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word>b{font-size:28px}.word .en{color:#475569}.word .ne{color:#9f1239;font-weight:700}
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.crumb{color:#64748b;margin:18px 0}.crumb a{color:#312e81;font-weight:700;text-decoration:none}
+.head{display:flex;gap:18px;align-items:center}.tileword{background:#e0f2fe;color:#0369a1;font-size:30px;font-weight:900;border-radius:20px;padding:22px}
+.head h1{font-size:42px;margin:0}.head p{color:#64748b;margin:4px 0}
+.searchwrap{display:flex;gap:14px;align-items:center}.searchwrap input{max-width:560px}
+.word{position:relative}.word .spk{position:absolute;top:18px;right:18px;background:#ede9fe;border:0;border-radius:12px;padding:10px 12px;cursor:pointer}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;line-height:1.65;align-items:start}
+.def b{font-size:13px}.def .ko{color:#0f172a}.def .en2{color:#475569}.def .ne2{color:#9f1239}
+.gear{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:#4c1d95;color:#fff;border:0;font-size:26px;cursor:pointer;z-index:20}
+dialog{border:0;border-radius:22px;padding:28px;max-width:420px;width:90%}dialog label{display:block;margin:12px 0;font-weight:700}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="wrap"><div class="crumb"><a href="aahuie.html">Aahuie</a> / <a href="aahuie-book.html">book 어휘</a> / chapter 13</div>
+<div class="head"><div class="tileword">단어</div><div><h1>chapter 13</h1><p>36 words · ⚙ for meaning and text size</p></div></div>
+
+<div class="searchwrap"><input class="search" id="q" placeholder="Search Korean, English or Nepali"><span id="found"></span></div>
+<div class="wordgrid"><div class="word"><button class="spk" onclick="speak('축구하다')">🔊</button>
+<span class="num">1</span> <b>축구하다</b>
+<div class="en">to play soccer</div><div class="ne">फुटबल खेल्नु</div>
+<div class="def"><b>한국어</b><span class="ko">돌이나 흙 등을 쌓아 집이나 성, 다리 등을 만들다.</span>
+<b>English</b><span class="en2">To stack rocks, soil, etc., and build a house, castle, bridge, etc.</span>
+<b>नेपाली</b><span class="ne2">축구하다: फुटबल खेल्नु - फुटबल खेलको नियम अनुसार बललाई खुट्टाले प्रहार गर्दै खेलिने खेल।</span></div></div><div class="word"><button class="spk" onclick="speak('헬스를 하다')">🔊</button>
+<span class="num">2</span> <b>헬스를 하다</b>
+<div class="en">to work out</div><div class="ne">व्यायाम गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">헬스를 하다</span>
+<b>English</b><span class="en2">to work out</span>
+<b>नेपाली</b><span class="ne2">헬스를 하다: व्यायाम गर्नु - शरीरलाई स्वस्थ राख्न वा बलियो बनाउन जिम वा अन्य ठाउँमा गरिने शारीरिक अभ्यास।</span></div></div><div class="word"><button class="spk" onclick="speak('탁구를 치다')">🔊</button>
+<span class="num">3</span> <b>탁구를 치다</b>
+<div class="en">to play table tennis</div><div class="ne">टेबल टेनिस खेल्नु</div>
+<div class="def"><b>한국어</b><span class="ko">탁구를 치다</span>
+<b>English</b><span class="en2">to play table tennis</span>
+<b>नेपाली</b><span class="ne2">탁구를 치다: टेबल टेनिस खेल्नु - टेबलमा सानो बल र ब्याटको प्रयोग गरी खेलिने खेल।</span></div></div><div class="word"><button class="spk" onclick="speak('운동')">🔊</button>
+<span class="num">4</span> <b>운동</b>
+<div class="en">exercise</div><div class="ne">व्यायाम</div>
+<div class="def"><b>한국어</b><span class="ko">몸을 단련하거나 건강을 위해 몸을 움직이는 일. 예: 어제 자기 전에 운동을 했더니 깊이 잠이 들었다.</span>
+<b>English</b><span class="en2">The act of moving one&#x27;s body in order to train it or improve one&#x27;s health.</span>
+<b>नेपाली</b><span class="ne2">운동: व्यायाम - शरीरलाई स्वस्थ राख्न वा तालिम दिनका लागि गरिने शारीरिक गतिविधि।</span></div></div><div class="word"><button class="spk" onclick="speak('고향 사람을 만나다')">🔊</button>
+<span class="num">5</span> <b>고향 사람을 만나다</b>
+<div class="en">to meet hometown people</div><div class="ne">गाउँका मान्छे भेट्नु</div>
+<div class="def"><b>한국어</b><span class="ko">고향 사람을 만나다</span>
+<b>English</b><span class="en2">to meet hometown people</span>
+<b>नेपाली</b><span class="ne2">고향 사람을 만나다: गाउँका मान्छे भेट्नु - आफ्नो जन्मस्थान वा घर गाउँका मानिसहरूसँग भेटघाट गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('고향 음식을 먹다')">🔊</button>
+<span class="num">6</span> <b>고향 음식을 먹다</b>
+<div class="en">to eat hometown food</div><div class="ne">गाउँको खाना खानु</div>
+<div class="def"><b>한국어</b><span class="ko">고향 음식을 먹다</span>
+<b>English</b><span class="en2">to eat hometown food</span>
+<b>नेपाली</b><span class="ne2">고향 음식을 먹다: गाउँको खाना खानु - आफ्नो जन्मस्थानको परम्परागत वा विशेष खाना खानु।</span></div></div><div class="word"><button class="spk" onclick="speak('친구 집을 방문하다')">🔊</button>
+<span class="num">7</span> <b>친구 집을 방문하다</b>
+<div class="en">to visit a friend&#x27;s house</div><div class="ne">साथीको घरमा जानु</div>
+<div class="def"><b>한국어</b><span class="ko">친구 집을 방문하다</span>
+<b>English</b><span class="en2">to visit a friend&#x27;s house</span>
+<b>नेपाली</b><span class="ne2">친구 집을 방문하다: साथीको घरमा जानु - साथीलाई भेट्न वा समय बिताउन साथीको घरमा जाने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('모임')">🔊</button>
+<span class="num">8</span> <b>모임</b>
+<div class="en">meetings</div><div class="ne">भेला</div>
+<div class="def"><b>한국어</b><span class="ko">어떤 일을 하기 위해 여러 사람이 모이는 일. 예: 나는 술을 좋아해 친구들과의 모임이 잦다.</span>
+<b>English</b><span class="en2">A meeting of many people to do something.</span>
+<b>नेपाली</b><span class="ne2">모임: भेला - कुनै विशेष उद्देश्यका लागि धेरै मानिसहरू एकै ठाउँमा जम्मा हुने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('교회/절/사원에 가다')">🔊</button>
+<span class="num">9</span> <b>교회/절/사원에 가다</b>
+<div class="en">to go to church/temple/mosque</div><div class="ne">चर्च/मन्दिर/मस्जिद जानु</div>
+<div class="def"><b>한국어</b><span class="ko">작은 규모로 물건을 펼쳐 놓고 파는 집.</span>
+<b>English</b><span class="en2">A place where products are displayed and sold on a small scale.</span>
+<b>नेपाली</b><span class="ne2">교회/절/사원에 가다: चर्च/मन्दिर/मस्जिद जानु - धार्मिक आस्था अनुसार प्रार्थना वा पूजा गर्न तोकिएको पवित्र स्थलमा जानु।</span></div></div><div class="word"><button class="spk" onclick="speak('기도를 하다')">🔊</button>
+<span class="num">10</span> <b>기도를 하다</b>
+<div class="en">to pray</div><div class="ne">प्रार्थना गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">기도를 하다</span>
+<b>English</b><span class="en2">to pray</span>
+<b>नेपाली</b><span class="ne2">기도를 하다: प्रार्थना गर्नु - ईश्वर वा शक्तिसँग आफ्नो इच्छा वा कृतज्ञता व्यक्त गर्ने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('예불을 드리다')">🔊</button>
+<span class="num">11</span> <b>예불을 드리다</b>
+<div class="en">to attend a Buddhist service</div><div class="ne">बौद्ध पूजामा सहभागी हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">예불을 드리다</span>
+<b>English</b><span class="en2">to attend a Buddhist service</span>
+<b>नेपाली</b><span class="ne2">예불을 드리다: बौद्ध पूजामा सहभागी हुनु - बौद्ध परम्परा अनुसार मन्दिरमा गएर बुद्धको पूजा वा प्रार्थना गर्ने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('종교 생활')">🔊</button>
+<span class="num">12</span> <b>종교 생활</b>
+<div class="en">religious life</div><div class="ne">धार्मिक जीवन</div>
+<div class="def"><b>한국어</b><span class="ko">종교 생활</span>
+<b>English</b><span class="en2">religious life</span>
+<b>नेपाली</b><span class="ne2">종교 생활 | धार्मिक जीवन - धर्मसँग सम्बन्धित विश्वासहरूको पालना गर्दै जीवन बिताउने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('낮잠을 자다')">🔊</button>
+<span class="num">13</span> <b>낮잠을 자다</b>
+<div class="en">to take a nap</div><div class="ne">दिउँसो सुत्नु</div>
+<div class="def"><b>한국어</b><span class="ko">낮잠을 자다</span>
+<b>English</b><span class="en2">to take a nap</span>
+<b>नेपाली</b><span class="ne2">낮잠을 자다 | दिउँसो सुत्नु - सामान्यतया खाना खाइसकेपछि वा दिउँसोको समयमा केही समयका लागि आराम गर्न वा सुत्ने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('피시방에서 게임을 하다')">🔊</button>
+<span class="num">14</span> <b>피시방에서 게임을 하다</b>
+<div class="en">to play games at a PC room</div><div class="ne">पिसी रुममा गेम खेल्नु</div>
+<div class="def"><b>한국어</b><span class="ko">피시방에서 게임을 하다</span>
+<b>English</b><span class="en2">to play games at a PC room</span>
+<b>नेपाली</b><span class="ne2">피시방에서 게임을 하다 | पिसी रुममा गेम खेल्नु - कम्प्युटर र इन्टरनेट सुविधा भएको ठाउँमा गएर विभिन्न किसिमका भिडियो गेमहरू खेल्ने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('노래방에서 노래를 부르다')">🔊</button>
+<span class="num">15</span> <b>노래방에서 노래를 부르다</b>
+<div class="en">to sing (a song) at a karaoke room</div><div class="ne">काराओकेमा गीत गाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">노래방에서 노래를 부르다</span>
+<b>English</b><span class="en2">to sing (a song) at a karaoke room</span>
+<b>नेपाली</b><span class="ne2">노래방에서 노래를 부르다 | काराओकेमा गीत गाउनु - संगीत बजाउने यन्त्र र स्क्रिन भएको विशेष कोठामा गएर मनोरञ्जनका लागि गीत गाउने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('휴식')">🔊</button>
+<span class="num">16</span> <b>휴식</b>
+<div class="en">relaxation</div><div class="ne">आराम</div>
+<div class="def"><b>한국어</b><span class="ko">하던 일을 멈추고 잠시 쉼. 예: 선생님은 강의 도중에 휴식 시간을 십 분 주셨다.</span>
+<b>English</b><span class="en2">An act of stopping what one was doing and taking a brief rest. </span>
+<b>नेपाली</b><span class="ne2">휴식 | आराम - कुनै गरिरहेको काम वा क्रियाकलापलाई बीचमै रोकेर शरीर र दिमागलाई ताजा बनाउनका लागि छोटो समयको विश्राम लिने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('운동장')">🔊</button>
+<span class="num">17</span> <b>운동장</b>
+<div class="en">sports field</div><div class="ne">खेलमैदान</div>
+<div class="def"><b>한국어</b><span class="ko">체육 시간이 되자 아이들이 운동장으로 우르르 몰려나왔다.</span>
+<b>English</b><span class="en2">A wide yard equipped with a variety of apparatus and facilities for sports or play.</span>
+<b>नेपाली</b><span class="ne2">운동장 | खेलमैदान - विभिन्न प्रकारका खेलकुद, शारीरिक व्यायाम वा मनोरञ्जनका लागि आवश्यक खेल सामग्री र सुविधाहरूले सुसज्जित फराकिलो प्रांगण वा मैदान।</span></div></div><div class="word"><button class="spk" onclick="speak('헬스장')">🔊</button>
+<span class="num">18</span> <b>헬스장</b>
+<div class="en">gym</div><div class="ne">जिम</div>
+<div class="def"><b>한국어</b><span class="ko">건강을 유지하거나 몸매를 가꿀 수 있도록 여러 가지 운동 기구나 시설을 갖춘 장소.</span>
+<b>English</b><span class="en2">A place equipped with various exercise equipment and facilities to help maintain health or improve body shape.</span>
+<b>नेपाली</b><span class="ne2">헬스장 | जिम - स्वास्थ्यलाई राम्रो राख्न वा शारीरिक बनावटलाई आकर्षक तथा बलियो बनाउन सहयोग पुऱ्याउने विभिन्न प्रकारका व्यायाम गर्ने उपकरण र सुविधाहरू भएको ठाउँ।</span></div></div><div class="word"><button class="spk" onclick="speak('탁구장')">🔊</button>
+<span class="num">19</span> <b>탁구장</b>
+<div class="en">table tennis hall</div><div class="ne">टेबल टेनिस हल</div>
+<div class="def"><b>한국어</b><span class="ko">탁구를 치는 장소.</span>
+<b>English</b><span class="en2">A place where table tennis games are played.</span>
+<b>नेपाली</b><span class="ne2">탁구장 | टेबल टेनिस हल - टेबल टेनिस खेल खेल्नका लागि टेबल, ब्याट र बलसहितको आवश्यक व्यवस्था गरिएको विशेष ठाउँ।</span></div></div><div class="word"><button class="spk" onclick="speak('시간이 있다')">🔊</button>
+<span class="num">20</span> <b>시간이 있다</b>
+<div class="en">to have time</div><div class="ne">समय हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">시간이 있다</span>
+<b>English</b><span class="en2">to have time</span>
+<b>नेपाली</b><span class="ne2">시간이 있다 | समय हुनु - कुनै विशेष काम गर्न वा फुर्सदको सदुपयोग गर्नका लागि पर्याप्त समय उपलब्ध हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('시간이 없다')">🔊</button>
+<span class="num">21</span> <b>시간이 없다</b>
+<div class="en">to not have time</div><div class="ne">समय नहुनु</div>
+<div class="def"><b>한국어</b><span class="ko">시간이 없다</span>
+<b>English</b><span class="en2">to not have time</span>
+<b>नेपाली</b><span class="ne2">시간이 없다 | समय नहुनु - अन्य व्यस्तता वा जरुरी कामहरूका कारण कुनै काम गर्नका लागि समय खाली नहुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('일이 많다')">🔊</button>
+<span class="num">22</span> <b>일이 많다</b>
+<div class="en">to have a lot of work</div><div class="ne">काम धेरै हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">일이 많다</span>
+<b>English</b><span class="en2">to have a lot of work</span>
+<b>नेपाली</b><span class="ne2">일이 많다 | काम धेरै हुनु - जिम्मेवारी वा गर्नुपर्ने थुप्रै कामहरू एकैसाथ आइपुग्नु वा सम्पादन गर्नुपर्ने कार्यभार अत्यधिक हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('일이 적다')">🔊</button>
+<span class="num">23</span> <b>일이 적다</b>
+<div class="en">to have little work</div><div class="ne">काम थोरै हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">일이 적다</span>
+<b>English</b><span class="en2">to have little work</span>
+<b>नेपाली</b><span class="ne2">일이 적다 | काम थोरै हुनु - गर्नुपर्ने जिम्मेवारी वा कार्यभार निकै कम हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('약속이 있다')">🔊</button>
+<span class="num">24</span> <b>약속이 있다</b>
+<div class="en">to have an appointment</div><div class="ne">भेट्ने योजना हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">약속이 있다</span>
+<b>English</b><span class="en2">to have an appointment</span>
+<b>नेपाली</b><span class="ne2">약속이 있다 | भेट्ने योजना हुनु - कसैलाई भेट्ने, सँगै कतै जाने वा कुनै निश्चित कार्यका लागि पहिले नै समय मिलाएर बाचाबन्धन गरिएको हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('약속이 없다')">🔊</button>
+<span class="num">25</span> <b>약속이 없다</b>
+<div class="en">to not have an appointment</div><div class="ne">भेट्ने योजना नहुनु</div>
+<div class="def"><b>한국어</b><span class="ko">약속이 없다</span>
+<b>English</b><span class="en2">to not have an appointment</span>
+<b>नेपाली</b><span class="ne2">약속이 없다 | भेट्ने योजना नहुनु - कसैसँग भेटघाट गर्ने वा कुनै निश्चित कार्यका लागि पहिले नै निर्धारण गरिएको कुनै योजना नरहनु।</span></div></div><div class="word"><button class="spk" onclick="speak('바쁘다')">🔊</button>
+<span class="num">26</span> <b>바쁘다</b>
+<div class="en">to be busy</div><div class="ne">व्यस्त हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">할 일이 많거나 시간이 없어서 다른 것을 할 여유가 없다. 예: 바쁜 생활이 계속되다 보니 시간이 어떻게 흘러가는지도 모르겠다.</span>
+<b>English</b><span class="en2">Having no time to do other things because one has many things to do or has little time.</span>
+<b>नेपाली</b><span class="ne2">바쁘다 | व्यस्त हुनु - गर्नुपर्ने थुप्रै कामहरू भएको वा उपलब्ध समय कम भएको हुनाले अन्य कुनै पनि काम गर्नका लागि समय नमिल्ने अवस्था हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('한가하다')">🔊</button>
+<span class="num">27</span> <b>한가하다</b>
+<div class="en">to not be busy</div><div class="ne">व्यस्त नहुनु</div>
+<div class="def"><b>한국어</b><span class="ko">바쁘지 않고 여유가 있다. 예: 나는 회사 일이 한가할 때에 휴가를 내고 가족들과 여행을 가려고 한다.</span>
+<b>English</b><span class="en2">Having time to spare without haste. </span>
+<b>नेपाली</b><span class="ne2">한가하다 | व्यस्त नहुनु - कुनै हतार वा जरुरी काम नभई आरामसँग बस्नका लागि फुर्सदको समय हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('기분이 좋다')">🔊</button>
+<span class="num">28</span> <b>기분이 좋다</b>
+<div class="en">to feel good</div><div class="ne">मन राम्रो हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">기분이 좋다</span>
+<b>English</b><span class="en2">to feel good</span>
+<b>नेपाली</b><span class="ne2">기분이 좋다 | मन राम्रो हुनु - मनमा कुनै चिन्ता नभई हर्षित, प्रफुल्लित र आनन्दित महसुस हुने अवस्था।</span></div></div><div class="word"><button class="spk" onclick="speak('기쁘다')">🔊</button>
+<span class="num">29</span> <b>기쁘다</b>
+<div class="en">to be happy</div><div class="ne">खुसी हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">기분이 매우 좋고 즐겁다. 예: 나는 이번 시험에서 일 등을 해서 매우 기뻤다.</span>
+<b>English</b><span class="en2">Feeling very good and in a good mood.</span>
+<b>नेपाली</b><span class="ne2">기쁘다 | खुसी हुनु - मनमा असाध्यै राम्रो भावना उत्पन्न भई खुसी र आनन्दको अनुभव हुने अवस्था।</span></div></div><div class="word"><button class="spk" onclick="speak('슬프다')">🔊</button>
+<span class="num">30</span> <b>슬프다</b>
+<div class="en">to be sad</div><div class="ne">दुःखी हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">눈물이 날 만큼 마음이 아프고 괴롭다. 예: 이제 그만 만나자는 그녀의 말에 그는 슬픈 감정을 감출 수가 없었다.</span>
+<b>English</b><span class="en2">Sad and sorrowful enough to make one cry.</span>
+<b>नेपाली</b><span class="ne2">슬프다 | दुःखी हुनु - मनमा ठूलो पीडਾ वा शोक भएर रुन मन लाग्नेसम्मको मर्माहत वा नरमाइलो महसुस हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('피곤하다')">🔊</button>
+<span class="num">31</span> <b>피곤하다</b>
+<div class="en">to be tired</div><div class="ne">थकाइ लाग्नु</div>
+<div class="def"><b>한국어</b><span class="ko">몸이나 마음이 지쳐서 힘들다.</span>
+<b>English</b><span class="en2">Being tired and worn-out physically or mentally. </span>
+<b>नेपाली</b><span class="ne2">피곤하다 | थकाइ लाग्नु - शारीरिक वा मानसिक रूपमा काम धेरै गरेर वा आराम नपुगेर शरीर गलेको वा कमजोर महसुस हुने अवस्था।</span></div></div><div class="word"><button class="spk" onclick="speak('재미없다')">🔊</button>
+<span class="num">32</span> <b>재미없다</b>
+<div class="en">to be uninteresting</div><div class="ne">रमाइलो नहुनु</div>
+<div class="def"><b>한국어</b><span class="ko">즐겁고 유쾌한 느낌이 없다. 예: 이렇게 지루하고 재미없는 영화는 처음이다.</span>
+<b>English</b><span class="en2">Lacking feelings of joy and pleasantness.</span>
+<b>नेपाली</b><span class="ne2">재미없다 | रमाइलो नहुनु - कुनै कुराबाट आनन्द, उत्साह वा खुसीको अनुभूति प्राप्त नहुने अवस्था।</span></div></div><div class="word"><button class="spk" onclick="speak('즐겁다')">🔊</button>
+<span class="num">33</span> <b>즐겁다</b>
+<div class="en">to be enjoyable</div><div class="ne">रमाइलो हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">공원에는 도시락을 먹으며 즐거운 시간을 갖는 가족들이 많았다.</span>
+<b>English</b><span class="en2">Pleased and satisfied with something.</span>
+<b>नेपाली</b><span class="ne2">즐겁다 | रमाइलो हुनु - कुनै कुरा वा परिस्थितिबाट मन तृप्त भई खुसी र सन्तुष्टिको अनुभूति हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('심심하다')">🔊</button>
+<span class="num">34</span> <b>심심하다</b>
+<div class="en">to be bored</div><div class="ne">दिक्क लाग्नु</div>
+<div class="def"><b>한국어</b><span class="ko">할 일이 없어 재미가 없고 지루하다. 예: 나는 약속이 없고 심심할 때 혼자 영화관에 가서 영화를 본다.</span>
+<b>English</b><span class="en2">Feeling weary and having a dull time because one has nothing to do.
+</span>
+<b>नेपाली</b><span class="ne2">심심하다 | दिक्क लाग्नु - गर्ने कुनै पनि काम नभएको कारण अल्छी लाग्ने र समय काट्न गाह्रो हुने अवस्था।</span></div></div><div class="word"><button class="spk" onclick="speak('술')">🔊</button>
+<span class="num">35</span> <b>술</b>
+<div class="en">alcohol</div><div class="ne">रक्सी</div>
+<div class="def"><b>한국어</b><span class="ko">맥주나 소주 등과 같이 알코올 성분이 들어 있어서 마시면 취하는 음료. 예: 지수는 술에 취한 사람처럼 비틀거리며 걸어갔다.</span>
+<b>English</b><span class="en2">A beverage that contains alcoholic ingredients so that one gets drunk if one drinks it, such as beer, soju, Korean distilled liquor, etc.</span>
+<b>नेपाली</b><span class="ne2">술 | रक्सी - बियर, सोझु वा अन्य मादक पदार्थ जस्तै सेवन गर्दा नसा लाग्ने किसिमका अल्कोहल मिश्रित पेय पदार्थ।</span></div></div><div class="word"><button class="spk" onclick="speak('돼지고기')">🔊</button>
+<span class="num">36</span> <b>돼지고기</b>
+<div class="en">pork</div><div class="ne">सुँगुरको मासु</div>
+<div class="def"><b>한국어</b><span class="ko">음식으로 먹는 돼지의 살. 예: 나는 돼지고기를 좋아해 집에서도 자주 구워 먹는다.</span>
+<b>English</b><span class="en2">Pig flesh eaten as food.</span>
+<b>नेपाली</b><span class="ne2">돼지고기 | सुँगुरको मासु - खानाको रूपमा प्रयोग गरिने सुँगुरको शरीरको मासु।</span></div></div></div></div>
+<button class="gear" onclick="document.getElementById('set').showModal()">⚙</button>
+<dialog id="set"><h3>Settings · सेटिङ</h3>
+<label><input type="checkbox" checked onchange="toggle('.ne',this.checked)"> Show meaning</label>
+<label><input type="checkbox" checked onchange="toggle('.en',this.checked)"> Show English</label>
+<label><input type="checkbox" checked onchange="toggle('.def',this.checked)"> Show details</label>
+<p>Text size <button onclick="ts(-10)">A−</button> <span id="tsp">100%</span> <button onclick="ts(10)">A+</button></p>
+<p>가나다 abc कखग</p><button onclick="location.reload()">Reset</button>
+<button onclick="document.getElementById('set').close()">Close</button></dialog>
+<script>
+function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}
+function toggle(sel,show){document.querySelectorAll(sel).forEach(e=>e.style.display=show?'':'none');}
+let size=100;function ts(d){size+=d;document.getElementById('tsp').textContent=size+'%';document.querySelector('.wordgrid').style.fontSize=size+'%';}
+document.getElementById('q').addEventListener('input',e=>{let n=0;document.querySelectorAll('.word').forEach(r=>{const ok=r.textContent.toLowerCase().includes(e.target.value.toLowerCase());r.style.display=ok?'block':'none';if(ok)n++;});document.getElementById('found').textContent=e.target.value?n+' found':'';});
+</script><footer>HangulMate · Korean · English · नेपाली</footer></body></html>

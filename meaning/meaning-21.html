@@ -1,0 +1,242 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Chapter 21 Meaning · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+
+
+
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px;align-items:stretch}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word .num{display:inline-block;background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:999px;padding:4px 12px;font-size:15px;vertical-align:middle}
+.word>b{font-size:28px;vertical-align:middle;margin:0 6px}
+.word button{display:inline-block;width:auto;max-width:54px;border:1px solid #ddd6fe;background:#f5f3ff;border-radius:999px;padding:6px 12px;cursor:pointer;font-size:16px;vertical-align:middle}
+.word .en{color:#475569;margin-top:8px;font-size:16px}
+.word .ne{color:#9f1239;font-weight:700;font-size:17px;margin-top:2px}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;font-size:15px;line-height:1.65;align-items:start}
+.def b{color:#312e81;font-size:14px;font-weight:800;white-space:nowrap;padding-top:2px}
+.def span{min-width:0;overflow-wrap:break-word}
+@media(max-width:700px){.wordgrid{grid-template-columns:1fr}}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="band" style="background:#ffe4e6"><div class="band-in"><span class="badge">HangulMate</span><h1>Chapter 21 Meaning</h1><p>병원 · 48 words · explanation</p><div class="ko">뜻</div></div></div><div class="wrap"><input class="search" placeholder="Search Korean / English / नेपाली" oninput="document.querySelectorAll('.word').forEach(r=>r.style.display=r.textContent.toLowerCase().includes(this.value.toLowerCase())?'block':'none')"><div class="wordgrid"><div class="word"><span class="num">1</span> <b>접수를 하다</b> <button onclick="speak('접수를 하다')">🔊</button>
+<div class="en">to register</div><div class="ne">दर्ता गर्नु</div>
+<div class="def"><b>한국어</b><span>접수를 하다 — 접수를 하다 입니다.</span>
+<b>English</b><span>접수를 하다 means to register.</span>
+<b>नेपाली</b><span>접수를 하다 भनेको दर्ता गर्नु हो।</span></div></div><div class="word"><span class="num">2</span> <b>기다리다</b> <button onclick="speak('기다리다')">🔊</button>
+<div class="en">to wait</div><div class="ne">पर्खनु</div>
+<div class="def"><b>한국어</b><span>기다리다 — 기다리다 입니다.</span>
+<b>English</b><span>기다리다 means to wait.</span>
+<b>नेपाली</b><span>기다리다 भनेको पर्खनु हो।</span></div></div><div class="word"><span class="num">3</span> <b>체온을 재다</b> <button onclick="speak('체온을 재다')">🔊</button>
+<div class="en">to take one&#x27;s temperature</div><div class="ne">तापक्रम नाप्नु</div>
+<div class="def"><b>한국어</b><span>체온을 재다 — 체온을 재다 입니다.</span>
+<b>English</b><span>체온을 재다 means to take one&#x27;s temperature.</span>
+<b>नेपाली</b><span>체온을 재다 भनेको तापक्रम नाप्नु हो।</span></div></div><div class="word"><span class="num">4</span> <b>진료를 하다/받다</b> <button onclick="speak('진료를 하다/받다')">🔊</button>
+<div class="en">to provide/receive a medical consultation</div><div class="ne">चिकित्सा परामर्श दिनु/लिनु</div>
+<div class="def"><b>한국어</b><span>진료를 하다/받다 — 진료를 하다/받다 입니다.</span>
+<b>English</b><span>진료를 하다/받다 means to provide/receive a medical consultation.</span>
+<b>नेपाली</b><span>진료를 하다/받다 भनेको चिकित्सा परामर्श दिनु/लिनु हो।</span></div></div><div class="word"><span class="num">5</span> <b>치료를 하다/받다</b> <button onclick="speak('치료를 하다/받다')">🔊</button>
+<div class="en">to provide/receive treatment</div><div class="ne">उपचार गर्नु/गराउनु</div>
+<div class="def"><b>한국어</b><span>치료를 하다/받다 — 치료를 하다/받다 입니다.</span>
+<b>English</b><span>치료를 하다/받다 means to provide/receive treatment.</span>
+<b>नेपाली</b><span>치료를 하다/받다 भनेको उपचार गर्नु/गराउनु हो।</span></div></div><div class="word"><span class="num">6</span> <b>엑스레이를 찍다</b> <button onclick="speak('엑스레이를 찍다')">🔊</button>
+<div class="en">to take an x-ray</div><div class="ne">एक्स-रे खिच्नु</div>
+<div class="def"><b>한국어</b><span>엑스레이를 찍다 — 엑스레이를 찍다 입니다.</span>
+<b>English</b><span>엑스레이를 찍다 means to take an x-ray.</span>
+<b>नेपाली</b><span>엑스레이를 찍다 भनेको एक्स-रे खिच्नु हो।</span></div></div><div class="word"><span class="num">7</span> <b>주사를 놓다/맞다</b> <button onclick="speak('주사를 놓다/맞다')">🔊</button>
+<div class="en">to give/get an injection</div><div class="ne">सुई दिनु/लगाउनु</div>
+<div class="def"><b>한국어</b><span>주사를 놓다/맞다 — 주사를 놓다/맞다 입니다.</span>
+<b>English</b><span>주사를 놓다/맞다 means to give/get an injection.</span>
+<b>नेपाली</b><span>주사를 놓다/맞다 भनेको सुई दिनु/लगाउनु हो।</span></div></div><div class="word"><span class="num">8</span> <b>수술을 하다/받다</b> <button onclick="speak('수술을 하다/받다')">🔊</button>
+<div class="en">to perform/undergo surgery</div><div class="ne">शल्यक्रिया गर्नु/गराउनु</div>
+<div class="def"><b>한국어</b><span>수술을 하다/받다 — 수술을 하다/받다 입니다.</span>
+<b>English</b><span>수술을 하다/받다 means to perform/undergo surgery.</span>
+<b>नेपाली</b><span>수술을 하다/받다 भनेको शल्यक्रिया गर्नु/गराउनु हो।</span></div></div><div class="word"><span class="num">9</span> <b>처방을 하다/받다</b> <button onclick="speak('처방을 하다/받다')">🔊</button>
+<div class="en">to prescribe/receive a prescription</div><div class="ne">औषधि सिफारिस गर्नु/पुर्जी पाउनु</div>
+<div class="def"><b>한국어</b><span>처방을 하다/받다 — 처방을 하다/받다 입니다.</span>
+<b>English</b><span>처방을 하다/받다 means to prescribe/receive a prescription.</span>
+<b>नेपाली</b><span>처방을 하다/받다 भनेको औषधि सिफारिस गर्नु/पुर्जी पाउनु हो।</span></div></div><div class="word"><span class="num">10</span> <b>약</b> <button onclick="speak('약')">🔊</button>
+<div class="en">medicine</div><div class="ne">औषधि</div>
+<div class="def"><b>한국어</b><span>약 — 처방전을 드릴게요. 약을 드시고 따뜻한 물을 많이 드세요. 그리고 말을 많이 하지 마세요.</span>
+<b>English</b><span>약 means medicine.</span>
+<b>नेपाली</b><span>약 भनेको औषधि हो।</span></div></div><div class="word"><span class="num">11</span> <b>신분증</b> <button onclick="speak('신분증')">🔊</button>
+<div class="en">identification card</div><div class="ne">परिचयपत्र</div>
+<div class="def"><b>한국어</b><span>신분증 — 그럼 여기에 이름과 전화번호를 써 주세요. 그리고 신분증을 보여 주세요.</span>
+<b>English</b><span>신분증 means identification card.</span>
+<b>नेपाली</b><span>신분증 भनेको परिचयपत्र हो।</span></div></div><div class="word"><span class="num">12</span> <b>처방전</b> <button onclick="speak('처방전')">🔊</button>
+<div class="en">prescription</div><div class="ne">औषधिको पुर्जी</div>
+<div class="def"><b>한국어</b><span>처방전 — 처방전을 드릴게요. 약을 드시고 따뜻한 물을 많이 드세요. 그리고 말을 많이 하지 마세요.</span>
+<b>English</b><span>처방전 means prescription.</span>
+<b>नेपाली</b><span>처방전 भनेको औषधिको पुर्जी हो।</span></div></div><div class="word"><span class="num">13</span> <b>저희</b> <button onclick="speak('저희')">🔊</button>
+<div class="en">we/our (humble form of 우리)</div><div class="ne">हामी/हाम्रो (नम्र रूप)</div>
+<div class="def"><b>한국어</b><span>저희 — 안녕하세요? 저희 병원에 처음 오셨어요?</span>
+<b>English</b><span>저희 means we/our (humble form of 우리).</span>
+<b>नेपाली</b><span>저희 भनेको हामी/हाम्रो (नम्र रूप) हो।</span></div></div><div class="word"><span class="num">14</span> <b>처음</b> <button onclick="speak('처음')">🔊</button>
+<div class="en">first time</div><div class="ne">पहिलो पटक</div>
+<div class="def"><b>한국어</b><span>처음 — 안녕하세요? 저희 병원에 처음 오셨어요?</span>
+<b>English</b><span>처음 means first time.</span>
+<b>नेपाली</b><span>처음 भनेको पहिलो पटक हो।</span></div></div><div class="word"><span class="num">15</span> <b>전화번호</b> <button onclick="speak('전화번호')">🔊</button>
+<div class="en">phone number</div><div class="ne">फोन नम्बर</div>
+<div class="def"><b>한국어</b><span>전화번호 — 그럼 여기에 이름과 전화번호를 써 주세요. 그리고 신분증을 보여 주세요.</span>
+<b>English</b><span>전화번호 means phone number.</span>
+<b>नेपाली</b><span>전화번호 भनेको फोन नम्बर हो।</span></div></div><div class="word"><span class="num">16</span> <b>보호자</b> <button onclick="speak('보호자')">🔊</button>
+<div class="en">guardian</div><div class="ne">अभिभावक</div>
+<div class="def"><b>한국어</b><span>보호자 — 보호자 입니다.</span>
+<b>English</b><span>보호자 means guardian.</span>
+<b>नेपाली</b><span>보호자 भनेको अभिभावक हो।</span></div></div><div class="word"><span class="num">17</span> <b>진료실</b> <button onclick="speak('진료실')">🔊</button>
+<div class="en">consultation room</div><div class="ne">परामर्श कक्ष</div>
+<div class="def"><b>한국어</b><span>진료실 — 잠시만 기다리세요. 그리고 이름을 부르면 진료실로 들어가세요.</span>
+<b>English</b><span>진료실 means consultation room.</span>
+<b>नेपाली</b><span>진료실 भनेको परामर्श कक्ष हो।</span></div></div><div class="word"><span class="num">18</span> <b>부르다</b> <button onclick="speak('부르다')">🔊</button>
+<div class="en">to call</div><div class="ne">बोलाउनु</div>
+<div class="def"><b>한국어</b><span>부르다 — 부르다 입니다.</span>
+<b>English</b><span>부르다 means to call.</span>
+<b>नेपाली</b><span>부르다 भनेको बोलाउनु हो।</span></div></div><div class="word"><span class="num">19</span> <b>그림을 보고 [보기]와 같이 대화를 완성하세요.</b> <button onclick="speak('그림을 보고 [보기]와 같이 대화를 완성하세요.')">🔊</button>
+<div class="en">Look at the pictures and complete the conversations as shown in the example.</div><div class="ne">चित्र हेरेर उदाहरणमा जस्तै कुराकानी पूरा गर्नुहोस्।</div>
+<div class="def"><b>한국어</b><span>그림을 보고 [보기]와 같이 대화를 완성하세요. — 그림을 보고 [보기]와 같이 대화를 완성하세요. 입니다.</span>
+<b>English</b><span>그림을 보고 [보기]와 같이 대화를 완성하세요. means Look at the pictures and complete the conversations as shown in the example..</span>
+<b>नेपाली</b><span>그림을 보고 [보기]와 같이 대화를 완성하세요. भनेको चित्र हेरेर उदाहरणमा जस्तै कुराकानी पूरा गर्नुहोस्। हो।</span></div></div><div class="word"><span class="num">20</span> <b>머리</b> <button onclick="speak('머리')">🔊</button>
+<div class="en">head</div><div class="ne">टाउको</div>
+<div class="def"><b>한국어</b><span>머리 — 목이 너무 아프고 머리도 아파요.</span>
+<b>English</b><span>머리 means head.</span>
+<b>नेपाली</b><span>머리 भनेको टाउको हो।</span></div></div><div class="word"><span class="num">21</span> <b>귀</b> <button onclick="speak('귀')">🔊</button>
+<div class="en">ear</div><div class="ne">कान</div>
+<div class="def"><b>한국어</b><span>귀 — 귀 입니다.</span>
+<b>English</b><span>귀 means ear.</span>
+<b>नेपाली</b><span>귀 भनेको कान हो।</span></div></div><div class="word"><span class="num">22</span> <b>얼굴</b> <button onclick="speak('얼굴')">🔊</button>
+<div class="en">face</div><div class="ne">अनुहार</div>
+<div class="def"><b>한국어</b><span>얼굴 — 얼굴 입니다.</span>
+<b>English</b><span>얼굴 means face.</span>
+<b>नेपाली</b><span>얼굴 भनेको अनुहार हो।</span></div></div><div class="word"><span class="num">23</span> <b>이</b> <button onclick="speak('이')">🔊</button>
+<div class="en">tooth</div><div class="ne">दाँत</div>
+<div class="def"><b>한국어</b><span>이 — 네, 처음이에요.</span>
+<b>English</b><span>이 means tooth.</span>
+<b>नेपाली</b><span>이 भनेको दाँत हो।</span></div></div><div class="word"><span class="num">24</span> <b>눈</b> <button onclick="speak('눈')">🔊</button>
+<div class="en">eye</div><div class="ne">आँखा</div>
+<div class="def"><b>한국어</b><span>눈 — 눈 입니다.</span>
+<b>English</b><span>눈 means eye.</span>
+<b>नेपाली</b><span>눈 भनेको आँखा हो।</span></div></div><div class="word"><span class="num">25</span> <b>코</b> <button onclick="speak('코')">🔊</button>
+<div class="en">nose</div><div class="ne">नाक</div>
+<div class="def"><b>한국어</b><span>코 — 코 입니다.</span>
+<b>English</b><span>코 means nose.</span>
+<b>नेपाली</b><span>코 भनेको नाक हो।</span></div></div><div class="word"><span class="num">26</span> <b>입</b> <button onclick="speak('입')">🔊</button>
+<div class="en">mouth</div><div class="ne">मुख</div>
+<div class="def"><b>한국어</b><span>입 — 입 입니다.</span>
+<b>English</b><span>입 means mouth.</span>
+<b>नेपाली</b><span>입 भनेको मुख हो।</span></div></div><div class="word"><span class="num">27</span> <b>가슴</b> <button onclick="speak('가슴')">🔊</button>
+<div class="en">chest</div><div class="ne">छाती</div>
+<div class="def"><b>한국어</b><span>가슴 — 가슴 입니다.</span>
+<b>English</b><span>가슴 means chest.</span>
+<b>नेपाली</b><span>가슴 भनेको छाती हो।</span></div></div><div class="word"><span class="num">28</span> <b>어깨</b> <button onclick="speak('어깨')">🔊</button>
+<div class="en">shoulder</div><div class="ne">काँध</div>
+<div class="def"><b>한국어</b><span>어깨 — 어깨 입니다.</span>
+<b>English</b><span>어깨 means shoulder.</span>
+<b>नेपाली</b><span>어깨 भनेको काँध हो।</span></div></div><div class="word"><span class="num">29</span> <b>팔</b> <button onclick="speak('팔')">🔊</button>
+<div class="en">arm</div><div class="ne">पाखुरा</div>
+<div class="def"><b>한국어</b><span>팔 — 팔 입니다.</span>
+<b>English</b><span>팔 means arm.</span>
+<b>नेपाली</b><span>팔 भनेको पाखुरा हो।</span></div></div><div class="word"><span class="num">30</span> <b>손</b> <button onclick="speak('손')">🔊</button>
+<div class="en">hand</div><div class="ne">हात</div>
+<div class="def"><b>한국어</b><span>손 — 손 입니다.</span>
+<b>English</b><span>손 means hand.</span>
+<b>नेपाली</b><span>손 भनेको हात हो।</span></div></div><div class="word"><span class="num">31</span> <b>몸</b> <button onclick="speak('몸')">🔊</button>
+<div class="en">body</div><div class="ne">शरीर</div>
+<div class="def"><b>한국어</b><span>몸 — 몸 입니다.</span>
+<b>English</b><span>몸 means body.</span>
+<b>नेपाली</b><span>몸 भनेको शरीर हो।</span></div></div><div class="word"><span class="num">32</span> <b>허리</b> <button onclick="speak('허리')">🔊</button>
+<div class="en">waist</div><div class="ne">कम्मर</div>
+<div class="def"><b>한국어</b><span>허리 — 허리 입니다.</span>
+<b>English</b><span>허리 means waist.</span>
+<b>नेपाली</b><span>허리 भनेको कम्मर हो।</span></div></div><div class="word"><span class="num">33</span> <b>배</b> <button onclick="speak('배')">🔊</button>
+<div class="en">stomach</div><div class="ne">पेट</div>
+<div class="def"><b>한국어</b><span>배 — 배 입니다.</span>
+<b>English</b><span>배 means stomach.</span>
+<b>नेपाली</b><span>배 भनेको पेट हो।</span></div></div><div class="word"><span class="num">34</span> <b>손목</b> <button onclick="speak('손목')">🔊</button>
+<div class="en">wrist</div><div class="ne">नाडी</div>
+<div class="def"><b>한국어</b><span>손목 — 손목 입니다.</span>
+<b>English</b><span>손목 means wrist.</span>
+<b>नेपाली</b><span>손목 भनेको नाडी हो।</span></div></div><div class="word"><span class="num">35</span> <b>손가락</b> <button onclick="speak('손가락')">🔊</button>
+<div class="en">finger</div><div class="ne">औंला</div>
+<div class="def"><b>한국어</b><span>손가락 — 손가락 입니다.</span>
+<b>English</b><span>손가락 means finger.</span>
+<b>नेपाली</b><span>손가락 भनेको औंला हो।</span></div></div><div class="word"><span class="num">36</span> <b>다리</b> <button onclick="speak('다리')">🔊</button>
+<div class="en">leg</div><div class="ne">खुट्टा</div>
+<div class="def"><b>한국어</b><span>다리 — 잠시만 기다리세요. 그리고 이름을 부르면 진료실로 들어가세요.</span>
+<b>English</b><span>다리 means leg.</span>
+<b>नेपाली</b><span>다리 भनेको खुट्टा हो।</span></div></div><div class="word"><span class="num">37</span> <b>무릎</b> <button onclick="speak('무릎')">🔊</button>
+<div class="en">knee</div><div class="ne">घुँडा</div>
+<div class="def"><b>한국어</b><span>무릎 — 무릎 입니다.</span>
+<b>English</b><span>무릎 means knee.</span>
+<b>नेपाली</b><span>무릎 भनेको घुँडा हो।</span></div></div><div class="word"><span class="num">38</span> <b>발목</b> <button onclick="speak('발목')">🔊</button>
+<div class="en">ankle</div><div class="ne">गोलीगाँठो</div>
+<div class="def"><b>한국어</b><span>발목 — 발목 입니다.</span>
+<b>English</b><span>발목 means ankle.</span>
+<b>नेपाली</b><span>발목 भनेको गोलीगाँठो हो।</span></div></div><div class="word"><span class="num">39</span> <b>발</b> <button onclick="speak('발')">🔊</button>
+<div class="en">foot</div><div class="ne">गोडा</div>
+<div class="def"><b>한국어</b><span>발 — ‘ㄷ, ㅌ, ㅅ, ㅆ, ㅈ, ㅊ’는 초성에서는 서로 다르게 발음되는데 종성에서는 모두 파열되지 않은 [ㄷ]으로 발음된다.</span>
+<b>English</b><span>발 means foot.</span>
+<b>नेपाली</b><span>발 भनेको गोडा हो।</span></div></div><div class="word"><span class="num">40</span> <b>감기에 걸리다</b> <button onclick="speak('감기에 걸리다')">🔊</button>
+<div class="en">to catch a cold</div><div class="ne">रुघा लाग्नु</div>
+<div class="def"><b>한국어</b><span>감기에 걸리다 — 감기에 걸리다 입니다.</span>
+<b>English</b><span>감기에 걸리다 means to catch a cold.</span>
+<b>नेपाली</b><span>감기에 걸리다 भनेको रुघा लाग्नु हो।</span></div></div><div class="word"><span class="num">41</span> <b>머리가 아프다</b> <button onclick="speak('머리가 아프다')">🔊</button>
+<div class="en">to have a headache</div><div class="ne">टाउको दुख्नु</div>
+<div class="def"><b>한국어</b><span>머리가 아프다 — 머리가 아프다 입니다.</span>
+<b>English</b><span>머리가 아프다 means to have a headache.</span>
+<b>नेपाली</b><span>머리가 아프다 भनेको टाउको दुख्नु हो।</span></div></div><div class="word"><span class="num">42</span> <b>배가 아프다</b> <button onclick="speak('배가 아프다')">🔊</button>
+<div class="en">to have a stomachache</div><div class="ne">पेट दुख्नु</div>
+<div class="def"><b>한국어</b><span>배가 아프다 — 배가 아프다 입니다.</span>
+<b>English</b><span>배가 아프다 means to have a stomachache.</span>
+<b>नेपाली</b><span>배가 아프다 भनेको पेट दुख्नु हो।</span></div></div><div class="word"><span class="num">43</span> <b>다리를 다치다</b> <button onclick="speak('다리를 다치다')">🔊</button>
+<div class="en">to injure one&#x27;s leg</div><div class="ne">खुट्टा चोट लाग्नु</div>
+<div class="def"><b>한국어</b><span>다리를 다치다 — 다리를 다치다 입니다.</span>
+<b>English</b><span>다리를 다치다 means to injure one&#x27;s leg.</span>
+<b>नेपाली</b><span>다리를 다치다 भनेको खुट्टा चोट लाग्नु हो।</span></div></div><div class="word"><span class="num">44</span> <b>눈병이 나다</b> <button onclick="speak('눈병이 나다')">🔊</button>
+<div class="en">to get an eye infection</div><div class="ne">आँखामा सङ्क्रमण हुनु</div>
+<div class="def"><b>한국어</b><span>눈병이 나다 — 눈병이 나다 입니다.</span>
+<b>English</b><span>눈병이 나다 means to get an eye infection.</span>
+<b>नेपाली</b><span>눈병이 나다 भनेको आँखामा सङ्क्रमण हुनु हो।</span></div></div><div class="word"><span class="num">45</span> <b>환자</b> <button onclick="speak('환자')">🔊</button>
+<div class="en">patient</div><div class="ne">बिरामी</div>
+<div class="def"><b>한국어</b><span>환자 — 요즘 감기 환자가 많아요. 언제부터 아프셨어요?</span>
+<b>English</b><span>환자 means patient.</span>
+<b>नेपाली</b><span>환자 भनेको बिरामी हो।</span></div></div><div class="word"><span class="num">46</span> <b>운전하다</b> <button onclick="speak('운전하다')">🔊</button>
+<div class="en">to drive</div><div class="ne">गाडी चलाउनु</div>
+<div class="def"><b>한국어</b><span>운전하다 — 운전하다 입니다.</span>
+<b>English</b><span>운전하다 means to drive.</span>
+<b>नेपाली</b><span>운전하다 भनेको गाडी चलाउनु हो।</span></div></div><div class="word"><span class="num">47</span> <b>춥다</b> <button onclick="speak('춥다')">🔊</button>
+<div class="en">to be cold</div><div class="ne">जाडो हुनु</div>
+<div class="def"><b>한국어</b><span>춥다 — 춥다 입니다.</span>
+<b>English</b><span>춥다 means to be cold.</span>
+<b>नेपाली</b><span>춥다 भनेको जाडो हुनु हो।</span></div></div><div class="word"><span class="num">48</span> <b>그림을 보고 [보기]와 같이 대화를 완성하세요.</b> <button onclick="speak('그림을 보고 [보기]와 같이 대화를 완성하세요.')">🔊</button>
+<div class="en">Look at the pictures and complete the conversations as shown in the example.</div><div class="ne">चित्र हेरेर उदाहरणमा जस्तै कुराकानी पूरा गर्नुहोस्।</div>
+<div class="def"><b>한국어</b><span>그림을 보고 [보기]와 같이 대화를 완성하세요. — 그림을 보고 [보기]와 같이 대화를 완성하세요. 입니다.</span>
+<b>English</b><span>그림을 보고 [보기]와 같이 대화를 완성하세요. means Look at the pictures and complete the conversations as shown in the example..</span>
+<b>नेपाली</b><span>그림을 보고 [보기]와 같이 대화를 완성하세요. भनेको चित्र हेरेर उदाहरणमा जस्तै कुराकानी पूरा गर्नुहोस्। हो।</span></div></div></div></div><script>function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}</script><footer>HangulMate · Korean · English · नेपाली · EPS-TOPIK students ko lagi</footer></body></html>

@@ -1,0 +1,258 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>chapter 47 어휘 · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word>b{font-size:28px}.word .en{color:#475569}.word .ne{color:#9f1239;font-weight:700}
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.crumb{color:#64748b;margin:18px 0}.crumb a{color:#312e81;font-weight:700;text-decoration:none}
+.head{display:flex;gap:18px;align-items:center}.tileword{background:#e0f2fe;color:#0369a1;font-size:30px;font-weight:900;border-radius:20px;padding:22px}
+.head h1{font-size:42px;margin:0}.head p{color:#64748b;margin:4px 0}
+.searchwrap{display:flex;gap:14px;align-items:center}.searchwrap input{max-width:560px}
+.word{position:relative}.word .spk{position:absolute;top:18px;right:18px;background:#ede9fe;border:0;border-radius:12px;padding:10px 12px;cursor:pointer}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;line-height:1.65;align-items:start}
+.def b{font-size:13px}.def .ko{color:#0f172a}.def .en2{color:#475569}.def .ne2{color:#9f1239}
+.gear{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:#4c1d95;color:#fff;border:0;font-size:26px;cursor:pointer;z-index:20}
+dialog{border:0;border-radius:22px;padding:28px;max-width:420px;width:90%}dialog label{display:block;margin:12px 0;font-weight:700}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="wrap"><div class="crumb"><a href="aahuie.html">Aahuie</a> / <a href="aahuie-book.html">book 어휘</a> / chapter 47</div>
+<div class="head"><div class="tileword">단어</div><div><h1>chapter 47</h1><p>38 words · ⚙ for meaning and text size</p></div></div>
+
+<div class="searchwrap"><input class="search" id="q" placeholder="Search Korean, English or Nepali"><span id="found"></span></div>
+<div class="wordgrid"><div class="word"><button class="spk" onclick="speak('그물')">🔊</button>
+<span class="num">1</span> <b>그물</b>
+<div class="en">fishing net</div><div class="ne">माछा मार्ने जाल</div>
+<div class="def"><b>한국어</b><span class="ko">물고기나 짐승을 잡기 위해 끈이나 실, 철사 등으로 짠 도구. 예: 어부들은 커다란 그물로 물고기를 잡았다.</span>
+<b>English</b><span class="en2">A tool made by weaving ropes, threads, wires, etc., to catch fish or animals.</span>
+<b>नेपाली</b><span class="ne2">그물: माछा मार्ने जाल; माछा वा अन्य जनावरहरू समात्न डोरी, धागो वा तार बुनेर बनाइएको उपकरण।</span></div></div><div class="word"><button class="spk" onclick="speak('통발')">🔊</button>
+<span class="num">2</span> <b>통발</b>
+<div class="en">fish trap</div><div class="ne">माछा पासो</div>
+<div class="def"><b>한국어</b><span class="ko">통발</span>
+<b>English</b><span class="en2">통발 means fish trap.</span>
+<b>नेपाली</b><span class="ne2">통발: माछा पासो; माछा वा अन्य जलचरहरूलाई भित्र पसेपछि बाहिर निस्कन नसक्ने गरी बनाइएको माछा मार्ने पासो।</span></div></div><div class="word"><button class="spk" onclick="speak('양망기')">🔊</button>
+<span class="num">3</span> <b>양망기</b>
+<div class="en">net hauler</div><div class="ne">जाल तान्ने मेसिन</div>
+<div class="def"><b>한국어</b><span class="ko">양망기</span>
+<b>English</b><span class="en2">양망기 means net hauler.</span>
+<b>नेपाली</b><span class="ne2">양망기: जाल तान्ने मेसिन, माछा मार्ने जाललाई पानीबाट बाहिर तान्न प्रयोग गरिने मेसिन।</span></div></div><div class="word"><button class="spk" onclick="speak('밧줄')">🔊</button>
+<span class="num">4</span> <b>밧줄</b>
+<div class="en">rope</div><div class="ne">डोरी</div>
+<div class="def"><b>한국어</b><span class="ko">납치범들은 인질이 도망가지 못하도록 인질을 기둥에 밧줄로 꽁꽁 묶어 두었다.</span>
+<b>English</b><span class="en2">A rope interwined thickly with three strands of hemp, etc.</span>
+<b>नेपाली</b><span class="ne2">밧줄 | डोरी | हेम्प वा अन्य सामग्रीका तीनवटा धागोहरू बाटेर बनाइएको बाक्लो डोरी।</span></div></div><div class="word"><button class="spk" onclick="speak('차광막')">🔊</button>
+<span class="num">5</span> <b>차광막</b>
+<div class="en">shade cloth</div><div class="ne">छायाँ कपडा</div>
+<div class="def"><b>한국어</b><span class="ko">차광막</span>
+<b>English</b><span class="en2">차광막 means shade cloth.</span>
+<b>नेपाली</b><span class="ne2">차광막: छायाँ कपडा, घामको किरणलाई छेक्न वा छायाँ बनाउन प्रयोग गरिने विशेष प्रकारको कपडा।</span></div></div><div class="word"><button class="spk" onclick="speak('닻')">🔊</button>
+<span class="num">6</span> <b>닻</b>
+<div class="en">anchor</div><div class="ne">लङ्गर</div>
+<div class="def"><b>한국어</b><span class="ko">배가 멈추어 있도록 하기 위해 줄에 매어 물 밑바닥에 가라앉히는 갈고리 모양의 쇠붙이.</span>
+<b>English</b><span class="en2">A hook-shaped metallic item that is tied to a rope and submerged in the water to keep a ship from drifting.</span>
+<b>नेपाली</b><span class="ne2">닻: लङ्गर, जहाजलाई बग्न नदिन डोरीमा बाँधेर पानीको पिँधमा फालिने अङ्कुशे आकारको फलामको वस्तु।</span></div></div><div class="word"><button class="spk" onclick="speak('부표')">🔊</button>
+<span class="num">7</span> <b>부표</b>
+<div class="en">buoy</div><div class="ne">बया</div>
+<div class="def"><b>한국어</b><span class="ko">물 위에 띄워 어떤 표적으로 삼는 물건.</span>
+<b>English</b><span class="en2">A thing used as a marker by floating it in water.</span>
+<b>नेपाली</b><span class="ne2">부표: बया, पानीमा तैरिएर कुनै स्थान वा सीमालाई सङ्केत गर्न प्रयोग गरिने वस्तु।</span></div></div><div class="word"><button class="spk" onclick="speak('바늘대')">🔊</button>
+<span class="num">8</span> <b>바늘대</b>
+<div class="en">netting needle</div><div class="ne">जाल बुन्ने सियो</div>
+<div class="def"><b>한국어</b><span class="ko">바늘대</span>
+<b>English</b><span class="en2">바늘대 means netting needle.</span>
+<b>नेपाली</b><span class="ne2">바늘대: जाल बुन्ने सियो, जाल बुन्न वा मर्मत गर्न प्रयोग गरिने सियो जस्तो औजार।</span></div></div><div class="word"><button class="spk" onclick="speak('뜰채')">🔊</button>
+<span class="num">9</span> <b>뜰채</b>
+<div class="en">hand net</div><div class="ne">हाते जाल</div>
+<div class="def"><b>한국어</b><span class="ko">뜰채</span>
+<b>English</b><span class="en2">뜰채 means hand net.</span>
+<b>नेपाली</b><span class="ne2">뜰채: हाते जाल, पानीमा रहेका माछा वा अन्य वस्तुहरूलाई समात्न प्रयोग गरिने सानो हाते जाली।</span></div></div><div class="word"><button class="spk" onclick="speak('바구니')">🔊</button>
+<span class="num">10</span> <b>바구니</b>
+<div class="en">basket</div><div class="ne">टोकरी</div>
+<div class="def"><b>한국어</b><span class="ko">대, 플라스틱 등을 엮어 속이 깊숙하게 만든 그릇. 예: 언덕에는 떡이 가득 담긴 바구니를 이고 걸어가는 할머니들이 있었다.</span>
+<b>English</b><span class="en2">A container that is hollow inside, made by weaving bamboo, plastic, etc.</span>
+<b>नेपाली</b><span class="ne2">바구니: टोकरी, बाँस, प्लास्टिक वा अन्य सामग्रीबाट बुनेर बनाइएको भित्र खाली भएको सामान राख्ने भाँडो।</span></div></div><div class="word"><button class="spk" onclick="speak('낚시 바늘')">🔊</button>
+<span class="num">11</span> <b>낚시 바늘</b>
+<div class="en">fishing hook</div><div class="ne">बल्छी</div>
+<div class="def"><b>한국어</b><span class="ko">낚시 바늘</span>
+<b>English</b><span class="en2">낚시 바늘 means fishing hook.</span>
+<b>नेपाली</b><span class="ne2">낚시 바늘: बल्छी, माछा मार्नका लागि प्रयोग गरिने अङ्कुशे आकारको धारिलो धातुको टुक्रा।</span></div></div><div class="word"><button class="spk" onclick="speak('고압 분사기')">🔊</button>
+<span class="num">12</span> <b>고압 분사기</b>
+<div class="en">pressure washer</div><div class="ne">उच्च चाप स्प्रेयर</div>
+<div class="def"><b>한국어</b><span class="ko">고압 분사기</span>
+<b>English</b><span class="en2">고압 분사기 means pressure washer.</span>
+<b>नेपाली</b><span class="ne2">고압 분사기: उच्च चाप स्प्रेयर, पानीलाई उच्च चापका साथ फालेर सफा गर्न प्रयोग गरिने मेसिन।</span></div></div><div class="word"><button class="spk" onclick="speak('끌어올리다')">🔊</button>
+<span class="num">13</span> <b>끌어올리다</b>
+<div class="en">to pull up</div><div class="ne">तानेर उठाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">잡거나 끌어서 위쪽으로 올리다. 예: 구조대는 바닷물에 빠진 사람들을 배로 끌어올려 구조했다.</span>
+<b>English</b><span class="en2">To grab or drag and lift upwards.
+</span>
+<b>नेपाली</b><span class="ne2">끌어올리다: तानेर उठाउनु, कुनै वस्तुलाई समातेर वा तानेर माथितिर उठाउने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('세척하다')">🔊</button>
+<span class="num">14</span> <b>세척하다</b>
+<div class="en">to clean</div><div class="ne">धुनु</div>
+<div class="def"><b>한국어</b><span class="ko">깨끗이 씻다.</span>
+<b>English</b><span class="en2">To wash something clean.</span>
+<b>नेपाली</b><span class="ne2">세척하다: धुनु - कुनै वस्तुलाई सफा पानी वा अन्य माध्यमले सफा गर्ने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('건조하다/말리다')">🔊</button>
+<span class="num">15</span> <b>건조하다/말리다</b>
+<div class="en">to dry</div><div class="ne">सुकाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">건조하다/말리다</span>
+<b>English</b><span class="en2">건조하다/말리다 means to dry.</span>
+<b>नेपाली</b><span class="ne2">건조하다/말리다: सुकाउनु - ओसिलो वस्तुबाट पानी वा चिस्यान हटाएर त्यसलाई सुक्खा बनाउने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('(그물을) 수선하다')">🔊</button>
+<span class="num">16</span> <b>(그물을) 수선하다</b>
+<div class="en">to mend (a net)</div><div class="ne">(जाल) मर्मत गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">(그물을) 수선하다</span>
+<b>English</b><span class="en2">(그물을) 수선하다 means to mend (a net).</span>
+<b>नेपाली</b><span class="ne2">(그물을) 수선하다: (जाल) मर्मत गर्नु, च्यातिएको वा बिग्रेको जाललाई सियो र धागोको प्रयोग गरी पुनः प्रयोग गर्न मिल्ने बनाउनु।</span></div></div><div class="word"><button class="spk" onclick="speak('갑판')">🔊</button>
+<span class="num">17</span> <b>갑판</b>
+<div class="en">deck</div><div class="ne">डेक</div>
+<div class="def"><b>한국어</b><span class="ko">갑판</span>
+<b>English</b><span class="en2">갑판 means deck.</span>
+<b>नेपाली</b><span class="ne2">갑판: डेक, जहाज वा डुङ्गाको माथिल्लो भागमा मानिसहरू हिँड्न वा काम गर्न मिल्ने गरी बनाइएको समतल ठाउँ।</span></div></div><div class="word"><button class="spk" onclick="speak('흔들리다')">🔊</button>
+<span class="num">18</span> <b>흔들리다</b>
+<div class="en">to be shaken</div><div class="ne">हल्लिनु</div>
+<div class="def"><b>한국어</b><span class="ko">위아래나 좌우 또는 앞뒤로 자꾸 움직이다. 예: 거센 파도 때문에 배가 심하게 흔들렸다.</span>
+<b>English</b><span class="en2">To move from side to side and back and forth, repeatedly.</span>
+<b>नेपाली</b><span class="ne2">흔들리다: हल्लिनु, कुनै वस्तु एक ठाउँबाट अर्को ठाउँमा वा यताउति बारम्बार सर्ने वा डगमगाउने क्रिया।</span></div></div><div class="word"><button class="spk" onclick="speak('찢어지다')">🔊</button>
+<span class="num">19</span> <b>찢어지다</b>
+<div class="en">to be torn</div><div class="ne">च्यातिनु</div>
+<div class="def"><b>한국어</b><span class="ko">도구에 의해서나 잡아당겨져 갈라지다. 예: 지수는 갈기갈기 찢어진 사진을 긁어모아 다시 붙였다.</span>
+<b>English</b><span class="en2">To be split by using a tool or being pushed apart.</span>
+<b>नेपाली</b><span class="ne2">찢어지다: च्यातिनु, कुनै धारिलो वस्तुले वा बल प्रयोग गरेर कपडा वा जाल जस्ता वस्तुहरू फाट्ने वा दुई टुक्रा हुने अवस्था।</span></div></div><div class="word"><button class="spk" onclick="speak('물고기')">🔊</button>
+<span class="num">20</span> <b>물고기</b>
+<div class="en">fish</div><div class="ne">माछा</div>
+<div class="def"><b>한국어</b><span class="ko">물에서 사는, 아가미와 지느러미와 비늘이 있는 척추동물. 예: 수족관의 물고기들의 입에서는 계속 물방울들이 뽀글거리며 올라왔다.</span>
+<b>English</b><span class="en2">An underwater vertebrate that has gills, fins and scales.</span>
+<b>नेपाली</b><span class="ne2">물고기: माछा, पानीमा बस्ने, कत्ला, पखेटा र गिल्स (फुल्का) भएको ढाड भएको जीव।</span></div></div><div class="word"><button class="spk" onclick="speak('양식장')">🔊</button>
+<span class="num">21</span> <b>양식장</b>
+<div class="en">aquaculture farm</div><div class="ne">मत्स्यपालन फार्म</div>
+<div class="def"><b>한국어</b><span class="ko">양식장</span>
+<b>English</b><span class="en2">Aquaculture farm</span>
+<b>नेपाली</b><span class="ne2">양식장: मत्स्यपालन फार्म, माछालाई व्यावसायिक रूपमा पाल्न र हुर्काउन बनाइएको विशेष ठाउँ।</span></div></div><div class="word"><button class="spk" onclick="speak('수조')">🔊</button>
+<span class="num">22</span> <b>수조</b>
+<div class="en">tank</div><div class="ne">ट्याङ्की</div>
+<div class="def"><b>한국어</b><span class="ko">수조</span>
+<b>English</b><span class="en2">A big tank to hold water.</span>
+<b>नेपाली</b><span class="ne2">수조: ट्याङ्की, पानी जम्मा गरेर राख्नका लागि बनाइएको ठूलो भाँडो वा संरचना।</span></div></div><div class="word"><button class="spk" onclick="speak('펌프')">🔊</button>
+<span class="num">23</span> <b>펌프</b>
+<div class="en">pump</div><div class="ne">पम्प</div>
+<div class="def"><b>한국어</b><span class="ko">펌프</span>
+<b>English</b><span class="en2">A machine used to suck up or move liquid or gas, using pressure.</span>
+<b>नेपाली</b><span class="ne2">펌프: दबाबको प्रयोग गरेर तरल पदार्थ वा ग्यासलाई तानेर माथि ल्याउन वा सार्न प्रयोग गरिने मेसिन।</span></div></div><div class="word"><button class="spk" onclick="speak('물고기/어류')">🔊</button>
+<span class="num">24</span> <b>물고기/어류</b>
+<div class="en">fish</div><div class="ne">माछा</div>
+<div class="def"><b>한국어</b><span class="ko">물고기/어류</span>
+<b>English</b><span class="en2">물고기/어류 means fish.</span>
+<b>नेपाली</b><span class="ne2">물고기/어류: माछा, पानीमा बस्ने जीवहरूको सामान्य नाम।</span></div></div><div class="word"><button class="spk" onclick="speak('산소 공급기')">🔊</button>
+<span class="num">25</span> <b>산소 공급기</b>
+<div class="en">oxygen supply system</div><div class="ne">अक्सिजन दिने मेसिन</div>
+<div class="def"><b>한국어</b><span class="ko">산소 공급기</span>
+<b>English</b><span class="en2">oxygen supply system</span>
+<b>नेपाली</b><span class="ne2">산소 공급기: अक्सिजन दिने मेसिन, पानीमा अक्सिजनको मात्रा बढाउन वा कायम राख्न प्रयोग गरिने उपकरण।</span></div></div><div class="word"><button class="spk" onclick="speak('온도계')">🔊</button>
+<span class="num">26</span> <b>온도계</b>
+<div class="en">thermometer</div><div class="ne">थर्मोमिटर</div>
+<div class="def"><b>한국어</b><span class="ko">온도계</span>
+<b>English</b><span class="en2">An instrument for measuring the temperature of something.</span>
+<b>नेपाली</b><span class="ne2">온도계: थर्मोमिटर, कुनै वस्तु वा वातावरणको तापक्रम नाप्न प्रयोग गरिने यन्त्र।</span></div></div><div class="word"><button class="spk" onclick="speak('어류 상태를 확인하다')">🔊</button>
+<span class="num">27</span> <b>어류 상태를 확인하다</b>
+<div class="en">to check the condition of the fish</div><div class="ne">माछाको अवस्था हेर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">어류 상태를 확인하다</span>
+<b>English</b><span class="en2">to check the condition of the fish</span>
+<b>नेपाली</b><span class="ne2">어류 상태를 확인하다: माछाको अवस्था हेर्नु, माछा स्वस्थ छन् वा छैनन् भनी जाँच गर्ने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('사료를 주다')">🔊</button>
+<span class="num">28</span> <b>사료를 주다</b>
+<div class="en">to feed the fish</div><div class="ne">माछालाई दाना दिनु</div>
+<div class="def"><b>한국어</b><span class="ko">사료를 주다</span>
+<b>English</b><span class="en2">to feed the fish</span>
+<b>नेपाली</b><span class="ne2">사료를 주다: माछालाई दाना दिनु, माछालाई खानाको रूपमा दाना खुवाउने प्रक्रिया।</span></div></div><div class="word"><button class="spk" onclick="speak('수질을 측정하다')">🔊</button>
+<span class="num">29</span> <b>수질을 측정하다</b>
+<div class="en">to check the water quality</div><div class="ne">पानीको गुणस्तर नाप्नु</div>
+<div class="def"><b>한국어</b><span class="ko">수질을 측정하다</span>
+<b>English</b><span class="en2">to check the water quality</span>
+<b>नेपाली</b><span class="ne2">수질을 측정하다: पानीको गुणस्तर नाप्नु, माछा पालिएको पानीको शुद्धता र अवस्था जाँच गर्ने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('어류를 선별하다')">🔊</button>
+<span class="num">30</span> <b>어류를 선별하다</b>
+<div class="en">to sort fish</div><div class="ne">माछा छान्नु</div>
+<div class="def"><b>한국어</b><span class="ko">어류를 선별하다</span>
+<b>English</b><span class="en2">to sort fish</span>
+<b>नेपाली</b><span class="ne2">어류를 선별하다: माछा छान्नु, माछाको आकार वा प्रकार अनुसार तिनलाई अलग-अलग गर्ने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('추가하다')">🔊</button>
+<span class="num">31</span> <b>추가하다</b>
+<div class="en">to add</div><div class="ne">थप्नु</div>
+<div class="def"><b>한국어</b><span class="ko">나중에 더 보태다.</span>
+<b>English</b><span class="en2">To put in more of something later.
+</span>
+<b>नेपाली</b><span class="ne2">추가하다: थप्नु, कुनै वस्तु वा मात्रामा पछि थप केही कुरा मिसाउने वा बढाउने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('꼬이다')">🔊</button>
+<span class="num">32</span> <b>꼬이다</b>
+<div class="en">to get tangled</div><div class="ne">अल्झिनु</div>
+<div class="def"><b>한국어</b><span class="ko">벌레나 사람 등이 한곳에 많이 몰려들다. 예: 미끼를 풀자 금세 붕어들이 꼬였다.</span>
+<b>English</b><span class="en2">For a large number of insects, people, etc., to gather together in one place.</span>
+<b>नेपाली</b><span class="ne2">꼬이다 | धेरै संख्यामा किरा, मानिस आदि एकै ठाउँमा भीडभाड़ भएर जम्मा हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('접히다')">🔊</button>
+<span class="num">33</span> <b>접히다</b>
+<div class="en">to be folded</div><div class="ne">दोबरिनु</div>
+<div class="def"><b>한국어</b><span class="ko">접히다</span>
+<b>English</b><span class="en2">To be folded</span>
+<b>नेपाली</b><span class="ne2">접히다 | कुमिएर वा दोब्रिएर अर्को भागमाथि बस्नु वा पल्टिनु।</span></div></div><div class="word"><button class="spk" onclick="speak('대비하다')">🔊</button>
+<span class="num">34</span> <b>대비하다</b>
+<div class="en">to prepare</div><div class="ne">तयार गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">두 가지의 차이를 알아보기 위해 서로 비교하다.</span>
+<b>English</b><span class="en2">To compare two things to examine their differences.</span>
+<b>नेपाली</b><span class="ne2">대비하다 | दुईवटा कुराहरू बीचको भिन्नता जाँच गर्नको लागि दाँजीएर हेर्नु वा तुलना गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('유통기한')">🔊</button>
+<span class="num">35</span> <b>유통기한</b>
+<div class="en">expiration date</div><div class="ne">म्याद सकिने मिति</div>
+<div class="def"><b>한국어</b><span class="ko">주로 식품과 같이 시간이 지나면 상하거나 변질되는 종류의 상품이 시중에 유통될 수 있는 기한.</span>
+<b>English</b><span class="en2">The period during which goods, that can go bad or change with time such as food, can be distributed in the market.</span>
+<b>नेपाली</b><span class="ne2">유통기한 | खाना जस्ता समयसँगै बिग्रिन वा परिवर्तन हुन सक्ने वस्तुहरू बजारमा बिक्री वितरण गर्न मिल्ने अन्तिम अवधि।</span></div></div><div class="word"><button class="spk" onclick="speak('예비용')">🔊</button>
+<span class="num">36</span> <b>예비용</b>
+<div class="en">spare</div><div class="ne">जगेडा</div>
+<div class="def"><b>한국어</b><span class="ko">예비용</span>
+<b>English</b><span class="en2">Spare</span>
+<b>नेपाली</b><span class="ne2">예비용 | मुख्य वस्तु बिग्रियो भने वा आपतकालीन अवस्थामा प्रयोग गर्नको लागि छुट्टै राखिएको जगेडा सामग्री।</span></div></div><div class="word"><button class="spk" onclick="speak('산소 농도')">🔊</button>
+<span class="num">37</span> <b>산소 농도</b>
+<div class="en">oxygen concentration</div><div class="ne">अक्सिजनको मात्रा</div>
+<div class="def"><b>한국어</b><span class="ko">산소 농도</span>
+<b>English</b><span class="en2">oxygen concentration</span>
+<b>नेपाली</b><span class="ne2">산소 농도 | हावा वा पानीमा अक्सिजनको मात्रा कति छ भन्ने घनत्व वा प्रतिशत।</span></div></div><div class="word"><button class="spk" onclick="speak('보고하다')">🔊</button>
+<span class="num">38</span> <b>보고하다</b>
+<div class="en">to report</div><div class="ne">रिपोर्ट गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">연구하거나 조사한 것의 내용이나 결과를 말이나 글로 알리다.</span>
+<b>English</b><span class="en2">To provide the details or results of research or a survey in words or writing. </span>
+<b>नेपाली</b><span class="ne2">보고하다 | अनुसन्धान वा सर्वेक्षणका विस्तृत विवरण वा परिणामहरू मौखिक वा लिखित रूपमा सम्बन्धित निकाय वा व्यक्तिलाई जानकारी गराउनु।</span></div></div></div></div>
+<button class="gear" onclick="document.getElementById('set').showModal()">⚙</button>
+<dialog id="set"><h3>Settings · सेटिङ</h3>
+<label><input type="checkbox" checked onchange="toggle('.ne',this.checked)"> Show meaning</label>
+<label><input type="checkbox" checked onchange="toggle('.en',this.checked)"> Show English</label>
+<label><input type="checkbox" checked onchange="toggle('.def',this.checked)"> Show details</label>
+<p>Text size <button onclick="ts(-10)">A−</button> <span id="tsp">100%</span> <button onclick="ts(10)">A+</button></p>
+<p>가나다 abc कखग</p><button onclick="location.reload()">Reset</button>
+<button onclick="document.getElementById('set').close()">Close</button></dialog>
+<script>
+function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}
+function toggle(sel,show){document.querySelectorAll(sel).forEach(e=>e.style.display=show?'':'none');}
+let size=100;function ts(d){size+=d;document.getElementById('tsp').textContent=size+'%';document.querySelector('.wordgrid').style.fontSize=size+'%';}
+document.getElementById('q').addEventListener('input',e=>{let n=0;document.querySelectorAll('.word').forEach(r=>{const ok=r.textContent.toLowerCase().includes(e.target.value.toLowerCase());r.style.display=ok?'block':'none';if(ok)n++;});document.getElementById('found').textContent=e.target.value?n+' found':'';});
+</script><footer>HangulMate · Korean · English · नेपाली</footer></body></html>

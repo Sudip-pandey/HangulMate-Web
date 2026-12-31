@@ -1,0 +1,283 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>chapter 9 어휘 · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word>b{font-size:28px}.word .en{color:#475569}.word .ne{color:#9f1239;font-weight:700}
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.crumb{color:#64748b;margin:18px 0}.crumb a{color:#312e81;font-weight:700;text-decoration:none}
+.head{display:flex;gap:18px;align-items:center}.tileword{background:#e0f2fe;color:#0369a1;font-size:30px;font-weight:900;border-radius:20px;padding:22px}
+.head h1{font-size:42px;margin:0}.head p{color:#64748b;margin:4px 0}
+.searchwrap{display:flex;gap:14px;align-items:center}.searchwrap input{max-width:560px}
+.word{position:relative}.word .spk{position:absolute;top:18px;right:18px;background:#ede9fe;border:0;border-radius:12px;padding:10px 12px;cursor:pointer}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;line-height:1.65;align-items:start}
+.def b{font-size:13px}.def .ko{color:#0f172a}.def .en2{color:#475569}.def .ne2{color:#9f1239}
+.gear{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:#4c1d95;color:#fff;border:0;font-size:26px;cursor:pointer;z-index:20}
+dialog{border:0;border-radius:22px;padding:28px;max-width:420px;width:90%}dialog label{display:block;margin:12px 0;font-weight:700}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="wrap"><div class="crumb"><a href="aahuie.html">Aahuie</a> / <a href="aahuie-book.html">book 어휘</a> / chapter 9</div>
+<div class="head"><div class="tileword">단어</div><div><h1>chapter 9</h1><p>43 words · ⚙ for meaning and text size</p></div></div>
+
+<div class="searchwrap"><input class="search" id="q" placeholder="Search Korean, English or Nepali"><span id="found"></span></div>
+<div class="wordgrid"><div class="word"><button class="spk" onclick="speak('음식')">🔊</button>
+<span class="num">1</span> <b>음식</b>
+<div class="en">Food</div><div class="ne">खाना</div>
+<div class="def"><b>한국어</b><span class="ko">밥이나 국 등과 같이 사람이 끼니때 먹는 것. 예: 음식이 맛있습니다.</span>
+<b>English</b><span class="en2">A dish such as steamed rice or soup that a person eats at a meal. Example: The food is delicious.</span>
+<b>नेपाली</b><span class="ne2">음식: खाना भनेको मानिसले आफ्नो दैनिक भोजनमा खाने भात वा सुपजस्ता परिकारहरू हुन्। उदाहरण: खाना मिठो छ।</span></div></div><div class="word"><button class="spk" onclick="speak('비빔밥')">🔊</button>
+<span class="num">2</span> <b>비빔밥</b>
+<div class="en">bibimbap</div><div class="ne">बिबिम्बाप</div>
+<div class="def"><b>한국어</b><span class="ko">나는 제사가 끝나고 난 뒤에 남은 나물과 찬밥에 고추장과 참기름을 넣어 비빔밥을 만들어 먹었다.</span>
+<b>English</b><span class="en2">Rice topped with sliced meat, mushrooms, eggs, namul, seasoned vegetables, some seasonings, etc., of which all the ingredients are stirred before eating.</span>
+<b>नेपाली</b><span class="ne2">비빔밥: चामलको भातमा काटिएको मासु, च्याउ, अन्डा, सागसब्जी र विभिन्न मसलाहरू राखेर, खानुका लागि सबै सामग्रीहरू एकसाथ मिसाइएको खाना।</span></div></div><div class="word"><button class="spk" onclick="speak('김밥')">🔊</button>
+<span class="num">3</span> <b>김밥</b>
+<div class="en">gimbap</div><div class="ne">गिम्बाप</div>
+<div class="def"><b>한국어</b><span class="ko">밥과 여러 가지 반찬을 김으로 말아 싸서 썰어 먹는 음식. 예: 우리 아이는 소고기 김밥을 좋아한다.</span>
+<b>English</b><span class="en2">A dish made by rolling rice and various other ingredients in dried laver seaweed and cutting them into bite-size slices.</span>
+<b>नेपाली</b><span class="ne2">김밥: गिम्बाप भनेको सुकेको लेउमा भात र विभिन्न अन्य सामग्रीहरू राखेर बेरिएपछि मुखमा अटाउने आकारमा काटिएको परिकार हो।</span></div></div><div class="word"><button class="spk" onclick="speak('우동')">🔊</button>
+<span class="num">4</span> <b>우동</b>
+<div class="en">udon</div><div class="ne">उदोन</div>
+<div class="def"><b>한국어</b><span class="ko">면발이 굵은 국수. 또는 그것을 삶아서 국물과 함께 요리한 음식. 예: 나는 휴게소에서 따뜻한 우동 한 그릇을 사 먹었다.</span>
+<b>English</b><span class="en2">Thick stripes of noodles, or a soup made by boiling them.  </span>
+<b>नेपाली</b><span class="ne2">우동: उदोन भनेको बाक्लो किसिमको चाउचाउ वा तिनलाई उमालेर बनाइएको तातो सुप हो।</span></div></div><div class="word"><button class="spk" onclick="speak('라면')">🔊</button>
+<span class="num">5</span> <b>라면</b>
+<div class="en">ramen</div><div class="ne">रामेन</div>
+<div class="def"><b>한국어</b><span class="ko">라면을 먹습니다.</span>
+<b>English</b><span class="en2">An easy-to-cook instant noodle dish made by just boiling previously-fried dry noodles and adding powdered soup to them. Example: I eat ramyeon.</span>
+<b>नेपाली</b><span class="ne2">라면: रामेन भनेको पहिले नै तेलमा तारेको सुक्खा चाउचाउलाई उमालेर र त्यसमा मसलाको धुलो मिसाएर सजिलै बनाउन सकिने इन्स्टन्ट चाउचाउको परिकार हो। उदाहरण: रामेन खान्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('김치찌개')">🔊</button>
+<span class="num">6</span> <b>김치찌개</b>
+<div class="en">kimchi-jjigae (kimchi stew)</div><div class="ne">kimchi-jjigae (किम्ची झोल)</div>
+<div class="def"><b>한국어</b><span class="ko">김치를 넣고 끓인 찌개. 예: 뚝배기에 끓인 김치찌개가 먹음직스럽다.</span>
+<b>English</b><span class="en2">Jjigae, stew, boiled with kimchi.</span>
+<b>नेपाली</b><span class="ne2">김치찌개: किम्ची झोल भनेको किम्चीलाई मुख्य सामग्रीको रूपमा राखेर पानीमा उमालेर बनाइने एक प्रकारको बाक्लो झोल वा स्ट्यु हो।</span></div></div><div class="word"><button class="spk" onclick="speak('된장찌개')">🔊</button>
+<span class="num">7</span> <b>된장찌개</b>
+<div class="en">doenjang-jjigae (soybean paste stew)</div><div class="ne">doenjang-jjigae (सोयाबिन झोल)</div>
+<div class="def"><b>한국어</b><span class="ko">된장을 물에 넣고 파, 호박, 두부 등을 넣고 끓인 찌개. 예: 엄마는 저녁에 호박과 두부를 넣고 된장찌개를 끓여 주셨다.</span>
+<b>English</b><span class="en2">Jjigae, stew, made by boiling fermented doenjang, soybean paste, with scallions, zucchini, bean curd, etc., added to water.</span>
+<b>नेपाली</b><span class="ne2">된장찌개: सोयाबिन झोल भनेको पानीमा ढिकेसोयाबिन (डोएनजाङ) को पेस्ट घोलेर, त्यसमा हरियो प्याज, फर्सी, ताहु आदि मिसाएर उमालेर बनाइने झोल वा स्ट्यु हो।</span></div></div><div class="word"><button class="spk" onclick="speak('불고기')">🔊</button>
+<span class="num">8</span> <b>불고기</b>
+<div class="en">bulgogi</div><div class="ne">बुल्गोगी</div>
+<div class="def"><b>한국어</b><span class="ko">여기, 불고기 삼 인분만 주세요.</span>
+<b>English</b><span class="en2">barbequed beef: Traditional Korean food made by roasting seasoned slices of pork or beef.</span>
+<b>नेपाली</b><span class="ne2">불고기: बुल्गोगी भनेको मसालेदार रूपमा काटिएको सुँगुर वा गोरुको मासुलाई पोलेर बनाइने परम्परागत कोरियाली परिकार हो।</span></div></div><div class="word"><button class="spk" onclick="speak('돈가스')">🔊</button>
+<span class="num">9</span> <b>돈가스</b>
+<div class="en">pork cutlet</div><div class="ne">सुँगुरको कटलेट</div>
+<div class="def"><b>한국어</b><span class="ko">도톰하게 썬 돼지고기를 양념하여 빵가루를 묻히고 기름에 튀긴 음식. 예: 나는 같은 돼지고기 요리 중 기름에 바삭하게 튀겨 낸 돈가스를 더 좋아한다.</span>
+<b>English</b><span class="en2">Thick slices of pork seasoned, coated with bread crumbs, and fried in oil.</span>
+<b>नेपाली</b><span class="ne2">돈가스: सुँगुरको कटलेट भनेको सुँगुरको मासुको बाक्लो टुक्रामा मसला लगाएर, पाउरोटीको धुलो (ब्रेडक्रम्ब्स) ले छोपि तेलमा तारेर बनाइने परिकार हो।</span></div></div><div class="word"><button class="spk" onclick="speak('자장면')">🔊</button>
+<span class="num">10</span> <b>자장면</b>
+<div class="en">black-bean-sauce noodles</div><div class="ne">कालो सिमी सस चाउचाउ</div>
+<div class="def"><b>한국어</b><span class="ko">중국식 된장에 고기와 채소 등을 넣어 볶은 양념에 면을 비벼 먹는 음식. 예: 자장면이 나오자 모두 젓가락을 들고 식사를 시작했다.</span>
+<b>English</b><span class="en2">A dish made by making sauce by stir-frying chopped meat, vegetables, etc., with Chinese soybean paste and then mixing noodles with the sauce.</span>
+<b>नेपाली</b><span class="ne2">자장면: कालो सिमी सस चाउचाउ भनेको चिनियाँ किसिमको कालो सोयाबिनको पेस्टमा काटेको मासु र तरकारीहरू भुटेर सस बनाई, चाउचाउमा मिसाएर तयार पारिने परिकार हो।</span></div></div><div class="word"><button class="spk" onclick="speak('탕수육')">🔊</button>
+<span class="num">11</span> <b>탕수육</b>
+<div class="en">sweet and sour pork</div><div class="ne">गुलियो-अमिलो सुँगुर</div>
+<div class="def"><b>한국어</b><span class="ko">튀김옷을 입혀 튀긴 고기에 식초, 간장, 설탕, 채소 등을 넣고 끓인 녹말 물을 부어 만든 중국요리. 예: 지수는 음식 중에 탕수육을 가장 좋아한다.</span>
+<b>English</b><span class="en2">A Chinese dish made by frying flour-coated meat, and pouring a boiled mixture of vinegar, soybean sauce, sugar, vegetables, etc., over the meat. </span>
+<b>नेपाली</b><span class="ne2">탕수육: गुलियो-अमिलो सुँगुर भनेको पिठो दलिएको मासुलाई तारेर, त्यसमा भिनेगर (सिरका), सोया सस, चिनी र तरकारीहरू मिसाइ उमालेर तयार पारिएको चिनियाँ परिकार हो।</span></div></div><div class="word"><button class="spk" onclick="speak('피자')">🔊</button>
+<span class="num">12</span> <b>피자</b>
+<div class="en">pizza</div><div class="ne">पिज्जा</div>
+<div class="def"><b>한국어</b><span class="ko">이탈리아에서 유래한 것으로 둥글고 납작한 밀가루 반죽 위에 토마토, 고기, 치즈 등을 얹어 구운 음식. 예: 우리는 근처 이탈리아 레스토랑에 가서 피자와 스파게티를 먹었다.</span>
+<b>English</b><span class="en2">Food originating in Italy, made by baking a round, flat piece of dough topped with tomato, meat, cheese, etc. </span>
+<b>नेपाली</b><span class="ne2">피자: इटालीबाट सुरु भएको खाना, जसको गोलो, चेप्टो पीठोको रोटीमा गोलभेडा, मासु, चिज आदि राखेर पकाइन्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('치킨')">🔊</button>
+<span class="num">13</span> <b>치킨</b>
+<div class="en">chicken</div><div class="ne">चिकेन</div>
+<div class="def"><b>한국어</b><span class="ko">내가 자주 배달을 시켜 먹는 치킨 가게는 신선한 닭고기와 좋은 기름을 써서 치킨 맛이 아주 좋다.</span>
+<b>English</b><span class="en2">A dish made by coating chopped chicken with flour, and frying or baking it.</span>
+<b>नेपाली</b><span class="ne2">치킨: चिकेन भनेको ससाना टुक्रा पारिएको कुखुराको मासुमा पिठो दलेर तेलमा तारेर वा बेक गरेर बनाइने परिकार हो।</span></div></div><div class="word"><button class="spk" onclick="speak('좋아하다')">🔊</button>
+<span class="num">14</span> <b>좋아하다</b>
+<div class="en">to like</div><div class="ne">मन पराउनु</div>
+<div class="def"><b>한국어</b><span class="ko">무엇에 대하여 좋은 느낌을 가지다. 예: 나는 흰색을 좋아해서 흰 옷을 즐겨 입는다.</span>
+<b>English</b><span class="en2">To have good feelings toward something.</span>
+<b>नेपाली</b><span class="ne2">좋아하다: मन पराउनु भनेको कुनै पनि वस्तु वा व्यक्तिप्रति राम्रो र सकारात्मक भावना राख्नु हो।</span></div></div><div class="word"><button class="spk" onclick="speak('싫어하다')">🔊</button>
+<span class="num">15</span> <b>싫어하다</b>
+<div class="en">to dislike</div><div class="ne">मन नपराउनु</div>
+<div class="def"><b>한국어</b><span class="ko">어떤 것을 마음에 들어 하지 않거나 원하지 않다. 예: 아내는 콩을 싫어하는 아이에게 콩을 먹이기 위해서 애를 썼다.</span>
+<b>English</b><span class="en2">To not like or want something.</span>
+<b>नेपाली</b><span class="ne2">싫어하다: मन नपराउनु भनेको कुनै पनि कुरा मन नपर्नु वा प्राप्त गर्न नचाहनु हो।</span></div></div><div class="word"><button class="spk" onclick="speak('맛있다')">🔊</button>
+<span class="num">16</span> <b>맛있다</b>
+<div class="en">to be delicious</div><div class="ne">मीठो हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">맛이 좋다. 예: 지수네 어머니가 해 주신 음식은 맛있는 냄새만큼이나 맛도 좋았다.</span>
+<b>English</b><span class="en2">Tasting good.</span>
+<b>नेपाली</b><span class="ne2">맛있다: मीठो हुनु भनेको खानेकुराको स्वाद अति राम्रो र स्वादिष्ठ हुनु हो।</span></div></div><div class="word"><button class="spk" onclick="speak('맛없다')">🔊</button>
+<span class="num">17</span> <b>맛없다</b>
+<div class="en">to be not delicious</div><div class="ne">मीठो नहुनु</div>
+<div class="def"><b>한국어</b><span class="ko">음식의 맛이 좋지 않다. 예: 엄마가 한 음식은 싱겁거나 짜서 대체로 맛없는 음식들이었다.</span>
+<b>English</b><span class="en2">The taste of food being not good.
+</span>
+<b>नेपाली</b><span class="ne2">맛없다: मीठो नहुनु भनेको खानेकुराको स्वाद राम्रो नहुनु वा खाइरहन मन नलाग्ने हुनु हो।</span></div></div><div class="word"><button class="spk" onclick="speak('좀')">🔊</button>
+<span class="num">18</span> <b>좀</b>
+<div class="en">please</div><div class="ne">दिनुहोस्</div>
+<div class="def"><b>한국어</b><span class="ko">분량이나 정도가 적게. 예: 음식이 모두가 먹기에는 좀 모자라다.</span>
+<b>English</b><span class="en2">In a small quantity or to a small degree.</span>
+<b>नेपाली</b><span class="ne2">좀: दिनुहोस् भन्नाले थोरै मात्रामा वा सानो हदसम्म भन्ने बुझाउँछ।</span></div></div><div class="word"><button class="spk" onclick="speak('숫자와 분류사')">🔊</button>
+<span class="num">19</span> <b>숫자와 분류사</b>
+<div class="en">Numbers and Classifiers</div><div class="ne">सङ्ख्या र गणक शब्द</div>
+<div class="def"><b>한국어</b><span class="ko">숫자와 분류사</span>
+<b>English</b><span class="en2">숫자와 분류사 means Numbers and Classifiers.</span>
+<b>नेपाली</b><span class="ne2">숫자와 분류사: सङ्ख्या र गणक शब्द भन्नाले सङ्ख्याहरू र तिनलाई गन्ने एकाइ वा गणक शब्दहरू भन्ने बुझाउँछ।</span></div></div><div class="word"><button class="spk" onclick="speak('숫자')">🔊</button>
+<span class="num">20</span> <b>숫자</b>
+<div class="en">Numbers</div><div class="ne">सङ्ख्या</div>
+<div class="def"><b>한국어</b><span class="ko">수를 나타내는 글자. 예: 출입문에는 숫자 2가 적혀 있었다.</span>
+<b>English</b><span class="en2">A word indicating numbers. </span>
+<b>नेपाली</b><span class="ne2">숫자: सङ्ख्याहरूलाई सङ्केत गर्ने शब्द।</span></div></div><div class="word"><button class="spk" onclick="speak('하나')">🔊</button>
+<span class="num">21</span> <b>하나</b>
+<div class="en">one</div><div class="ne">एक</div>
+<div class="def"><b>한국어</b><span class="ko">사과 하나 주세요.</span>
+<b>English</b><span class="en2">The state of sameness or consensus in a cause, mind, thought, etc. The word that is used to indicate a particular thing or person among many. Example: Please give me one apple.</span>
+<b>नेपाली</b><span class="ne2">하나: एक भन्नाले कारण, मन वा विचारमा एकै किसिमको सहमति वा समानता हुनु तथा धेरैमध्ये कुनै एลटा विशेष वस्तु वा व्यक्तिलाई सङ्केत गर्न प्रयोग हुने शब्द हो। उदाहरण: एउटा स्याउ दिनुहोस्।</span></div></div><div class="word"><button class="spk" onclick="speak('둘')">🔊</button>
+<span class="num">22</span> <b>둘</b>
+<div class="en">two</div><div class="ne">दुई</div>
+<div class="def"><b>한국어</b><span class="ko">하나에 하나를 더한 수. 예: 사과 둘 주세요.</span>
+<b>English</b><span class="en2">The cardinal number equal to the sum of 1 + 1. Example: Please give me two apples.</span>
+<b>नेपाली</b><span class="ne2">둘: दुई भन्नाले १ र १ जोड्दा आउने मुख्य सङ्ख्या हो। उदाहरण: दुईवटा स्याउ दिनुहोस्।</span></div></div><div class="word"><button class="spk" onclick="speak('셋')">🔊</button>
+<span class="num">23</span> <b>셋</b>
+<div class="en">three</div><div class="ne">तीन</div>
+<div class="def"><b>한국어</b><span class="ko">둘에 하나를 더한 수. 예: 사람 셋이 있습니다.</span>
+<b>English</b><span class="en2">Amounting to one added with two Example: There are three people.</span>
+<b>नेपाली</b><span class="ne2">셋: तीन भन्नाले एकमा दुई जोड्दा आउने सङ्ख्या हो। उदाहरण: तीन जना मानिस छन्।</span></div></div><div class="word"><button class="spk" onclick="speak('넷')">🔊</button>
+<span class="num">24</span> <b>넷</b>
+<div class="en">four</div><div class="ne">चार</div>
+<div class="def"><b>한국어</b><span class="ko">셋에 하나를 더한 수. 예: 다섯에서 넷을 빼면 하나이다.</span>
+<b>English</b><span class="en2">The number that is the sum of three and one.
+</span>
+<b>नेपाली</b><span class="ne2">넷: चार भन्नाले तीनमा एक जोड्दा आउने सङ्ख्या हो।</span></div></div><div class="word"><button class="spk" onclick="speak('다섯')">🔊</button>
+<span class="num">25</span> <b>다섯</b>
+<div class="en">five</div><div class="ne">पाँच</div>
+<div class="def"><b>한국어</b><span class="ko">넷에 하나를 더한 수. 예: 이사를 하려면 최소한 사람이 다섯은 필요했다.</span>
+<b>English</b><span class="en2">The number that is the sum of four and one.</span>
+<b>नेपाली</b><span class="ne2">다섯: पाँच भन्नाले चारमा एक जोड्दा आउने सङ्ख्या हो।</span></div></div><div class="word"><button class="spk" onclick="speak('여섯')">🔊</button>
+<span class="num">26</span> <b>여섯</b>
+<div class="en">six</div><div class="ne">छ</div>
+<div class="def"><b>한국어</b><span class="ko">다섯에 하나를 더한 수. 예: 열에서 여섯을 빼면 넷이 된다.</span>
+<b>English</b><span class="en2">The number that is the sum of five and one.</span>
+<b>नेपाली</b><span class="ne2">여섯: छ भन्नाले पाँचमा एक जोड्दा आउने सङ्ख्या हो।</span></div></div><div class="word"><button class="spk" onclick="speak('일곱')">🔊</button>
+<span class="num">27</span> <b>일곱</b>
+<div class="en">seven</div><div class="ne">सात</div>
+<div class="def"><b>한국어</b><span class="ko">여섯에 하나를 더한 수. 예: 내가 가르치는 학생은 남학생 셋에 여학생 넷으로 모두 일곱이다.</span>
+<b>English</b><span class="en2">The number that is the sum of six and one.</span>
+<b>नेपाली</b><span class="ne2">일곱: सात भन्नाले छमा एक जोड्दा आउने सङ्ख्या हो।</span></div></div><div class="word"><button class="spk" onclick="speak('여덟')">🔊</button>
+<span class="num">28</span> <b>여덟</b>
+<div class="en">eight</div><div class="ne">आठ</div>
+<div class="def"><b>한국어</b><span class="ko">일곱에 하나를 더한 수. 예: 이에 여덟을 더하면 열이 된다.</span>
+<b>English</b><span class="en2">The number that is the sum of seven and one.</span>
+<b>नेपाली</b><span class="ne2">여덟: आठ भन्नाले सातमा एक जोड्दा आउने सङ्ख्या हो।</span></div></div><div class="word"><button class="spk" onclick="speak('아홉')">🔊</button>
+<span class="num">29</span> <b>아홉</b>
+<div class="en">nine</div><div class="ne">नौ</div>
+<div class="def"><b>한국어</b><span class="ko">여덟에 하나를 더한 수. 예: 열에서 아홉을 빼면 하나가 된다.</span>
+<b>English</b><span class="en2">The cardinal number equal to 8 + 1.</span>
+<b>नेपाली</b><span class="ne2">아홉: नौ भन्नाले आठमा एक जोड्दा आउने मुख्य सङ्ख्या हो।</span></div></div><div class="word"><button class="spk" onclick="speak('열')">🔊</button>
+<span class="num">30</span> <b>열</b>
+<div class="en">ten</div><div class="ne">दस</div>
+<div class="def"><b>한국어</b><span class="ko">아홉에 하나를 더한 수. 예: 열 개 주세요.</span>
+<b>English</b><span class="en2">The cardinal number equal to 9 + 1. Example: Please give me ten.</span>
+<b>नेपाली</b><span class="ne2">열: दस भन्नाले नौमा एक जोड्दा आउने मुख्य सङ्ख्या हो। उदाहरण: दशवटा दिनुहोस्।</span></div></div><div class="word"><button class="spk" onclick="speak('분류사')">🔊</button>
+<span class="num">31</span> <b>분류사</b>
+<div class="en">Classifiers</div><div class="ne">गणक शब्द</div>
+<div class="def"><b>한국어</b><span class="ko">분류사</span>
+<b>English</b><span class="en2">분류사 means Classifiers.</span>
+<b>नेपाली</b><span class="ne2">분류사: गणक शब्द भन्नाले वस्तु वा प्राणी गन्ने इकाइ वा वर्गीकरण गर्ने शब्दहरू हुन्।</span></div></div><div class="word"><button class="spk" onclick="speak('개')">🔊</button>
+<span class="num">32</span> <b>개</b>
+<div class="en">unit (thing)</div><div class="ne">वटा (वस्तु)</div>
+<div class="def"><b>한국어</b><span class="ko">냄새를 잘 맡고 귀가 매우 밝으며 영리하고 사람을 잘 따라 사냥이나 애완 등의 목적으로 기르는 동물. 예: 개가 짖습니다.</span>
+<b>English</b><span class="en2">An animal raised as a pet or hunting companion, because it has a good sense of hearing and smell, is intelligent, and makes a good companion to humans. Example: The dog barks.</span>
+<b>नेपाली</b><span class="ne2">개: वटा (वस्तु) भन्नाले सामान्य वस्तुहरू वा सामानहरू गन्न प्रयोग हुने गणक शब्द हो। उदाहरण: कुकुर भुक्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('명')">🔊</button>
+<span class="num">33</span> <b>명</b>
+<div class="en">unit (person)</div><div class="ne">जना (व्यक्ति)</div>
+<div class="def"><b>한국어</b><span class="ko">그가 젊은 나이에 요절한 것을 보면 명이 짧게 태어난 것 같다.</span>
+<b>English</b><span class="en2">The proper name of a person or thing.</span>
+<b>नेपाली</b><span class="ne2">명: जना (व्यक्ति) भन्नाले मानिसहरूलाई गन्न प्रयोग हुने शिष्ट गणक शब्द हो।</span></div></div><div class="word"><button class="spk" onclick="speak('분')">🔊</button>
+<span class="num">34</span> <b>분</b>
+<div class="en">unit (person/honorific)</div><div class="ne">जना (आदरार्थी)</div>
+<div class="def"><b>한국어</b><span class="ko">사람을 높여 이르는 말. 예: 저기 오시는 분이 저희 선생님이십니다.</span>
+<b>English</b><span class="en2">A bound noun that is an honorific term of addressing another person.</span>
+<b>नेपाली</b><span class="ne2">분: अरू कुनै व्यक्तिलाई आदरपूर्वक सम्बोधन गर्दा प्रयोग गरिने आश्रित नामपद तथा समय मापन गर्दा प्रयोग गरिने &#x27;मिनेट&#x27; को एकाइलाई बुझाउँछ।</span></div></div><div class="word"><button class="spk" onclick="speak('마리')">🔊</button>
+<span class="num">35</span> <b>마리</b>
+<div class="en">unit (animal)</div><div class="ne">वटा (जनावर)</div>
+<div class="def"><b>한국어</b><span class="ko">짐승이나 물고기, 벌레 등을 세는 단위. 예: 아버지는 시장에서 갈치 두 마리를 사오셨다.</span>
+<b>English</b><span class="en2">A bound noun that serves as a unit for counting the number of animals, fish, bugs, etc.</span>
+<b>नेपाली</b><span class="ne2">마리: वटा (जनावर) भन्नाले पशुपन्छी, माछा, किरा आदि जनावरहरूको सङ्ख्या गन्न प्रयोग हुने बद्ध नामपद वा गणक शब्द हो।</span></div></div><div class="word"><button class="spk" onclick="speak('권')">🔊</button>
+<span class="num">36</span> <b>권</b>
+<div class="en">unit (volume)</div><div class="ne">वटा (किताब)</div>
+<div class="def"><b>한국어</b><span class="ko">나는 서점에 가서 책을 한 권 샀다.</span>
+<b>English</b><span class="en2">A bound noun that serves as a unit for counting the number of books or notebooks. A bound noun used to indicate the ordinal number of a volume, as in a series of books.</span>
+<b>नेपाली</b><span class="ne2">권: किताब वा कापीहरूको सङ्ख्या गन्न प्रयोग गरिने एक प्रकारको आश्रित नाम हो। पुस्तकहरूको शृङ्खला वा भागको क्रम जनाउन प्रयोग गरिने एकाइ हो।</span></div></div><div class="word"><button class="spk" onclick="speak('공기')">🔊</button>
+<span class="num">37</span> <b>공기</b>
+<div class="en">bowl</div><div class="ne">कचौरा</div>
+<div class="def"><b>한국어</b><span class="ko">지수는 손이 빨라서 공기를 아주 잘한다.</span>
+<b>English</b><span class="en2">A game that children play by picking up and catching five small stones according to certain rules, or the stones themselves.</span>
+<b>नेपाली</b><span class="ne2">공기: बालबालिकाले निश्चित नियमअनुसार पाँचवटा साना ढुङ्गाहरू टिपेर खेल्ने खेल, वा त्यही खेलमा प्रयोग हुने साना ढुङ्गाहरू हुन्।</span></div></div><div class="word"><button class="spk" onclick="speak('그릇')">🔊</button>
+<span class="num">38</span> <b>그릇</b>
+<div class="en">dish</div><div class="ne">भाँडो</div>
+<div class="def"><b>한국어</b><span class="ko">지수는 국수를 그릇에 먹기 좋게 담았다.</span>
+<b>English</b><span class="en2">A utensil that holds food. (figurative) The ability or qualification to do something; or a person who has such an ability or qualification.</span>
+<b>नेपाली</b><span class="ne2">그릇: खाना राख्ने भाँडो हो। (अलङ्कारिक रूपमा) कुनै काम गर्ने क्षमता वा योग्यता; वा त्यस्तो क्षमता वा योग्यता भएको व्यक्ति हो।</span></div></div><div class="word"><button class="spk" onclick="speak('접시')">🔊</button>
+<span class="num">39</span> <b>접시</b>
+<div class="en">plate</div><div class="ne">प्लेट</div>
+<div class="def"><b>한국어</b><span class="ko">승규는 손이 미끄러져 들고 있던 접시를 깨뜨렸다.</span>
+<b>English</b><span class="en2">A flat, plane-surfaced container to keep food in. A unit of measuring the quantity of food or cuisine contained in a plate.</span>
+<b>नेपाली</b><span class="ne2">접시: खाना राख्नका लागि बनाइएको समतल सतह भएको भाँडो हो। प्लेटमा राखिएको खाना वा परिकारको मात्रा नाਪਣे एकाइ पनि हो।</span></div></div><div class="word"><button class="spk" onclick="speak('잔')">🔊</button>
+<span class="num">40</span> <b>잔</b>
+<div class="en">cup</div><div class="ne">कप</div>
+<div class="def"><b>한국어</b><span class="ko">지수는 조용히 잔을 들어 차를 한 모금 마셨다.</span>
+<b>English</b><span class="en2">A small container that is used for drinking water, tea, etc. A small container that is used for drinking alcoholic beverages.</span>
+<b>नेपाली</b><span class="ne2">잔: पानी, चिया आदि पिउन प्रयोग गरिने सानो भाँडो हो। मादक पदार्थ पिउन प्रयोग गरिने सानो भाँडो पनि हो।</span></div></div><div class="word"><button class="spk" onclick="speak('병')">🔊</button>
+<span class="num">41</span> <b>병</b>
+<div class="en">bottle</div><div class="ne">बोतल</div>
+<div class="def"><b>한국어</b><span class="ko">생물체의 몸에 이상이 생겨 생물체가 정상적인 활동을 하지 못하고 괴로움을 느끼게 되는 현상. 예: 지수가 제 발로 걸어서 산책하러 나온 것을 보니 병이 다 나은 모양이다.</span>
+<b>English</b><span class="en2">The abnormal state of a living organism&#x27;s body that hinders normal activities and causes pain.</span>
+<b>नेपाली</b><span class="ne2">병: सामान्य गतिविधिहरूमा बाधा पुर्याउने र पीडਾ दिने जीवित जीवको शरीरको असामान्य अवस्था हो।</span></div></div><div class="word"><button class="spk" onclick="speak('사람이나 물건을 셀 때는 ‘명사+숫자+분류사’의 순서로 쓴다.')">🔊</button>
+<span class="num">42</span> <b>사람이나 물건을 셀 때는 ‘명사+숫자+분류사’의 순서로 쓴다.</b>
+<div class="en">When counting people or objects, use the order ‘noun+number+classifier’.</div><div class="ne">मानिस वा वस्तु गन्दा ‘नाम+सङ्ख्या+गणक शब्द’ को क्रम प्रयोग गर्नुहोस्।</div>
+<div class="def"><b>한국어</b><span class="ko">사람이나 물건을 셀 때는 ‘명사+숫자+분류사’의 순서로 쓴다.</span>
+<b>English</b><span class="en2">사람이나 물건을 셀 때는 ‘명사+숫자+분류사’의 순서로 쓴다. means When counting people or objects, use the order ‘noun+number+classifier’..</span>
+<b>नेपाली</b><span class="ne2">사람이나 물건을 셀 때는 ‘명사+숫자+분류사’의 순서로 쓴다.: मानिस वा वस्तु गन्दा ‘नाम+सङ्ख्या+गणक शब्द’ को क्रम प्रयोग गरिन्छ भन्ने बुझाउँछ।</span></div></div><div class="word"><button class="spk" onclick="speak('‘하나, 둘, 셋, 넷’은 분류사 앞에서 ‘한, 두, 세, 네’로 쓴다.')">🔊</button>
+<span class="num">43</span> <b>‘하나, 둘, 셋, 넷’은 분류사 앞에서 ‘한, 두, 세, 네’로 쓴다.</b>
+<div class="en">The numbers ‘하나, 둘, 셋, 넷’ change to ‘한, 두, 세, 네’ before a classifier.</div><div class="ne">‘하나, 둘, 셋, 넷’ गणक शब्दअघि ‘한, 두, 세, 네’ मा बदलिन्छन्।</div>
+<div class="def"><b>한국어</b><span class="ko">‘하나, 둘, 셋, 넷’은 분류사 앞에서 ‘한, 두, 세, 네’로 쓴다.</span>
+<b>English</b><span class="en2">‘하나, 둘, 셋, 넷’은 분류사 앞에서 ‘한, 두, 세, 네’로 쓴다. means The numbers ‘하나, 둘, 셋, 넷’ change to ‘한, 두, 세, 네’ before a classifier..</span>
+<b>नेपाली</b><span class="ne2">‘하나, 둘, 셋, 넷’은 분류사 앞에서 ‘한, 두, 세, 네’로 쓴다.: ‘하나, 둘, 셋, 넷’ (एक, दुई, तीन, चार) हरू गणक शब्दको अगाडि आउँदा ‘한, 두, 세, 네’ मा परिवर्तन हुन्छन् भन्ने बुझाउँछ।</span></div></div></div></div>
+<button class="gear" onclick="document.getElementById('set').showModal()">⚙</button>
+<dialog id="set"><h3>Settings · सेटिङ</h3>
+<label><input type="checkbox" checked onchange="toggle('.ne',this.checked)"> Show meaning</label>
+<label><input type="checkbox" checked onchange="toggle('.en',this.checked)"> Show English</label>
+<label><input type="checkbox" checked onchange="toggle('.def',this.checked)"> Show details</label>
+<p>Text size <button onclick="ts(-10)">A−</button> <span id="tsp">100%</span> <button onclick="ts(10)">A+</button></p>
+<p>가나다 abc कखग</p><button onclick="location.reload()">Reset</button>
+<button onclick="document.getElementById('set').close()">Close</button></dialog>
+<script>
+function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}
+function toggle(sel,show){document.querySelectorAll(sel).forEach(e=>e.style.display=show?'':'none');}
+let size=100;function ts(d){size+=d;document.getElementById('tsp').textContent=size+'%';document.querySelector('.wordgrid').style.fontSize=size+'%';}
+document.getElementById('q').addEventListener('input',e=>{let n=0;document.querySelectorAll('.word').forEach(r=>{const ok=r.textContent.toLowerCase().includes(e.target.value.toLowerCase());r.style.display=ok?'block':'none';if(ok)n++;});document.getElementById('found').textContent=e.target.value?n+' found':'';});
+</script><footer>HangulMate · Korean · English · नेपाली</footer></body></html>

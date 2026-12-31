@@ -1,0 +1,295 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>chapter 1 어휘 · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word>b{font-size:28px}.word .en{color:#475569}.word .ne{color:#9f1239;font-weight:700}
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.crumb{color:#64748b;margin:18px 0}.crumb a{color:#312e81;font-weight:700;text-decoration:none}
+.head{display:flex;gap:18px;align-items:center}.tileword{background:#e0f2fe;color:#0369a1;font-size:30px;font-weight:900;border-radius:20px;padding:22px}
+.head h1{font-size:42px;margin:0}.head p{color:#64748b;margin:4px 0}
+.searchwrap{display:flex;gap:14px;align-items:center}.searchwrap input{max-width:560px}
+.word{position:relative}.word .spk{position:absolute;top:18px;right:18px;background:#ede9fe;border:0;border-radius:12px;padding:10px 12px;cursor:pointer}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;line-height:1.65;align-items:start}
+.def b{font-size:13px}.def .ko{color:#0f172a}.def .en2{color:#475569}.def .ne2{color:#9f1239}
+.gear{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:#4c1d95;color:#fff;border:0;font-size:26px;cursor:pointer;z-index:20}
+dialog{border:0;border-radius:22px;padding:28px;max-width:420px;width:90%}dialog label{display:block;margin:12px 0;font-weight:700}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="wrap"><div class="crumb"><a href="aahuie.html">Aahuie</a> / <a href="aahuie-book.html">book 어휘</a> / chapter 1</div>
+<div class="head"><div class="tileword">단어</div><div><h1>chapter 1</h1><p>45 words · ⚙ for meaning and text size</p></div></div>
+<div class="card" style="margin:18px 0"><b>어휘 (Aahuie) भनेको के हो?</b>
+<p>어휘 भनेको <b>शब्दभण्डार</b> हो — chapter मा आउने important word हरू, explanation सहित।</p>
+<p>🔍 <b>Search</b> — Korean / English / नेपाली लेखेर word खोज्ने tool हो।<br>
+🔊 <b>Speaker button</b> — word को Korean आवाज सुन्ने tool हो।<br>
+⚙️ <b>Settings gear</b> — meaning, English, details देखाउने/लुकाउने र text size मिलाउने tool हो।</p></div>
+<div class="searchwrap"><input class="search" id="q" placeholder="Search Korean, English or Nepali"><span id="found"></span></div>
+<div class="wordgrid"><div class="word"><button class="spk" onclick="speak('한국')">🔊</button>
+<span class="num">1</span> <b>한국</b>
+<div class="en">Republic of Korea</div><div class="ne">कोरिया गणतन्त्र</div>
+<div class="def"><b>한국어</b><span class="ko">저는 한국에서 일합니다.</span>
+<b>English</b><span class="en2">A country located in East Asia; it consists of the Korean Peninsula and affiliated islands; divided into South Korea and North Korea since the 1953 ceasefire agreement, it is called either the Republic of Korea or South Korea; the official language is Korean and the capital is Seoul. Example: I work in Korea.</span>
+<b>नेपाली</b><span class="ne2">한국: पूर्वी एसियामा अवस्थित एउटा देश; यो कोरियाली प्रायद्वीप र यससँग सम्बन्धित टापुहरू मिलेर बनेको छ; सन् १९५३ को युद्धविराम सम्झौतादेखि दक्षिण कोरिया र उत्तर कोरिया गरी दुई भागमा विभाजित छ, यसलाई कोरिया गणतन्त्र वा दक्षिण कोरिया भनिन्छ; यसको आधिकारिक भाषा कोरियाली हो र राजधानी सोल हो। उदाहरण: म कोरियामा काम गर्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('네팔')">🔊</button>
+<span class="num">2</span> <b>네팔</b>
+<div class="en">Nepal</div><div class="ne">नेपाल</div>
+<div class="def"><b>한국어</b><span class="ko">중국과 인도 사이에 있는 나라. 히말라야산맥에 위치하여 지형이 험악하기로 유명하며 주요 산업은 임업과 목축업이다. 공용어는 네팔어이고 수도는 카트만두이다. 예: 저는 네팔 사람입니다.</span>
+<b>English</b><span class="en2">A country between China and India; it&#x27;s located in the Himalayan Mountains, famous for its rough terrain; its major industries are forestry and stock-farming; its official language is Nepali, and its capital is Katmandu. Example: I am Nepali.</span>
+<b>नेपाली</b><span class="ne2">네팔: चीन र भारतबीचको एउटा देश; यो हिमाली पर्वतमा अवस्थित छ, यसको कठिन भूबनोटका लागि प्रसिद्ध छ; यसका प्रमुख उद्योगहरू जङ्गली पैदावार र पशुपालन हुन्; यसको आधिकारिक भाषा नेपाली हो र राजधानी काठमाडौं हो। उदाहरण: म नेपाली हुँ।</span></div></div><div class="word"><button class="spk" onclick="speak('동티모르')">🔊</button>
+<span class="num">3</span> <b>동티모르</b>
+<div class="en">East Timor</div><div class="ne">पूर्वी टिमोर</div>
+<div class="def"><b>한국어</b><span class="ko">동티모르</span>
+<b>English</b><span class="en2">East Timor</span>
+<b>नेपाली</b><span class="ne2">동티모르: पूर्वी टिमोर</span></div></div><div class="word"><button class="spk" onclick="speak('라오스')">🔊</button>
+<span class="num">4</span> <b>라오스</b>
+<div class="en">Laos</div><div class="ne">लाओस</div>
+<div class="def"><b>한국어</b><span class="ko">동남아시아의 인도차이나반도 중부에 있는 나라. 사회주의 국가로 주요 생산물로는 쌀, 수수 등이 있다. 공용어는 라오스어이고 수도는 비엔티안이다.</span>
+<b>English</b><span class="en2">A socialist state in the middle of the Indochinese peninsula of Southeast Asia; its staple goods are rice, millet, etc.; the official language is Lao and its capital is Vientiane.</span>
+<b>नेपाली</b><span class="ne2">라오스: दक्षिणपूर्वी एसियाको इन्डोचिनिज प्रायद्वीपको बीचमा अवस्थित समाजवादी राज्य; यसका मुख्य उत्पादनहरू चामल, कोदो आदि हुन्; यसको आधिकारिक भाषा लाओ हो र राजधानी भिएन्टियान हो।</span></div></div><div class="word"><button class="spk" onclick="speak('몽골')">🔊</button>
+<span class="num">5</span> <b>몽골</b>
+<div class="en">Mongolia</div><div class="ne">मङ्गोलिया</div>
+<div class="def"><b>한국어</b><span class="ko">만주의 서쪽이자 시베리아의 남쪽에 있는 지역. 칭기즈 칸이 13세기 초 중국 본토의 북쪽에 세운 몽골 제국이 있던 곳으로 청나라 때 외몽골과 내몽골로 나누어졌다. 북쪽으로는 러시아, 남쪽으로는 중국과 맞닿아 있다.</span>
+<b>English</b><span class="en2">A region located in the west of Manchuria and south of Siberia; it was the place of the Mongolian Empire that Jínghis Khan built in the north of mainland of China in the early 13th century; it was divided into inner and outer Mongolia during the the Ch’ing Dynasty; it is bordered by Russia in the north and China in the south. </span>
+<b>नेपाली</b><span class="ne2">몽골: मन्चुरियाको पश्चिममा र साइबेरियाको दक्षिणमा अवस्थित क्षेत्र; यो १३औँ शताब्दीको सुरुमा चिनियाँ मूलभूमिको उत्तरमा चंगेज खानले निर्माण गरेको मङ्गोल साम्राज्यको स्थान थियो; यो छिङ राजवंशको समयमा भित्री र बाहिरी मङ्गोलियामा विभाजित भएको थियो; यसको उत्तरमा रुस र दक्षिणमा चीन पर्दछ।</span></div></div><div class="word"><button class="spk" onclick="speak('미얀마')">🔊</button>
+<span class="num">6</span> <b>미얀마</b>
+<div class="en">Myanmar</div><div class="ne">म्यानमार</div>
+<div class="def"><b>한국어</b><span class="ko">미얀마</span>
+<b>English</b><span class="en2">Myanmar</span>
+<b>नेपाली</b><span class="ne2">미얀마: म्यानमार</span></div></div><div class="word"><button class="spk" onclick="speak('방글라데시')">🔊</button>
+<span class="num">7</span> <b>방글라데시</b>
+<div class="en">Bangladesh</div><div class="ne">बाङ्गलादेश</div>
+<div class="def"><b>한국어</b><span class="ko">방글라데시</span>
+<b>English</b><span class="en2">Bangladesh</span>
+<b>नेपाली</b><span class="ne2">방글라데시: बाङ्गलादेश</span></div></div><div class="word"><button class="spk" onclick="speak('베트남')">🔊</button>
+<span class="num">8</span> <b>베트남</b>
+<div class="en">Vietnam</div><div class="ne">भियतनाम</div>
+<div class="def"><b>한국어</b><span class="ko">베트남</span>
+<b>English</b><span class="en2">A country in the eastern part of the Indochinese peninsula, in East Asia; after the Second World War, it was divided into the south and the north and was united as a communist country, through a war in 1975; it produces rice, iron ore, etc.; the official language is Vietnamese and the capital is Hanoi.</span>
+<b>नेपाली</b><span class="ne2">베트남: पूर्वी एसियाको इन्डोचिनिज प्रायद्वीपको पूर्वमा अवस्थित एउटा देश; दोस्रो विश्वयुद्ध पछि, यो दक्षिण र उत्तरमा विभाजित भएको थियो र १९५७ को युद्ध मार्फत एउटा साम्यवादी देशको रूपमा एकीकृत भएको थियो; यसले चामल, फलामको अयस्क आदि उत्पादन गर्दछ; यसको आधिकारिक भाषा भियतनामी हो र राजधानी हनोई हो।</span></div></div><div class="word"><button class="spk" onclick="speak('스리랑카')">🔊</button>
+<span class="num">9</span> <b>스리랑카</b>
+<div class="en">Sri Lanka</div><div class="ne">श्रीलङ्का</div>
+<div class="def"><b>한국어</b><span class="ko">인도반도 동남쪽에 있는 섬나라. 주요 농산물은 차, 고무, 코코넛이다. 공용어는 신할리즈어와 영어, 타밀어이고 수도는 콜롬보, 스리자야와르데네푸라코테이다.</span>
+<b>English</b><span class="en2">An island country located in the southeast of the  Indochina peninsula; it is a major producer of tea, rubber, and coconuts; its official languages are English, Sinhala, and Tamil, and its capital is Colombo. </span>
+<b>नेपाली</b><span class="ne2">스리랑카: इन्डोचाइना प्रायद्वीपको दक्षिणपूर्वमा अवस्थित ए टापु देश; यो चिया, रबर र नरिवलको प्रमुख उत्पादक हो; यसका आधिकारिक भाषाहरू अङ्ग्रेजी, सिंहला र तमिल हुन्, र यसको राजधानी कोलम्बो हो।</span></div></div><div class="word"><button class="spk" onclick="speak('우즈베키스탄')">🔊</button>
+<span class="num">10</span> <b>우즈베키스탄</b>
+<div class="en">Uzbekistan</div><div class="ne">उज्बेकिस्तान</div>
+<div class="def"><b>한국어</b><span class="ko">중앙아시아에 있는 나라. 관개 농업이 발달하였으며 주요 생산물은 목화이다. 주민 대부분이 이슬람교도이다. 공용어는 우즈베크어이고 수도는 타슈켄트이다.</span>
+<b>English</b><span class="en2">A country located in Central Asia; it is known for advanced irrigation farming and as a major producer of cotton; most of its people are Muslims; its official language is Uzbek and its capital is Tashkent. </span>
+<b>नेपाली</b><span class="ne2">우즈베키스탄: मध्य एसियामा अवस्थित एउटा देश; यो उन्नत सिँचाइ खेती र कपासको प्रमुख उत्पादकको रूपमा चिनिन्छ; यसका धेरैजसो मानिसहरू मुस्लिम हुन्; यसको आधिकारिक भाषा उज्बेक हो र राजधानी तास्केन्द हो।</span></div></div><div class="word"><button class="spk" onclick="speak('인도네시아')">🔊</button>
+<span class="num">11</span> <b>인도네시아</b>
+<div class="en">Indonesia</div><div class="ne">इन्डोनेसिया</div>
+<div class="def"><b>한국어</b><span class="ko">동남아시아 적도 부근의 여러 섬으로 이루어진 나라. 주요 생산물로는 석유, 주석, 고무, 니켈, 목재 등이 있다. 주요 언어는 인도네시아어이고 수도는 자카르타이다.</span>
+<b>English</b><span class="en2">A southeast Asian country made up of several islets, located near the equator; it is a major producer of oil, tin, rubber, nickel, timber, etc.; the official language is Indonesian and the capital is Jakarta. </span>
+<b>नेपाली</b><span class="ne2">인도네시아: भूमध्यनजिकै अवस्थित धेरै साना टापुहरूबाट बनेको दक्षिणपूर्वी एसियाली देश; यो तेल, टिन, रबर, निकेल, काठ आदिको प्रमुख उत्पादक हो; यसको आधिकारिक भाषा इन्डोनेसियाली हो र राजधानी जाकार्ता हो।</span></div></div><div class="word"><button class="spk" onclick="speak('중국')">🔊</button>
+<span class="num">12</span> <b>중국</b>
+<div class="en">China</div><div class="ne">चीन</div>
+<div class="def"><b>한국어</b><span class="ko">아시아 동부에 있는 나라. 세계 최대의 인구와 광대한 영토를 가진 사회주의 국가이다. 주요 언어는 중국어이고 수도는 베이징이다.</span>
+<b>English</b><span class="en2">A socialist country located in the eastern part of Asia and which has the world&#x27;s largest population and a vast territory, and whose main language is Chinese and capital is Beijing.</span>
+<b>नेपाली</b><span class="ne2">중국: एसियाको पूर्वी भागमा अवस्थित विश्वको सबैभन्दा ठूलो जनसङ्ख्या र विशाल भूभाग भएको समाजवादी देश, जसको मुख्य भाषा चिनियाँ हो र राजधानी बेइजिङ हो।</span></div></div><div class="word"><button class="spk" onclick="speak('캄보디아')">🔊</button>
+<span class="num">13</span> <b>캄보디아</b>
+<div class="en">Cambodia</div><div class="ne">कम्बोडिया</div>
+<div class="def"><b>한국어</b><span class="ko">캄보디아</span>
+<b>English</b><span class="en2">Cambodia</span>
+<b>नेपाली</b><span class="ne2">캄보디아: कम्बोडिया</span></div></div><div class="word"><button class="spk" onclick="speak('키르기스스탄')">🔊</button>
+<span class="num">14</span> <b>키르기스스탄</b>
+<div class="en">Kyrgyzstan</div><div class="ne">किर्गिजस्तान</div>
+<div class="def"><b>한국어</b><span class="ko">키르기스스탄</span>
+<b>English</b><span class="en2">Kyrgyzstan</span>
+<b>नेपाली</b><span class="ne2">키르기스스탄: किर्गिजस्तान</span></div></div><div class="word"><button class="spk" onclick="speak('타지키스탄')">🔊</button>
+<span class="num">15</span> <b>타지키스탄</b>
+<div class="en">Tajikistan</div><div class="ne">ताजिकिस्तान</div>
+<div class="def"><b>한국어</b><span class="ko">타지키스탄</span>
+<b>English</b><span class="en2">Tajikistan</span>
+<b>नेपाली</b><span class="ne2">타지키스탄: ताजिकिस्तान</span></div></div><div class="word"><button class="spk" onclick="speak('태국')">🔊</button>
+<span class="num">16</span> <b>태국</b>
+<div class="en">Thailand</div><div class="ne">थाइल्यान्ड</div>
+<div class="def"><b>한국어</b><span class="ko">동남아시아의 인도차이나반도에 있는 나라. ‘타이’를 한국식 한자음으로 읽은 이름이다.</span>
+<b>English</b><span class="en2">A country located in the Indochinese Peninsula of Southeastern Asia; it&#x27;s the Korean pronunciation for the Chinese characters for &#x27;타이(Thai)&#x27;.</span>
+<b>नेपाली</b><span class="ne2">태국: दक्षिणपूर्वी एसियाको इन्डोचिनिज प्रायद्वीपमा अवस्थित एउटा देश; यो &#x27;थाई&#x27; का लागि चिनियाँ अक्षरहरूको कोरियाली उच्चारण हो।</span></div></div><div class="word"><button class="spk" onclick="speak('파키스탄')">🔊</button>
+<span class="num">17</span> <b>파키스탄</b>
+<div class="en">Pakistan</div><div class="ne">पाकिस्तान</div>
+<div class="def"><b>한국어</b><span class="ko">파키스탄</span>
+<b>English</b><span class="en2">Pakistan</span>
+<b>नेपाली</b><span class="ne2">파키스탄: पाकिस्तान</span></div></div><div class="word"><button class="spk" onclick="speak('필리핀')">🔊</button>
+<span class="num">18</span> <b>필리핀</b>
+<div class="en">The Philippines</div><div class="ne">फिलिपिन्स</div>
+<div class="def"><b>한국어</b><span class="ko">아시아 남동쪽의 서태평양에 있는 섬나라. 약 칠천여 개의 섬으로 이루어졌으며 지진과 화산 활동이 자주 일어난다. 주요 언어는 타갈로그어와 영어이고 수도는 마닐라이다.</span>
+<b>English</b><span class="en2">An island country located in Southeast Asia in the western Pacific. It is composed of approximately 7,000 islets, and is known for frequent earthquakes and volcanic eruptions. Its major languages are Filipino and English, and its capital is Manila.</span>
+<b>नेपाली</b><span class="ne2">필리핀: पश्चिमी प्रशान्त महासागरमा दक्षिणपूर्वी एसियामा अवस्थित एउटा टापु देश। यो करिब ७,००० साना टापुहरू मिलेर बनेको छ, र बारम्बार जाने भूकम्प र ज्वालामुखी विस्फोटका लागि चिनिन्छ। यसका प्रमुख भाषाहरू फिलिपिनो र अङ्ग्रेजी हुन्, र यसको राजधानी मनिला हो।</span></div></div><div class="word"><button class="spk" onclick="speak('어느')">🔊</button>
+<span class="num">19</span> <b>어느</b>
+<div class="en">which</div><div class="ne">कुन</div>
+<div class="def"><b>한국어</b><span class="ko">여럿 중에서 어떤. 예: 어느 계절을 좋아하세요?</span>
+<b>English</b><span class="en2">Asking for particular something or someone within a number of things.</span>
+<b>नेपाली</b><span class="ne2">어느: धेरै कुराहरू मध्येबाट कुनै विशेष वस्तु वा व्यक्तिलाई सोध्ने।</span></div></div><div class="word"><button class="spk" onclick="speak('사람')">🔊</button>
+<span class="num">20</span> <b>사람</b>
+<div class="en">person</div><div class="ne">मानिस</div>
+<div class="def"><b>한국어</b><span class="ko">생각할 수 있으며 언어와 도구를 만들어 사용하고 사회를 이루어 사는 존재. 예: 사람이 많습니다.</span>
+<b>English</b><span class="en2">A being that is capable of thinking, makes and uses languages and tools and lives by forming a society with others. Example: There are many people.</span>
+<b>नेपाली</b><span class="ne2">사람: सोच्न सक्ने, भाषा र औजारहरू बनाउन तथा प्रयोग गर्न सक्ने र अरूसँग समाज गठन गरेर बस्ने प्राणी। उदाहरण: धेरै मानिस छन्।</span></div></div><div class="word"><button class="spk" onclick="speak('이름')">🔊</button>
+<span class="num">21</span> <b>이름</b>
+<div class="en">name</div><div class="ne">नाम</div>
+<div class="def"><b>한국어</b><span class="ko">다른 것과 구별하기 위해 동물, 사물, 현상 등에 붙여서 부르는 말. 예: 이름이 무엇입니까?</span>
+<b>English</b><span class="en2">A word used to refer to or address an animal, object, phenomenon, etc., to distinguish it from others. Example: What is your name?</span>
+<b>नेपाली</b><span class="ne2">이름: अन्यबाट छुट्याउनका लागि कुनै जनावर, वस्तु, घटना आदिलाई जनाउन वा सम्बोधन गर्न प्रयोग गरिने शब्द। उदाहरण: तपाईंको नाम के हो?</span></div></div><div class="word"><button class="spk" onclick="speak('국적')">🔊</button>
+<span class="num">22</span> <b>국적</b>
+<div class="en">nationality</div><div class="ne">राष्ट्रियता</div>
+<div class="def"><b>한국어</b><span class="ko">한 나라의 구성원이 되는 자격. 예: 저는 미국 국적이지만 쭉 캐나다에서 생활했어요.</span>
+<b>English</b><span class="en2">A status which qualifies someone to come under the official jurisdiction of a country. </span>
+<b>नेपाली</b><span class="ne2">국적: कसैलाई कुनै देशको आधिकारिक अधिकारक्षेत्र अन्तर्गत आउन योग्य बनाउने स्थिति।</span></div></div><div class="word"><button class="spk" onclick="speak('누구')">🔊</button>
+<span class="num">23</span> <b>누구</b>
+<div class="en">who</div><div class="ne">को</div>
+<div class="def"><b>한국어</b><span class="ko">모르는 사람을 가리키는 말. 예: 당신은 누구이기에 내 집 근처에서 어슬렁대는 거요?</span>
+<b>English</b><span class="en2">A pronoun used to indicate a person that one does not know.</span>
+<b>नेपाली</b><span class="ne2">누구: आफूले नचिनिएको व्यक्तिलाई सङ्केत गर्न प्रयोग गरिने सर्वनाम।</span></div></div><div class="word"><button class="spk" onclick="speak('관계있는 것끼리 연결하세요.')">🔊</button>
+<span class="num">24</span> <b>관계있는 것끼리 연결하세요.</b>
+<div class="en">Connect the related items.</div><div class="ne">सम्बन्धित कुराहरू जोडा मिलाउनुहोस्।</div>
+<div class="def"><b>한국어</b><span class="ko">관계있는 것끼리 연결하세요.</span>
+<b>English</b><span class="en2">관계있는 것끼리 연결하세요. means Connect the related items..</span>
+<b>नेपाली</b><span class="ne2">관계있는 것끼리 연결하세요.: सम्बन्धित कुराहरू जोडा मिलाउनुहोस्। भनेको सम्बन्धित वस्तुहरू जोडा मिलाउनुहोस् भन्ने हो।</span></div></div><div class="word"><button class="spk" onclick="speak('학생')">🔊</button>
+<span class="num">25</span> <b>학생</b>
+<div class="en">student</div><div class="ne">विद्यार्थी</div>
+<div class="def"><b>한국어</b><span class="ko">교수가 강의를 마치자 학생들은 강의실을 빠져 나갔다.</span>
+<b>English</b><span class="en2">A person who studies in a school.</span>
+<b>नेपाली</b><span class="ne2">학생: विद्यालयमा अध्ययन गर्ने व्यक्ति।</span></div></div><div class="word"><button class="spk" onclick="speak('선생님')">🔊</button>
+<span class="num">26</span> <b>선생님</b>
+<div class="en">teacher (honorific)</div><div class="ne">शिक्षक (आदरार्थी)</div>
+<div class="def"><b>한국어</b><span class="ko">(높이는 말로) 학생을 가르치는 사람. 예: 선생님이 친절합니다.</span>
+<b>English</b><span class="en2">(polite form) A person who teaches students. Example: The teacher is kind.</span>
+<b>नेपाली</b><span class="ne2">선생님: (आदरार्थी रूप) विद्यार्थीहरूलाई पढाउने व्यक्ति। उदाहरण: शिक्षक दयालु हुनुहुन्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('회사원')">🔊</button>
+<span class="num">27</span> <b>회사원</b>
+<div class="en">company employee</div><div class="ne">कम्पनी कर्मचारी</div>
+<div class="def"><b>한국어</b><span class="ko">회사에 속하여 일하는 사람. 예: 우리 아버지의 직업은 회사원이다.</span>
+<b>English</b><span class="en2">A person who works at a company.</span>
+<b>नेपाली</b><span class="ne2">회사원: कम्पनीमा काम गर्ने व्यक्ति।</span></div></div><div class="word"><button class="spk" onclick="speak('근로자')">🔊</button>
+<span class="num">28</span> <b>근로자</b>
+<div class="en">worker</div><div class="ne">कामदार</div>
+<div class="def"><b>한국어</b><span class="ko">정해진 시간에 육체적인 일이나 정신적인 일을 하고 돈을 받는 사람. 예: 최근 들어 근로자 복지를 위해 노력하는 회사들이 늘어나고 있다.</span>
+<b>English</b><span class="en2">A person who is paid for doing physical or mental work for a given period of time.</span>
+<b>नेपाली</b><span class="ne2">근로자: तोकिएको अवधिको लागि शारीरिक वा मानसिक काम गरे बापत ज्याला पाउने व्यक्ति।</span></div></div><div class="word"><button class="spk" onclick="speak('경찰관')">🔊</button>
+<span class="num">29</span> <b>경찰관</b>
+<div class="en">police officer</div><div class="ne">प्रहरी अधिकारी</div>
+<div class="def"><b>한국어</b><span class="ko">사회의 질서를 지키고 국민의 안전과 재산을 보호하는 일을 하는 공무원. 예: 음주 운전을 근절하기 위해 경찰관의 음주 운전 단속이 강화되었다.</span>
+<b>English</b><span class="en2">A government employee whose job it is to keep order in society and protect people and property from crimes.</span>
+<b>नेपाली</b><span class="ne2">경찰관: समाजमा शान्ति सुरक्षा कायम गर्ने र मानिस तथा सम्पत्तिलाई अपराधबाट बचाउने काम गर्ने सरकारी कर्मचारी।</span></div></div><div class="word"><button class="spk" onclick="speak('소방관')">🔊</button>
+<span class="num">30</span> <b>소방관</b>
+<div class="en">firefighter</div><div class="ne">दमकलकर्मी</div>
+<div class="def"><b>한국어</b><span class="ko">소방관이 불을 끕니다.</span>
+<b>English</b><span class="en2">A civil servant who is responsible for fighting or putting out fires. Example: The firefighter puts out the fire.</span>
+<b>नेपाली</b><span class="ne2">소방관: आगो निभाउने वा नियन्त्रण गर्ने जिम्मेवारी भएको निजामती कर्मचारी। उदाहरण: दमकलकर्मीले आगो निभाउँछन्।</span></div></div><div class="word"><button class="spk" onclick="speak('공무원')">🔊</button>
+<span class="num">31</span> <b>공무원</b>
+<div class="en">public official</div><div class="ne">सरकारी कर्मचारी</div>
+<div class="def"><b>한국어</b><span class="ko">국가나 지방 공공 단체의 업무를 담당하는 사람. 예: 아버지는 시청에서 공무원으로 일하고 계신다.</span>
+<b>English</b><span class="en2">A person who is in charge of work related to the government or a local public body.</span>
+<b>नेपाली</b><span class="ne2">공무원: सरकार वा स्थानीय सार्वजनिक निकायसँग सम्बन्धित कामको जिम्मा लिएको व्यक्ति।</span></div></div><div class="word"><button class="spk" onclick="speak('점원')">🔊</button>
+<span class="num">32</span> <b>점원</b>
+<div class="en">clerk</div><div class="ne">पसलको कर्मचारी</div>
+<div class="def"><b>한국어</b><span class="ko">상점에서 돈을 받고 일하는 사람. 예: 빵집 점원으로 일하는 승규는 모든 종류의 빵 이름을 외우고 있다.</span>
+<b>English</b><span class="en2">A person who is paid to work at a store.</span>
+<b>नेपाली</b><span class="ne2">점원: पसलमा काम गरे बापत ज्याला पाउने व्यक्ति।</span></div></div><div class="word"><button class="spk" onclick="speak('의사')">🔊</button>
+<span class="num">33</span> <b>의사</b>
+<div class="en">doctor</div><div class="ne">डाक्टर</div>
+<div class="def"><b>한국어</b><span class="ko">일정한 자격을 가지고서 병을 진찰하고 치료하는 일을 직업으로 하는 사람. 예: 의사가 환자를 봅니다.</span>
+<b>English</b><span class="en2">A person with the relevant qualifications whose job it is to examine and cure patients. Example: The doctor sees the patient.</span>
+<b>नेपाली</b><span class="ne2">의사: बिरामीहरूको जाँच गर्ने र निको पार्ने काम गर्ने सम्बन्धित योग्यता भएको व्यक्ति। उदाहरण: चिकित्सकले बिरामी हेर्छन्।</span></div></div><div class="word"><button class="spk" onclick="speak('간호사')">🔊</button>
+<span class="num">34</span> <b>간호사</b>
+<div class="en">nurse</div><div class="ne">नर्स</div>
+<div class="def"><b>한국어</b><span class="ko">친절한 의사와 간호사들 덕분에 병이 금방 나은 것 같다.</span>
+<b>English</b><span class="en2">A person whose job it is to assist doctors in taking care of patients at hospitals.</span>
+<b>नेपाली</b><span class="ne2">간호사: अस्पतालमा बिरामीहरूको हेरचाह गर्न डाक्टरहरूलाई सहयोग गर्ने काम गर्ने व्यक्ति।</span></div></div><div class="word"><button class="spk" onclick="speak('요리사')">🔊</button>
+<span class="num">35</span> <b>요리사</b>
+<div class="en">cook</div><div class="ne">भान्से</div>
+<div class="def"><b>한국어</b><span class="ko">음식 만드는 것을 직업으로 하는 사람. 예: 요리사가 바뀌었는지 이 식당의 음식 맛이 달라졌다.</span>
+<b>English</b><span class="en2">A person who cooks as an occupation. </span>
+<b>नेपाली</b><span class="ne2">요리사: पेशाको रूपमा खाना पकाउने व्यक्ति।</span></div></div><div class="word"><button class="spk" onclick="speak('운전기사')">🔊</button>
+<span class="num">36</span> <b>운전기사</b>
+<div class="en">driver</div><div class="ne">चालक</div>
+<div class="def"><b>한국어</b><span class="ko">(높이는 말로) 운전사. 예: 김 사장은 운전기사가 딸린 고급 승용차를 타고 회사에 다닌다.</span>
+<b>English</b><span class="en2">(polite form) A driver.</span>
+<b>नेपाली</b><span class="ne2">운전기사: (आदरार्थी रूप) चालक।</span></div></div><div class="word"><button class="spk" onclick="speak('기술자')">🔊</button>
+<span class="num">37</span> <b>기술자</b>
+<div class="en">technician</div><div class="ne">प्राविधिक</div>
+<div class="def"><b>한국어</b><span class="ko">어떤 분야에 전문적인 기술을 가진 사람. 예: 전통 공예의 맥을 잇는 기술자가 늘어나고 있다.</span>
+<b>English</b><span class="en2">A person who has special skills in a field.</span>
+<b>नेपाली</b><span class="ne2">기술자: कुनै क्षेत्रमा विशेष सीप भएको व्यक्ति।</span></div></div><div class="word"><button class="spk" onclick="speak('목수')">🔊</button>
+<span class="num">38</span> <b>목수</b>
+<div class="en">carpenter</div><div class="ne">सिकर्मी</div>
+<div class="def"><b>한국어</b><span class="ko">나무로 집을 짓거나 가구 등의 물건을 만드는 사람.</span>
+<b>English</b><span class="en2">A person who builds houses or makes objects such as furniture, etc., with wood.</span>
+<b>नेपाली</b><span class="ne2">목수: काठबाट घर बनाउने वा फर्निचर आदि वस्तुहरू बनाउने व्यक्ति।</span></div></div><div class="word"><button class="spk" onclick="speak('농부')">🔊</button>
+<span class="num">39</span> <b>농부</b>
+<div class="en">farmer</div><div class="ne">किसान</div>
+<div class="def"><b>한국어</b><span class="ko">농부들이 논에서 벼를 추수하고 있다.</span>
+<b>English</b><span class="en2">A person who does farming as a job.</span>
+<b>नेपाली</b><span class="ne2">농부: पेशाको रूपमा खेती किसानी गर्ने व्यक्ति।</span></div></div><div class="word"><button class="spk" onclick="speak('어부')">🔊</button>
+<span class="num">40</span> <b>어부</b>
+<div class="en">fisherperson</div><div class="ne">माझी</div>
+<div class="def"><b>한국어</b><span class="ko">물고기를 잡는 일을 직업으로 하는 사람.</span>
+<b>English</b><span class="en2">A person who catches fish as an occupation. </span>
+<b>नेपाली</b><span class="ne2">어부: पेशाको रूपमा माछा मार्ने व्यक्ति।</span></div></div><div class="word"><button class="spk" onclick="speak('씨')">🔊</button>
+<span class="num">41</span> <b>씨</b>
+<div class="en">Mr./Ms.</div><div class="ne">जी</div>
+<div class="def"><b>한국어</b><span class="ko">농부는 봄이 되자 곡식의 씨를 밭에 뿌렸다.</span>
+<b>English</b><span class="en2">The hard substance inside the fruit of a plant that will bud and grow. The source of an animal&#x27;s birth and reproduction.</span>
+<b>नेपाली</b><span class="ne2">씨 | जी | बिरुवाको फल भित्रको कडा पदार्थ जुन उम्रन्छ र बढ्छ। यो जनावरको जन्म र प्रजननको स्रोत पनि हो।</span></div></div><div class="word"><button class="spk" onclick="speak('저')">🔊</button>
+<span class="num">42</span> <b>저</b>
+<div class="en">I</div><div class="ne">म</div>
+<div class="def"><b>한국어</b><span class="ko">말하는 사람이 듣는 사람에게 자신을 낮추어 가리키는 말. 예: 저에게 말씀해 보세요.</span>
+<b>English</b><span class="en2">The humble form used by the speaker to refer to himself/herself for the purpose of showing humility to the listener.</span>
+<b>नेपाली</b><span class="ne2">저 | म | वक्ताले श्रोताप्र우त विनयशीलता देखाउनको लागि आफ्नो सन्दर्भमा प्रयोग गर्ने नम्र रूप।</span></div></div><div class="word"><button class="spk" onclick="speak('아니요')">🔊</button>
+<span class="num">43</span> <b>아니요</b>
+<div class="en">no</div><div class="ne">होइन</div>
+<div class="def"><b>한국어</b><span class="ko">윗사람이 묻는 말에 대하여 부정하며 대답할 때 쓰는 말. 예: 아니요, 괜찮습니다.</span>
+<b>English</b><span class="en2">An exclamation uttered when the speaker gives a negative answer to the question of his/her elder or superior. Example: No, it&#x27;s fine.</span>
+<b>नेपाली</b><span class="ne2">아니요 | होइन | वक्ताले आफ्नो ठूलो वा उच्च व्यक्तिको प्रश्नको नकारात्मक उत्तर दिँदा निस्कने अभिव्यक्ति। उदाहरण: होइन, ठीक छ।</span></div></div><div class="word"><button class="spk" onclick="speak('네')">🔊</button>
+<span class="num">44</span> <b>네</b>
+<div class="en">yes</div><div class="ne">हो</div>
+<div class="def"><b>한국어</b><span class="ko">‘너’에 조사 ‘가’가 붙을 때의 형태. 예: 네, 알겠습니다.</span>
+<b>English</b><span class="en2">A form of &#x27;너&#x27; (you), when the postpositional particle &#x27;가&#x27; is attached to it. Example: Yes, I understand.</span>
+<b>नेपाली</b><span class="ne2">네 | हो | &#x27;너&#x27; (तँ/तिमी) शब्दमा &#x27;가&#x27; विभक्ति जोडिएको रूप। उदाहरण: हो, बुझेँ।</span></div></div><div class="word"><button class="spk" onclick="speak('관계있는 것끼리 연결하세요.')">🔊</button>
+<span class="num">45</span> <b>관계있는 것끼리 연결하세요.</b>
+<div class="en">Connect the related items.</div><div class="ne">सम्बन्धित कुराहरू जोडा मिलाउनुहोस्।</div>
+<div class="def"><b>한국어</b><span class="ko">관계있는 것끼리 연결하세요.</span>
+<b>English</b><span class="en2">관계있는 것끼리 연결하세요. means Connect the related items..</span>
+<b>नेपाली</b><span class="ne2">관계있는 것끼리 연결하세요.: सम्बन्धित कुराहरू जोडा मिलाउनुहोस्। भनेको सम्बन्धित वस्तुहरू जोडा मिलाउनुहोस् भन्ने हो।</span></div></div></div></div>
+<button class="gear" onclick="document.getElementById('set').showModal()">⚙</button>
+<dialog id="set"><h3>Settings · सेटिङ</h3>
+<label><input type="checkbox" checked onchange="toggle('.ne',this.checked)"> Show meaning</label>
+<label><input type="checkbox" checked onchange="toggle('.en',this.checked)"> Show English</label>
+<label><input type="checkbox" checked onchange="toggle('.def',this.checked)"> Show details</label>
+<p>Text size <button onclick="ts(-10)">A−</button> <span id="tsp">100%</span> <button onclick="ts(10)">A+</button></p>
+<p>가나다 abc कखग</p><button onclick="location.reload()">Reset</button>
+<button onclick="document.getElementById('set').close()">Close</button></dialog>
+<script>
+function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}
+function toggle(sel,show){document.querySelectorAll(sel).forEach(e=>e.style.display=show?'':'none');}
+let size=100;function ts(d){size+=d;document.getElementById('tsp').textContent=size+'%';document.querySelector('.wordgrid').style.fontSize=size+'%';}
+document.getElementById('q').addEventListener('input',e=>{let n=0;document.querySelectorAll('.word').forEach(r=>{const ok=r.textContent.toLowerCase().includes(e.target.value.toLowerCase());r.style.display=ok?'block':'none';if(ok)n++;});document.getElementById('found').textContent=e.target.value?n+' found':'';});
+</script><footer>HangulMate · Korean · English · नेपाली</footer></body></html>

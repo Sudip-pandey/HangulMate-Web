@@ -1,0 +1,292 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>chapter 41 어휘 · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word>b{font-size:28px}.word .en{color:#475569}.word .ne{color:#9f1239;font-weight:700}
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.crumb{color:#64748b;margin:18px 0}.crumb a{color:#312e81;font-weight:700;text-decoration:none}
+.head{display:flex;gap:18px;align-items:center}.tileword{background:#e0f2fe;color:#0369a1;font-size:30px;font-weight:900;border-radius:20px;padding:22px}
+.head h1{font-size:42px;margin:0}.head p{color:#64748b;margin:4px 0}
+.searchwrap{display:flex;gap:14px;align-items:center}.searchwrap input{max-width:560px}
+.word{position:relative}.word .spk{position:absolute;top:18px;right:18px;background:#ede9fe;border:0;border-radius:12px;padding:10px 12px;cursor:pointer}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;line-height:1.65;align-items:start}
+.def b{font-size:13px}.def .ko{color:#0f172a}.def .en2{color:#475569}.def .ne2{color:#9f1239}
+.gear{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:#4c1d95;color:#fff;border:0;font-size:26px;cursor:pointer;z-index:20}
+dialog{border:0;border-radius:22px;padding:28px;max-width:420px;width:90%}dialog label{display:block;margin:12px 0;font-weight:700}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="wrap"><div class="crumb"><a href="aahuie.html">Aahuie</a> / <a href="aahuie-book.html">book 어휘</a> / chapter 41</div>
+<div class="head"><div class="tileword">단어</div><div><h1>chapter 41</h1><p>45 words · ⚙ for meaning and text size</p></div></div>
+
+<div class="searchwrap"><input class="search" id="q" placeholder="Search Korean, English or Nepali"><span id="found"></span></div>
+<div class="wordgrid"><div class="word"><button class="spk" onclick="speak('원사')">🔊</button>
+<span class="num">1</span> <b>원사</b>
+<div class="en">yarn</div><div class="ne">धागो</div>
+<div class="def"><b>한국어</b><span class="ko">원사</span>
+<b>English</b><span class="en2">Yarn</span>
+<b>नेपाली</b><span class="ne2">원사: कपडा बुन्न वा धागो बनाउन प्रयोग गरिने कच्चा धागो।</span></div></div><div class="word"><button class="spk" onclick="speak('습도')">🔊</button>
+<span class="num">2</span> <b>습도</b>
+<div class="en">humidity</div><div class="ne">आर्द्रता</div>
+<div class="def"><b>한국어</b><span class="ko">공기 속에 수증기가 포함되어 있는 정도. 예: 요즘 계속 비가 내려서 습도가 무척 높다.</span>
+<b>English</b><span class="en2">The level of moisture in the air.</span>
+<b>नेपाली</b><span class="ne2">습도: हावामा रहेको पानीको बाफ वा चिस्यानको मात्रा।</span></div></div><div class="word"><button class="spk" onclick="speak('습하다')">🔊</button>
+<span class="num">3</span> <b>습하다</b>
+<div class="en">to be humid</div><div class="ne">ओसिलो हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">메마르지 않고 물기가 많아 축축하다. 예: 그 나라는 여름 내내 비가 내려서 매우 습하고 덥다.</span>
+<b>English</b><span class="en2">Clammy with much moisture, not dry.
+</span>
+<b>नेपाली</b><span class="ne2">습하다: हावामा धेरै चिस्यान हुनु वा ओसिलो हुनु, सुक्खा नहुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('건조하다')">🔊</button>
+<span class="num">4</span> <b>건조하다</b>
+<div class="en">to be dry</div><div class="ne">सुक्खा हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">말려서 물기나 습기를 없애다.</span>
+<b>English</b><span class="en2">To dry something to eliminate moisture or wetness.</span>
+<b>नेपाली</b><span class="ne2">건조하다: ओस वा चिस्यान हटाएर कुनै वस्तुलाई सुक्खा बनाउनु।</span></div></div><div class="word"><button class="spk" onclick="speak('조절하다')">🔊</button>
+<span class="num">5</span> <b>조절하다</b>
+<div class="en">to adjust</div><div class="ne">मिलाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">조절하다</span>
+<b>English</b><span class="en2">To regulate Tune</span>
+<b>नेपाली</b><span class="ne2">조절하다: कुनै कुरालाई मिलाउनु, नियन्त्रण गर्नु वा सन्तुलनमा ल्याउनु।</span></div></div><div class="word"><button class="spk" onclick="speak('측정하다')">🔊</button>
+<span class="num">6</span> <b>측정하다</b>
+<div class="en">to measure</div><div class="ne">नाप्नु</div>
+<div class="def"><b>한국어</b><span class="ko">일정한 양을 기준으로 하여 같은 종류의 다른 양의 크기를 재다.</span>
+<b>English</b><span class="en2">To take the different quantity of something in the same kind, by comparing it with a standard unit.</span>
+<b>नेपाली</b><span class="ne2">측정하다 | कुनै निश्चित मानक एकाइसँग तुलना गरेर वस्तुको मात्रा, आकार वा परिमाण नाप्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('유지하다')">🔊</button>
+<span class="num">7</span> <b>유지하다</b>
+<div class="en">to maintain</div><div class="ne">कायम राख्नु</div>
+<div class="def"><b>한국어</b><span class="ko">어떤 상태나 상황 등을 그대로 이어 나가다.</span>
+<b>English</b><span class="en2">To keep a certain state, situation, etc., as it is.</span>
+<b>नेपाली</b><span class="ne2">유지하다: कुनै अवस्था, स्थिति वा गुणलाई पहिले जस्तै गरी कायमै राख्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('일정하다')">🔊</button>
+<span class="num">8</span> <b>일정하다</b>
+<div class="en">to be consistent</div><div class="ne">स्थिर हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">여럿의 크기, 모양, 시간, 범위 등이 하나로 정해져서 똑같다.</span>
+<b>English</b><span class="en2">Several things being the same in size, shape, temporal period, range, etc.</span>
+<b>नेपाली</b><span class="ne2">일정하다: आकार, प्रकार, समय वा दायराका हिसाबले सबै कुराहरू समान वा स्थिर हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('직사광선을 피하다')">🔊</button>
+<span class="num">9</span> <b>직사광선을 피하다</b>
+<div class="en">to avoid direct sunlight</div><div class="ne">प्रत्यक्ष घामबाट जोगाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">직사광선을 피하다</span>
+<b>English</b><span class="en2">to avoid direct sunlight</span>
+<b>नेपाली</b><span class="ne2">직사광선을 피하다: घामको किरण सिधै पर्न नदिनु वा घामबाट जोगाउनु।</span></div></div><div class="word"><button class="spk" onclick="speak('통풍이 잘되다')">🔊</button>
+<span class="num">10</span> <b>통풍이 잘되다</b>
+<div class="en">to be well-ventilated</div><div class="ne">हावा राम्ररी चल्नु</div>
+<div class="def"><b>한국어</b><span class="ko">통풍이 잘되다</span>
+<b>English</b><span class="en2">to be well-ventilated</span>
+<b>नेपाली</b><span class="ne2">통풍이 잘되다: हावाको आवतजावत राम्रोसँग हुनु वा हावा खेल्ने ठाउँ हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('변색되다')">🔊</button>
+<span class="num">11</span> <b>변색되다</b>
+<div class="en">to discolor</div><div class="ne">रङ बदलिनु</div>
+<div class="def"><b>한국어</b><span class="ko">물건의 빛깔이 변하여 달라지게 되다.</span>
+<b>English</b><span class="en2">For the color of an object to be changed.</span>
+<b>नेपाली</b><span class="ne2">변색되다: कुनै वस्तुको मूल रङ परिवर्तन हुनु वा खुइलिनु।</span></div></div><div class="word"><button class="spk" onclick="speak('오염되다')">🔊</button>
+<span class="num">12</span> <b>오염되다</b>
+<div class="en">to be contaminated</div><div class="ne">दूषित हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">더러운 상태가 되다.</span>
+<b>English</b><span class="en2">To become polluted.</span>
+<b>नेपाली</b><span class="ne2">오염되다: फोहोर वा हानिकारक पदार्थ मिसिएर वस्तु वा वातावरण दूषित हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('약해지다')">🔊</button>
+<span class="num">13</span> <b>약해지다</b>
+<div class="en">to weaken</div><div class="ne">कमजोर हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">약해지다</span>
+<b>English</b><span class="en2">To become weak</span>
+<b>नेपाली</b><span class="ne2">약해지다: शक्ति, बल वा क्षमतामा कमी आउनु वा कमजोर हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('장마철')">🔊</button>
+<span class="num">14</span> <b>장마철</b>
+<div class="en">rainy season</div><div class="ne">वर्षायाम</div>
+<div class="def"><b>한국어</b><span class="ko">마을 사람들은 장마철을 대비하여 둑을 다시 세우고 배수구를 점검하였다.</span>
+<b>English</b><span class="en2">The period in the summer when it rains for days on end.</span>
+<b>नेपाली</b><span class="ne2">장마철: गर्मीयाममा लगातार धेरै दिनसम्म पानी पर्ने समय वा वर्षा ऋतु।</span></div></div><div class="word"><button class="spk" onclick="speak('민감하다')">🔊</button>
+<span class="num">15</span> <b>민감하다</b>
+<div class="en">to be sensitive</div><div class="ne">संवेदनशील हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">어떤 자극에 대한 반응이 매우 날카롭고 빠르다. 예: 지수는 후각이 발달해서 향에 민감하게 반응한다.</span>
+<b>English</b><span class="en2">To respond to a certain stimulus very sharply and quickly.</span>
+<b>नेपाली</b><span class="ne2">민감하다: कुनै बाह्य उत्तेजना वा प्रभावप्रति छिटो र तीव्र प्रतिक्रिया जनाउने स्वभाव।</span></div></div><div class="word"><button class="spk" onclick="speak('주기적')">🔊</button>
+<span class="num">16</span> <b>주기적</b>
+<div class="en">periodic</div><div class="ne">आवधिक</div>
+<div class="def"><b>한국어</b><span class="ko">주기적</span>
+<b>English</b><span class="en2">periodic</span>
+<b>नेपाली</b><span class="ne2">주기적: निश्चित समयको अन्तरालमा दोहोरिने वा नियमित रूपमा हुने।</span></div></div><div class="word"><button class="spk" onclick="speak('관리 대장')">🔊</button>
+<span class="num">17</span> <b>관리 대장</b>
+<div class="en">control log</div><div class="ne">व्यवस्थापन अभिलेख</div>
+<div class="def"><b>한국어</b><span class="ko">관리 대장</span>
+<b>English</b><span class="en2">control log</span>
+<b>नेपाली</b><span class="ne2">관리 대장: वस्तु वा कार्यको अवस्था र विवरणहरू व्यवस्थित रूपमा लेखेर राखिने अभिलेख।</span></div></div><div class="word"><button class="spk" onclick="speak('온습도계')">🔊</button>
+<span class="num">18</span> <b>온습도계</b>
+<div class="en">hygrothermograph</div><div class="ne">तापक्रम-आर्द्रता मापक</div>
+<div class="def"><b>한국어</b><span class="ko">온습도계</span>
+<b>English</b><span class="en2">thermo-hygrometer</span>
+<b>नेपाली</b><span class="ne2">온습도계: तापक्रम र आर्द्रता (चिस्यान) दुवै मापन गर्ने उपकरण।</span></div></div><div class="word"><button class="spk" onclick="speak('적정')">🔊</button>
+<span class="num">19</span> <b>적정</b>
+<div class="en">appropriate</div><div class="ne">उपयुक्त</div>
+<div class="def"><b>한국어</b><span class="ko">알맞고 바른 정도. 예: 지수는 적정 체중을 유지하기 위해 운동을 한다.</span>
+<b>English</b><span class="en2">A proper and right degree.</span>
+<b>नेपाली</b><span class="ne2">적정: कुनै काम वा अवस्थाका लागि आवश्यक पर्ने उपयुक्त र सही मात्रा वा स्तर।</span></div></div><div class="word"><button class="spk" onclick="speak('벌레')">🔊</button>
+<span class="num">20</span> <b>벌레</b>
+<div class="en">bug</div><div class="ne">कीरा</div>
+<div class="def"><b>한국어</b><span class="ko">곤충이나 기생충 등 몸 구조가 간단한 동물. 예: 엄마는 화초의 벌레를 없애기 위해 살충제를 뿌렸다.</span>
+<b>English</b><span class="en2">An animal whose body has a simple structure, such as an insect or parasite.</span>
+<b>नेपाली</b><span class="ne2">벌레: कीरा वा परजीवी जस्ता सरल शारीरिक संरचना भएका साना जीवहरू।</span></div></div><div class="word"><button class="spk" onclick="speak('천연 섬유')">🔊</button>
+<span class="num">21</span> <b>천연 섬유</b>
+<div class="en">natural fibers</div><div class="ne">प्राकृतिक फाइबर</div>
+<div class="def"><b>한국어</b><span class="ko">천연 섬유</span>
+<b>English</b><span class="en2">natural fibers</span>
+<b>नेपाली</b><span class="ne2">천연 섬유: बोटबिरुवा वा जनावरबाट प्राप्त हुने प्राकृतिक धागो वा फाइबर।</span></div></div><div class="word"><button class="spk" onclick="speak('면')">🔊</button>
+<span class="num">22</span> <b>면</b>
+<div class="en">cotton</div><div class="ne">कपास</div>
+<div class="def"><b>한국어</b><span class="ko">시나 군에 속하고 몇 개의 리로 구성되는 지방의 행정 구역 단위. 예: 우리 면 옆에는 맑은 하천이 흐르고 있어 살기에 좋다.</span>
+<b>English</b><span class="en2">An administrative district in rural areas, which is a subdivision of a gun (county) or a si (city), consisting of several ri&#x27;s (villages).</span>
+<b>नेपाली</b><span class="ne2">면: कपासको बोटबाट प्राप्त हुने नरम र प्राकृतिक धागो वा कपडा।</span></div></div><div class="word"><button class="spk" onclick="speak('모')">🔊</button>
+<span class="num">23</span> <b>모</b>
+<div class="en">wool</div><div class="ne">ऊन</div>
+<div class="def"><b>한국어</b><span class="ko">‘아무개’의 뜻을 나타내는 말. 예: 농부는 모판에다 모를 심어서 싹을 틔웠다.</span>
+<b>English</b><span class="en2">A word meaning &#x27;somebody.&#x27;</span>
+<b>नेपाली</b><span class="ne2">모: भेडा वा अन्य जनावरको रौंबाट प्राप्त हुने ऊन।</span></div></div><div class="word"><button class="spk" onclick="speak('견')">🔊</button>
+<span class="num">24</span> <b>견</b>
+<div class="en">silk</div><div class="ne">रेशम</div>
+<div class="def"><b>한국어</b><span class="ko">누에고치에서 나온 실로 만든 섬유.</span>
+<b>English</b><span class="en2">The fabric woven with the thread from silkworms.</span>
+<b>नेपाली</b><span class="ne2">견: रेशम किराको कोयाबाट निकालिएको धागोबाट बनेको कपडा।</span></div></div><div class="word"><button class="spk" onclick="speak('합성 섬유')">🔊</button>
+<span class="num">25</span> <b>합성 섬유</b>
+<div class="en">synthetic fibers</div><div class="ne">कृत्रिम फाइबर</div>
+<div class="def"><b>한국어</b><span class="ko">석유, 석탄, 천연가스 등을 원료로 하여 화학적으로 처리하여 만든 섬유.</span>
+<b>English</b><span class="en2">A fabric made by chemical processes with oil, coal, natural gas, etc., as a raw material.</span>
+<b>नेपाली</b><span class="ne2">합성 섬유: तेल, कोइला वा प्राकृतिक ग्यास जस्ता कच्चा पदार्थबाट रासायनिक प्रक्रियाद्वारा बनाइएको कृत्रिम फाइबर।</span></div></div><div class="word"><button class="spk" onclick="speak('나일론')">🔊</button>
+<span class="num">26</span> <b>나일론</b>
+<div class="en">nylon</div><div class="ne">नाइलन</div>
+<div class="def"><b>한국어</b><span class="ko">가볍고 질기며 피부에 닿는 느낌이 부드러운 합성 섬유.</span>
+<b>English</b><span class="en2">Light, strong synthetic fabrics which feel smooth on the skin.</span>
+<b>नेपाली</b><span class="ne2">나일론: छालामा नरम महसुस हुने, हल्का र बलियो कृत्रिम धागो वा कपडा।</span></div></div><div class="word"><button class="spk" onclick="speak('아크릴')">🔊</button>
+<span class="num">27</span> <b>아크릴</b>
+<div class="en">acrylic</div><div class="ne">एक्रिलिक</div>
+<div class="def"><b>한국어</b><span class="ko">아크릴</span>
+<b>English</b><span class="en2">A transparent synthetic resin used to make the windows of aircraft and car, architecture material, accessory, etc.</span>
+<b>नेपाली</b><span class="ne2">아크릴: एक्रिलिक - विमान र कारका झ्यालहरू, वास्तुकलाका सामग्रीहरू, सजावटका सामानहरू आदि बनाउन प्रयोग गरिने एक प्रकारको पारदर्शी कृत्रिम रेजिन।</span></div></div><div class="word"><button class="spk" onclick="speak('폴리에스터')">🔊</button>
+<span class="num">28</span> <b>폴리에스터</b>
+<div class="en">polyester</div><div class="ne">पोलिएस्टर</div>
+<div class="def"><b>한국어</b><span class="ko">폴리에스터</span>
+<b>English</b><span class="en2">Polyester</span>
+<b>नेपाली</b><span class="ne2">폴리에스터: पोलिएस्टर - कृत्रिम तन्तुबाट बनेको एक प्रकारको बलियो र टिकाउ कपडा।</span></div></div><div class="word"><button class="spk" onclick="speak('원단을 넣다')">🔊</button>
+<span class="num">29</span> <b>원단을 넣다</b>
+<div class="en">to put in the fabric</div><div class="ne">कपडा हाल्नु</div>
+<div class="def"><b>한국어</b><span class="ko">원단을 넣다</span>
+<b>English</b><span class="en2">to put in the fabric</span>
+<b>नेपाली</b><span class="ne2">원단을 넣다: कपडा हाल्नु - कुनै मेसिन वा भाँडोमा कपडा राख्ने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('약품을 넣다')">🔊</button>
+<span class="num">30</span> <b>약품을 넣다</b>
+<div class="en">to add chemicals</div><div class="ne">रसायन हाल्नु</div>
+<div class="def"><b>한국어</b><span class="ko">약품을 넣다</span>
+<b>English</b><span class="en2">to add chemicals</span>
+<b>नेपाली</b><span class="ne2">약품을 넣다: रसायन हाल्नु - कुनै प्रक्रियाका लागि आवश्यक पर्ने रासायनिक पदार्थहरू थप्ने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('표백하다')">🔊</button>
+<span class="num">31</span> <b>표백하다</b>
+<div class="en">to bleach</div><div class="ne">ब्लीच गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">약품 등을 사용하여 종이나 천을 희게 하다.</span>
+<b>English</b><span class="en2">To whiten paper or cloth, using a chemical substance, etc.</span>
+<b>नेपाली</b><span class="ne2">표백하다: ब्लीच गर्नु - रासायनिक पदार्थ वा अन्य माध्यम प्रयोग गरेर कागज वा कपडालाई सेतो बनाउने प्रक्रिया।</span></div></div><div class="word"><button class="spk" onclick="speak('원단을 펴다')">🔊</button>
+<span class="num">32</span> <b>원단을 펴다</b>
+<div class="en">to spread the fabric</div><div class="ne">कपडा फैलाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">원단을 펴다</span>
+<b>English</b><span class="en2">to spread the fabric</span>
+<b>नेपाली</b><span class="ne2">원단을 펴다: कपडा फैलाउनु - खुम्चिएको वा पट्याइएको कपडालाई सीधा वा समतल पारेर फिँजाउने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('염료를 섞다')">🔊</button>
+<span class="num">33</span> <b>염료를 섞다</b>
+<div class="en">to mix dyes</div><div class="ne">रङ मिसाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">염료를 섞다</span>
+<b>English</b><span class="en2">to mix dyes</span>
+<b>नेपाली</b><span class="ne2">염료를 섞다: रङ मिसाउनु - कपडा वा अन्य वस्तु रङ्गाउनका लागि विभिन्न रङ वा रङ्गका पदार्थहरूलाई एकसाथ मिलाउने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('염색하다')">🔊</button>
+<span class="num">34</span> <b>염색하다</b>
+<div class="en">to dye</div><div class="ne">रङ्गाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">염색하다</span>
+<b>English</b><span class="en2">To color cloth, thread, hair, etc.</span>
+<b>नेपाली</b><span class="ne2">염색하다: रङ्गाउनु - कपडा, धागो, कपाल आदिमा रङ लगाएर तिनको रङ परिवर्तन गर्ने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('세척하다')">🔊</button>
+<span class="num">35</span> <b>세척하다</b>
+<div class="en">to wash</div><div class="ne">धुनु</div>
+<div class="def"><b>한국어</b><span class="ko">깨끗이 씻다.</span>
+<b>English</b><span class="en2">To wash something clean.</span>
+<b>नेपाली</b><span class="ne2">세척하다: धुनु - कुनै वस्तुलाई सफा पानी वा अन्य माध्यमले सफा गर्ने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('건조하다/말리다')">🔊</button>
+<span class="num">36</span> <b>건조하다/말리다</b>
+<div class="en">to dry</div><div class="ne">सुकाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">건조하다/말리다</span>
+<b>English</b><span class="en2">건조하다/말리다 means to dry.</span>
+<b>नेपाली</b><span class="ne2">건조하다/말리다: सुकाउनु - ओसिलो वस्तुबाट पानी वा चिस्यान हटाएर त्यसलाई सुक्खा बनाउने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('하얗다')">🔊</button>
+<span class="num">37</span> <b>하얗다</b>
+<div class="en">to be white</div><div class="ne">सेतो हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">눈이나 우유의 빛깔과 같이 밝고 선명하게 희다. 예: 아이들은 하얀 도화지 위에 크레파스로 그림을 그리기 시작했다.</span>
+<b>English</b><span class="en2">Clearly bright, white like the color of snow or milk.</span>
+<b>नेपाली</b><span class="ne2">하얗다: सेतो हुनु - हिउँ वा दूधको रङ जस्तै सफा र उज्यालो देखिने रङ।</span></div></div><div class="word"><button class="spk" onclick="speak('불순물')">🔊</button>
+<span class="num">38</span> <b>불순물</b>
+<div class="en">impurities</div><div class="ne">अशुद्धि</div>
+<div class="def"><b>한국어</b><span class="ko">불순물</span>
+<b>English</b><span class="en2">A foreign substance in a pure substance, which has different properties from the pure substance.</span>
+<b>नेपाली</b><span class="ne2">불순물: अशुद्धि - शुद्ध पदार्थमा मिसिएको अर्को कुनै बाहिरी पदार्थ, जसको गुण शुद्ध पदार्थभन्दा फरक हुन्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('제거하다')">🔊</button>
+<span class="num">39</span> <b>제거하다</b>
+<div class="en">to remove</div><div class="ne">हटाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">없애 버리다.</span>
+<b>English</b><span class="en2">To get rid of.</span>
+<b>नेपाली</b><span class="ne2">제거하다: हटाउनु - कुनै वस्तु वा पदार्थलाई भएको ठाउँबाट पन्छाउने वा निकाल्ने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('탈수')">🔊</button>
+<span class="num">40</span> <b>탈수</b>
+<div class="en">water removal</div><div class="ne">पानी निकाल्ने काम</div>
+<div class="def"><b>한국어</b><span class="ko">탈수</span>
+<b>English</b><span class="en2">An act of removing water contained in an object, or the state of water being removed.</span>
+<b>नेपाली</b><span class="ne2">탈수: पानी निकाल्ने काम - कुनै वस्तुमा रहेको पानीलाई निचोरेर वा मेसिनको सहायताले बाहिर निकाल्ने प्रक्रिया।</span></div></div><div class="word"><button class="spk" onclick="speak('서두르다')">🔊</button>
+<span class="num">41</span> <b>서두르다</b>
+<div class="en">to hurry</div><div class="ne">हतार गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">일을 빨리 하려고 침착하지 못하고 급하게 행동하다. 예: 서두르지 말고 여기 앉아서 차분히 틀린 문제를 다시 풀어 보렴.</span>
+<b>English</b><span class="en2">To not be calm but act in a hurried manner in order to do something quickly.</span>
+<b>नेपाली</b><span class="ne2">서두르다: हतार गर्नु - कुनै काम छिटो सक्नका लागि शान्त नभई हतार-हतार काम गर्ने अवस्था।</span></div></div><div class="word"><button class="spk" onclick="speak('고르다')">🔊</button>
+<span class="num">42</span> <b>고르다</b>
+<div class="en">to be smooth</div><div class="ne">समतल हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">책이 모두 재미있어 보여서 딱 한 권만 고르기가 어려웠다.</span>
+<b>English</b><span class="en2">To pick out or single out something among several things.</span>
+<b>नेपाली</b><span class="ne2">고르다: समतल हुनु - धेरै वस्तुहरूमध्येबाट आफूलाई चाहिएको वा राम्रो वस्तु छान्ने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('엉키다')">🔊</button>
+<span class="num">43</span> <b>엉키다</b>
+<div class="en">to tangle</div><div class="ne">अल्झनु</div>
+<div class="def"><b>한국어</b><span class="ko">실이나 줄 등이 풀기 힘들게 서로 한데 얽히다. 예: 나는 엉킨 실타래를 결국 가위로 잘라냈다.</span>
+<b>English</b><span class="en2">For thread, strings, etc., to be entangled so much that it can hardly be disentangled.</span>
+<b>नेपाली</b><span class="ne2">엉키다: अल्झनु - धागो, डोरी आदि एक-अर्कामा यसरी जेलिनु कि तिनलाई फुकाल्न निकै गाह्रो होस्।</span></div></div><div class="word"><button class="spk" onclick="speak('막대기')">🔊</button>
+<span class="num">44</span> <b>막대기</b>
+<div class="en">stick</div><div class="ne">लट्ठी</div>
+<div class="def"><b>한국어</b><span class="ko">나무나 쇠, 유리 등의 가늘고 기다라며 단단한 물건. 예: 지수는 막대기 같이 너무 말라서 보기 안쓰러울 정도였다.</span>
+<b>English</b><span class="en2">A long, narrow, and hard piece of wood, metal, glass, etc.</span>
+<b>नेपाली</b><span class="ne2">막대기: लट्ठी - काठ, धातु, सिसा आदिबाट बनेको लामो, साँघुरो र कडा वस्तु।</span></div></div><div class="word"><button class="spk" onclick="speak('젓다')">🔊</button>
+<span class="num">45</span> <b>젓다</b>
+<div class="en">to stir</div><div class="ne">चलाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">액체나 가루 등이 고르게 퍼지거나 섞이도록 손이나 기구 등으로 이리저리 돌리다. 예: 나는 뜨거운 차를 숟가락으로 저으며 식혔다.</span>
+<b>English</b><span class="en2">To move a hand, implement, etc., in circular motions so that a liquid, power, etc., is evenly dispersed or mixed.</span>
+<b>नेपाली</b><span class="ne2">젓다: चलाउनु - कुनै तरल पदार्थ वा धुलोलाई राम्ररी मिसाउनका लागि हात वा कुनै उपकरणले गोलो आकारमा घुमाउने कार्य।</span></div></div></div></div>
+<button class="gear" onclick="document.getElementById('set').showModal()">⚙</button>
+<dialog id="set"><h3>Settings · सेटिङ</h3>
+<label><input type="checkbox" checked onchange="toggle('.ne',this.checked)"> Show meaning</label>
+<label><input type="checkbox" checked onchange="toggle('.en',this.checked)"> Show English</label>
+<label><input type="checkbox" checked onchange="toggle('.def',this.checked)"> Show details</label>
+<p>Text size <button onclick="ts(-10)">A−</button> <span id="tsp">100%</span> <button onclick="ts(10)">A+</button></p>
+<p>가나다 abc कखग</p><button onclick="location.reload()">Reset</button>
+<button onclick="document.getElementById('set').close()">Close</button></dialog>
+<script>
+function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}
+function toggle(sel,show){document.querySelectorAll(sel).forEach(e=>e.style.display=show?'':'none');}
+let size=100;function ts(d){size+=d;document.getElementById('tsp').textContent=size+'%';document.querySelector('.wordgrid').style.fontSize=size+'%';}
+document.getElementById('q').addEventListener('input',e=>{let n=0;document.querySelectorAll('.word').forEach(r=>{const ok=r.textContent.toLowerCase().includes(e.target.value.toLowerCase());r.style.display=ok?'block':'none';if(ok)n++;});document.getElementById('found').textContent=e.target.value?n+' found':'';});
+</script><footer>HangulMate · Korean · English · नेपाली</footer></body></html>

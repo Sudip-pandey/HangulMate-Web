@@ -1,0 +1,222 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Chapter 19 Meaning · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+
+
+
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px;align-items:stretch}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word .num{display:inline-block;background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:999px;padding:4px 12px;font-size:15px;vertical-align:middle}
+.word>b{font-size:28px;vertical-align:middle;margin:0 6px}
+.word button{display:inline-block;width:auto;max-width:54px;border:1px solid #ddd6fe;background:#f5f3ff;border-radius:999px;padding:6px 12px;cursor:pointer;font-size:16px;vertical-align:middle}
+.word .en{color:#475569;margin-top:8px;font-size:16px}
+.word .ne{color:#9f1239;font-weight:700;font-size:17px;margin-top:2px}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;font-size:15px;line-height:1.65;align-items:start}
+.def b{color:#312e81;font-size:14px;font-weight:800;white-space:nowrap;padding-top:2px}
+.def span{min-width:0;overflow-wrap:break-word}
+@media(max-width:700px){.wordgrid{grid-template-columns:1fr}}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="band" style="background:#ffe4e6"><div class="band-in"><span class="badge">HangulMate</span><h1>Chapter 19 Meaning</h1><p>요리 · 43 words · explanation</p><div class="ko">뜻</div></div></div><div class="wrap"><input class="search" placeholder="Search Korean / English / नेपाली" oninput="document.querySelectorAll('.word').forEach(r=>r.style.display=r.textContent.toLowerCase().includes(this.value.toLowerCase())?'block':'none')"><div class="wordgrid"><div class="word"><span class="num">1</span> <b>맛이 좋다</b> <button onclick="speak('맛이 좋다')">🔊</button>
+<div class="en">to be tasty</div><div class="ne">मीठो हुनु</div>
+<div class="def"><b>한국어</b><span>맛이 좋다 — 맛이 좋다 입니다.</span>
+<b>English</b><span>맛이 좋다 means to be tasty.</span>
+<b>नेपाली</b><span>맛이 좋다 भनेको मीठो हुनु हो।</span></div></div><div class="word"><span class="num">2</span> <b>맵다</b> <button onclick="speak('맵다')">🔊</button>
+<div class="en">to be spicy</div><div class="ne">पिरो हुनु</div>
+<div class="def"><b>한국어</b><span>맵다 — 맵다 입니다.</span>
+<b>English</b><span>맵다 means to be spicy.</span>
+<b>नेपाली</b><span>맵다 भनेको पिरो हुनु हो।</span></div></div><div class="word"><span class="num">3</span> <b>달다</b> <button onclick="speak('달다')">🔊</button>
+<div class="en">to be sweet</div><div class="ne">गुलियो हुनु</div>
+<div class="def"><b>한국어</b><span>달다 — 달다 입니다.</span>
+<b>English</b><span>달다 means to be sweet.</span>
+<b>नेपाली</b><span>달다 भनेको गुलियो हुनु हो।</span></div></div><div class="word"><span class="num">4</span> <b>짜다</b> <button onclick="speak('짜다')">🔊</button>
+<div class="en">to be salty</div><div class="ne">नुनिलो हुनु</div>
+<div class="def"><b>한국어</b><span>짜다 — 짜다 입니다.</span>
+<b>English</b><span>짜다 means to be salty.</span>
+<b>नेपाली</b><span>짜다 भनेको नुनिलो हुनु हो।</span></div></div><div class="word"><span class="num">5</span> <b>싱겁다</b> <button onclick="speak('싱겁다')">🔊</button>
+<div class="en">to be bland</div><div class="ne">खल्लो हुनु</div>
+<div class="def"><b>한국어</b><span>싱겁다 — 싱겁다 입니다.</span>
+<b>English</b><span>싱겁다 means to be bland.</span>
+<b>नेपाली</b><span>싱겁다 भनेको खल्लो हुनु हो।</span></div></div><div class="word"><span class="num">6</span> <b>쓰다</b> <button onclick="speak('쓰다')">🔊</button>
+<div class="en">to be bitter</div><div class="ne">तीतो हुनु</div>
+<div class="def"><b>한국어</b><span>쓰다 — 쓰다 입니다.</span>
+<b>English</b><span>쓰다 means to be bitter.</span>
+<b>नेपाली</b><span>쓰다 भनेको तीतो हुनु हो।</span></div></div><div class="word"><span class="num">7</span> <b>시다</b> <button onclick="speak('시다')">🔊</button>
+<div class="en">to be sour</div><div class="ne">अमिलो हुनु</div>
+<div class="def"><b>한국어</b><span>시다 — 시다 입니다.</span>
+<b>English</b><span>시다 means to be sour.</span>
+<b>नेपाली</b><span>시다 भनेको अमिलो हुनु हो।</span></div></div><div class="word"><span class="num">8</span> <b>고소하다</b> <button onclick="speak('고소하다')">🔊</button>
+<div class="en">to be nutty</div><div class="ne">बास्नादार हुनु</div>
+<div class="def"><b>한국어</b><span>고소하다 — 고소하다 입니다.</span>
+<b>English</b><span>고소하다 means to be nutty.</span>
+<b>नेपाली</b><span>고소하다 भनेको बास्नादार हुनु हो।</span></div></div><div class="word"><span class="num">9</span> <b>레몬</b> <button onclick="speak('레몬')">🔊</button>
+<div class="en">lemon</div><div class="ne">कागती</div>
+<div class="def"><b>한국어</b><span>레몬 — 레몬 입니다.</span>
+<b>English</b><span>레몬 means lemon.</span>
+<b>नेपाली</b><span>레몬 भनेको कागती हो।</span></div></div><div class="word"><span class="num">10</span> <b>한번</b> <button onclick="speak('한번')">🔊</button>
+<div class="en">once</div><div class="ne">एक पटक</div>
+<div class="def"><b>한국어</b><span>한번 — 다라: 네, 불고기예요. 한번 먹어 보세요.</span>
+<b>English</b><span>한번 means once.</span>
+<b>नेपाली</b><span>한번 भनेको एक पटक हो।</span></div></div><div class="word"><span class="num">11</span> <b>요리법</b> <button onclick="speak('요리법')">🔊</button>
+<div class="en">cooking method</div><div class="ne">पकाउने तरिका</div>
+<div class="def"><b>한국어</b><span>요리법 — 자야: 불고기 요리법을 어디에서 배웠어요?</span>
+<b>English</b><span>요리법 means cooking method.</span>
+<b>नेपाली</b><span>요리법 भनेको पकाउने तरिका हो।</span></div></div><div class="word"><span class="num">12</span> <b>요리 교실</b> <button onclick="speak('요리 교실')">🔊</button>
+<div class="en">cooking class</div><div class="ne">खाना पकाउने कक्षा</div>
+<div class="def"><b>한국어</b><span>요리 교실 — 다라: 요리 교실에서 배웠어요. 불고기 맛이 어때요? 좀 싱거워요?</span>
+<b>English</b><span>요리 교실 means cooking class.</span>
+<b>नेपाली</b><span>요리 교실 भनेको खाना पकाउने कक्षा हो।</span></div></div><div class="word"><span class="num">13</span> <b>다니다</b> <button onclick="speak('다니다')">🔊</button>
+<div class="en">to attend</div><div class="ne">सहभागी हुनु</div>
+<div class="def"><b>한국어</b><span>다니다 — 다니다 입니다.</span>
+<b>English</b><span>다니다 means to attend.</span>
+<b>नेपाली</b><span>다니다 भनेको सहभागी हुनु हो।</span></div></div><div class="word"><span class="num">14</span> <b>떡볶이</b> <button onclick="speak('떡볶이')">🔊</button>
+<div class="en">tteokbokki</div><div class="ne">तोकबोक्की</div>
+<div class="def"><b>한국어</b><span>떡볶이 — 프엉: 저는 떡볶이를 잘 만들어요. 그래서 떡볶이를 자주 만들어서 먹어요.</span>
+<b>English</b><span>떡볶이 means tteokbokki.</span>
+<b>नेपाली</b><span>떡볶이 भनेको तोकबोक्की हो।</span></div></div><div class="word"><span class="num">15</span> <b>재료</b> <button onclick="speak('재료')">🔊</button>
+<div class="en">ingredient</div><div class="ne">सामग्री</div>
+<div class="def"><b>한국어</b><span>재료 — 재료 입니다.</span>
+<b>English</b><span>재료 means ingredient.</span>
+<b>नेपाली</b><span>재료 भनेको सामग्री हो।</span></div></div><div class="word"><span class="num">16</span> <b>고기&amp;생선</b> <button onclick="speak('고기&amp;생선')">🔊</button>
+<div class="en">meat &amp; fish</div><div class="ne">मासु र माछा</div>
+<div class="def"><b>한국어</b><span>고기&amp;생선 — 고기&amp;생선 입니다.</span>
+<b>English</b><span>고기&amp;생선 means meat &amp; fish.</span>
+<b>नेपाली</b><span>고기&amp;생선 भनेको मासु र माछा हो।</span></div></div><div class="word"><span class="num">17</span> <b>소고기</b> <button onclick="speak('소고기')">🔊</button>
+<div class="en">beef</div><div class="ne">गाईको मासु</div>
+<div class="def"><b>한국어</b><span>소고기 — 소고기 입니다.</span>
+<b>English</b><span>소고기 means beef.</span>
+<b>नेपाली</b><span>소고기 भनेको गाईको मासु हो।</span></div></div><div class="word"><span class="num">18</span> <b>돼지고기</b> <button onclick="speak('돼지고기')">🔊</button>
+<div class="en">pork</div><div class="ne">सुँगुरको मासु</div>
+<div class="def"><b>한국어</b><span>돼지고기 — 돼지고기 입니다.</span>
+<b>English</b><span>돼지고기 means pork.</span>
+<b>नेपाली</b><span>돼지고기 भनेको सुँगुरको मासु हो।</span></div></div><div class="word"><span class="num">19</span> <b>닭고기</b> <button onclick="speak('닭고기')">🔊</button>
+<div class="en">chicken</div><div class="ne">कुखुराको मासु</div>
+<div class="def"><b>한국어</b><span>닭고기 — 나: 아, 여기는 닭고기가 조금 들어갔어요.</span>
+<b>English</b><span>닭고기 means chicken.</span>
+<b>नेपाली</b><span>닭고기 भनेको कुखुराको मासु हो।</span></div></div><div class="word"><span class="num">20</span> <b>생선</b> <button onclick="speak('생선')">🔊</button>
+<div class="en">fish</div><div class="ne">माछा</div>
+<div class="def"><b>한국어</b><span>생선 — 생선 입니다.</span>
+<b>English</b><span>생선 means fish.</span>
+<b>नेपाली</b><span>생선 भनेको माछा हो।</span></div></div><div class="word"><span class="num">21</span> <b>채소</b> <button onclick="speak('채소')">🔊</button>
+<div class="en">vegetables</div><div class="ne">तरकारी</div>
+<div class="def"><b>한국어</b><span>채소 — 프엉: 떡에 채소하고 양념을 넣고 끓여요. 저는 떡볶이에 라면도 넣어요.</span>
+<b>English</b><span>채소 means vegetables.</span>
+<b>नेपाली</b><span>채소 भनेको तरकारी हो।</span></div></div><div class="word"><span class="num">22</span> <b>파</b> <button onclick="speak('파')">🔊</button>
+<div class="en">green onion</div><div class="ne">हरियो प्याज</div>
+<div class="def"><b>한국어</b><span>파 — 파 입니다.</span>
+<b>English</b><span>파 means green onion.</span>
+<b>नेपाली</b><span>파 भनेको हरियो प्याज हो।</span></div></div><div class="word"><span class="num">23</span> <b>양파</b> <button onclick="speak('양파')">🔊</button>
+<div class="en">onion</div><div class="ne">प्याज</div>
+<div class="def"><b>한국어</b><span>양파 — 양파 입니다.</span>
+<b>English</b><span>양파 means onion.</span>
+<b>नेपाली</b><span>양파 भनेको प्याज हो।</span></div></div><div class="word"><span class="num">24</span> <b>마늘</b> <button onclick="speak('마늘')">🔊</button>
+<div class="en">garlic</div><div class="ne">लसुन</div>
+<div class="def"><b>한국어</b><span>마늘 — 마늘 입니다.</span>
+<b>English</b><span>마늘 means garlic.</span>
+<b>नेपाली</b><span>마늘 भनेको लसुन हो।</span></div></div><div class="word"><span class="num">25</span> <b>당근</b> <button onclick="speak('당근')">🔊</button>
+<div class="en">carrot</div><div class="ne">गाजर</div>
+<div class="def"><b>한국어</b><span>당근 — 당근 입니다.</span>
+<b>English</b><span>당근 means carrot.</span>
+<b>नेपाली</b><span>당근 भनेको गाजर हो।</span></div></div><div class="word"><span class="num">26</span> <b>양념</b> <button onclick="speak('양념')">🔊</button>
+<div class="en">seasonings</div><div class="ne">मसलाहरू</div>
+<div class="def"><b>한국어</b><span>양념 — 프엉: 떡에 채소하고 양념을 넣고 끓여요. 저는 떡볶이에 라면도 넣어요.</span>
+<b>English</b><span>양념 means seasonings.</span>
+<b>नेपाली</b><span>양념 भनेको मसलाहरू हो।</span></div></div><div class="word"><span class="num">27</span> <b>소금</b> <button onclick="speak('소금')">🔊</button>
+<div class="en">salt</div><div class="ne">नुन</div>
+<div class="def"><b>한국어</b><span>소금 — 소금 입니다.</span>
+<b>English</b><span>소금 means salt.</span>
+<b>नेपाली</b><span>소금 भनेको नुन हो।</span></div></div><div class="word"><span class="num">28</span> <b>설탕</b> <button onclick="speak('설탕')">🔊</button>
+<div class="en">sugar</div><div class="ne">चिनी</div>
+<div class="def"><b>한국어</b><span>설탕 — 설탕 입니다.</span>
+<b>English</b><span>설탕 means sugar.</span>
+<b>नेपाली</b><span>설탕 भनेको चिनी हो।</span></div></div><div class="word"><span class="num">29</span> <b>후추</b> <button onclick="speak('후추')">🔊</button>
+<div class="en">pepper</div><div class="ne">मरिच</div>
+<div class="def"><b>한국어</b><span>후추 — 후추 입니다.</span>
+<b>English</b><span>후추 means pepper.</span>
+<b>नेपाली</b><span>후추 भनेको मरिच हो।</span></div></div><div class="word"><span class="num">30</span> <b>간장</b> <button onclick="speak('간장')">🔊</button>
+<div class="en">soy sauce</div><div class="ne">सोया सास</div>
+<div class="def"><b>한국어</b><span>간장 — 간장 입니다.</span>
+<b>English</b><span>간장 means soy sauce.</span>
+<b>नेपाली</b><span>간장 भनेको सोया सास हो।</span></div></div><div class="word"><span class="num">31</span> <b>조리법</b> <button onclick="speak('조리법')">🔊</button>
+<div class="en">cooking method</div><div class="ne">पकाउने तरिका</div>
+<div class="def"><b>한국어</b><span>조리법 — 조리법 입니다.</span>
+<b>English</b><span>조리법 means cooking method.</span>
+<b>नेपाली</b><span>조리법 भनेको पकाउने तरिका हो।</span></div></div><div class="word"><span class="num">32</span> <b>깎다</b> <button onclick="speak('깎다')">🔊</button>
+<div class="en">to peel</div><div class="ne">ताछ्नु</div>
+<div class="def"><b>한국어</b><span>깎다 — 깎다 입니다.</span>
+<b>English</b><span>깎다 means to peel.</span>
+<b>नेपाली</b><span>깎다 भनेको ताछ्नु हो।</span></div></div><div class="word"><span class="num">33</span> <b>썰다</b> <button onclick="speak('썰다')">🔊</button>
+<div class="en">to slice</div><div class="ne">टुक्रा काट्नु</div>
+<div class="def"><b>한국어</b><span>썰다 — 썰다 입니다.</span>
+<b>English</b><span>썰다 means to slice.</span>
+<b>नेपाली</b><span>썰다 भनेको टुक्रा काट्नु हो।</span></div></div><div class="word"><span class="num">34</span> <b>끓이다</b> <button onclick="speak('끓이다')">🔊</button>
+<div class="en">to boil (in broth)</div><div class="ne">झोलमा उमाल्नु</div>
+<div class="def"><b>한국어</b><span>끓이다 — 끓이다 입니다.</span>
+<b>English</b><span>끓이다 means to boil (in broth).</span>
+<b>नेपाली</b><span>끓이다 भनेको झोलमा उमाल्नु हो।</span></div></div><div class="word"><span class="num">35</span> <b>삶다</b> <button onclick="speak('삶다')">🔊</button>
+<div class="en">to boil (in water)</div><div class="ne">पानीमा उमाल्नु</div>
+<div class="def"><b>한국어</b><span>삶다 — 삶다 입니다.</span>
+<b>English</b><span>삶다 means to boil (in water).</span>
+<b>नेपाली</b><span>삶다 भनेको पानीमा उमाल्नु हो।</span></div></div><div class="word"><span class="num">36</span> <b>찌다</b> <button onclick="speak('찌다')">🔊</button>
+<div class="en">to steam</div><div class="ne">बाफमा पकाउनु</div>
+<div class="def"><b>한국어</b><span>찌다 — 찌다 입니다.</span>
+<b>English</b><span>찌다 means to steam.</span>
+<b>नेपाली</b><span>찌다 भनेको बाफमा पकाउनु हो।</span></div></div><div class="word"><span class="num">37</span> <b>굽다</b> <button onclick="speak('굽다')">🔊</button>
+<div class="en">to grill</div><div class="ne">पोल्नु</div>
+<div class="def"><b>한국어</b><span>굽다 — 굽다 입니다.</span>
+<b>English</b><span>굽다 means to grill.</span>
+<b>नेपाली</b><span>굽다 भनेको पोल्नु हो।</span></div></div><div class="word"><span class="num">38</span> <b>볶다</b> <button onclick="speak('볶다')">🔊</button>
+<div class="en">to stir fry</div><div class="ne">भुट्नु</div>
+<div class="def"><b>한국어</b><span>볶다 — 볶다 입니다.</span>
+<b>English</b><span>볶다 means to stir fry.</span>
+<b>नेपाली</b><span>볶다 भनेको भुट्नु हो।</span></div></div><div class="word"><span class="num">39</span> <b>튀기다</b> <button onclick="speak('튀기다')">🔊</button>
+<div class="en">to deep fry</div><div class="ne">तार्नु</div>
+<div class="def"><b>한국어</b><span>튀기다 — 튀기다 입니다.</span>
+<b>English</b><span>튀기다 means to deep fry.</span>
+<b>नेपाली</b><span>튀기다 भनेको तार्नु हो।</span></div></div><div class="word"><span class="num">40</span> <b>만두</b> <button onclick="speak('만두')">🔊</button>
+<div class="en">dumplings</div><div class="ne">मम</div>
+<div class="def"><b>한국어</b><span>만두 — 만두 입니다.</span>
+<b>English</b><span>만두 means dumplings.</span>
+<b>नेपाली</b><span>만두 भनेको मम हो।</span></div></div><div class="word"><span class="num">41</span> <b>데우다</b> <button onclick="speak('데우다')">🔊</button>
+<div class="en">to reheat</div><div class="ne">पुनः तताउनु</div>
+<div class="def"><b>한국어</b><span>데우다 — 데우다 입니다.</span>
+<b>English</b><span>데우다 means to reheat.</span>
+<b>नेपाली</b><span>데우다 भनेको पुनः तताउनु हो।</span></div></div><div class="word"><span class="num">42</span> <b>계란</b> <button onclick="speak('계란')">🔊</button>
+<div class="en">egg</div><div class="ne">अण्डा</div>
+<div class="def"><b>한국어</b><span>계란 — 계란 입니다.</span>
+<b>English</b><span>계란 means egg.</span>
+<b>नेपाली</b><span>계란 भनेको अण्डा हो।</span></div></div><div class="word"><span class="num">43</span> <b>떡</b> <button onclick="speak('떡')">🔊</button>
+<div class="en">rice cake</div><div class="ne">चामलको केक</div>
+<div class="def"><b>한국어</b><span>떡 — 프엉: 저는 떡볶이를 잘 만들어요. 그래서 떡볶이를 자주 만들어서 먹어요.</span>
+<b>English</b><span>떡 means rice cake.</span>
+<b>नेपाली</b><span>떡 भनेको चामलको केक हो।</span></div></div></div></div><script>function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}</script><footer>HangulMate · Korean · English · नेपाली · EPS-TOPIK students ko lagi</footer></body></html>

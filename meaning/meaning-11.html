@@ -1,0 +1,250 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Chapter 11 Meaning · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+
+
+
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px;align-items:stretch}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word .num{display:inline-block;background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:999px;padding:4px 12px;font-size:15px;vertical-align:middle}
+.word>b{font-size:28px;vertical-align:middle;margin:0 6px}
+.word button{display:inline-block;width:auto;max-width:54px;border:1px solid #ddd6fe;background:#f5f3ff;border-radius:999px;padding:6px 12px;cursor:pointer;font-size:16px;vertical-align:middle}
+.word .en{color:#475569;margin-top:8px;font-size:16px}
+.word .ne{color:#9f1239;font-weight:700;font-size:17px;margin-top:2px}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;font-size:15px;line-height:1.65;align-items:start}
+.def b{color:#312e81;font-size:14px;font-weight:800;white-space:nowrap;padding-top:2px}
+.def span{min-width:0;overflow-wrap:break-word}
+@media(max-width:700px){.wordgrid{grid-template-columns:1fr}}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="band" style="background:#ffe4e6"><div class="band-in"><span class="badge">HangulMate</span><h1>Chapter 11 Meaning</h1><p>집안일 · 50 words · explanation</p><div class="ko">뜻</div></div></div><div class="wrap"><input class="search" placeholder="Search Korean / English / नेपाली" oninput="document.querySelectorAll('.word').forEach(r=>r.style.display=r.textContent.toLowerCase().includes(this.value.toLowerCase())?'block':'none')"><div class="wordgrid"><div class="word"><span class="num">1</span> <b>일반쓰레기</b> <button onclick="speak('일반쓰레기')">🔊</button>
+<div class="en">general waste</div><div class="ne">साधारण फोहोर</div>
+<div class="def"><b>한국어</b><span>일반쓰레기 — 일반쓰레기 입니다.</span>
+<b>English</b><span>일반쓰레기 means general waste.</span>
+<b>नेपाली</b><span>일반쓰레기 भनेको साधारण फोहोर हो।</span></div></div><div class="word"><span class="num">2</span> <b>음식물쓰레기</b> <button onclick="speak('음식물쓰레기')">🔊</button>
+<div class="en">food waste</div><div class="ne">खानाको फोहोर</div>
+<div class="def"><b>한국어</b><span>음식물쓰레기 — 음식물쓰레기 입니다.</span>
+<b>English</b><span>음식물쓰레기 means food waste.</span>
+<b>नेपाली</b><span>음식물쓰레기 भनेको खानाको फोहोर हो।</span></div></div><div class="word"><span class="num">3</span> <b>재활용품</b> <button onclick="speak('재활용품')">🔊</button>
+<div class="en">recyclable materials</div><div class="ne">पुनःप्रयोगयोग्य सामग्री</div>
+<div class="def"><b>한국어</b><span>재활용품 — 재활용품 입니다.</span>
+<b>English</b><span>재활용품 means recyclable materials.</span>
+<b>नेपाली</b><span>재활용품 भनेको पुनःप्रयोगयोग्य सामग्री हो।</span></div></div><div class="word"><span class="num">4</span> <b>유리</b> <button onclick="speak('유리')">🔊</button>
+<div class="en">glass</div><div class="ne">सिसा</div>
+<div class="def"><b>한국어</b><span>유리 — 유리 입니다.</span>
+<b>English</b><span>유리 means glass.</span>
+<b>नेपाली</b><span>유리 भनेको सिसा हो।</span></div></div><div class="word"><span class="num">5</span> <b>종이</b> <button onclick="speak('종이')">🔊</button>
+<div class="en">paper</div><div class="ne">कागज</div>
+<div class="def"><b>한국어</b><span>종이 — 종이 입니다.</span>
+<b>English</b><span>종이 means paper.</span>
+<b>नेपाली</b><span>종이 भनेको कागज हो।</span></div></div><div class="word"><span class="num">6</span> <b>캔</b> <button onclick="speak('캔')">🔊</button>
+<div class="en">cans</div><div class="ne">क्यानहरू</div>
+<div class="def"><b>한국어</b><span>캔 — 아, 네. 캔도 쓰레기봉투에 넣어요?</span>
+<b>English</b><span>캔 means cans.</span>
+<b>नेपाली</b><span>캔 भनेको क्यानहरू हो।</span></div></div><div class="word"><span class="num">7</span> <b>플라스틱</b> <button onclick="speak('플라스틱')">🔊</button>
+<div class="en">plastic</div><div class="ne">प्लास्टिक</div>
+<div class="def"><b>한국어</b><span>플라스틱 — 플라스틱 입니다.</span>
+<b>English</b><span>플라스틱 means plastic.</span>
+<b>नेपाली</b><span>플라스틱 भनेको प्लास्टिक हो।</span></div></div><div class="word"><span class="num">8</span> <b>헌 옷</b> <button onclick="speak('헌 옷')">🔊</button>
+<div class="en">old clothes</div><div class="ne">पुराना कपडाहरू</div>
+<div class="def"><b>한국어</b><span>헌 옷 — 헌 옷 입니다.</span>
+<b>English</b><span>헌 옷 means old clothes.</span>
+<b>नेपाली</b><span>헌 옷 भनेको पुराना कपडाहरू हो।</span></div></div><div class="word"><span class="num">9</span> <b>쓰레기봉투에 넣다</b> <button onclick="speak('쓰레기봉투에 넣다')">🔊</button>
+<div class="en">to put in a trash bag</div><div class="ne">फोहोरको झोलामा हाल्नु</div>
+<div class="def"><b>한국어</b><span>쓰레기봉투에 넣다 — 쓰레기봉투에 넣다 입니다.</span>
+<b>English</b><span>쓰레기봉투에 넣다 means to put in a trash bag.</span>
+<b>नेपाली</b><span>쓰레기봉투에 넣다 भनेको फोहोरको झोलामा हाल्नु हो।</span></div></div><div class="word"><span class="num">10</span> <b>음식물 쓰레기통에 버리다</b> <button onclick="speak('음식물 쓰레기통에 버리다')">🔊</button>
+<div class="en">to throw away in the food waste bin</div><div class="ne">खानाको फोहोर फाल्ने भाँडोमा फाल्नु</div>
+<div class="def"><b>한국어</b><span>음식물 쓰레기통에 버리다 — 음식물 쓰레기통에 버리다 입니다.</span>
+<b>English</b><span>음식물 쓰레기통에 버리다 means to throw away in the food waste bin.</span>
+<b>नेपाली</b><span>음식물 쓰레기통에 버리다 भनेको खानाको फोहोर फाल्ने भाँडोमा फाल्नु हो।</span></div></div><div class="word"><span class="num">11</span> <b>따로 버리다</b> <button onclick="speak('따로 버리다')">🔊</button>
+<div class="en">to throw away separately</div><div class="ne">छुट्याएर फाल्नु</div>
+<div class="def"><b>한국어</b><span>따로 버리다 — 따로 버리다 입니다.</span>
+<b>English</b><span>따로 버리다 means to throw away separately.</span>
+<b>नेपाली</b><span>따로 버리다 भनेको छुट्याएर फाल्नु हो।</span></div></div><div class="word"><span class="num">12</span> <b>수거함에 버리다</b> <button onclick="speak('수거함에 버리다')">🔊</button>
+<div class="en">to throw in a collection bin</div><div class="ne">सङ्कलन भाँडोमा फाल्नु</div>
+<div class="def"><b>한국어</b><span>수거함에 버리다 — 수거함에 버리다 입니다.</span>
+<b>English</b><span>수거함에 버리다 means to throw in a collection bin.</span>
+<b>नेपाली</b><span>수거함에 버리다 भनेको सङ्कलन भाँडोमा फाल्नु हो।</span></div></div><div class="word"><span class="num">13</span> <b>음식물 쓰레기봉투에 넣다</b> <button onclick="speak('음식물 쓰레기봉투에 넣다')">🔊</button>
+<div class="en">to put in a food waste bag</div><div class="ne">खानाको फोहोरको झोलामा हाल्नु</div>
+<div class="def"><b>한국어</b><span>음식물 쓰레기봉투에 넣다 — 음식물 쓰레기봉투에 넣다 입니다.</span>
+<b>English</b><span>음식물 쓰레기봉투에 넣다 means to put in a food waste bag.</span>
+<b>नेपाली</b><span>음식물 쓰레기봉투에 넣다 भनेको खानाको फोहोरको झोलामा हाल्नु हो।</span></div></div><div class="word"><span class="num">14</span> <b>쓰레기를 버리다</b> <button onclick="speak('쓰레기를 버리다')">🔊</button>
+<div class="en">to throw away trash</div><div class="ne">फोहोर फाल्नु</div>
+<div class="def"><b>한국어</b><span>쓰레기를 버리다 — 쓰레기를 버리다 입니다.</span>
+<b>English</b><span>쓰레기를 버리다 means to throw away trash.</span>
+<b>नेपाली</b><span>쓰레기를 버리다 भनेको फोहोर फाल्नु हो।</span></div></div><div class="word"><span class="num">15</span> <b>같이</b> <button onclick="speak('같이')">🔊</button>
+<div class="en">together</div><div class="ne">सँगै</div>
+<div class="def"><b>한국어</b><span>같이 — 같이 입니다.</span>
+<b>English</b><span>같이 means together.</span>
+<b>नेपाली</b><span>같이 भनेको सँगै हो।</span></div></div><div class="word"><span class="num">16</span> <b>일</b> <button onclick="speak('일')">🔊</button>
+<div class="en">work</div><div class="ne">काम</div>
+<div class="def"><b>한국어</b><span>일 — 유수프 씨, 먼저 갑니다. 내일 봐요.</span>
+<b>English</b><span>일 means work.</span>
+<b>नेपाली</b><span>일 भनेको काम हो।</span></div></div><div class="word"><span class="num">17</span> <b>시작하다</b> <button onclick="speak('시작하다')">🔊</button>
+<div class="en">to start</div><div class="ne">सुरु गर्नु</div>
+<div class="def"><b>한국어</b><span>시작하다 — 시작하다 입니다.</span>
+<b>English</b><span>시작하다 means to start.</span>
+<b>नेपाली</b><span>시작하다 भनेको सुरु गर्नु हो।</span></div></div><div class="word"><span class="num">18</span> <b>그래서</b> <button onclick="speak('그래서')">🔊</button>
+<div class="en">so</div><div class="ne">त्यसैले</div>
+<div class="def"><b>한국어</b><span>그래서 — 네. 어제 집에서 친구들하고 저녁을 먹었어요. 그래서 쓰레기가 많아요.</span>
+<b>English</b><span>그래서 means so.</span>
+<b>नेपाली</b><span>그래서 भनेको त्यसैले हो।</span></div></div><div class="word"><span class="num">19</span> <b>빨래</b> <button onclick="speak('빨래')">🔊</button>
+<div class="en">laundry</div><div class="ne">धुने लुगा</div>
+<div class="def"><b>한국어</b><span>빨래 — 아궁 씨, 제가 지금 시내에 있어요. 그런데 비가 와요. 빨래 좀 걷어 주세요.</span>
+<b>English</b><span>빨래 means laundry.</span>
+<b>नेपाली</b><span>빨래 भनेको धुने लुगा हो।</span></div></div><div class="word"><span class="num">20</span> <b>세탁기를 돌리다</b> <button onclick="speak('세탁기를 돌리다')">🔊</button>
+<div class="en">to run the washing machine</div><div class="ne">वासिङ मेसिन चलाउनु</div>
+<div class="def"><b>한국어</b><span>세탁기를 돌리다 — 세탁기를 돌리다 입니다.</span>
+<b>English</b><span>세탁기를 돌리다 means to run the washing machine.</span>
+<b>नेपाली</b><span>세탁기를 돌리다 भनेको वासिङ मेसिन चलाउनु हो।</span></div></div><div class="word"><span class="num">21</span> <b>빨래를 널다</b> <button onclick="speak('빨래를 널다')">🔊</button>
+<div class="en">to hang the laundry</div><div class="ne">लुगा सुकाउनु</div>
+<div class="def"><b>한국어</b><span>빨래를 널다 — 빨래를 널다 입니다.</span>
+<b>English</b><span>빨래를 널다 means to hang the laundry.</span>
+<b>नेपाली</b><span>빨래를 널다 भनेको लुगा सुकाउनु हो।</span></div></div><div class="word"><span class="num">22</span> <b>빨래를 걷다</b> <button onclick="speak('빨래를 걷다')">🔊</button>
+<div class="en">to take down the laundry</div><div class="ne">लुगा भित्र्याउनु</div>
+<div class="def"><b>한국어</b><span>빨래를 걷다 — 빨래를 걷다 입니다.</span>
+<b>English</b><span>빨래를 걷다 means to take down the laundry.</span>
+<b>नेपाली</b><span>빨래를 걷다 भनेको लुगा भित्र्याउनु हो।</span></div></div><div class="word"><span class="num">23</span> <b>옷을 다리다</b> <button onclick="speak('옷을 다리다')">🔊</button>
+<div class="en">to iron clothes</div><div class="ne">लुगा आइरन गर्नु</div>
+<div class="def"><b>한국어</b><span>옷을 다리다 — 옷을 다리다 입니다.</span>
+<b>English</b><span>옷을 다리다 means to iron clothes.</span>
+<b>नेपाली</b><span>옷을 다리다 भनेको लुगा आइरन गर्नु हो।</span></div></div><div class="word"><span class="num">24</span> <b>옷을 개다</b> <button onclick="speak('옷을 개다')">🔊</button>
+<div class="en">to fold clothes</div><div class="ne">लुगा पट्याउनु</div>
+<div class="def"><b>한국어</b><span>옷을 개다 — 옷을 개다 입니다.</span>
+<b>English</b><span>옷을 개다 means to fold clothes.</span>
+<b>नेपाली</b><span>옷을 개다 भनेको लुगा पट्याउनु हो।</span></div></div><div class="word"><span class="num">25</span> <b>다리미</b> <button onclick="speak('다리미')">🔊</button>
+<div class="en">iron</div><div class="ne">इस्त्री</div>
+<div class="def"><b>한국어</b><span>다리미 — 다리미 입니다.</span>
+<b>English</b><span>다리미 means iron.</span>
+<b>नेपाली</b><span>다리미 भनेको इस्त्री हो।</span></div></div><div class="word"><span class="num">26</span> <b>청소</b> <button onclick="speak('청소')">🔊</button>
+<div class="en">cleaning</div><div class="ne">सरसफाइ</div>
+<div class="def"><b>한국어</b><span>청소 — 청소 입니다.</span>
+<b>English</b><span>청소 means cleaning.</span>
+<b>नेपाली</b><span>청소 भनेको सरसफाइ हो।</span></div></div><div class="word"><span class="num">27</span> <b>먼지를 털다</b> <button onclick="speak('먼지를 털다')">🔊</button>
+<div class="en">to dust off</div><div class="ne">धूलो झाड्नु</div>
+<div class="def"><b>한국어</b><span>먼지를 털다 — 먼지를 털다 입니다.</span>
+<b>English</b><span>먼지를 털다 means to dust off.</span>
+<b>नेपाली</b><span>먼지를 털다 भनेको धूलो झाड्नु हो।</span></div></div><div class="word"><span class="num">28</span> <b>정리하다</b> <button onclick="speak('정리하다')">🔊</button>
+<div class="en">to organize</div><div class="ne">मिलाउनु</div>
+<div class="def"><b>한국어</b><span>정리하다 — 정리하다 입니다.</span>
+<b>English</b><span>정리하다 means to organize.</span>
+<b>नेपाली</b><span>정리하다 भनेको मिलाउनु हो।</span></div></div><div class="word"><span class="num">29</span> <b>빗자루</b> <button onclick="speak('빗자루')">🔊</button>
+<div class="en">broom</div><div class="ne">कुचो</div>
+<div class="def"><b>한국어</b><span>빗자루 — 빗자루 입니다.</span>
+<b>English</b><span>빗자루 means broom.</span>
+<b>नेपाली</b><span>빗자루 भनेको कुचो हो।</span></div></div><div class="word"><span class="num">30</span> <b>쓸다</b> <button onclick="speak('쓸다')">🔊</button>
+<div class="en">to sweep</div><div class="ne">बढार्नु</div>
+<div class="def"><b>한국어</b><span>쓸다 — 쓸다 입니다.</span>
+<b>English</b><span>쓸다 means to sweep.</span>
+<b>नेपाली</b><span>쓸다 भनेको बढार्नु हो।</span></div></div><div class="word"><span class="num">31</span> <b>청소기를 돌리다</b> <button onclick="speak('청소기를 돌리다')">🔊</button>
+<div class="en">to run the vacuum cleaner</div><div class="ne">भ्याकुम क्लिनर चलाउनु</div>
+<div class="def"><b>한국어</b><span>청소기를 돌리다 — 청소기를 돌리다 입니다.</span>
+<b>English</b><span>청소기를 돌리다 means to run the vacuum cleaner.</span>
+<b>नेपाली</b><span>청소기를 돌리다 भनेको भ्याकुम क्लिनर चलाउनु हो।</span></div></div><div class="word"><span class="num">32</span> <b>걸레</b> <button onclick="speak('걸레')">🔊</button>
+<div class="en">cleaning cloth</div><div class="ne">पुछ्ने टालो</div>
+<div class="def"><b>한국어</b><span>걸레 — 걸레 입니다.</span>
+<b>English</b><span>걸레 means cleaning cloth.</span>
+<b>नेपाली</b><span>걸레 भनेको पुछ्ने टालो हो।</span></div></div><div class="word"><span class="num">33</span> <b>닦다</b> <button onclick="speak('닦다')">🔊</button>
+<div class="en">to wipe</div><div class="ne">पुछ्नु</div>
+<div class="def"><b>한국어</b><span>닦다 — 닦다 입니다.</span>
+<b>English</b><span>닦다 means to wipe.</span>
+<b>नेपाली</b><span>닦다 भनेको पुछ्नु हो।</span></div></div><div class="word"><span class="num">34</span> <b>요리</b> <button onclick="speak('요리')">🔊</button>
+<div class="en">cooking</div><div class="ne">खाना पकाउने</div>
+<div class="def"><b>한국어</b><span>요리 — 요리 입니다.</span>
+<b>English</b><span>요리 means cooking.</span>
+<b>नेपाली</b><span>요리 भनेको खाना पकाउने हो।</span></div></div><div class="word"><span class="num">35</span> <b>밥솥</b> <button onclick="speak('밥솥')">🔊</button>
+<div class="en">rice cooker</div><div class="ne">राइस कुकर</div>
+<div class="def"><b>한국어</b><span>밥솥 — 밥솥 입니다.</span>
+<b>English</b><span>밥솥 means rice cooker.</span>
+<b>नेपाली</b><span>밥솥 भनेको राइस कुकर हो।</span></div></div><div class="word"><span class="num">36</span> <b>냄비</b> <button onclick="speak('냄비')">🔊</button>
+<div class="en">pot</div><div class="ne">भाँडा</div>
+<div class="def"><b>한국어</b><span>냄비 — 냄비 입니다.</span>
+<b>English</b><span>냄비 means pot.</span>
+<b>नेपाली</b><span>냄비 भनेको भाँडा हो।</span></div></div><div class="word"><span class="num">37</span> <b>밥을 하다/짓다</b> <button onclick="speak('밥을 하다/짓다')">🔊</button>
+<div class="en">to cook rice</div><div class="ne">भात पकाउनु</div>
+<div class="def"><b>한국어</b><span>밥을 하다/짓다 — 밥을 하다/짓다 입니다.</span>
+<b>English</b><span>밥을 하다/짓다 means to cook rice.</span>
+<b>नेपाली</b><span>밥을 하다/짓다 भनेको भात पकाउनु हो।</span></div></div><div class="word"><span class="num">38</span> <b>음식을 만들다</b> <button onclick="speak('음식을 만들다')">🔊</button>
+<div class="en">to make food</div><div class="ne">खाना बनाउनु</div>
+<div class="def"><b>한국어</b><span>음식을 만들다 — 음식을 만들다 입니다.</span>
+<b>English</b><span>음식을 만들다 means to make food.</span>
+<b>नेपाली</b><span>음식을 만들다 भनेको खाना बनाउनु हो।</span></div></div><div class="word"><span class="num">39</span> <b>설거지를 하다</b> <button onclick="speak('설거지를 하다')">🔊</button>
+<div class="en">to wash the dishes</div><div class="ne">भाँडा माझ्नु</div>
+<div class="def"><b>한국어</b><span>설거지를 하다 — 설거지를 하다 입니다.</span>
+<b>English</b><span>설거지를 하다 means to wash the dishes.</span>
+<b>नेपाली</b><span>설거지를 하다 भनेको भाँडा माझ्नु हो।</span></div></div><div class="word"><span class="num">40</span> <b>전기밥솥</b> <button onclick="speak('전기밥솥')">🔊</button>
+<div class="en">electric rice cooker</div><div class="ne">विद्युतीय राइस कुकर</div>
+<div class="def"><b>한국어</b><span>전기밥솥 — 전기밥솥 입니다.</span>
+<b>English</b><span>전기밥솥 means electric rice cooker.</span>
+<b>नेपाली</b><span>전기밥솥 भनेको विद्युतीय राइस कुकर हो।</span></div></div><div class="word"><span class="num">41</span> <b>프라이팬</b> <button onclick="speak('프라이팬')">🔊</button>
+<div class="en">frying pan</div><div class="ne">फ्राइङ प्यान</div>
+<div class="def"><b>한국어</b><span>프라이팬 — 프라이팬 입니다.</span>
+<b>English</b><span>프라이팬 means frying pan.</span>
+<b>नेपाली</b><span>프라이팬 भनेको फ्राइङ प्यान हो।</span></div></div><div class="word"><span class="num">42</span> <b>세탁 세제</b> <button onclick="speak('세탁 세제')">🔊</button>
+<div class="en">laundry detergent</div><div class="ne">लुगा धुने डिटर्जेंट</div>
+<div class="def"><b>한국어</b><span>세탁 세제 — 세탁 세제 입니다.</span>
+<b>English</b><span>세탁 세제 means laundry detergent.</span>
+<b>नेपाली</b><span>세탁 세제 भनेको लुगा धुने डिटर्जेंट हो।</span></div></div><div class="word"><span class="num">43</span> <b>주방 세제</b> <button onclick="speak('주방 세제')">🔊</button>
+<div class="en">dish-soap</div><div class="ne">भाँडा धुने साबुन</div>
+<div class="def"><b>한국어</b><span>주방 세제 — 주방 세제 입니다.</span>
+<b>English</b><span>주방 세제 means dish-soap.</span>
+<b>नेपाली</b><span>주방 세제 भनेको भाँडा धुने साबुन हो।</span></div></div><div class="word"><span class="num">44</span> <b>바닥</b> <button onclick="speak('바닥')">🔊</button>
+<div class="en">floor</div><div class="ne">भुइँ</div>
+<div class="def"><b>한국어</b><span>바닥 — 바닥 입니다.</span>
+<b>English</b><span>바닥 means floor.</span>
+<b>नेपाली</b><span>바닥 भनेको भुइँ हो।</span></div></div><div class="word"><span class="num">45</span> <b>창문</b> <button onclick="speak('창문')">🔊</button>
+<div class="en">window</div><div class="ne">झ्याल</div>
+<div class="def"><b>한국어</b><span>창문 — 창문 입니다.</span>
+<b>English</b><span>창문 means window.</span>
+<b>नेपाली</b><span>창문 भनेको झ्याल हो।</span></div></div><div class="word"><span class="num">46</span> <b>갑자기</b> <button onclick="speak('갑자기')">🔊</button>
+<div class="en">suddenly</div><div class="ne">अचानक</div>
+<div class="def"><b>한국어</b><span>갑자기 — 네, 기숙사예요. 그런데 갑자기 왜 전화했어요?</span>
+<b>English</b><span>갑자기 means suddenly.</span>
+<b>नेपाली</b><span>갑자기 भनेको अचानक हो।</span></div></div><div class="word"><span class="num">47</span> <b>왜</b> <button onclick="speak('왜')">🔊</button>
+<div class="en">why</div><div class="ne">किन</div>
+<div class="def"><b>한국어</b><span>왜 — 네, 기숙사예요. 그런데 갑자기 왜 전화했어요?</span>
+<b>English</b><span>왜 means why.</span>
+<b>नेपाली</b><span>왜 भनेको किन हो।</span></div></div><div class="word"><span class="num">48</span> <b>도와주다</b> <button onclick="speak('도와주다')">🔊</button>
+<div class="en">to help</div><div class="ne">मद्दत गर्नु</div>
+<div class="def"><b>한국어</b><span>도와주다 — 도와주다 입니다.</span>
+<b>English</b><span>도와주다 means to help.</span>
+<b>नेपाली</b><span>도와주다 भनेको मद्दत गर्नु हो।</span></div></div><div class="word"><span class="num">49</span> <b>그러면</b> <button onclick="speak('그러면')">🔊</button>
+<div class="en">then</div><div class="ne">त्यसो भए</div>
+<div class="def"><b>한국어</b><span>그러면 — 그러면 입니다.</span>
+<b>English</b><span>그러면 means then.</span>
+<b>नेपाली</b><span>그러면 भनेको त्यसो भए हो।</span></div></div><div class="word"><span class="num">50</span> <b>천천히</b> <button onclick="speak('천천히')">🔊</button>
+<div class="en">slowly</div><div class="ne">बिस्तारै</div>
+<div class="def"><b>한국어</b><span>천천히 — 그래요? 제가 빨리 빨래를 걷을게요. 천천히 오세요.</span>
+<b>English</b><span>천천히 means slowly.</span>
+<b>नेपाली</b><span>천천히 भनेको बिस्तारै हो।</span></div></div></div></div><script>function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}</script><footer>HangulMate · Korean · English · नेपाली · EPS-TOPIK students ko lagi</footer></body></html>

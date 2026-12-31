@@ -1,0 +1,247 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>chapter 43 어휘 · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word>b{font-size:28px}.word .en{color:#475569}.word .ne{color:#9f1239;font-weight:700}
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.crumb{color:#64748b;margin:18px 0}.crumb a{color:#312e81;font-weight:700;text-decoration:none}
+.head{display:flex;gap:18px;align-items:center}.tileword{background:#e0f2fe;color:#0369a1;font-size:30px;font-weight:900;border-radius:20px;padding:22px}
+.head h1{font-size:42px;margin:0}.head p{color:#64748b;margin:4px 0}
+.searchwrap{display:flex;gap:14px;align-items:center}.searchwrap input{max-width:560px}
+.word{position:relative}.word .spk{position:absolute;top:18px;right:18px;background:#ede9fe;border:0;border-radius:12px;padding:10px 12px;cursor:pointer}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;line-height:1.65;align-items:start}
+.def b{font-size:13px}.def .ko{color:#0f172a}.def .en2{color:#475569}.def .ne2{color:#9f1239}
+.gear{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:#4c1d95;color:#fff;border:0;font-size:26px;cursor:pointer;z-index:20}
+dialog{border:0;border-radius:22px;padding:28px;max-width:420px;width:90%}dialog label{display:block;margin:12px 0;font-weight:700}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="wrap"><div class="crumb"><a href="aahuie.html">Aahuie</a> / <a href="aahuie-book.html">book 어휘</a> / chapter 43</div>
+<div class="head"><div class="tileword">단어</div><div><h1>chapter 43</h1><p>36 words · ⚙ for meaning and text size</p></div></div>
+
+<div class="searchwrap"><input class="search" id="q" placeholder="Search Korean, English or Nepali"><span id="found"></span></div>
+<div class="wordgrid"><div class="word"><button class="spk" onclick="speak('철근')">🔊</button>
+<span class="num">1</span> <b>철근</b>
+<div class="en">rebar</div><div class="ne">फलामे छड</div>
+<div class="def"><b>한국어</b><span class="ko">철근을 자릅니다.</span>
+<b>English</b><span class="en2">A steel bar that is put inside concrete and used as the framework when building a structure. Example: I cut the rebar.</span>
+<b>नेपाली</b><span class="ne2">철근: भवन वा संरचना निर्माण गर्दा कंक्रिटको बलियोपन बढाउन भित्र राखिने फलामे छड। उदाहरण: फलामे रड काट्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('배근하다')">🔊</button>
+<span class="num">2</span> <b>배근하다</b>
+<div class="en">to arrange rebar</div><div class="ne">फलामे छड मिलाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">배근하다</span>
+<b>English</b><span class="en2">To arrange rebar</span>
+<b>नेपाली</b><span class="ne2">배근하다: निर्माण कार्यमा कंक्रिट हाल्नुअघि संरचनाको नक्साअनुसार फलामे छडहरूलाई सही स्थानमा मिलाएर राख्ने काम।</span></div></div><div class="word"><button class="spk" onclick="speak('물')">🔊</button>
+<span class="num">3</span> <b>물</b>
+<div class="en">water</div><div class="ne">पानी</div>
+<div class="def"><b>한국어</b><span class="ko">강, 호수, 바다, 지하수 등에 있으며 순수한 것은 빛깔, 냄새, 맛이 없고 투명한 액체. 예: 물을 마십니다.</span>
+<b>English</b><span class="en2">A liquid that constitutes rivers, lakes, oceans, underground reservoirs, etc., a pure form of which is colorless, orderless, tasteless and transparent. Example: I drink water.</span>
+<b>नेपाली</b><span class="ne2">물 | पानी | नदी, ताल, महासागर, भूमिगत भण्डार आदि बनाउने तरल पदार्थ, जसको शुद्ध रूप रंगहीन, गन्धहीन, स्वादहीन र पारदर्शी हुन्छ। उदाहरण: पानी पिउँछु।</span></div></div><div class="word"><button class="spk" onclick="speak('모래')">🔊</button>
+<span class="num">4</span> <b>모래</b>
+<div class="en">sand</div><div class="ne">बालुवा</div>
+<div class="def"><b>한국어</b><span class="ko">자연의 힘으로 잘게 부스러진 돌의 알갱이. 예: 이 지역에서는 흙, 모래, 자갈의 채취가 엄격하게 금지되어 있다.</span>
+<b>English</b><span class="en2">Grains of rock that have been broken into tiny pieces by the force of nature.</span>
+<b>नेपाली</b><span class="ne2">모래: चट्टानहरू प्राकृतिक बलका कारण साना-साना टुक्रामा परिणत भएर बनेको मसिनो कण।</span></div></div><div class="word"><button class="spk" onclick="speak('결속선')">🔊</button>
+<span class="num">5</span> <b>결속선</b>
+<div class="en">binding wire</div><div class="ne">बाँध्ने तार</div>
+<div class="def"><b>한국어</b><span class="ko">결속선</span>
+<b>English</b><span class="en2">Binding wire</span>
+<b>नेपाली</b><span class="ne2">결속선: निर्माण कार्यमा फलामे छडहरूलाई एकआपसमा बलियोसँग बाँध्न प्रयोग गरिने पातलो फलामे तार।</span></div></div><div class="word"><button class="spk" onclick="speak('결속하다')">🔊</button>
+<span class="num">6</span> <b>결속하다</b>
+<div class="en">to bind/tie</div><div class="ne">बाँध्नु</div>
+<div class="def"><b>한국어</b><span class="ko">뜻이 같은 사람들끼리 하나로 뭉치다.</span>
+<b>English</b><span class="en2">For a group of like-minded people to band together.</span>
+<b>नेपाली</b><span class="ne2">결속하다: कुनै वस्तुहरूलाई एकआपसमा जोड्न वा बाँध्नु, वा समान विचारधारा भएका मानिसहरू एकताबद्ध हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('시멘트')">🔊</button>
+<span class="num">7</span> <b>시멘트</b>
+<div class="en">cement</div><div class="ne">सिमेन्ट</div>
+<div class="def"><b>한국어</b><span class="ko">시멘트를 섞습니다.</span>
+<b>English</b><span class="en2">A powder made by mixing limestone, mud, plaster, etc., used to attach objects in civil engineering, architecture, etc. Example: I mix cement.</span>
+<b>नेपाली</b><span class="ne2">시멘트: चुनढुङ्गा, माटो आदिलाई मिसाएर बनाइएको धुलो, जसलाई पानीसँग मिसाएर निर्माण कार्यमा जोड्ने पदार्थको रूपमा प्रयोग गरिन्छ। उदाहरण: सिमेन्ट मिसाउँछु।</span></div></div><div class="word"><button class="spk" onclick="speak('자갈')">🔊</button>
+<span class="num">8</span> <b>자갈</b>
+<div class="en">gravel</div><div class="ne">गिटी</div>
+<div class="def"><b>한국어</b><span class="ko">강이나 바다의 바닥에서 물에 닳아 둥글고 매끄러워진 작은 돌. 예: 가뭄이 심해 강이 말라 강바닥의 자갈이 드러났다.</span>
+<b>English</b><span class="en2">A small stone that is round and smooth as it has worn away on the floor of a river or the sea. </span>
+<b>नेपाली</b><span class="ne2">자갈: नदी वा समुद्रको पिँधमा घोटिएर गोलो र चिल्लो भएको सानो ढुङ्गा।</span></div></div><div class="word"><button class="spk" onclick="speak('결속 핸들')">🔊</button>
+<span class="num">9</span> <b>결속 핸들</b>
+<div class="en">rebar tying handle</div><div class="ne">छड बाँध्ने ह्यान्डल</div>
+<div class="def"><b>한국어</b><span class="ko">결속 핸들</span>
+<b>English</b><span class="en2">rebar tying handle</span>
+<b>नेपाली</b><span class="ne2">결속 핸들: फलामे छडहरूलाई बाँध्ने तारले छिटो र सजिलोसँग कस्न प्रयोग गरिने हाते औजार।</span></div></div><div class="word"><button class="spk" onclick="speak('콘크리트')">🔊</button>
+<span class="num">10</span> <b>콘크리트</b>
+<div class="en">concrete</div><div class="ne">कंक्रिट</div>
+<div class="def"><b>한국어</b><span class="ko">토목 공사나 건축의 재료로 쓰는, 시멘트에 모래와 자갈을 섞어 물에 반죽한 물질.</span>
+<b>English</b><span class="en2">Substance made by mixing cement, sand, and gravel and kneading the mixture with water, which is used in civil engineering projects or as construction material.</span>
+<b>नेपाली</b><span class="ne2">콘크리트: सिमेन्ट, बालुवा र गिटीलाई पानीसँग मिसाएर बनाइएको बलियो निर्माण सामग्री, जुन भवन वा सडक बनाउन प्रयोग गरिन्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('콘크리트 믹서 트럭')">🔊</button>
+<span class="num">11</span> <b>콘크리트 믹서 트럭</b>
+<div class="en">concrete mixer truck</div><div class="ne">कंक्रिट मिक्सर ट्रक</div>
+<div class="def"><b>한국어</b><span class="ko">콘크리트 믹서 트럭</span>
+<b>English</b><span class="en2">concrete mixer truck</span>
+<b>नेपाली</b><span class="ne2">콘크리트 믹서 트럭: निर्माण स्थलमा कंक्रिट ओसार्न र त्यसलाई जम्न नदिन निरन्तर घुमाइरहने विशेष प्रकारको ट्रक।</span></div></div><div class="word"><button class="spk" onclick="speak('타설하다')">🔊</button>
+<span class="num">12</span> <b>타설하다</b>
+<div class="en">to pour concrete</div><div class="ne">कंक्रिट खन्याउनु</div>
+<div class="def"><b>한국어</b><span class="ko">타설하다</span>
+<b>English</b><span class="en2">To pour concrete</span>
+<b>नेपाली</b><span class="ne2">타설하다: निर्माण कार्यमा तयार पारिएको कंक्रिटको मिश्रणलाई आवश्यक ठाउँ वा साँचोमा खन्याउने प्रक्रिया।</span></div></div><div class="word"><button class="spk" onclick="speak('필요하다')">🔊</button>
+<span class="num">13</span> <b>필요하다</b>
+<div class="en">to be necessary</div><div class="ne">आवश्यक हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">꼭 있어야 하다.</span>
+<b>English</b><span class="en2">Being necessary. </span>
+<b>नेपाली</b><span class="ne2">필요하다: कुनै काम वा उद्देश्य पूरा गर्नका लागि कुनै वस्तु वा व्यक्तिको अभाव हुनु वा त्यसको आवश्यकता पर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('완료하다')">🔊</button>
+<span class="num">14</span> <b>완료하다</b>
+<div class="en">to complete</div><div class="ne">पूरा गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">완료하다</span>
+<b>English</b><span class="en2">To finish something completely.</span>
+<b>नेपाली</b><span class="ne2">완료하다: कुनै काम वा प्रक्रियालाई सुरुदेखि अन्त्यसम्म पूर्ण रूपमा सम्पन्न गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('가져가다')">🔊</button>
+<span class="num">15</span> <b>가져가다</b>
+<div class="en">to take</div><div class="ne">लैजानु</div>
+<div class="def"><b>한국어</b><span class="ko">어떤 물건을 한 곳에서 다른 곳으로 옮겨 가다. 예: 나는 저축을 하려고 은행에 돈을 가져갔다.</span>
+<b>English</b><span class="en2">To move an object from one place to another place.</span>
+<b>नेपाली</b><span class="ne2">가져가다: कुनै वस्तुलाई आफूसँगै लिएर एक ठाउँबाट अर्को ठाउँमा सार्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('손전등')">🔊</button>
+<span class="num">16</span> <b>손전등</b>
+<div class="en">flashlight</div><div class="ne">टर्च</div>
+<div class="def"><b>한국어</b><span class="ko">가지고 다닐 수 있는 작은 전등.</span>
+<b>English</b><span class="en2">A small lamp that one can carry around.</span>
+<b>नेपाली</b><span class="ne2">손전등: हातमा बोकेर हिँड्न मिल्ने सानो बत्ती, जसले अँध्यारोमा उज्यालो दिन्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('움직이다')">🔊</button>
+<span class="num">17</span> <b>움직이다</b>
+<div class="en">to move</div><div class="ne">सर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">위치나 자세가 바뀌다. 또는 위치나 자세를 바꾸다. 예: 아이가 계속 움직여서 사진을 찍을 수가 없다.</span>
+<b>English</b><span class="en2">For a position or posture to change; to change a position or posture.</span>
+<b>नेपाली</b><span class="ne2">움직이다: कुनै वस्तु वा व्यक्तिको स्थान, स्थिति वा मुद्रामा परिवर्तन आउनु वा चलायमान हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('교차점')">🔊</button>
+<span class="num">18</span> <b>교차점</b>
+<div class="en">intersection</div><div class="ne">काटिने ठाउँ</div>
+<div class="def"><b>한국어</b><span class="ko">서로 마주치거나 엇갈리는 곳.</span>
+<b>English</b><span class="en2">The point where two or more things meet or cross one another.</span>
+<b>नेपाली</b><span class="ne2">교차점: दुई वा दुईभन्दा बढी बाटो, रेखा वा वस्तुहरू एकआपसमा काटिने वा भेटिने बिन्दु।</span></div></div><div class="word"><button class="spk" onclick="speak('꽉')">🔊</button>
+<span class="num">19</span> <b>꽉</b>
+<div class="en">tightly</div><div class="ne">कसिलो गरी</div>
+<div class="def"><b>한국어</b><span class="ko">힘껏 힘주는 모양. 예: 나는 달리기를 하기 전에 신발 끈을 꽉 조여 맸다.</span>
+<b>English</b><span class="en2">A word mimicking the manner of appying pressure very hard.</span>
+<b>नेपाली</b><span class="ne2">꽉: कुनै वस्तुलाई धेरै बल लगाएर वा कसिलो गरी समात्ने वा बाँध्ने अवस्था।</span></div></div><div class="word"><button class="spk" onclick="speak('부탁하다')">🔊</button>
+<span class="num">20</span> <b>부탁하다</b>
+<div class="en">to request</div><div class="ne">अनुरोध गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">어떤 일을 해 달라고 하거나 맡기다.</span>
+<b>English</b><span class="en2">To ask someone to do something or entrust someone with something.</span>
+<b>नेपाली</b><span class="ne2">부탁하다: कुनै काम गरिदिनका लागि अरूलाई अनुरोध गर्नु वा कुनै जिम्मेवारी सुम्पनु।</span></div></div><div class="word"><button class="spk" onclick="speak('복잡하다')">🔊</button>
+<span class="num">21</span> <b>복잡하다</b>
+<div class="en">to be messy/complicated</div><div class="ne">अव्यवस्थित/जटिल हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">일, 감정 등이 정리하기 어려울 만큼 여러 가지가 얽혀 있다. 예: 간단할 줄 알고 시작한 일이 복잡하게 틀어져 버렸다.</span>
+<b>English</b><span class="en2">Things, emotions, etc., being  too entangled to sort out.</span>
+<b>नेपाली</b><span class="ne2">복잡하다: कुराहरू, भावनाहरू वा परिस्थितिहरू धेरै जेलिएर वा अल्झिएर छुट्याउन गाह्रो हुने अवस्था।</span></div></div><div class="word"><button class="spk" onclick="speak('다녀오다')">🔊</button>
+<span class="num">22</span> <b>다녀오다</b>
+<div class="en">to go and come back</div><div class="ne">गएर फर्कनु</div>
+<div class="def"><b>한국어</b><span class="ko">어떤 곳에 갔다가 돌아오다. 예: 어머니는 은행에 다녀오겠다며 집을 비우셨다.</span>
+<b>English</b><span class="en2">To go to a certain place and then return from it.  </span>
+<b>नेपाली</b><span class="ne2">다녀오다: कुनै निश्चित ठाउँमा गएर आफ्नो काम सकेर पुनः फर्केर आउनु।</span></div></div><div class="word"><button class="spk" onclick="speak('충분히')">🔊</button>
+<span class="num">23</span> <b>충분히</b>
+<div class="en">sufficiently</div><div class="ne">पर्याप्त रूपमा</div>
+<div class="def"><b>한국어</b><span class="ko">모자라지 않고 넉넉하게. 예: 나는 어제 충분히 자지 못해서 하루 종일 졸음이 쏟아졌다.</span>
+<b>English</b><span class="en2">In an ample quantity, without shortage. </span>
+<b>नेपाली</b><span class="ne2">충분히: कुनै कुराको अभाव नहुने गरी पर्याप्त मात्रामा वा आवश्यक मात्राभन्दा बढी हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('건물을 짓다')">🔊</button>
+<span class="num">24</span> <b>건물을 짓다</b>
+<div class="en">to build a building</div><div class="ne">भवन बनाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">건물을 짓다</span>
+<b>English</b><span class="en2">to build a building</span>
+<b>नेपाली</b><span class="ne2">건물을 짓다: भवन निर्माण गर्नु; इँटा, सिमेन्ट, फलाम आदि प्रयोग गरेर नयाँ घर वा संरचना तयार पार्ने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('공사장')">🔊</button>
+<span class="num">25</span> <b>공사장</b>
+<div class="en">construction site</div><div class="ne">निर्माण स्थल</div>
+<div class="def"><b>한국어</b><span class="ko">공사를 하고 있는 장소. 예: 공사장에서는 한창 공사가 진행되고 있었다.</span>
+<b>English</b><span class="en2">A place where construction is carried out.</span>
+<b>नेपाली</b><span class="ne2">공사장: निर्माण स्थल; जहाँ भवन, सडक वा अन्य भौतिक संरचनाहरू बनाउने काम भइरहेको हुन्छ, त्यो ठाउँ।</span></div></div><div class="word"><button class="spk" onclick="speak('거푸집')">🔊</button>
+<span class="num">26</span> <b>거푸집</b>
+<div class="en">formwork</div><div class="ne">फर्मवर्क</div>
+<div class="def"><b>한국어</b><span class="ko">금속을 녹여 부어 일정한 물건의 모양대로 만들 수 있도록 속이 비어 있는 틀.</span>
+<b>English</b><span class="en2">A hollow container used to give an intended shape to molten metal.</span>
+<b>नेपाली</b><span class="ne2">거푸집: फर्मवर्क; ढलान गर्दा काँचो सिमेन्टलाई निश्चित आकार दिन प्रयोग गरिने काठ वा फलामको बाकस वा ढाँचा।</span></div></div><div class="word"><button class="spk" onclick="speak('거푸집을 설치하다')">🔊</button>
+<span class="num">27</span> <b>거푸집을 설치하다</b>
+<div class="en">to assemble formwork</div><div class="ne">फर्मवर्क जडान गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">거푸집을 설치하다</span>
+<b>English</b><span class="en2">to assemble formwork</span>
+<b>नेपाली</b><span class="ne2">거푸집을 설치하다: फर्मवर्क जडान गर्नु; ढलान गर्नका लागि आवश्यक पर्ने ढाँचा वा फर्मवर्कलाई सही स्थानमा मिलाएर राख्ने काम।</span></div></div><div class="word"><button class="spk" onclick="speak('플랫 타이')">🔊</button>
+<span class="num">28</span> <b>플랫 타이</b>
+<div class="en">flat tie</div><div class="ne">फ्ल्याट टाई</div>
+<div class="def"><b>한국어</b><span class="ko">플랫 타이</span>
+<b>English</b><span class="en2">flat tie</span>
+<b>नेपाली</b><span class="ne2">플랫 타이: फ्ल्याट टाई; फर्मवर्कका दुई भागहरूलाई निश्चित दूरीमा राख्न र ढलान गर्दा बाहिर नफुटोस् भन्नका लागि प्रयोग गरिने फलामको पाता।</span></div></div><div class="word"><button class="spk" onclick="speak('웨지 핀')">🔊</button>
+<span class="num">29</span> <b>웨지 핀</b>
+<div class="en">wedge pin</div><div class="ne">वेज पिन</div>
+<div class="def"><b>한국어</b><span class="ko">웨지 핀</span>
+<b>English</b><span class="en2">wedge pin</span>
+<b>नेपाली</b><span class="ne2">웨지 핀: वेज पिन; फर्मवर्क र फ्ल्याट टाईलाई एकआपसमा बलियोसँग जोड्न प्रयोग गरिने साना फलामका किला वा पिनहरू।</span></div></div><div class="word"><button class="spk" onclick="speak('체결하다')">🔊</button>
+<span class="num">30</span> <b>체결하다</b>
+<div class="en">to bind/fasten</div><div class="ne">बाँध्नु/कस्नु</div>
+<div class="def"><b>한국어</b><span class="ko">계약이나 조약 등을 맺다.</span>
+<b>English</b><span class="en2">To settle a contract, treaty, etc.</span>
+<b>नेपाली</b><span class="ne2">체결하다: बाँध्नु/कस्नु; कुनै पनि वस्तु वा संरचनाका भागहरूलाई एकआपसमा बलियोसँग जोड्ने वा कस्ने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('하중을 받다')">🔊</button>
+<span class="num">31</span> <b>하중을 받다</b>
+<div class="en">to get under pressure</div><div class="ne">चाप पर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">하중을 받다</span>
+<b>English</b><span class="en2">to get under pressure</span>
+<b>नेपाली</b><span class="ne2">하중을 받다: चाप पर्नु; कुनै संरचना वा वस्तुमाथि माथिबाट थपिएको तौल वा दबाब सहन गर्ने अवस्था।</span></div></div><div class="word"><button class="spk" onclick="speak('기둥')">🔊</button>
+<span class="num">32</span> <b>기둥</b>
+<div class="en">column</div><div class="ne">खम्बा</div>
+<div class="def"><b>한국어</b><span class="ko">건축물에서 천장이나 지붕처럼 윗부분에 올리는 구조물을 떠받치는 긴 구조물. 예: 기둥이 무너지면서 건물 천장이 내려앉았다.</span>
+<b>English</b><span class="en2">In a building, a tall, elongated structure that supports the upper parts such as a ceiling or roof.  </span>
+<b>नेपाली</b><span class="ne2">기둥: खम्बा; भवनको छत वा माथिल्लो भागको तौललाई जमिनसम्म पुर्‍याउन उभ्याइएको ठाडो संरचना।</span></div></div><div class="word"><button class="spk" onclick="speak('사라지다')">🔊</button>
+<span class="num">33</span> <b>사라지다</b>
+<div class="en">to disappear</div><div class="ne">हराउनु</div>
+<div class="def"><b>한국어</b><span class="ko">어떤 현상이나 물체의 자취 등이 없어지다. 예: 서랍 위에 올려놓았던 돈이 눈앞에서 감쪽같이 사라졌다.</span>
+<b>English</b><span class="en2">For a certain phenomenon, the trace of something, etc., to be gone. </span>
+<b>नेपाली</b><span class="ne2">사라지다: हराउनु; कुनै वस्तु, व्यक्ति वा घटनाको अस्तित्व वा चिन्ह पूर्ण रूपमा मेटिनु वा देखिन छोड्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('철거하다')">🔊</button>
+<span class="num">34</span> <b>철거하다</b>
+<div class="en">to remove</div><div class="ne">हटाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">건물이나 시설을 무너뜨려서 없애거나 걷어치우다.</span>
+<b>English</b><span class="en2">To remove or clear away a building or facility by knocking it down.</span>
+<b>नेपाली</b><span class="ne2">철거하다: हटाउनु; पुरानो वा असुरक्षित भवन वा संरचनालाई भत्काएर पूर्ण रूपमा हटाउने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('마주')">🔊</button>
+<span class="num">35</span> <b>마주</b>
+<div class="en">face to face</div><div class="ne">आमनेसामने</div>
+<div class="def"><b>한국어</b><span class="ko">서로 정면으로 대하여. 예: 둘은 얼굴을 마주 보며 활짝 웃었다.</span>
+<b>English</b><span class="en2">In the manner of facing each other. 
+</span>
+<b>नेपाली</b><span class="ne2">마주: आमनेसामने; दुई व्यक्ति वा वस्तुहरू एकअर्काको मुख फर्काएर वा अगाडि-पछाडि रहेर बस्ने अवस्था।</span></div></div><div class="word"><button class="spk" onclick="speak('양')">🔊</button>
+<span class="num">36</span> <b>양</b>
+<div class="en">bi-</div><div class="ne">दुई-</div>
+<div class="def"><b>한국어</b><span class="ko">털과 고기를 얻기 위해 기르는, 온몸에 흰 털이 많이 나 있는 순한 동물. 예: 큰 병이라도 걸린 양 앓는 소리를 내고 있다.</span>
+<b>English</b><span class="en2">A meek animal with white hair all over its body, which is usually raised for getting wool and meat.</span>
+<b>नेपाली</b><span class="ne2">양 | परिमाण | बाक्लो र सेतो रौं भएको जनावर, जसलाई प्रायः ऊन र मासुका लागि पालिन्छ।</span></div></div></div></div>
+<button class="gear" onclick="document.getElementById('set').showModal()">⚙</button>
+<dialog id="set"><h3>Settings · सेटिङ</h3>
+<label><input type="checkbox" checked onchange="toggle('.ne',this.checked)"> Show meaning</label>
+<label><input type="checkbox" checked onchange="toggle('.en',this.checked)"> Show English</label>
+<label><input type="checkbox" checked onchange="toggle('.def',this.checked)"> Show details</label>
+<p>Text size <button onclick="ts(-10)">A−</button> <span id="tsp">100%</span> <button onclick="ts(10)">A+</button></p>
+<p>가나다 abc कखग</p><button onclick="location.reload()">Reset</button>
+<button onclick="document.getElementById('set').close()">Close</button></dialog>
+<script>
+function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}
+function toggle(sel,show){document.querySelectorAll(sel).forEach(e=>e.style.display=show?'':'none');}
+let size=100;function ts(d){size+=d;document.getElementById('tsp').textContent=size+'%';document.querySelector('.wordgrid').style.fontSize=size+'%';}
+document.getElementById('q').addEventListener('input',e=>{let n=0;document.querySelectorAll('.word').forEach(r=>{const ok=r.textContent.toLowerCase().includes(e.target.value.toLowerCase());r.style.display=ok?'block':'none';if(ok)n++;});document.getElementById('found').textContent=e.target.value?n+' found':'';});
+</script><footer>HangulMate · Korean · English · नेपाली</footer></body></html>

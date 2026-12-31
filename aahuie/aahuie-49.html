@@ -1,0 +1,223 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>chapter 49 어휘 · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word>b{font-size:28px}.word .en{color:#475569}.word .ne{color:#9f1239;font-weight:700}
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.crumb{color:#64748b;margin:18px 0}.crumb a{color:#312e81;font-weight:700;text-decoration:none}
+.head{display:flex;gap:18px;align-items:center}.tileword{background:#e0f2fe;color:#0369a1;font-size:30px;font-weight:900;border-radius:20px;padding:22px}
+.head h1{font-size:42px;margin:0}.head p{color:#64748b;margin:4px 0}
+.searchwrap{display:flex;gap:14px;align-items:center}.searchwrap input{max-width:560px}
+.word{position:relative}.word .spk{position:absolute;top:18px;right:18px;background:#ede9fe;border:0;border-radius:12px;padding:10px 12px;cursor:pointer}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;line-height:1.65;align-items:start}
+.def b{font-size:13px}.def .ko{color:#0f172a}.def .en2{color:#475569}.def .ne2{color:#9f1239}
+.gear{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:#4c1d95;color:#fff;border:0;font-size:26px;cursor:pointer;z-index:20}
+dialog{border:0;border-radius:22px;padding:28px;max-width:420px;width:90%}dialog label{display:block;margin:12px 0;font-weight:700}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="wrap"><div class="crumb"><a href="aahuie.html">Aahuie</a> / <a href="aahuie-book.html">book 어휘</a> / chapter 49</div>
+<div class="head"><div class="tileword">단어</div><div><h1>chapter 49</h1><p>31 words · ⚙ for meaning and text size</p></div></div>
+
+<div class="searchwrap"><input class="search" id="q" placeholder="Search Korean, English or Nepali"><span id="found"></span></div>
+<div class="wordgrid"><div class="word"><button class="spk" onclick="speak('갱구')">🔊</button>
+<span class="num">1</span> <b>갱구</b>
+<div class="en">tunnel entrance</div><div class="ne">सुरुङको प्रवेशद्वार</div>
+<div class="def"><b>한국어</b><span class="ko">갱구</span>
+<b>English</b><span class="en2">Tunnel entrance</span>
+<b>नेपाली</b><span class="ne2">갱구 : सुरुङको प्रवेशद्वार - सुरुङभित्र छिर्ने वा बाहिर निस्कने मुख्य प्रवेशद्वार।</span></div></div><div class="word"><button class="spk" onclick="speak('선탄장')">🔊</button>
+<span class="num">2</span> <b>선탄장</b>
+<div class="en">coal washery</div><div class="ne">कोइला धुने ठाउँ</div>
+<div class="def"><b>한국어</b><span class="ko">선탄장</span>
+<b>English</b><span class="en2">Coal washery</span>
+<b>नेपाली</b><span class="ne2">선탄장 : कोइला धुने ठाउँ - उत्खनन गरिएको कोइलालाई सफा गर्ने र छुट्याउने ठाउँ।</span></div></div><div class="word"><button class="spk" onclick="speak('갱도')">🔊</button>
+<span class="num">3</span> <b>갱도</b>
+<div class="en">tunnel</div><div class="ne">सुरुङ</div>
+<div class="def"><b>한국어</b><span class="ko">갱 안에서 광석을 나르거나 사람이 드나들도록 만들어 놓은 길.</span>
+<b>English</b><span class="en2">A path in a pit to transport mined minerals and for people to come and go.</span>
+<b>नेपाली</b><span class="ne2">갱도 : सुरुङ - खानीभित्र खनिज पदार्थ ओसार्न र मानिसहरू आवतजावत गर्न बनाइएको बाटो।</span></div></div><div class="word"><button class="spk" onclick="speak('사갱')">🔊</button>
+<span class="num">4</span> <b>사갱</b>
+<div class="en">shaft</div><div class="ne">छड्के सुरुङ</div>
+<div class="def"><b>한국어</b><span class="ko">사갱</span>
+<b>English</b><span class="en2">shaft</span>
+<b>नेपाली</b><span class="ne2">사갱 : छड्के सुरुङ - खानीभित्र सामान र मानिस ढुवानीका लागि छड्के वा ढल्केको रूपमा बनाइएको सुरुङ।</span></div></div><div class="word"><button class="spk" onclick="speak('수평갱')">🔊</button>
+<span class="num">5</span> <b>수평갱</b>
+<div class="en">horizontal shaft</div><div class="ne">तेर्सो सुरुङ</div>
+<div class="def"><b>한국어</b><span class="ko">수평갱</span>
+<b>English</b><span class="en2">Horizontal shaft</span>
+<b>नेपाली</b><span class="ne2">수평갱 : तेर्सो सुरुङ - खानीभित्र सीधा तेर्सो दिशामा खनिएको सुरुङ।</span></div></div><div class="word"><button class="spk" onclick="speak('수갱')">🔊</button>
+<span class="num">6</span> <b>수갱</b>
+<div class="en">drainage shaft</div><div class="ne">ठाडो सुरुङ</div>
+<div class="def"><b>한국어</b><span class="ko">수갱</span>
+<b>English</b><span class="en2">Drainage shaft</span>
+<b>नेपाली</b><span class="ne2">수갱 : ठाडो सुरुङ - खानीभित्र जमिनको सतहबाट सिधै तल जाने ठाडो सुरुङ।</span></div></div><div class="word"><button class="spk" onclick="speak('막장/채광장')">🔊</button>
+<span class="num">7</span> <b>막장/채광장</b>
+<div class="en">mine/mining site</div><div class="ne">खानी/खनन स्थल</div>
+<div class="def"><b>한국어</b><span class="ko">막장/채광장</span>
+<b>English</b><span class="en2">막장/채광장 means mine/mining site.</span>
+<b>नेपाली</b><span class="ne2">막장/채광장 : खानी/खनन स्थल - खानीभित्र वास्तविक रूपमा खनिज पदार्थ निकाल्ने वा खन्ने काम भइरहेको अन्तिम ठाउँ।</span></div></div><div class="word"><button class="spk" onclick="speak('티플링실')">🔊</button>
+<span class="num">8</span> <b>티플링실</b>
+<div class="en">tippling room</div><div class="ne">टिप्लिङ कोठा</div>
+<div class="def"><b>한국어</b><span class="ko">티플링실</span>
+<b>English</b><span class="en2">Tippling room</span>
+<b>नेपाली</b><span class="ne2">티플링실 : टिप्लिङ कोठा - खानीको गाडीबाट सामग्री वा कोइला पल्टाएर खसाल्ने वा खाली गर्ने कोठा।</span></div></div><div class="word"><button class="spk" onclick="speak('인차')">🔊</button>
+<span class="num">9</span> <b>인차</b>
+<div class="en">mantrip</div><div class="ne">कामदार बोक्ने गाडी</div>
+<div class="def"><b>한국어</b><span class="ko">개인의 능력이나 특성의 차이.</span>
+<b>English</b><span class="en2">The difference among individuals in ability and characteristics.</span>
+<b>नेपाली</b><span class="ne2">인차 : कामदार बोक्ने गाडी - खानीभित्र कामदारहरूलाई ओसार्नका लागि प्रयोग गरिने विशेष रेल वा गाडी।</span></div></div><div class="word"><button class="spk" onclick="speak('광부')">🔊</button>
+<span class="num">10</span> <b>광부</b>
+<div class="en">miner</div><div class="ne">खानी मजदुर</div>
+<div class="def"><b>한국어</b><span class="ko">광산에서 광물을 캐는 일을 직업으로 하는 사람. 예: 아버지는 평생을 탄광에서 광부로 일하셨다.</span>
+<b>English</b><span class="en2">A person whose job it is to dig minerals in mines.</span>
+<b>नेपाली</b><span class="ne2">광부 : खानी मजदुर - खानीभित्र गएर खनिज पदार्थहरू खन्ने वा निकाल्ने काम गर्ने व्यक्ति।</span></div></div><div class="word"><button class="spk" onclick="speak('권양기')">🔊</button>
+<span class="num">11</span> <b>권양기</b>
+<div class="en">winch</div><div class="ne">तान्ने मेसिन</div>
+<div class="def"><b>한국어</b><span class="ko">권양기</span>
+<b>English</b><span class="en2">winch</span>
+<b>नेपाली</b><span class="ne2">권양기 : तान्ने मेसिन - खानीभित्र भारी सामान, गाडी वा मानिसहरूलाई माथि तान्न वा तल झार्न प्रयोग गरिने विन्च वा मेसिन।</span></div></div><div class="word"><button class="spk" onclick="speak('광차')">🔊</button>
+<span class="num">12</span> <b>광차</b>
+<div class="en">mine cart</div><div class="ne">खानी गाडी</div>
+<div class="def"><b>한국어</b><span class="ko">광차</span>
+<b>English</b><span class="en2">Mine cart</span>
+<b>नेपाली</b><span class="ne2">광차 : खानी गाडी - खानीभित्र खनिएका खनिज पदार्थ वा कोइला बोक्न प्रयोग गरिने सानो रेल वा गाडी।</span></div></div><div class="word"><button class="spk" onclick="speak('일손')">🔊</button>
+<span class="num">13</span> <b>일손</b>
+<div class="en">worker</div><div class="ne">कामदार</div>
+<div class="def"><b>한국어</b><span class="ko">일을 하고 있는 손. 또는 손으로 하는 일. 예: 농촌에서는 모내기를 할 때면 일손이 바빠진다.</span>
+<b>English</b><span class="en2">A hand which is doing something; work done by hand</span>
+<b>नेपाली</b><span class="ne2">일손 : कामदार - कुनै काम गरिरहेको हात वा मानिस; हातले गर्ने काम वा काम गर्ने मानिसहरूको जनशक्ति।</span></div></div><div class="word"><button class="spk" onclick="speak('탄광')">🔊</button>
+<span class="num">14</span> <b>탄광</b>
+<div class="en">coal mining</div><div class="ne">कोइला खानी</div>
+<div class="def"><b>한국어</b><span class="ko">석탄을 캐내는 광산.</span>
+<b>English</b><span class="en2">A mine where coal is dug up.</span>
+<b>नेपाली</b><span class="ne2">탄광 : कोइला खानी - जमिनमुनिबाट कोइला खनेर निकालिने ठाउँ।</span></div></div><div class="word"><button class="spk" onclick="speak('석탄')">🔊</button>
+<span class="num">15</span> <b>석탄</b>
+<div class="en">coal</div><div class="ne">कोइला</div>
+<div class="def"><b>한국어</b><span class="ko">김 씨는 광산에서 석탄을 캐는 일을 한다.</span>
+<b>English</b><span class="en2">An inflammable black rock used as fuel or chemical engineering materials.</span>
+<b>नेपाली</b><span class="ne2">석탄 : कोइला - इन्धन वा रासायनिक सामग्रीको रूपमा प्रयोग हुने ज्वलनशील कालो रङको चट्टान।</span></div></div><div class="word"><button class="spk" onclick="speak('석회석')">🔊</button>
+<span class="num">16</span> <b>석회석</b>
+<div class="en">limestone</div><div class="ne">चुनढुङ्गा</div>
+<div class="def"><b>한국어</b><span class="ko">석회석</span>
+<b>English</b><span class="en2">Limestone</span>
+<b>नेपाली</b><span class="ne2">석회석 : चुनढुङ्गा - सिमेन्ट तथा अन्य सामग्री बनाउन प्रयोग हुने एक प्रकारको प्राकृतिक सेतो वा खरानी रङको चट्टान।</span></div></div><div class="word"><button class="spk" onclick="speak('바위에 구멍을 뚫다')">🔊</button>
+<span class="num">17</span> <b>바위에 구멍을 뚫다</b>
+<div class="en">to drill a hole in the rock</div><div class="ne">चट्टानमा प्वाल पार्नु</div>
+<div class="def"><b>한국어</b><span class="ko">바위에 구멍을 뚫다</span>
+<b>English</b><span class="en2">to drill a hole in the rock</span>
+<b>नेपाली</b><span class="ne2">바위에 구멍을 뚫다 : चट्टानमा प्वाल पार्नु - खानी वा निर्माण कार्यका लागि चट्टानमा ड्रिल गरेर प्वाल पार्ने काम।</span></div></div><div class="word"><button class="spk" onclick="speak('폭약을 설치하다')">🔊</button>
+<span class="num">18</span> <b>폭약을 설치하다</b>
+<div class="en">to install explosives</div><div class="ne">विस्फोटक पदार्थ राख्नु</div>
+<div class="def"><b>한국어</b><span class="ko">폭약을 설치하다</span>
+<b>English</b><span class="en2">to install explosives</span>
+<b>नेपाली</b><span class="ne2">폭약을 설치하다 : विस्फोटक पदार्थ राख्नु - चट्टान फुटाउनका लागि सुरुङ वा प्वालभित्र विस्फोटक पदार्थहरू जडान गर्ने काम।</span></div></div><div class="word"><button class="spk" onclick="speak('발파하다/폭파하다')">🔊</button>
+<span class="num">19</span> <b>발파하다/폭파하다</b>
+<div class="en">to blast</div><div class="ne">विस्फोट गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">발파하다/폭파하다</span>
+<b>English</b><span class="en2">발파하다/폭파하다 means to blast.</span>
+<b>नेपाली</b><span class="ne2">발파하다/폭파하다 : विस्फोट गर्नु - विस्फोटक पदार्थ बालेर वा पड्काएर ठूला चट्टानहरूलाई टुक्रा पार्ने काम।</span></div></div><div class="word"><button class="spk" onclick="speak('버럭을 골라내다')">🔊</button>
+<span class="num">20</span> <b>버럭을 골라내다</b>
+<div class="en">to pick out impurities</div><div class="ne">फोहोर छान्नु</div>
+<div class="def"><b>한국어</b><span class="ko">버럭을 골라내다</span>
+<b>English</b><span class="en2">버럭을 골라내다 means to pick out impurities.</span>
+<b>नेपाली</b><span class="ne2">버럭을 골라내다 : फोहोर छान्नु - कोइला वा खनिज पदार्थबाट काम नलाग्ने ढुङ्गा र अशुद्ध वस्तुहरू छुट्ट्याउने काम।</span></div></div><div class="word"><button class="spk" onclick="speak('지주를 세우다')">🔊</button>
+<span class="num">21</span> <b>지주를 세우다</b>
+<div class="en">to set up supports</div><div class="ne">टेवा खडा गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">지주를 세우다</span>
+<b>English</b><span class="en2">to set up supports</span>
+<b>नेपाली</b><span class="ne2">지주를 세우다 : टेवा खडा गर्नु - सुरुङ भत्कन नदिनका लागि काठ वा फलामका खम्बा वा सहाराहरू राख्ने काम।</span></div></div><div class="word"><button class="spk" onclick="speak('레일을 깔다')">🔊</button>
+<span class="num">22</span> <b>레일을 깔다</b>
+<div class="en">to lay rails</div><div class="ne">रेल बिछ्याउनु</div>
+<div class="def"><b>한국어</b><span class="ko">레일을 깔다</span>
+<b>English</b><span class="en2">to lay rails</span>
+<b>नेपाली</b><span class="ne2">레일을 깔다 : रेल बिछ्याउनु - खानीभित्र गाडी वा ट्रली गुड्नका लागि फलामका लिक वा रेलहरू जोडेर राख्ने काम।</span></div></div><div class="word"><button class="spk" onclick="speak('석탄을 부수다/깨다')">🔊</button>
+<span class="num">23</span> <b>석탄을 부수다/깨다</b>
+<div class="en">to break up coal</div><div class="ne">कोइला फुटाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">작은 규모로 물건을 펼쳐 놓고 파는 집.</span>
+<b>English</b><span class="en2">A place where products are displayed and sold on a small scale.</span>
+<b>नेपाली</b><span class="ne2">석탄을 부수다/깨다 : कोइला फुटाउनु - उत्पादनहरू सानो स्तरमा प्रदर्शन गरिने र बिक्री गरिने ठाउँ। पनि भनिन्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('석탄을 퍼 올리다')">🔊</button>
+<span class="num">24</span> <b>석탄을 퍼 올리다</b>
+<div class="en">to scoop up coal</div><div class="ne">कोइला उघाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">석탄을 퍼 올리다</span>
+<b>English</b><span class="en2">to scoop up coal</span>
+<b>नेपाली</b><span class="ne2">석탄을 퍼 올리다: कोइला उघाउनु - कोइलालाई बेल्चा वा यस्तै अन्य साधनले उठाएर बाहिर निकाल्नु वा सार्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('착암기')">🔊</button>
+<span class="num">25</span> <b>착암기</b>
+<div class="en">rock drill</div><div class="ne">चट्टान छेड्ने मेसिन</div>
+<div class="def"><b>한국어</b><span class="ko">착암기</span>
+<b>English</b><span class="en2">rock drill</span>
+<b>नेपाली</b><span class="ne2">착암기: चट्टान छेड्ने मेसिन - सुरुङ खन्ने वा खानीमा चट्टान तथा ढुङ्गाहरू फुटाउन वा प्वाल पार्न प्रयोग गरिने शक्तिशाली यन्त्र।</span></div></div><div class="word"><button class="spk" onclick="speak('함마(해머)')">🔊</button>
+<span class="num">26</span> <b>함마(해머)</b>
+<div class="en">sledgehammer</div><div class="ne">ठूलो हथौडा</div>
+<div class="def"><b>한국어</b><span class="ko">함마(해머)</span>
+<b>English</b><span class="en2">함마(해머) means sledgehammer.</span>
+<b>नेपाली</b><span class="ne2">함마(해머): ठूलो हथौडा - ठूला किलाहरू ठोक्न वा कडा वस्तुहरू फुटाउन प्रयोग गरिने निकै भारी र ठूलो आकारको हतौडा।</span></div></div><div class="word"><button class="spk" onclick="speak('컨베이어')">🔊</button>
+<span class="num">27</span> <b>컨베이어</b>
+<div class="en">conveyor belt</div><div class="ne">कन्भेयर बेल्ट</div>
+<div class="def"><b>한국어</b><span class="ko">컨베이어</span>
+<b>English</b><span class="en2">Conveyor belt</span>
+<b>नेपाली</b><span class="ne2">컨베이어: कन्भेयर बेल्ट - उद्योग वा खानीहरूमा सामान, कोइला वा सामग्रीहरूलाई एक ठाउँबाट अर्को ठाउँमा निरन्तर ओसार्न प्रयोग गरिने घुम्ने फिता वा मेसिन।</span></div></div><div class="word"><button class="spk" onclick="speak('스크레이퍼')">🔊</button>
+<span class="num">28</span> <b>스크레이퍼</b>
+<div class="en">scraper</div><div class="ne">स्क्रेपर</div>
+<div class="def"><b>한국어</b><span class="ko">스크레이퍼</span>
+<b>English</b><span class="en2">Scraper</span>
+<b>नेपाली</b><span class="ne2">스크레이퍼: स्क्रेपर - सतहमा टाँसिएका वस्तुहरू वा माटो, कोइला आदि कन्याएर वा ताछेर हटाउन वा जम्मा गर्न प्रयोग गरिने औजार वा मेसिन।</span></div></div><div class="word"><button class="spk" onclick="speak('덩어리')">🔊</button>
+<span class="num">29</span> <b>덩어리</b>
+<div class="en">lump</div><div class="ne">डल्लो</div>
+<div class="def"><b>한국어</b><span class="ko">달걀 물을 잘 저어야 계란말이에 덩어리가 생기지 않고 부드럽다.</span>
+<b>English</b><span class="en2">A thing that is made up of a mass of matter or a number of items. A unit of counting something that is made up of a mass of matter or a number of items.</span>
+<b>नेपाली</b><span class="ne2">덩어리: डल्लो - कुनै ठोस वस्तु वा पदार्थको एकत्रित भएर बनेको पिण्ड, अथवा त्यस्ता थुप्रै वस्तुहरूको समूहलाई गणना गर्ने इकाइ।</span></div></div><div class="word"><button class="spk" onclick="speak('채탄')">🔊</button>
+<span class="num">30</span> <b>채탄</b>
+<div class="en">coal mining</div><div class="ne">कोइला खनन</div>
+<div class="def"><b>한국어</b><span class="ko">채탄</span>
+<b>English</b><span class="en2">Coal mining</span>
+<b>नेपाली</b><span class="ne2">채탄: कोइला खनन - जमिनमुनि वा खानीबाट कोइला निकालेर बाहिर ल्याउने कार्य वा प्रक्रिया।</span></div></div><div class="word"><button class="spk" onclick="speak('간격')">🔊</button>
+<span class="num">31</span> <b>간격</b>
+<div class="en">space, interval</div><div class="ne">अन्तराल</div>
+<div class="def"><b>한국어</b><span class="ko">거리나 시간이 벌어진 정도. 예: 스쿨버스는 10분 간격으로 학교 앞 정류장을 지난다.</span>
+<b>English</b><span class="en2">The distance between two spatial points, or the temporal distance between two points in time.
+
+</span>
+<b>नेपाली</b><span class="ne2">간격: अन्तराल - दुईवटा स्थानहरूबीचको भौतिक दूरी, वा दुईवटा समयबिचको अन्तराल वा समयको दूरी।</span></div></div></div></div>
+<button class="gear" onclick="document.getElementById('set').showModal()">⚙</button>
+<dialog id="set"><h3>Settings · सेटिङ</h3>
+<label><input type="checkbox" checked onchange="toggle('.ne',this.checked)"> Show meaning</label>
+<label><input type="checkbox" checked onchange="toggle('.en',this.checked)"> Show English</label>
+<label><input type="checkbox" checked onchange="toggle('.def',this.checked)"> Show details</label>
+<p>Text size <button onclick="ts(-10)">A−</button> <span id="tsp">100%</span> <button onclick="ts(10)">A+</button></p>
+<p>가나다 abc कखग</p><button onclick="location.reload()">Reset</button>
+<button onclick="document.getElementById('set').close()">Close</button></dialog>
+<script>
+function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}
+function toggle(sel,show){document.querySelectorAll(sel).forEach(e=>e.style.display=show?'':'none');}
+let size=100;function ts(d){size+=d;document.getElementById('tsp').textContent=size+'%';document.querySelector('.wordgrid').style.fontSize=size+'%';}
+document.getElementById('q').addEventListener('input',e=>{let n=0;document.querySelectorAll('.word').forEach(r=>{const ok=r.textContent.toLowerCase().includes(e.target.value.toLowerCase());r.style.display=ok?'block':'none';if(ok)n++;});document.getElementById('found').textContent=e.target.value?n+' found':'';});
+</script><footer>HangulMate · Korean · English · नेपाली</footer></body></html>

@@ -1,0 +1,212 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>chapter 30 어휘 · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word>b{font-size:28px}.word .en{color:#475569}.word .ne{color:#9f1239;font-weight:700}
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.crumb{color:#64748b;margin:18px 0}.crumb a{color:#312e81;font-weight:700;text-decoration:none}
+.head{display:flex;gap:18px;align-items:center}.tileword{background:#e0f2fe;color:#0369a1;font-size:30px;font-weight:900;border-radius:20px;padding:22px}
+.head h1{font-size:42px;margin:0}.head p{color:#64748b;margin:4px 0}
+.searchwrap{display:flex;gap:14px;align-items:center}.searchwrap input{max-width:560px}
+.word{position:relative}.word .spk{position:absolute;top:18px;right:18px;background:#ede9fe;border:0;border-radius:12px;padding:10px 12px;cursor:pointer}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;line-height:1.65;align-items:start}
+.def b{font-size:13px}.def .ko{color:#0f172a}.def .en2{color:#475569}.def .ne2{color:#9f1239}
+.gear{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:#4c1d95;color:#fff;border:0;font-size:26px;cursor:pointer;z-index:20}
+dialog{border:0;border-radius:22px;padding:28px;max-width:420px;width:90%}dialog label{display:block;margin:12px 0;font-weight:700}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="wrap"><div class="crumb"><a href="aahuie.html">Aahuie</a> / <a href="aahuie-book.html">book 어휘</a> / chapter 30</div>
+<div class="head"><div class="tileword">단어</div><div><h1>chapter 30</h1><p>29 words · ⚙ for meaning and text size</p></div></div>
+
+<div class="searchwrap"><input class="search" id="q" placeholder="Search Korean, English or Nepali"><span id="found"></span></div>
+<div class="wordgrid"><div class="word"><button class="spk" onclick="speak('경기장')">🔊</button>
+<span class="num">1</span> <b>경기장</b>
+<div class="en">stadium</div><div class="ne">रङ्गशाला</div>
+<div class="def"><b>한국어</b><span class="ko">깃발을 든 선수들이 손을 흔들며 경기장에 입장하였다.</span>
+<b>English</b><span class="en2">A place with sports games facilities and audience seats.</span>
+<b>नेपाली</b><span class="ne2">경기장: रङ्गशाला - खेलकुद प्रतियोगिता सञ्चालन गर्न र दर्शकहरूका लागि बस्ने स्थानसहितको व्यवस्थित खुला वा बन्द क्षेत्र हो।</span></div></div><div class="word"><button class="spk" onclick="speak('관람하다')">🔊</button>
+<span class="num">2</span> <b>관람하다</b>
+<div class="en">to watch</div><div class="ne">हेर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">공연, 전시, 운동 경기 등을 보다.</span>
+<b>English</b><span class="en2">To watch performances, exhibitions, sports events, etc.</span>
+<b>नेपाली</b><span class="ne2">관람하다: नाटक, प्रदर्शन, खेलकुद प्रतियोगिता जस्ता विभिन्न मनोरञ्जनात्मक कार्यक्रमहरू हेर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('관중')">🔊</button>
+<span class="num">3</span> <b>관중</b>
+<div class="en">spectator</div><div class="ne">दर्शक</div>
+<div class="def"><b>한국어</b><span class="ko">운동 경기나 공연을 구경하기 위하여 모인 사람들. 예: 배우들이 인사를 하자 관중들은 열렬히 박수를 쳤다.</span>
+<b>English</b><span class="en2">People gathered to watch performances or sports games.</span>
+<b>नेपाली</b><span class="ne2">관중: दर्शक - कुनै साङ्गीतिक कार्यक्रम, नाटक वा खेलकुद प्रतियोगिता अवलोकन गर्न भेला भएका मानिसहरूको समूह हो।</span></div></div><div class="word"><button class="spk" onclick="speak('관중석')">🔊</button>
+<span class="num">4</span> <b>관중석</b>
+<div class="en">spectator seat</div><div class="ne">दर्शक सिट</div>
+<div class="def"><b>한국어</b><span class="ko">관중석</span>
+<b>English</b><span class="en2">spectator seat</span>
+<b>नेपाली</b><span class="ne2">관중석: दर्शक दीर्घा - रङ्गशाला वा सभाहलमा खेल वा कार्यक्रम हेर्न आउने दर्शकहरूका लागि निर्धारण गरिएको बस्ने ठाउँ वा सिट हो।</span></div></div><div class="word"><button class="spk" onclick="speak('프로 팀')">🔊</button>
+<span class="num">5</span> <b>프로 팀</b>
+<div class="en">professional team</div><div class="ne">व्यावसायिक टोली</div>
+<div class="def"><b>한국어</b><span class="ko">프로 팀</span>
+<b>English</b><span class="en2">프로 팀 means professional team.</span>
+<b>नेपाली</b><span class="ne2">프로 팀: व्यावसायिक टोली - निश्चित खेलकुदमा व्यावसायिक रूपमा आबद्ध भई प्रतिस्पर्धा गर्ने खेलाडीहरूको समूह हो।</span></div></div><div class="word"><button class="spk" onclick="speak('응원단')">🔊</button>
+<span class="num">6</span> <b>응원단</b>
+<div class="en">cheering squad</div><div class="ne">हुटिङ टोली</div>
+<div class="def"><b>한국어</b><span class="ko">운동 경기 등에서, 노래나 손뼉치기 등을 하며 선수들을 격려하기 위하여 모인 무리.</span>
+<b>English</b><span class="en2">In a sports game, a group of people gathering to encourage players by singing, clapping, etc.
+</span>
+<b>नेपाली</b><span class="ne2">응원단: समर्थक समूह - खेलकुद वा प्रतियोगितामा खेलाडीहरूको मनोबल उच्च पार्न गीत गाएर, ताली बजाएर वा नारा लगाएर उत्साह थप्ने मानिसहरूको समूह हो।</span></div></div><div class="word"><button class="spk" onclick="speak('응원가')">🔊</button>
+<span class="num">7</span> <b>응원가</b>
+<div class="en">cheering chant</div><div class="ne">हुटिङ नारा</div>
+<div class="def"><b>한국어</b><span class="ko">응원가</span>
+<b>English</b><span class="en2">응원가 means cheering chant.</span>
+<b>नेपाली</b><span class="ne2">응원가: हुटिङ गीत - खेल वा प्रतियोगिताको मैदानमा खेलाडीहरूलाई प्रोत्साहन दिन गाइने विशेष गीत वा नारा हो।</span></div></div><div class="word"><button class="spk" onclick="speak('응원하다')">🔊</button>
+<span class="num">8</span> <b>응원하다</b>
+<div class="en">to cheer</div><div class="ne">हुटिङ गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">응원하다</span>
+<b>English</b><span class="en2">응원하다 means to cheer.</span>
+<b>नेपाली</b><span class="ne2">응원하다: हुटिङ गर्नु - खेलकुद वा प्रतिस्पर्धामा सहभागी खेलाडी वा टोलीलाई जितका लागि हौसला र प्रेरणा प्रदान गर्नु हो।</span></div></div><div class="word"><button class="spk" onclick="speak('유니폼')">🔊</button>
+<span class="num">9</span> <b>유니폼</b>
+<div class="en">uniform</div><div class="ne">युनिफर्म</div>
+<div class="def"><b>한국어</b><span class="ko">학교나 회사 등의 조직에서 정해진 규정에 따라 입는 옷.</span>
+<b>English</b><span class="en2">The clothes worn as decided by the rule of an organization such as a school, company, etc.</span>
+<b>नेपाली</b><span class="ne2">유니폼: विद्यालय, कम्पनी जस्ता संस्थाको नियम अनुसार तोकिएको पोसाक।</span></div></div><div class="word"><button class="spk" onclick="speak('팬 클럽')">🔊</button>
+<span class="num">10</span> <b>팬 클럽</b>
+<div class="en">fan club</div><div class="ne">फ्यान क्लब</div>
+<div class="def"><b>한국어</b><span class="ko">팬 클럽</span>
+<b>English</b><span class="en2">팬 클럽 means fan club.</span>
+<b>नेपाली</b><span class="ne2">팬 클럽: कुनै प्रसिद्ध व्यक्ति वा समूहलाई समर्थन गर्ने प्रशंसकहरूको समूह।</span></div></div><div class="word"><button class="spk" onclick="speak('입장권')">🔊</button>
+<span class="num">11</span> <b>입장권</b>
+<div class="en">entry ticket</div><div class="ne">प्रवेश टिकट</div>
+<div class="def"><b>한국어</b><span class="ko">행사나 공연 등이 열리는 장소 안으로 들어가는 것을 허락하는 표. 예: 나는 입장권을 잃어버려서 경기장 안에 들어갈 수 없었다.</span>
+<b>English</b><span class="en2">The ticket whose holder is allowed to enter the place of an event or performance.</span>
+<b>नेपाली</b><span class="ne2">입장권: कुनै कार्यक्रम वा प्रदर्शन हुने ठाउँमा प्रवेश गर्न अनुमति दिने टिकट।</span></div></div><div class="word"><button class="spk" onclick="speak('예매하다')">🔊</button>
+<span class="num">12</span> <b>예매하다</b>
+<div class="en">to reserve (tickets)</div><div class="ne">टिकट बुक गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">차표나 입장권 등을 정해진 때가 되기 전에 미리 사 두다.</span>
+<b>English</b><span class="en2">To buy a passenger ticket, admission ticket, etc., in advance.</span>
+<b>नेपाली</b><span class="ne2">예매하다: यात्राको टिकट, प्रवेश टिकट आदि पहिले नै किन्ने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('인기')">🔊</button>
+<span class="num">13</span> <b>인기</b>
+<div class="en">popularity</div><div class="ne">लोकप्रियता</div>
+<div class="def"><b>한국어</b><span class="ko">어떤 대상에 쏠리는 많은 사람들의 높은 관심이나 좋아하는 마음. 예: 지수는 얼굴도 예쁘고 상냥해서 남자들에게 인기가 많다.</span>
+<b>English</b><span class="en2">Great interest or favor shown by many people to a certain person or thing. </span>
+<b>नेपाली</b><span class="ne2">인기: कुनै व्यक्ति वा वस्तुप्रति धेरै मानिसहरूले देखाउने ठूलो चासो वा समर्थन।</span></div></div><div class="word"><button class="spk" onclick="speak('K-팝')">🔊</button>
+<span class="num">14</span> <b>K-팝</b>
+<div class="en">K-pop</div><div class="ne">K-pop</div>
+<div class="def"><b>한국어</b><span class="ko">K-팝</span>
+<b>English</b><span class="en2">K-팝 means K-pop.</span>
+<b>नेपाली</b><span class="ne2">K-팝: दक्षिण कोरियाली पप संगीतको विधा।</span></div></div><div class="word"><button class="spk" onclick="speak('K-댄스')">🔊</button>
+<span class="num">15</span> <b>K-댄스</b>
+<div class="en">K-dance</div><div class="ne">K-dance</div>
+<div class="def"><b>한국어</b><span class="ko">K-댄스</span>
+<b>English</b><span class="en2">K-댄스 means K-dance.</span>
+<b>नेपाली</b><span class="ne2">K-댄스: दक्षिण कोरियाली शैलीको नृत्य।</span></div></div><div class="word"><button class="spk" onclick="speak('K-드라마')">🔊</button>
+<span class="num">16</span> <b>K-드라마</b>
+<div class="en">K-drama</div><div class="ne">K-drama</div>
+<div class="def"><b>한국어</b><span class="ko">K-드라마</span>
+<b>English</b><span class="en2">K-드라마 means K-drama.</span>
+<b>नेपाली</b><span class="ne2">K-드라마: दक्षिण कोरियामा निर्माण गरिएका टेलिभिजन नाटकहरू।</span></div></div><div class="word"><button class="spk" onclick="speak('K-푸드')">🔊</button>
+<span class="num">17</span> <b>K-푸드</b>
+<div class="en">K-food</div><div class="ne">K-food</div>
+<div class="def"><b>한국어</b><span class="ko">K-푸드</span>
+<b>English</b><span class="en2">K-푸드 means K-food.</span>
+<b>नेपाली</b><span class="ne2">K-푸드: दक्षिण कोरियाली परिकार वा खाना।</span></div></div><div class="word"><button class="spk" onclick="speak('K-뷰티')">🔊</button>
+<span class="num">18</span> <b>K-뷰티</b>
+<div class="en">K-beauty</div><div class="ne">K-beauty</div>
+<div class="def"><b>한국어</b><span class="ko">K-뷰티</span>
+<b>English</b><span class="en2">K-뷰티 means K-beauty.</span>
+<b>नेपाली</b><span class="ne2">K-뷰티: दक्षिण कोरियाली सौन्दर्य प्रसाधन र छालाको हेरचाह गर्ने शैली।</span></div></div><div class="word"><button class="spk" onclick="speak('K-웹툰')">🔊</button>
+<span class="num">19</span> <b>K-웹툰</b>
+<div class="en">K-webtoon</div><div class="ne">K-webtoon</div>
+<div class="def"><b>한국어</b><span class="ko">K-웹툰</span>
+<b>English</b><span class="en2">K-웹툰 means K-webtoon.</span>
+<b>नेपाली</b><span class="ne2">K-웹툰: दक्षिण कोरियामा उत्पन्न भएको डिजिटल कमिक वा वेब-आधारित कार्टुन।</span></div></div><div class="word"><button class="spk" onclick="speak('K-예능')">🔊</button>
+<span class="num">20</span> <b>K-예능</b>
+<div class="en">K-variety show</div><div class="ne">K-variety show</div>
+<div class="def"><b>한국어</b><span class="ko">K-예능</span>
+<b>English</b><span class="en2">K-예능 means K-variety show.</span>
+<b>नेपाली</b><span class="ne2">K-예능: दक्षिण कोरियाली मनोरञ्जनात्मक टेलिभिजन कार्यक्रमहरू।</span></div></div><div class="word"><button class="spk" onclick="speak('가수')">🔊</button>
+<span class="num">21</span> <b>가수</b>
+<div class="en">singer</div><div class="ne">गायक</div>
+<div class="def"><b>한국어</b><span class="ko">사회자의 소개에 이어 유명 가수가 나와 노래를 불렀다.</span>
+<b>English</b><span class="en2">A person whose job it is to sing.</span>
+<b>नेपाली</b><span class="ne2">가수: गीत गाउने पेसा भएको व्यक्ति।</span></div></div><div class="word"><button class="spk" onclick="speak('아이돌')">🔊</button>
+<span class="num">22</span> <b>아이돌</b>
+<div class="en">K-pop idol</div><div class="ne">K-pop idol (गायक कलाकार)</div>
+<div class="def"><b>한국어</b><span class="ko">&#x27;우상&#x27;이라는 뜻으로, 젊은이들에게 인기 있는 젊은 연예인.</span>
+<b>English</b><span class="en2">Meaning ‘idol’, a young celebrity popular among young people.</span>
+<b>नेपाली</b><span class="ne2">아이돌: युवा पुस्तामाझ लोकप्रिय रहेको युवा कलाकार।</span></div></div><div class="word"><button class="spk" onclick="speak('배우')">🔊</button>
+<span class="num">23</span> <b>배우</b>
+<div class="en">actor</div><div class="ne">अभिनेता</div>
+<div class="def"><b>한국어</b><span class="ko">아름다움과 뛰어난 연기력을 모두 갖춘 배우들은 많은 팬을 몰고 다닌다.</span>
+<b>English</b><span class="en2">A person who acts the part of a character in a movie, play, drama, etc.</span>
+<b>नेपाली</b><span class="ne2">배우: चलचित्र, नाटक वा टेलिभिजन कार्यक्रममा पात्रको भूमिका निर्वाह गर्ने व्यक्ति।</span></div></div><div class="word"><button class="spk" onclick="speak('인기를 끌다')">🔊</button>
+<span class="num">24</span> <b>인기를 끌다</b>
+<div class="en">to gain popularity</div><div class="ne">लोकप्रियता पाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">인기를 끌다</span>
+<b>English</b><span class="en2">to gain popularity</span>
+<b>नेपाली</b><span class="ne2">인기를 끌다: धेरै मानिसहरूको ध्यान वा समर्थन प्राप्त गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('영향을 주다')">🔊</button>
+<span class="num">25</span> <b>영향을 주다</b>
+<div class="en">to influence</div><div class="ne">प्रभाव पार्नु</div>
+<div class="def"><b>한국어</b><span class="ko">영향을 주다</span>
+<b>English</b><span class="en2">to influence</span>
+<b>नेपाली</b><span class="ne2">영향을 주다: अरूको विचार, व्यवहार वा अवस्थामा परिवर्तन ल्याउने काम गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('따라 추다')">🔊</button>
+<span class="num">26</span> <b>따라 추다</b>
+<div class="en">to dance along</div><div class="ne">सँगै नाच्नु</div>
+<div class="def"><b>한국어</b><span class="ko">따라 추다</span>
+<b>English</b><span class="en2">to dance along</span>
+<b>नेपाली</b><span class="ne2">따라 추다: अरूले गरेको नृत्यलाई हेरेर वा पछ्याएर सँगै नाच्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('따라 부르다')">🔊</button>
+<span class="num">27</span> <b>따라 부르다</b>
+<div class="en">to sing along</div><div class="ne">सँगै गाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">따라 부르다</span>
+<b>English</b><span class="en2">to sing along</span>
+<b>नेपाली</b><span class="ne2">따라 부르다: अरूले गाएको गीतको लय र शब्द पछ्याउँदै सँगै गाउनु।</span></div></div><div class="word"><button class="spk" onclick="speak('가사')">🔊</button>
+<span class="num">28</span> <b>가사</b>
+<div class="en">lyrics</div><div class="ne">गीतका शब्द</div>
+<div class="def"><b>한국어</b><span class="ko">여성들이 직장 일을 하면서 가사를 전담하기란 어렵다.</span>
+<b>English</b><span class="en2">Activities related to homemaking.</span>
+<b>नेपाली</b><span class="ne2">가사: गीतमा प्रयोग गरिएका शब्दहरू।</span></div></div><div class="word"><button class="spk" onclick="speak('단체')">🔊</button>
+<span class="num">29</span> <b>단체</b>
+<div class="en">group</div><div class="ne">समूह</div>
+<div class="def"><b>한국어</b><span class="ko">같은 목적을 이루기 위해 모인 사람들의 조직. 예: 회사에서는 직원들이 어떤 단체를 조직하는 것을 경계했다.</span>
+<b>English</b><span class="en2">An organization of people who gather for a common goal. </span>
+<b>नेपाली</b><span class="ne2">단체: साझा उद्देश्यका लागि भेला भएका मानिसहरूको समूह वा संस्था।</span></div></div></div></div>
+<button class="gear" onclick="document.getElementById('set').showModal()">⚙</button>
+<dialog id="set"><h3>Settings · सेटिङ</h3>
+<label><input type="checkbox" checked onchange="toggle('.ne',this.checked)"> Show meaning</label>
+<label><input type="checkbox" checked onchange="toggle('.en',this.checked)"> Show English</label>
+<label><input type="checkbox" checked onchange="toggle('.def',this.checked)"> Show details</label>
+<p>Text size <button onclick="ts(-10)">A−</button> <span id="tsp">100%</span> <button onclick="ts(10)">A+</button></p>
+<p>가나다 abc कखग</p><button onclick="location.reload()">Reset</button>
+<button onclick="document.getElementById('set').close()">Close</button></dialog>
+<script>
+function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}
+function toggle(sel,show){document.querySelectorAll(sel).forEach(e=>e.style.display=show?'':'none');}
+let size=100;function ts(d){size+=d;document.getElementById('tsp').textContent=size+'%';document.querySelector('.wordgrid').style.fontSize=size+'%';}
+document.getElementById('q').addEventListener('input',e=>{let n=0;document.querySelectorAll('.word').forEach(r=>{const ok=r.textContent.toLowerCase().includes(e.target.value.toLowerCase());r.style.display=ok?'block':'none';if(ok)n++;});document.getElementById('found').textContent=e.target.value?n+' found':'';});
+</script><footer>HangulMate · Korean · English · नेपाली</footer></body></html>

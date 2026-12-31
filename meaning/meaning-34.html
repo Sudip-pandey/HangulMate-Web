@@ -1,0 +1,210 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Chapter 34 Meaning · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+
+
+
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px;align-items:stretch}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word .num{display:inline-block;background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:999px;padding:4px 12px;font-size:15px;vertical-align:middle}
+.word>b{font-size:28px;vertical-align:middle;margin:0 6px}
+.word button{display:inline-block;width:auto;max-width:54px;border:1px solid #ddd6fe;background:#f5f3ff;border-radius:999px;padding:6px 12px;cursor:pointer;font-size:16px;vertical-align:middle}
+.word .en{color:#475569;margin-top:8px;font-size:16px}
+.word .ne{color:#9f1239;font-weight:700;font-size:17px;margin-top:2px}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;font-size:15px;line-height:1.65;align-items:start}
+.def b{color:#312e81;font-size:14px;font-weight:800;white-space:nowrap;padding-top:2px}
+.def span{min-width:0;overflow-wrap:break-word}
+@media(max-width:700px){.wordgrid{grid-template-columns:1fr}}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="band" style="background:#ffe4e6"><div class="band-in"><span class="badge">HangulMate</span><h1>Chapter 34 Meaning</h1><p>성희롱 및 성추행 예방 · 40 words · explanation</p><div class="ko">뜻</div></div></div><div class="wrap"><input class="search" placeholder="Search Korean / English / नेपाली" oninput="document.querySelectorAll('.word').forEach(r=>r.style.display=r.textContent.toLowerCase().includes(this.value.toLowerCase())?'block':'none')"><div class="wordgrid"><div class="word"><span class="num">1</span> <b>불쾌감</b> <button onclick="speak('불쾌감')">🔊</button>
+<div class="en">discomfort</div><div class="ne">असजिलो भावना</div>
+<div class="def"><b>한국어</b><span>불쾌감 — 진수: 농담이지만 상대방이 불쾌감이나 수치심을 느끼면 성희롱이 될 수 있어요.</span>
+<b>English</b><span>불쾌감 means discomfort.</span>
+<b>नेपाली</b><span>불쾌감 भनेको असजिलो भावना हो।</span></div></div><div class="word"><span class="num">2</span> <b>수치심</b> <button onclick="speak('수치심')">🔊</button>
+<div class="en">shame</div><div class="ne">लज्जा</div>
+<div class="def"><b>한국어</b><span>수치심 — 진수: 농담이지만 상대방이 불쾌감이나 수치심을 느끼면 성희롱이 될 수 있어요.</span>
+<b>English</b><span>수치심 means shame.</span>
+<b>नेपाली</b><span>수치심 भनेको लज्जा हो।</span></div></div><div class="word"><span class="num">3</span> <b>거부감</b> <button onclick="speak('거부감')">🔊</button>
+<div class="en">a sense of repulsion</div><div class="ne">घृणाको भावना</div>
+<div class="def"><b>한국어</b><span>거부감 — 거부감 입니다.</span>
+<b>English</b><span>거부감 means a sense of repulsion.</span>
+<b>नेपाली</b><span>거부감 भनेको घृणाको भावना हो।</span></div></div><div class="word"><span class="num">4</span> <b>성적 농담</b> <button onclick="speak('성적 농담')">🔊</button>
+<div class="en">sexual joke</div><div class="ne">यौनजन्य ठट्टा</div>
+<div class="def"><b>한국어</b><span>성적 농담 — 진수: 다른 사람이 오해할 수 있는 농담은 안 하는 게 좋아요. 성적 농담은 아주 예민한 문제거든요.</span>
+<b>English</b><span>성적 농담 means sexual joke.</span>
+<b>नेपाली</b><span>성적 농담 भनेको यौनजन्य ठट्टा हो।</span></div></div><div class="word"><span class="num">5</span> <b>성차별적 언어</b> <button onclick="speak('성차별적 언어')">🔊</button>
+<div class="en">sexist language</div><div class="ne">लैङ्गिक विभेदजन्य भाषा</div>
+<div class="def"><b>한국어</b><span>성차별적 언어 — 강연자: 성 인지 감수성이란 양성평등과 성별 차이를 이해하고, 일상생활에서 성차별적 언어나 행동을 알아차리는 것을 말합니다. 성 인지 감수성은 직장 내 성희롱을 예방할 수 있습니다.</span>
+<b>English</b><span>성차별적 언어 means sexist language.</span>
+<b>नेपाली</b><span>성차별적 언어 भनेको लैङ्गिक विभेदजन्य भाषा हो।</span></div></div><div class="word"><span class="num">6</span> <b>성희롱</b> <button onclick="speak('성희롱')">🔊</button>
+<div class="en">sexual harassment</div><div class="ne">यौन दुर्व्यवहार</div>
+<div class="def"><b>한국어</b><span>성희롱 — 진수: 농담이지만 상대방이 불쾌감이나 수치심을 느끼면 성희롱이 될 수 있어요.</span>
+<b>English</b><span>성희롱 means sexual harassment.</span>
+<b>नेपाली</b><span>성희롱 भनेको यौन दुर्व्यवहार हो।</span></div></div><div class="word"><span class="num">7</span> <b>신체 접촉</b> <button onclick="speak('신체 접촉')">🔊</button>
+<div class="en">physical contact</div><div class="ne">शारीरिक स्पर्श</div>
+<div class="def"><b>한국어</b><span>신체 접촉 — 신체 접촉 입니다.</span>
+<b>English</b><span>신체 접촉 means physical contact.</span>
+<b>नेपाली</b><span>신체 접촉 भनेको शारीरिक स्पर्श हो।</span></div></div><div class="word"><span class="num">8</span> <b>음담패설</b> <button onclick="speak('음담패설')">🔊</button>
+<div class="en">lewd comments</div><div class="ne">अश्लील टिप्पणी</div>
+<div class="def"><b>한국어</b><span>음담패설 — 음담패설 입니다.</span>
+<b>English</b><span>음담패설 means lewd comments.</span>
+<b>नेपाली</b><span>음담패설 भनेको अश्लील टिप्पणी हो।</span></div></div><div class="word"><span class="num">9</span> <b>음란물</b> <button onclick="speak('음란물')">🔊</button>
+<div class="en">pornography</div><div class="ne">अश्लील सामग्री</div>
+<div class="def"><b>한국어</b><span>음란물 — 음란물 입니다.</span>
+<b>English</b><span>음란물 means pornography.</span>
+<b>नेपाली</b><span>음란물 भनेको अश्लील सामग्री हो।</span></div></div><div class="word"><span class="num">10</span> <b>느끼다</b> <button onclick="speak('느끼다')">🔊</button>
+<div class="en">to feel</div><div class="ne">महसुस गर्नु</div>
+<div class="def"><b>한국어</b><span>느끼다 — 느끼다 입니다.</span>
+<b>English</b><span>느끼다 means to feel.</span>
+<b>नेपाली</b><span>느끼다 भनेको महसुस गर्नु हो।</span></div></div><div class="word"><span class="num">11</span> <b>상대방</b> <button onclick="speak('상대방')">🔊</button>
+<div class="en">the other person</div><div class="ne">अर्को व्यक्ति</div>
+<div class="def"><b>한국어</b><span>상대방 — 진수: 농담이지만 상대방이 불쾌감이나 수치심을 느끼면 성희롱이 될 수 있어요.</span>
+<b>English</b><span>상대방 means the other person.</span>
+<b>नेपाली</b><span>상대방 भनेको अर्को व्यक्ति हो।</span></div></div><div class="word"><span class="num">12</span> <b>심하다</b> <button onclick="speak('심하다')">🔊</button>
+<div class="en">to be severe</div><div class="ne">गम्भीर हुनु</div>
+<div class="def"><b>한국어</b><span>심하다 — 심하다 입니다.</span>
+<b>English</b><span>심하다 means to be severe.</span>
+<b>नेपाली</b><span>심하다 भनेको गम्भीर हुनु हो।</span></div></div><div class="word"><span class="num">13</span> <b>아까</b> <button onclick="speak('아까')">🔊</button>
+<div class="en">earlier</div><div class="ne">अघि</div>
+<div class="def"><b>한국어</b><span>아까 — 진수: 마두 씨, 아까 유진 씨 표정이 많이 안 좋던데요.</span>
+<b>English</b><span>아까 means earlier.</span>
+<b>नेपाली</b><span>아까 भनेको अघि हो।</span></div></div><div class="word"><span class="num">14</span> <b>표정</b> <button onclick="speak('표정')">🔊</button>
+<div class="en">facial expression</div><div class="ne">अनुहारको भाव</div>
+<div class="def"><b>한국어</b><span>표정 — 진수: 마두 씨, 아까 유진 씨 표정이 많이 안 좋던데요.</span>
+<b>English</b><span>표정 means facial expression.</span>
+<b>नेपाली</b><span>표정 भनेको अनुहारको भाव हो।</span></div></div><div class="word"><span class="num">15</span> <b>깜짝</b> <button onclick="speak('깜짝')">🔊</button>
+<div class="en">with a startle</div><div class="ne">झस्किएर</div>
+<div class="def"><b>한국어</b><span>깜짝 — 마두: 네, 저는 친하게 생각해서 한 말인데 유진 씨가 화를 내서 깜짝 놀랐어요.</span>
+<b>English</b><span>깜짝 means with a startle.</span>
+<b>नेपाली</b><span>깜짝 भनेको झस्किएर हो।</span></div></div><div class="word"><span class="num">16</span> <b>놀라다</b> <button onclick="speak('놀라다')">🔊</button>
+<div class="en">to be shocked</div><div class="ne">चकित हुनु</div>
+<div class="def"><b>한국어</b><span>놀라다 — 놀라다 입니다.</span>
+<b>English</b><span>놀라다 means to be shocked.</span>
+<b>नेपाली</b><span>놀라다 भनेको चकित हुनु हो।</span></div></div><div class="word"><span class="num">17</span> <b>의도</b> <button onclick="speak('의도')">🔊</button>
+<div class="en">intention</div><div class="ne">मनसाय</div>
+<div class="def"><b>한국어</b><span>의도 — 마두: 그래요? 그런 의도는 아니었는데…….</span>
+<b>English</b><span>의도 means intention.</span>
+<b>नेपाली</b><span>의도 भनेको मनसाय हो।</span></div></div><div class="word"><span class="num">18</span> <b>예민하다</b> <button onclick="speak('예민하다')">🔊</button>
+<div class="en">to be sensitive</div><div class="ne">संवेदनशील हुनु</div>
+<div class="def"><b>한국어</b><span>예민하다 — 예민하다 입니다.</span>
+<b>English</b><span>예민하다 means to be sensitive.</span>
+<b>नेपाली</b><span>예민하다 भनेको संवेदनशील हुनु हो।</span></div></div><div class="word"><span class="num">19</span> <b>문제</b> <button onclick="speak('문제')">🔊</button>
+<div class="en">problem</div><div class="ne">समस्या</div>
+<div class="def"><b>한국어</b><span>문제 — 진수: 다른 사람이 오해할 수 있는 농담은 안 하는 게 좋아요. 성적 농담은 아주 예민한 문제거든요.</span>
+<b>English</b><span>문제 means problem.</span>
+<b>नेपाली</b><span>문제 भनेको समस्या हो।</span></div></div><div class="word"><span class="num">20</span> <b>조심하다</b> <button onclick="speak('조심하다')">🔊</button>
+<div class="en">to be careful</div><div class="ne">सावधान हुनु</div>
+<div class="def"><b>한국어</b><span>조심하다 — 조심하다 입니다.</span>
+<b>English</b><span>조심하다 means to be careful.</span>
+<b>नेपाली</b><span>조심하다 भनेको सावधान हुनु हो।</span></div></div><div class="word"><span class="num">21</span> <b>성 인지 감수성</b> <button onclick="speak('성 인지 감수성')">🔊</button>
+<div class="en">gender sensitivity</div><div class="ne">लैङ्गिक संवेदनशीलता</div>
+<div class="def"><b>한국어</b><span>성 인지 감수성 — 강연자: 우리는 직장에서 성 인지 감수성을 가지고 행동해야 됩니다.</span>
+<b>English</b><span>성 인지 감수성 means gender sensitivity.</span>
+<b>नेपाली</b><span>성 인지 감수성 भनेको लैङ्गिक संवेदनशीलता हो।</span></div></div><div class="word"><span class="num">22</span> <b>양성평등</b> <button onclick="speak('양성평등')">🔊</button>
+<div class="en">gender equality</div><div class="ne">लैङ्गिक समानता</div>
+<div class="def"><b>한국어</b><span>양성평등 — 강연자: 성 인지 감수성이란 양성평등과 성별 차이를 이해하고, 일상생활에서 성차별적 언어나 행동을 알아차리는 것을 말합니다. 성 인지 감수성은 직장 내 성희롱을 예방할 수 있습니다.</span>
+<b>English</b><span>양성평등 means gender equality.</span>
+<b>नेपाली</b><span>양성평등 भनेको लैङ्गिक समानता हो।</span></div></div><div class="word"><span class="num">23</span> <b>성별 차이</b> <button onclick="speak('성별 차이')">🔊</button>
+<div class="en">gender difference</div><div class="ne">लैङ्गिक भिन्नता</div>
+<div class="def"><b>한국어</b><span>성별 차이 — 강연자: 성 인지 감수성이란 양성평등과 성별 차이를 이해하고, 일상생활에서 성차별적 언어나 행동을 알아차리는 것을 말합니다. 성 인지 감수성은 직장 내 성희롱을 예방할 수 있습니다.</span>
+<b>English</b><span>성별 차이 means gender difference.</span>
+<b>नेपाली</b><span>성별 차이 भनेको लैङ्गिक भिन्नता हो।</span></div></div><div class="word"><span class="num">24</span> <b>가해자</b> <button onclick="speak('가해자')">🔊</button>
+<div class="en">perpetrator</div><div class="ne">पीडक</div>
+<div class="def"><b>한국어</b><span>가해자 — 가해자 입니다.</span>
+<b>English</b><span>가해자 means perpetrator.</span>
+<b>नेपाली</b><span>가해자 भनेको पीडक हो।</span></div></div><div class="word"><span class="num">25</span> <b>피해자</b> <button onclick="speak('피해자')">🔊</button>
+<div class="en">victim</div><div class="ne">पीडित</div>
+<div class="def"><b>한국어</b><span>피해자 — 피해자 입니다.</span>
+<b>English</b><span>피해자 means victim.</span>
+<b>नेपाली</b><span>피해자 भनेको पीडित हो।</span></div></div><div class="word"><span class="num">26</span> <b>증거</b> <button onclick="speak('증거')">🔊</button>
+<div class="en">evidence</div><div class="ne">प्रमाण</div>
+<div class="def"><b>한국어</b><span>증거 — 강연자: 상대방의 말이나 행동에 불쾌감을 느끼면 불쾌한 감정을 분명하게 표현하는 것이 중요합니다. 또한 성희롱이나 성추행을 당했을 때는 증거를 확보하고 신고해야 됩니다.</span>
+<b>English</b><span>증거 means evidence.</span>
+<b>नेपाली</b><span>증거 भनेको प्रमाण हो।</span></div></div><div class="word"><span class="num">27</span> <b>증인</b> <button onclick="speak('증인')">🔊</button>
+<div class="en">witness</div><div class="ne">साक्षी</div>
+<div class="def"><b>한국어</b><span>증인 — 증인 입니다.</span>
+<b>English</b><span>증인 means witness.</span>
+<b>नेपाली</b><span>증인 भनेको साक्षी हो।</span></div></div><div class="word"><span class="num">28</span> <b>의사를 표현하다</b> <button onclick="speak('의사를 표현하다')">🔊</button>
+<div class="en">to express one’s intention</div><div class="ne">आफ्नो मनसाय व्यक्त गर्नु</div>
+<div class="def"><b>한국어</b><span>의사를 표현하다 — 의사를 표현하다 입니다.</span>
+<b>English</b><span>의사를 표현하다 means to express one’s intention.</span>
+<b>नेपाली</b><span>의사를 표현하다 भनेको आफ्नो मनसाय व्यक्त गर्नु हो।</span></div></div><div class="word"><span class="num">29</span> <b>신고하다</b> <button onclick="speak('신고하다')">🔊</button>
+<div class="en">to report</div><div class="ne">उजुरी गर्नु</div>
+<div class="def"><b>한국어</b><span>신고하다 — 신고하다 입니다.</span>
+<b>English</b><span>신고하다 means to report.</span>
+<b>नेपाली</b><span>신고하다 भनेको उजुरी गर्नु हो।</span></div></div><div class="word"><span class="num">30</span> <b>요구하다</b> <button onclick="speak('요구하다')">🔊</button>
+<div class="en">to demand</div><div class="ne">माग गर्नु</div>
+<div class="def"><b>한국어</b><span>요구하다 — 요구하다 입니다.</span>
+<b>English</b><span>요구하다 means to demand.</span>
+<b>नेपाली</b><span>요구하다 भनेको माग गर्नु हो।</span></div></div><div class="word"><span class="num">31</span> <b>발생하다</b> <button onclick="speak('발생하다')">🔊</button>
+<div class="en">to occur</div><div class="ne">हुनु/घट्नु</div>
+<div class="def"><b>한국어</b><span>발생하다 — 발생하다 입니다.</span>
+<b>English</b><span>발생하다 means to occur.</span>
+<b>नेपाली</b><span>발생하다 भनेको हुनु/घट्नु हो।</span></div></div><div class="word"><span class="num">32</span> <b>이해하다</b> <button onclick="speak('이해하다')">🔊</button>
+<div class="en">to understand</div><div class="ne">बुझ्नु</div>
+<div class="def"><b>한국어</b><span>이해하다 — 이해하다 입니다.</span>
+<b>English</b><span>이해하다 means to understand.</span>
+<b>नेपाली</b><span>이해하다 भनेको बुझ्नु हो।</span></div></div><div class="word"><span class="num">33</span> <b>행동하다</b> <button onclick="speak('행동하다')">🔊</button>
+<div class="en">to act</div><div class="ne">व्यवहार गर्नु</div>
+<div class="def"><b>한국어</b><span>행동하다 — 행동하다 입니다.</span>
+<b>English</b><span>행동하다 means to act.</span>
+<b>नेपाली</b><span>행동하다 भनेको व्यवहार गर्नु हो।</span></div></div><div class="word"><span class="num">34</span> <b>상황</b> <button onclick="speak('상황')">🔊</button>
+<div class="en">situation</div><div class="ne">अवस्था</div>
+<div class="def"><b>한국어</b><span>상황 — 상황 입니다.</span>
+<b>English</b><span>상황 means situation.</span>
+<b>नेपाली</b><span>상황 भनेको अवस्था हो।</span></div></div><div class="word"><span class="num">35</span> <b>알아차리다</b> <button onclick="speak('알아차리다')">🔊</button>
+<div class="en">to realize</div><div class="ne">थाहा पाउनु</div>
+<div class="def"><b>한국어</b><span>알아차리다 — 알아차리다 입니다.</span>
+<b>English</b><span>알아차리다 means to realize.</span>
+<b>नेपाली</b><span>알아차리다 भनेको थाहा पाउनु हो।</span></div></div><div class="word"><span class="num">36</span> <b>분명하다</b> <button onclick="speak('분명하다')">🔊</button>
+<div class="en">to be clear</div><div class="ne">स्पष्ट हुनु</div>
+<div class="def"><b>한국어</b><span>분명하다 — 분명하다 입니다.</span>
+<b>English</b><span>분명하다 means to be clear.</span>
+<b>नेपाली</b><span>분명하다 भनेको स्पष्ट हुनु हो।</span></div></div><div class="word"><span class="num">37</span> <b>당하다</b> <button onclick="speak('당하다')">🔊</button>
+<div class="en">to suffer</div><div class="ne">भोग्नु</div>
+<div class="def"><b>한국어</b><span>당하다 — 당하다 입니다.</span>
+<b>English</b><span>당하다 means to suffer.</span>
+<b>नेपाली</b><span>당하다 भनेको भोग्नु हो।</span></div></div><div class="word"><span class="num">38</span> <b>확보하다</b> <button onclick="speak('확보하다')">🔊</button>
+<div class="en">to secure</div><div class="ne">सुरक्षित राख्नु</div>
+<div class="def"><b>한국어</b><span>확보하다 — 확보하다 입니다.</span>
+<b>English</b><span>확보하다 means to secure.</span>
+<b>नेपाली</b><span>확보하다 भनेको सुरक्षित राख्नु हो।</span></div></div><div class="word"><span class="num">39</span> <b>성범죄</b> <button onclick="speak('성범죄')">🔊</button>
+<div class="en">sex crime</div><div class="ne">यौन अपराध</div>
+<div class="def"><b>한국어</b><span>성범죄 — 성범죄 입니다.</span>
+<b>English</b><span>성범죄 means sex crime.</span>
+<b>नेपाली</b><span>성범죄 भनेको यौन अपराध हो।</span></div></div><div class="word"><span class="num">40</span> <b>성추행</b> <button onclick="speak('성추행')">🔊</button>
+<div class="en">sexual assault</div><div class="ne">यौन उत्पीडन</div>
+<div class="def"><b>한국어</b><span>성추행 — 강연자: 상대방의 말이나 행동에 불쾌감을 느끼면 불쾌한 감정을 분명하게 표현하는 것이 중요합니다. 또한 성희롱이나 성추행을 당했을 때는 증거를 확보하고 신고해야 됩니다.</span>
+<b>English</b><span>성추행 means sexual assault.</span>
+<b>नेपाली</b><span>성추행 भनेको यौन उत्पीडन हो।</span></div></div></div></div><script>function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}</script><footer>HangulMate · Korean · English · नेपाली · EPS-TOPIK students ko lagi</footer></body></html>

@@ -1,0 +1,232 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>chapter 14 어휘 · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word>b{font-size:28px}.word .en{color:#475569}.word .ne{color:#9f1239;font-weight:700}
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.crumb{color:#64748b;margin:18px 0}.crumb a{color:#312e81;font-weight:700;text-decoration:none}
+.head{display:flex;gap:18px;align-items:center}.tileword{background:#e0f2fe;color:#0369a1;font-size:30px;font-weight:900;border-radius:20px;padding:22px}
+.head h1{font-size:42px;margin:0}.head p{color:#64748b;margin:4px 0}
+.searchwrap{display:flex;gap:14px;align-items:center}.searchwrap input{max-width:560px}
+.word{position:relative}.word .spk{position:absolute;top:18px;right:18px;background:#ede9fe;border:0;border-radius:12px;padding:10px 12px;cursor:pointer}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;line-height:1.65;align-items:start}
+.def b{font-size:13px}.def .ko{color:#0f172a}.def .en2{color:#475569}.def .ne2{color:#9f1239}
+.gear{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:#4c1d95;color:#fff;border:0;font-size:26px;cursor:pointer;z-index:20}
+dialog{border:0;border-radius:22px;padding:28px;max-width:420px;width:90%}dialog label{display:block;margin:12px 0;font-weight:700}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="wrap"><div class="crumb"><a href="aahuie.html">Aahuie</a> / <a href="aahuie-book.html">book 어휘</a> / chapter 14</div>
+<div class="head"><div class="tileword">단어</div><div><h1>chapter 14</h1><p>33 words · ⚙ for meaning and text size</p></div></div>
+
+<div class="searchwrap"><input class="search" id="q" placeholder="Search Korean, English or Nepali"><span id="found"></span></div>
+<div class="wordgrid"><div class="word"><button class="spk" onclick="speak('(의자) 위')">🔊</button>
+<span class="num">1</span> <b>(의자) 위</b>
+<div class="en">on (the chair)</div><div class="ne">(कुर्सी)माथि</div>
+<div class="def"><b>한국어</b><span class="ko">(의자) 위</span>
+<b>English</b><span class="en2">(의자) 위 means on (the chair).</span>
+<b>नेपाली</b><span class="ne2">(의자) 위: (कुर्सी)माथि - कुनै वस्तु वा स्थानको माथिल्लो भागमा रहेको अवस्थालाई जनाउँछ।</span></div></div><div class="word"><button class="spk" onclick="speak('(의자) 아래/밑')">🔊</button>
+<span class="num">2</span> <b>(의자) 아래/밑</b>
+<div class="en">under/beneath (the chair)</div><div class="ne">(कुर्सी)मुनि</div>
+<div class="def"><b>한국어</b><span class="ko">(의자) 아래/밑</span>
+<b>English</b><span class="en2">(의자) 아래/밑 means under/beneath (the chair).</span>
+<b>नेपाली</b><span class="ne2">(의자) 아래/밑: (कुर्सी)मुनि - कुनै वस्तु वा स्थानको तल्लो भाग वा आधार क्षेत्रमा रहेको अवस्थालाई जनाउँछ।</span></div></div><div class="word"><button class="spk" onclick="speak('(건물) 앞')">🔊</button>
+<span class="num">3</span> <b>(건물) 앞</b>
+<div class="en">in front of (the building)</div><div class="ne">(भवन)अगाडि</div>
+<div class="def"><b>한국어</b><span class="ko">(건물) 앞</span>
+<b>English</b><span class="en2">(건물) 앞 means in front of (the building).</span>
+<b>नेपाली</b><span class="ne2">(건물) 앞: (भवन)अगाडि - कुनै संरचना वा व्यक्तिको ठीक अगाडिको भाग वा दिशालाई बुझाउँछ।</span></div></div><div class="word"><button class="spk" onclick="speak('(건물) 뒤')">🔊</button>
+<span class="num">4</span> <b>(건물) 뒤</b>
+<div class="en">behind (the building)</div><div class="ne">(भवन)पछाडि</div>
+<div class="def"><b>한국어</b><span class="ko">(건물) 뒤</span>
+<b>English</b><span class="en2">(건물) 뒤 means behind (the building).</span>
+<b>नेपाली</b><span class="ne2">(건물) 뒤: (भवन)पछाडि - कुनै संरचना वा व्यक्तिको पछाडिको भाग वा दिशालाई बुझाउँछ।</span></div></div><div class="word"><button class="spk" onclick="speak('(건물) 안')">🔊</button>
+<span class="num">5</span> <b>(건물) 안</b>
+<div class="en">inside (the building)</div><div class="ne">(भवन)भित्र</div>
+<div class="def"><b>한국어</b><span class="ko">(건물) 안</span>
+<b>English</b><span class="en2">(건물) 안 means inside (the building).</span>
+<b>नेपाली</b><span class="ne2">(건물) 안: (भवन)भित्र - कुनै निश्चित चार किल्ला, कोठा वा भवनको भित्री सीमाभित्र रहेको अवस्थालाई जनाउँछ।</span></div></div><div class="word"><button class="spk" onclick="speak('(건물) 밖')">🔊</button>
+<span class="num">6</span> <b>(건물) 밖</b>
+<div class="en">outside (the building)</div><div class="ne">(भवन)बाहिर</div>
+<div class="def"><b>한국어</b><span class="ko">(건물) 밖</span>
+<b>English</b><span class="en2">(건물) 밖 means outside (the building).</span>
+<b>नेपाली</b><span class="ne2">(건물) 밖: (भवन)बाहिर - कुनै निश्चित सीमा, कोठा वा भवनको बाहिरी क्षेत्रमा रहेको अवस्थालाई बुझाउँछ।</span></div></div><div class="word"><button class="spk" onclick="speak('(건물) 옆')">🔊</button>
+<span class="num">7</span> <b>(건물) 옆</b>
+<div class="en">next to (the building)</div><div class="ne">(भवन)छेउमा</div>
+<div class="def"><b>한국어</b><span class="ko">(건물) 옆</span>
+<b>English</b><span class="en2">(건물) 옆 means next to (the building).</span>
+<b>नेपाली</b><span class="ne2">(건물) 옆: (भवन)छेउमा - कुनै वस्तु वा भवनको दायाँ वा बायाँतिरको समीपवर्ती स्थानलाई जनाउँछ।</span></div></div><div class="word"><button class="spk" onclick="speak('(건물) 사이')">🔊</button>
+<span class="num">8</span> <b>(건물) 사이</b>
+<div class="en">between (the buildings)</div><div class="ne">(भवनहरू)बीचमा</div>
+<div class="def"><b>한국어</b><span class="ko">(건물) 사이</span>
+<b>English</b><span class="en2">(건물) 사이 means between (the buildings).</span>
+<b>नेपाली</b><span class="ne2">(건물) 사이: (भवनहरू)बीचमा - दुई वा दुईभन्दा बढी वस्तु वा भवनहरूको मध्यभाग वा अन्तरलाई बुझाउँछ।</span></div></div><div class="word"><button class="spk" onclick="speak('왼쪽')">🔊</button>
+<span class="num">9</span> <b>왼쪽</b>
+<div class="en">left hand side</div><div class="ne">बायाँतिर</div>
+<div class="def"><b>한국어</b><span class="ko">사람이 북쪽을 보고 있을 때 서쪽과 같은 쪽. 예: 왼쪽으로 가세요.</span>
+<b>English</b><span class="en2">The side of someone facing west when he/she turns toward the north.  Example: Please go to the left.</span>
+<b>नेपाली</b><span class="ne2">왼쪽: बायाँतिर - उत्तरतर्फ फर्केको व्यक्तिको बायाँतर्फ पर्ने दिशा वा पाटो। उदाहरण: बायाँ जानुहोस्।</span></div></div><div class="word"><button class="spk" onclick="speak('오른쪽')">🔊</button>
+<span class="num">10</span> <b>오른쪽</b>
+<div class="en">right hand side</div><div class="ne">दायाँतिर</div>
+<div class="def"><b>한국어</b><span class="ko">사람이 북쪽을 보고 있을 때 동쪽과 같은 쪽. 예: 오른쪽으로 가세요.</span>
+<b>English</b><span class="en2">The east-facing side from the vantage point of someone who is facing north. Example: Please go to the right.</span>
+<b>नेपाली</b><span class="ne2">오른쪽: दायाँतिर - उत्तरतर्फ फर्केको व्यक्तिको दायाँतर्फ पर्ने दिशा वा पाटो। उदाहरण: दायाँ जानुहोस्।</span></div></div><div class="word"><button class="spk" onclick="speak('건너편/맞은편')">🔊</button>
+<span class="num">11</span> <b>건너편/맞은편</b>
+<div class="en">across from/opposite</div><div class="ne">सामुन्ने</div>
+<div class="def"><b>한국어</b><span class="ko">건너편/맞은편</span>
+<b>English</b><span class="en2">건너편/맞은편 means across from/opposite.</span>
+<b>नेपाली</b><span class="ne2">건너편/맞은편: सामुन्ने - बाटो, खोला वा कुनै अन्तरको अर्को छेउमा वा ठीक अगाडि रहेको स्थान।</span></div></div><div class="word"><button class="spk" onclick="speak('위치 명사는 기준이 되는 사물 뒤에 온다.')">🔊</button>
+<span class="num">12</span> <b>위치 명사는 기준이 되는 사물 뒤에 온다.</b>
+<div class="en">Location nouns come after the reference object.</div><div class="ne">स्थान जनाउने संज्ञा सन्दर्भ वस्तुपछि आउँछ।</div>
+<div class="def"><b>한국어</b><span class="ko">위치 명사는 기준이 되는 사물 뒤에 온다.</span>
+<b>English</b><span class="en2">위치 명사는 기준이 되는 사물 뒤에 온다. means Location nouns come after the reference object..</span>
+<b>नेपाली</b><span class="ne2">위치 명사는 기준이 되는 사물 뒤에 온다.: स्थान जनाउने संज्ञा सन्दर्भ वस्तुपछि आउँछ - व्याकरणको नियम अनुसार स्थान वा दिशा बुझाउने शब्दहरू आधार वा सन्दर्भ मानिएको वस्तुको पछाडि प्रयोग गरिन्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('이쪽')">🔊</button>
+<span class="num">13</span> <b>이쪽</b>
+<div class="en">this way</div><div class="ne">यता</div>
+<div class="def"><b>한국어</b><span class="ko">말하는 사람에게 가까운 곳이나 방향을 가리키는 말. 예: 휴지는 이쪽에 있어요.</span>
+<b>English</b><span class="en2">A pronoun used to indicate a place or direction close to the speaker.</span>
+<b>नेपाली</b><span class="ne2">이쪽: यता - वक्ताको नजिकै रहेको कुनै स्थान, दिशा वा तर्फलाई सङ्केत गर्न प्रयोग गरिने सर्वनाम।</span></div></div><div class="word"><button class="spk" onclick="speak('저쪽')">🔊</button>
+<span class="num">14</span> <b>저쪽</b>
+<div class="en">that way</div><div class="ne">त्यता</div>
+<div class="def"><b>한국어</b><span class="ko">말하는 사람과 듣는 사람으로부터 멀리 있는 곳이나 방향을 가리키는 말. 예: 저쪽에 있는 집이 보이니?</span>
+<b>English</b><span class="en2">A pronoun used to indicate a place or direction that is far from both the speaker and listener.</span>
+<b>नेपाली</b><span class="ne2">저쪽: त्यता - वक्ता र श्रोता दुवैबाट टाढा रहेको कुनै निश्चित स्थान, दिशा वा तर्फलाई सङ्केत गर्न प्रयोग गरिने सर्वनाम।</span></div></div><div class="word"><button class="spk" onclick="speak('그쪽')">🔊</button>
+<span class="num">15</span> <b>그쪽</b>
+<div class="en">over there</div><div class="ne">उता</div>
+<div class="def"><b>한국어</b><span class="ko">듣는 사람에게 가까운 곳이나 방향을 가리키는 말. 예: 내가 곧 갈 테니 그쪽에 가만히 있어라.</span>
+<b>English</b><span class="en2">A pronoun used to indicate a place or direction close to the listener.</span>
+<b>नेपाली</b><span class="ne2">그쪽: उता - श्रोताको नजिकै रहेको वा श्रोतासँग सम्बन्धित कुनै स्थान, दिशा वा तर्फलाई सङ्केत गर्न प्रयोग गरिने सर्वनाम।</span></div></div><div class="word"><button class="spk" onclick="speak('어느 쪽')">🔊</button>
+<span class="num">16</span> <b>어느 쪽</b>
+<div class="en">which way</div><div class="ne">कता</div>
+<div class="def"><b>한국어</b><span class="ko">어느 쪽</span>
+<b>English</b><span class="en2">which way</span>
+<b>नेपाली</b><span class="ne2">어느 쪽: कता - अनेक विकल्पहरूमध्ये कुन दिशा, तर्फ वा बाटो भन्ने कुरा सोध्न वा जनाउन प्रयोग गरिने शब्द।</span></div></div><div class="word"><button class="spk" onclick="speak('층')">🔊</button>
+<span class="num">17</span> <b>층</b>
+<div class="en">floor</div><div class="ne">तला</div>
+<div class="def"><b>한국어</b><span class="ko">그는 나무판자를 세 층으로 포개어 놓고 그 위에 못을 박아 단단히 고정했다.</span>
+<b>English</b><span class="en2">One of several layers of different substances or objects stacked horizontally, or the state of things being stacked that way. An area of the same height inside a building that has been built in multiple stories.</span>
+<b>नेपाली</b><span class="ne2">층: तला - तेर्सो रूपमा थुपारिएका विभिन्न पदार्थ वा वस्तुहरूको तहहरूमध्ये एक, वा बहुमत्ले भवनको विभिन्न उचाइका छुट्टाछुट्टै भागहरू।</span></div></div><div class="word"><button class="spk" onclick="speak('내려가다')">🔊</button>
+<span class="num">18</span> <b>내려가다</b>
+<div class="en">to go down</div><div class="ne">तल जानु</div>
+<div class="def"><b>한국어</b><span class="ko">위에서 아래로 가다. 예: 나는 내 방에서 책을 가지고 일 층으로 내려갔다.</span>
+<b>English</b><span class="en2">To move from up to down.</span>
+<b>नेपाली</b><span class="ne2">내려가다: तल जानु - माथिल्लो स्थानबाट तल्लो स्थानतर्फ सर्ने वा जाने क्रिया।</span></div></div><div class="word"><button class="spk" onclick="speak('내려오다')">🔊</button>
+<span class="num">19</span> <b>내려오다</b>
+<div class="en">to come down</div><div class="ne">तल आउनु</div>
+<div class="def"><b>한국어</b><span class="ko">높은 곳에서 낮은 곳으로 또는 위에서 아래로 오다. 예: 개미 한 마리가 나무 위에서 아래로 내려오고 있다.</span>
+<b>English</b><span class="en2">To come from a high place to a lower place, or from up to down.</span>
+<b>नेपाली</b><span class="ne2">내려오다: तल आउनु - उच्च स्थानबाट तल्लो स्थानतर्फ, वा माथिबाट तलतिर आउने क्रिया।</span></div></div><div class="word"><button class="spk" onclick="speak('올라가다')">🔊</button>
+<span class="num">20</span> <b>올라가다</b>
+<div class="en">to go up</div><div class="ne">माथि जानु</div>
+<div class="def"><b>한국어</b><span class="ko">아래에서 위로, 낮은 곳에서 높은 곳으로 가다. 예: 산 위에 올라가니 강 건너 멀리까지 눈에 보였다.</span>
+<b>English</b><span class="en2">To move from the bottom to the top, or from a lower place to a higher one.</span>
+<b>नेपाली</b><span class="ne2">올라가다: माथि जानु - तल्लो स्थानबाट माथिल्लो स्थानतर्फ, वा आधारबाट शिखरतिर जाने क्रिया।</span></div></div><div class="word"><button class="spk" onclick="speak('올라오다')">🔊</button>
+<span class="num">21</span> <b>올라오다</b>
+<div class="en">to come up</div><div class="ne">माथि आउनु</div>
+<div class="def"><b>한국어</b><span class="ko">낮은 곳에서 높은 곳으로 오다. 예: 아랫집 아주머니는 우리 집에 자주 올라온다.</span>
+<b>English</b><span class="en2">To move from a lower place to a higher one.</span>
+<b>नेपाली</b><span class="ne2">올라오다: माथि आउनु - तल्लो स्थानबाट माथिल्लो स्थानतर्फ आउने क्रिया।</span></div></div><div class="word"><button class="spk" onclick="speak('들어가다')">🔊</button>
+<span class="num">22</span> <b>들어가다</b>
+<div class="en">to go in</div><div class="ne">भित्र जानु</div>
+<div class="def"><b>한국어</b><span class="ko">밖에서 안으로 향하여 가다. 예: 그가 들어간 곳은 전시회가 열리고 있는 미술관이었다.</span>
+<b>English</b><span class="en2">To go inside from outside.</span>
+<b>नेपाली</b><span class="ne2">들어가다: भित्र जानु - बाहिरबाट कुनै निश्चित घेरा, कोठा वा ठाउँभित्र प्रवेश गर्ने क्रिया।</span></div></div><div class="word"><button class="spk" onclick="speak('들어오다')">🔊</button>
+<span class="num">23</span> <b>들어오다</b>
+<div class="en">to come in</div><div class="ne">भित्र आउनु</div>
+<div class="def"><b>한국어</b><span class="ko">어떤 범위의 밖에서 안으로 이동하다. 예: 창문을 열자 시원한 바람이 방 안으로 들어왔다.</span>
+<b>English</b><span class="en2">To move inside from outside within a certain range.</span>
+<b>नेपाली</b><span class="ne2">들어오다: भित्र आउनु - निश्चित क्षेत्रको बाहिरबाट भित्रतर्फ प्रवेश गरेर नजिकै आउने क्रिया।</span></div></div><div class="word"><button class="spk" onclick="speak('나가다')">🔊</button>
+<span class="num">24</span> <b>나가다</b>
+<div class="en">to go out</div><div class="ne">बाहिर जानु</div>
+<div class="def"><b>한국어</b><span class="ko">어떤 지역이나 공간의 안에서 밖으로 이동하다. 예: 서울을 조금만 나가도 한적한 곳이 많다.</span>
+<b>English</b><span class="en2">To move from the inside to the outside of an area or space.
+</span>
+<b>नेपाली</b><span class="ne2">나가다: बाहिर जानु - कुनै निश्चित ठाउँ, कोठा वा क्षेत्रको भित्री भागबाट बाहिरतर्फ जाने क्रिया।</span></div></div><div class="word"><button class="spk" onclick="speak('나오다')">🔊</button>
+<span class="num">25</span> <b>나오다</b>
+<div class="en">to come out</div><div class="ne">बाहिर आउनु</div>
+<div class="def"><b>한국어</b><span class="ko">안에서 밖으로 오다. 예: 실컷 수영하고 나서 물 밖에 나오니 몸이 으슬으슬 춥다.</span>
+<b>English</b><span class="en2">To come out.</span>
+<b>नेपाली</b><span class="ne2">나오다: बाहिर आउनु - भित्रबाट बाहिरतिर निस्किएर आउने क्रिया।</span></div></div><div class="word"><button class="spk" onclick="speak('건너가다')">🔊</button>
+<span class="num">26</span> <b>건너가다</b>
+<div class="en">to cross (the street)</div><div class="ne">बाटो तर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">강이나 다리, 도로 등을 사이에 두고 이쪽에서 저쪽으로 가다. 예: 우리는 조심스럽게 외나무다리를 건너갔다.</span>
+<b>English</b><span class="en2">To move from one place to another across a river, bridge, road, etc.</span>
+<b>नेपाली</b><span class="ne2">건너가다 | नदी, पुल, सडक आदिको एक ठाउँबाट अर्को ठाउँमा जानु वा पार गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('횡단보도')">🔊</button>
+<span class="num">27</span> <b>횡단보도</b>
+<div class="en">crosswalk</div><div class="ne">जेब्रा क्रसिङ</div>
+<div class="def"><b>한국어</b><span class="ko">이 횡단보도의 신호등은 보행 신호가 너무 짧다.</span>
+<b>English</b><span class="en2">A route marked on a road, where people can cross.</span>
+<b>नेपाली</b><span class="ne2">횡단보도 | मानिसहरूलाई बाटो काट्नका लागि सडकमा चिन्ह लगाइएको सुरक्षित बाटो वा जेब्रा क्रसिङ।</span></div></div><div class="word"><button class="spk" onclick="speak('육교')">🔊</button>
+<span class="num">28</span> <b>육교</b>
+<div class="en">overpass</div><div class="ne">आकाशे पुल</div>
+<div class="def"><b>한국어</b><span class="ko">육교에는 현수막이 비에 젖은 채로 걸려 있었다.</span>
+<b>English</b><span class="en2">A bridge built over a road or railroad so that people can cross it.</span>
+<b>नेपाली</b><span class="ne2">육교 | मानिसहरूलाई सुरक्षित रूपमा बाटो काट्नका लागि सडक वा रेलमार्गको माथि बनाइएको आकाशे पुल।</span></div></div><div class="word"><button class="spk" onclick="speak('옥상')">🔊</button>
+<span class="num">29</span> <b>옥상</b>
+<div class="en">rooftop</div><div class="ne">छत</div>
+<div class="def"><b>한국어</b><span class="ko">어머니는 옥상에 조그만 화단을 만드셨다.</span>
+<b>English</b><span class="en2">The roof part of a modern building, which is made flat so that it can be used for various purposes.</span>
+<b>नेपाली</b><span class="ne2">옥상 | विभिन्न उद्देश्यका लागि प्रयोग गर्न मिल्ने गरी समतल बनाइएको आधुनिक भवनको सबैभन्दा माथिल्लो तलाको छत।</span></div></div><div class="word"><button class="spk" onclick="speak('지하')">🔊</button>
+<span class="num">30</span> <b>지하</b>
+<div class="en">underground</div><div class="ne">भूमिगत</div>
+<div class="def"><b>한국어</b><span class="ko">땅속이나 땅을 파고 그 아래에 만든 건물의 공간. 예: 할머니는 햇빛도 들어오지 않는 지하 셋방에 홀로 산다.</span>
+<b>English</b><span class="en2">A story of a building that is made under the ground by digging.</span>
+<b>नेपाली</b><span class="ne2">지하 | जमिन खनेर जमिनमुनि बनाइएको भवनको तल्ला वा भाग।</span></div></div><div class="word"><button class="spk" onclick="speak('근처')">🔊</button>
+<span class="num">31</span> <b>근처</b>
+<div class="en">nearby</div><div class="ne">नजिकै</div>
+<div class="def"><b>한국어</b><span class="ko">근처에 가게가 있습니다.</span>
+<b>English</b><span class="en2">A spot close to a certain place, object, or a person. Example: There is a shop nearby.</span>
+<b>नेपाली</b><span class="ne2">근처 | कुनै निश्चित ठाउँ, वस्तु वा व्यक्तिको वरिपरि वा नजिकैको क्षेत्र। उदाहरण: नजिकै पसल छ।</span></div></div><div class="word"><button class="spk" onclick="speak('사거리')">🔊</button>
+<span class="num">32</span> <b>사거리</b>
+<div class="en">intersection</div><div class="ne">चोक</div>
+<div class="def"><b>한국어</b><span class="ko">길이 한 곳에서 네 방향으로 갈라진 곳. 예: 이 근처 사거리에는 유동 인구가 많아 장사가 잘된다.</span>
+<b>English</b><span class="en2">A place where four roads meet.  </span>
+<b>नेपाली</b><span class="ne2">사거리 | चारवटा बाटोहरू एकै ठाउँमा जोडिने वा भेटिने चोक।</span></div></div><div class="word"><button class="spk" onclick="speak('마트')">🔊</button>
+<span class="num">33</span> <b>마트</b>
+<div class="en">mart</div><div class="ne">मार्ट</div>
+<div class="def"><b>한국어</b><span class="ko">나는 마트 안을 돌며 여행갈 때 필요한 생필품들을 골랐다.</span>
+<b>English</b><span class="en2">A big store that sells all kinds of household items.</span>
+<b>नेपाली</b><span class="ne2">마트 | सबै प्रकारका घरायसी सामानहरू र खाद्यान्नहरू पाइने ठूलो पसल वा डिपार्टमेन्ट स्टोर।</span></div></div></div></div>
+<button class="gear" onclick="document.getElementById('set').showModal()">⚙</button>
+<dialog id="set"><h3>Settings · सेटिङ</h3>
+<label><input type="checkbox" checked onchange="toggle('.ne',this.checked)"> Show meaning</label>
+<label><input type="checkbox" checked onchange="toggle('.en',this.checked)"> Show English</label>
+<label><input type="checkbox" checked onchange="toggle('.def',this.checked)"> Show details</label>
+<p>Text size <button onclick="ts(-10)">A−</button> <span id="tsp">100%</span> <button onclick="ts(10)">A+</button></p>
+<p>가나다 abc कखग</p><button onclick="location.reload()">Reset</button>
+<button onclick="document.getElementById('set').close()">Close</button></dialog>
+<script>
+function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}
+function toggle(sel,show){document.querySelectorAll(sel).forEach(e=>e.style.display=show?'':'none');}
+let size=100;function ts(d){size+=d;document.getElementById('tsp').textContent=size+'%';document.querySelector('.wordgrid').style.fontSize=size+'%';}
+document.getElementById('q').addEventListener('input',e=>{let n=0;document.querySelectorAll('.word').forEach(r=>{const ok=r.textContent.toLowerCase().includes(e.target.value.toLowerCase());r.style.display=ok?'block':'none';if(ok)n++;});document.getElementById('found').textContent=e.target.value?n+' found':'';});
+</script><footer>HangulMate · Korean · English · नेपाली</footer></body></html>

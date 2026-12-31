@@ -1,0 +1,226 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Chapter 36 Meaning · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+
+
+
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px;align-items:stretch}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word .num{display:inline-block;background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:999px;padding:4px 12px;font-size:15px;vertical-align:middle}
+.word>b{font-size:28px;vertical-align:middle;margin:0 6px}
+.word button{display:inline-block;width:auto;max-width:54px;border:1px solid #ddd6fe;background:#f5f3ff;border-radius:999px;padding:6px 12px;cursor:pointer;font-size:16px;vertical-align:middle}
+.word .en{color:#475569;margin-top:8px;font-size:16px}
+.word .ne{color:#9f1239;font-weight:700;font-size:17px;margin-top:2px}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;font-size:15px;line-height:1.65;align-items:start}
+.def b{color:#312e81;font-size:14px;font-weight:800;white-space:nowrap;padding-top:2px}
+.def span{min-width:0;overflow-wrap:break-word}
+@media(max-width:700px){.wordgrid{grid-template-columns:1fr}}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="band" style="background:#ffe4e6"><div class="band-in"><span class="badge">HangulMate</span><h1>Chapter 36 Meaning</h1><p>출하 관리 · 44 words · explanation</p><div class="ko">뜻</div></div></div><div class="wrap"><input class="search" placeholder="Search Korean / English / नेपाली" oninput="document.querySelectorAll('.word').forEach(r=>r.style.display=r.textContent.toLowerCase().includes(this.value.toLowerCase())?'block':'none')"><div class="wordgrid"><div class="word"><span class="num">1</span> <b>싸다/포장하다</b> <button onclick="speak('싸다/포장하다')">🔊</button>
+<div class="en">to package</div><div class="ne">प्याक गर्नु</div>
+<div class="def"><b>한국어</b><span>싸다/포장하다 — 싸다/포장하다 입니다.</span>
+<b>English</b><span>싸다/포장하다 means to package.</span>
+<b>नेपाली</b><span>싸다/포장하다 भनेको प्याक गर्नु हो।</span></div></div><div class="word"><span class="num">2</span> <b>담다/넣다</b> <button onclick="speak('담다/넣다')">🔊</button>
+<div class="en">to put in</div><div class="ne">हाल्नु/राख्नु</div>
+<div class="def"><b>한국어</b><span>담다/넣다 — 담다/넣다 입니다.</span>
+<b>English</b><span>담다/넣다 means to put in.</span>
+<b>नेपाली</b><span>담다/넣다 भनेको हाल्नु/राख्नु हो।</span></div></div><div class="word"><span class="num">3</span> <b>분류하다</b> <button onclick="speak('분류하다')">🔊</button>
+<div class="en">to sort</div><div class="ne">छुट्याउनु</div>
+<div class="def"><b>한국어</b><span>분류하다 — 분류하다 입니다.</span>
+<b>English</b><span>분류하다 means to sort.</span>
+<b>नेपाली</b><span>분류하다 भनेको छुट्याउनु हो।</span></div></div><div class="word"><span class="num">4</span> <b>묶다</b> <button onclick="speak('묶다')">🔊</button>
+<div class="en">to tie</div><div class="ne">बाँध्नु</div>
+<div class="def"><b>한국어</b><span>묶다 — 묶다 입니다.</span>
+<b>English</b><span>묶다 means to tie.</span>
+<b>नेपाली</b><span>묶다 भनेको बाँध्नु हो।</span></div></div><div class="word"><span class="num">5</span> <b>밀봉하다</b> <button onclick="speak('밀봉하다')">🔊</button>
+<div class="en">to seal</div><div class="ne">सिल गर्नु</div>
+<div class="def"><b>한국어</b><span>밀봉하다 — 밀봉하다 입니다.</span>
+<b>English</b><span>밀봉하다 means to seal.</span>
+<b>नेपाली</b><span>밀봉하다 भनेको सिल गर्नु हो।</span></div></div><div class="word"><span class="num">6</span> <b>라벨을 붙이다</b> <button onclick="speak('라벨을 붙이다')">🔊</button>
+<div class="en">to attach a label</div><div class="ne">लेबल टाँस्नु</div>
+<div class="def"><b>한국어</b><span>라벨을 붙이다 — 라벨을 붙이다 입니다.</span>
+<b>English</b><span>라벨을 붙이다 means to attach a label.</span>
+<b>नेपाली</b><span>라벨을 붙이다 भनेको लेबल टाँस्नु हो।</span></div></div><div class="word"><span class="num">7</span> <b>나르다</b> <button onclick="speak('나르다')">🔊</button>
+<div class="en">to carry</div><div class="ne">बोक्नु</div>
+<div class="def"><b>한국어</b><span>나르다 — 나르다 입니다.</span>
+<b>English</b><span>나르다 means to carry.</span>
+<b>नेपाली</b><span>나르다 भनेको बोक्नु हो।</span></div></div><div class="word"><span class="num">8</span> <b>쌓다</b> <button onclick="speak('쌓다')">🔊</button>
+<div class="en">to stack</div><div class="ne">थुपार्नु</div>
+<div class="def"><b>한국어</b><span>쌓다 — 쌓다 입니다.</span>
+<b>English</b><span>쌓다 means to stack.</span>
+<b>नेपाली</b><span>쌓다 भनेको थुपार्नु हो।</span></div></div><div class="word"><span class="num">9</span> <b>포장 기준서</b> <button onclick="speak('포장 기준서')">🔊</button>
+<div class="en">packaging instructions</div><div class="ne">प्याकेजिङ निर्देशन</div>
+<div class="def"><b>한국어</b><span>포장 기준서 — 포장 기준서 입니다.</span>
+<b>English</b><span>포장 기준서 means packaging instructions.</span>
+<b>नेपाली</b><span>포장 기준서 भनेको प्याकेजिङ निर्देशन हो।</span></div></div><div class="word"><span class="num">10</span> <b>완충재</b> <button onclick="speak('완충재')">🔊</button>
+<div class="en">cushioning material</div><div class="ne">कुसन सामग्री</div>
+<div class="def"><b>한국어</b><span>완충재 — 상자하고 포장지, 완충재 모두 갖다 놓았지요?</span>
+<b>English</b><span>완충재 means cushioning material.</span>
+<b>नेपाली</b><span>완충재 भनेको कुसन सामग्री हो।</span></div></div><div class="word"><span class="num">11</span> <b>방청지</b> <button onclick="speak('방청지')">🔊</button>
+<div class="en">rust-proof paper</div><div class="ne">खिया-रोक्ने कागज</div>
+<div class="def"><b>한국어</b><span>방청지 — 방청지 입니다.</span>
+<b>English</b><span>방청지 means rust-proof paper.</span>
+<b>नेपाली</b><span>방청지 भनेको खिया-रोक्ने कागज हो।</span></div></div><div class="word"><span class="num">12</span> <b>파렛트(팰릿)</b> <button onclick="speak('파렛트(팰릿)')">🔊</button>
+<div class="en">pallet</div><div class="ne">प्यालेट</div>
+<div class="def"><b>한국어</b><span>파렛트(팰릿) — 파렛트(팰릿) 입니다.</span>
+<b>English</b><span>파렛트(팰릿) means pallet.</span>
+<b>नेपाली</b><span>파렛트(팰릿) भनेको प्यालेट हो।</span></div></div><div class="word"><span class="num">13</span> <b>깨지다</b> <button onclick="speak('깨지다')">🔊</button>
+<div class="en">to break</div><div class="ne">भाँचिनु</div>
+<div class="def"><b>한국어</b><span>깨지다 — 깨지다 입니다.</span>
+<b>English</b><span>깨지다 means to break.</span>
+<b>नेपाली</b><span>깨지다 भनेको भाँचिनु हो।</span></div></div><div class="word"><span class="num">14</span> <b>녹슬다</b> <button onclick="speak('녹슬다')">🔊</button>
+<div class="en">to rust</div><div class="ne">खिया लाग्नु</div>
+<div class="def"><b>한국어</b><span>녹슬다 — 녹슬다 입니다.</span>
+<b>English</b><span>녹슬다 means to rust.</span>
+<b>नेपाली</b><span>녹슬다 भनेको खिया लाग्नु हो।</span></div></div><div class="word"><span class="num">15</span> <b>업체</b> <button onclick="speak('업체')">🔊</button>
+<div class="en">company</div><div class="ne">कम्पनी</div>
+<div class="def"><b>한국어</b><span>업체 — 업체 입니다.</span>
+<b>English</b><span>업체 means company.</span>
+<b>नेपाली</b><span>업체 भनेको कम्पनी हो।</span></div></div><div class="word"><span class="num">16</span> <b>지시하다</b> <button onclick="speak('지시하다')">🔊</button>
+<div class="en">to instruct</div><div class="ne">निर्देशन दिनु</div>
+<div class="def"><b>한국어</b><span>지시하다 — 지시하다 입니다.</span>
+<b>English</b><span>지시하다 means to instruct.</span>
+<b>नेपाली</b><span>지시하다 भनेको निर्देशन दिनु हो।</span></div></div><div class="word"><span class="num">17</span> <b>갖다 놓다</b> <button onclick="speak('갖다 놓다')">🔊</button>
+<div class="en">to bring and put</div><div class="ne">ल्याएर राख्नु</div>
+<div class="def"><b>한국어</b><span>갖다 놓다 — 갖다 놓다 입니다.</span>
+<b>English</b><span>갖다 놓다 means to bring and put.</span>
+<b>नेपाली</b><span>갖다 놓다 भनेको ल्याएर राख्नु हो।</span></div></div><div class="word"><span class="num">18</span> <b>꼼꼼하다</b> <button onclick="speak('꼼꼼하다')">🔊</button>
+<div class="en">to be meticulous</div><div class="ne">चिटिक्क/सावधान हुनु</div>
+<div class="def"><b>한국어</b><span>꼼꼼하다 — 꼼꼼하다 입니다.</span>
+<b>English</b><span>꼼꼼하다 means to be meticulous.</span>
+<b>नेपाली</b><span>꼼꼼하다 भनेको चिटिक्क/सावधान हुनु हो।</span></div></div><div class="word"><span class="num">19</span> <b>운송하다</b> <button onclick="speak('운송하다')">🔊</button>
+<div class="en">to ship/transport</div><div class="ne">चालानी/ढुवानी गर्नु</div>
+<div class="def"><b>한국어</b><span>운송하다 — 운송하다 입니다.</span>
+<b>English</b><span>운송하다 means to ship/transport.</span>
+<b>नेपाली</b><span>운송하다 भनेको चालानी/ढुवानी गर्नु हो।</span></div></div><div class="word"><span class="num">20</span> <b>손상되다</b> <button onclick="speak('손상되다')">🔊</button>
+<div class="en">to get damaged</div><div class="ne">क्षति हुनु</div>
+<div class="def"><b>한국어</b><span>손상되다 — 손상되다 입니다.</span>
+<b>English</b><span>손상되다 means to get damaged.</span>
+<b>नेपाली</b><span>손상되다 भनेको क्षति हुनु हो।</span></div></div><div class="word"><span class="num">21</span> <b>신경을 쓰다</b> <button onclick="speak('신경을 쓰다')">🔊</button>
+<div class="en">to pay attention</div><div class="ne">ध्यान दिनु</div>
+<div class="def"><b>한국어</b><span>신경을 쓰다 — 신경을 쓰다 입니다.</span>
+<b>English</b><span>신경을 쓰다 means to pay attention.</span>
+<b>नेपाली</b><span>신경을 쓰다 भनेको ध्यान दिनु हो।</span></div></div><div class="word"><span class="num">22</span> <b>크기</b> <button onclick="speak('크기')">🔊</button>
+<div class="en">size</div><div class="ne">आकार</div>
+<div class="def"><b>한국어</b><span>크기 — 맞아요. 포장이 끝난 상자는 크기별로 분류해서 파렛트에 쌓아 놓으세요.</span>
+<b>English</b><span>크기 means size.</span>
+<b>नेपाली</b><span>크기 भनेको आकार हो।</span></div></div><div class="word"><span class="num">23</span> <b>-별</b> <button onclick="speak('-별')">🔊</button>
+<div class="en">by (a category)</div><div class="ne">अनुसार (वर्ग)</div>
+<div class="def"><b>한국어</b><span>-별 — -별 입니다.</span>
+<b>English</b><span>-별 means by (a category).</span>
+<b>नेपाली</b><span>-별 भनेको अनुसार (वर्ग) हो।</span></div></div><div class="word"><span class="num">24</span> <b>입고하다</b> <button onclick="speak('입고하다')">🔊</button>
+<div class="en">to receive (goods)</div><div class="ne">भित्र्याउनु (सामान)</div>
+<div class="def"><b>한국어</b><span>입고하다 — 입고하다 입니다.</span>
+<b>English</b><span>입고하다 means to receive (goods).</span>
+<b>नेपाली</b><span>입고하다 भनेको भित्र्याउनु (सामान) हो।</span></div></div><div class="word"><span class="num">25</span> <b>출고하다</b> <button onclick="speak('출고하다')">🔊</button>
+<div class="en">to take out (goods)</div><div class="ne">बाहिर निकाल्नु (सामान)</div>
+<div class="def"><b>한국어</b><span>출고하다 — 출고하다 입니다.</span>
+<b>English</b><span>출고하다 means to take out (goods).</span>
+<b>नेपाली</b><span>출고하다 भनेको बाहिर निकाल्नु (सामान) हो।</span></div></div><div class="word"><span class="num">26</span> <b>검수하다</b> <button onclick="speak('검수하다')">🔊</button>
+<div class="en">to inspect</div><div class="ne">जाँच गर्नु</div>
+<div class="def"><b>한국어</b><span>검수하다 — 검수하다 입니다.</span>
+<b>English</b><span>검수하다 means to inspect.</span>
+<b>नेपाली</b><span>검수하다 भनेको जाँच गर्नु हो।</span></div></div><div class="word"><span class="num">27</span> <b>운반하다</b> <button onclick="speak('운반하다')">🔊</button>
+<div class="en">to transport</div><div class="ne">ढुवानी गर्नु</div>
+<div class="def"><b>한국어</b><span>운반하다 — 운반하다 입니다.</span>
+<b>English</b><span>운반하다 means to transport.</span>
+<b>नेपाली</b><span>운반하다 भनेको ढुवानी गर्नु हो।</span></div></div><div class="word"><span class="num">28</span> <b>싣다/적재하다</b> <button onclick="speak('싣다/적재하다')">🔊</button>
+<div class="en">to load</div><div class="ne">लोड गर्नु</div>
+<div class="def"><b>한국어</b><span>싣다/적재하다 — 싣다/적재하다 입니다.</span>
+<b>English</b><span>싣다/적재하다 means to load.</span>
+<b>नेपाली</b><span>싣다/적재하다 भनेको लोड गर्नु हो।</span></div></div><div class="word"><span class="num">29</span> <b>내리다</b> <button onclick="speak('내리다')">🔊</button>
+<div class="en">to unload</div><div class="ne">झार्नु</div>
+<div class="def"><b>한국어</b><span>내리다 — 내리다 입니다.</span>
+<b>English</b><span>내리다 means to unload.</span>
+<b>नेपाली</b><span>내리다 भनेको झार्नु हो।</span></div></div><div class="word"><span class="num">30</span> <b>출하하다</b> <button onclick="speak('출하하다')">🔊</button>
+<div class="en">to ship</div><div class="ne">चालानी गर्नु</div>
+<div class="def"><b>한국어</b><span>출하하다 — 출하하다 입니다.</span>
+<b>English</b><span>출하하다 means to ship.</span>
+<b>नेपाली</b><span>출하하다 भनेको चालानी गर्नु हो।</span></div></div><div class="word"><span class="num">31</span> <b>납품하다</b> <button onclick="speak('납품하다')">🔊</button>
+<div class="en">to deliver</div><div class="ne">डेलिभरी गर्नु</div>
+<div class="def"><b>한국어</b><span>납품하다 — 납품하다 입니다.</span>
+<b>English</b><span>납품하다 means to deliver.</span>
+<b>नेपाली</b><span>납품하다 भनेको डेलिभरी गर्नु हो।</span></div></div><div class="word"><span class="num">32</span> <b>지게차</b> <button onclick="speak('지게차')">🔊</button>
+<div class="en">forklift</div><div class="ne">फोर्कलिफ्ट</div>
+<div class="def"><b>한국어</b><span>지게차 — 출하량이 많으니까 지게차로 옮기는 게 좋겠어요. 그리고 차에 상자를 실을 때 너무 높게 쌓지 마세요. 운송할 때 위험할 수 있어요.</span>
+<b>English</b><span>지게차 means forklift.</span>
+<b>नेपाली</b><span>지게차 भनेको फोर्कलिफ्ट हो।</span></div></div><div class="word"><span class="num">33</span> <b>핸드 파렛트(핸드 팰릿)</b> <button onclick="speak('핸드 파렛트(핸드 팰릿)')">🔊</button>
+<div class="en">hand pallet</div><div class="ne">ह्यान्ड प्यालेट</div>
+<div class="def"><b>한국어</b><span>핸드 파렛트(핸드 팰릿) — 핸드 파렛트(핸드 팰릿) 입니다.</span>
+<b>English</b><span>핸드 파렛트(핸드 팰릿) means hand pallet.</span>
+<b>नेपाली</b><span>핸드 파렛트(핸드 팰릿) भनेको ह्यान्ड प्यालेट हो।</span></div></div><div class="word"><span class="num">34</span> <b>핸드 카트</b> <button onclick="speak('핸드 카트')">🔊</button>
+<div class="en">hand trolley</div><div class="ne">ह्यान्ड ट्रली</div>
+<div class="def"><b>한국어</b><span>핸드 카트 — 핸드 카트 입니다.</span>
+<b>English</b><span>핸드 카트 means hand trolley.</span>
+<b>नेपाली</b><span>핸드 카트 भनेको ह्यान्ड ट्रली हो।</span></div></div><div class="word"><span class="num">35</span> <b>대차</b> <button onclick="speak('대차')">🔊</button>
+<div class="en">dolly</div><div class="ne">डली</div>
+<div class="def"><b>한국어</b><span>대차 — 대차 입니다.</span>
+<b>English</b><span>대차 means dolly.</span>
+<b>नेपाली</b><span>대차 भनेको डली हो।</span></div></div><div class="word"><span class="num">36</span> <b>출하량</b> <button onclick="speak('출하량')">🔊</button>
+<div class="en">shipment volume</div><div class="ne">चालानी परिमाण</div>
+<div class="def"><b>한국어</b><span>출하량 — 출하량이 많으니까 지게차로 옮기는 게 좋겠어요. 그리고 차에 상자를 실을 때 너무 높게 쌓지 마세요. 운송할 때 위험할 수 있어요.</span>
+<b>English</b><span>출하량 means shipment volume.</span>
+<b>नेपाली</b><span>출하량 भनेको चालानी परिमाण हो।</span></div></div><div class="word"><span class="num">37</span> <b>수량</b> <button onclick="speak('수량')">🔊</button>
+<div class="en">quantity</div><div class="ne">सङ्ख्या</div>
+<div class="def"><b>한국어</b><span>수량 — 한번 봅시다. 수량도 맞고 상자에 라벨도 빠짐없이 붙여 놓았네요. 수고했어요.</span>
+<b>English</b><span>수량 means quantity.</span>
+<b>नेपाली</b><span>수량 भनेको सङ्ख्या हो।</span></div></div><div class="word"><span class="num">38</span> <b>빠짐없이</b> <button onclick="speak('빠짐없이')">🔊</button>
+<div class="en">without exception, perfectly</div><div class="ne">नछुटाई, पूर्ण रूपमा</div>
+<div class="def"><b>한국어</b><span>빠짐없이 — 한번 봅시다. 수량도 맞고 상자에 라벨도 빠짐없이 붙여 놓았네요. 수고했어요.</span>
+<b>English</b><span>빠짐없이 means without exception, perfectly.</span>
+<b>नेपाली</b><span>빠짐없이 भनेको नछुटाई, पूर्ण रूपमा हो।</span></div></div><div class="word"><span class="num">39</span> <b>수고하다</b> <button onclick="speak('수고하다')">🔊</button>
+<div class="en">to put in effort</div><div class="ne">मेहनत गर्नु</div>
+<div class="def"><b>한국어</b><span>수고하다 — 수고하다 입니다.</span>
+<b>English</b><span>수고하다 means to put in effort.</span>
+<b>नेपाली</b><span>수고하다 भनेको मेहनत गर्नु हो।</span></div></div><div class="word"><span class="num">40</span> <b>맞추다</b> <button onclick="speak('맞추다')">🔊</button>
+<div class="en">to adjust</div><div class="ne">मिलाउनु</div>
+<div class="def"><b>한국어</b><span>맞추다 — 맞추다 입니다.</span>
+<b>English</b><span>맞추다 means to adjust.</span>
+<b>नेपाली</b><span>맞추다 भनेको मिलाउनु हो।</span></div></div><div class="word"><span class="num">41</span> <b>떨어지다</b> <button onclick="speak('떨어지다')">🔊</button>
+<div class="en">to fall</div><div class="ne">खस्नु</div>
+<div class="def"><b>한국어</b><span>떨어지다 — 떨어지다 입니다.</span>
+<b>English</b><span>떨어지다 means to fall.</span>
+<b>नेपाली</b><span>떨어지다 भनेको खस्नु हो।</span></div></div><div class="word"><span class="num">42</span> <b>밧줄</b> <button onclick="speak('밧줄')">🔊</button>
+<div class="en">rope</div><div class="ne">डोरी</div>
+<div class="def"><b>한국어</b><span>밧줄 — 밧줄 입니다.</span>
+<b>English</b><span>밧줄 means rope.</span>
+<b>नेपाली</b><span>밧줄 भनेको डोरी हो।</span></div></div><div class="word"><span class="num">43</span> <b>중량</b> <button onclick="speak('중량')">🔊</button>
+<div class="en">weight</div><div class="ne">तौल</div>
+<div class="def"><b>한국어</b><span>중량 — 중량 입니다.</span>
+<b>English</b><span>중량 means weight.</span>
+<b>नेपाली</b><span>중량 भनेको तौल हो।</span></div></div><div class="word"><span class="num">44</span> <b>주의하다</b> <button onclick="speak('주의하다')">🔊</button>
+<div class="en">to take caution</div><div class="ne">सावधानी अपनाउनु</div>
+<div class="def"><b>한국어</b><span>주의하다 — 주의하다 입니다.</span>
+<b>English</b><span>주의하다 means to take caution.</span>
+<b>नेपाली</b><span>주의하다 भनेको सावधानी अपनाउनु हो।</span></div></div></div></div><script>function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}</script><footer>HangulMate · Korean · English · नेपाली · EPS-TOPIK students ko lagi</footer></body></html>

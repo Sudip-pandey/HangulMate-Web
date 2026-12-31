@@ -1,0 +1,194 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Chapter 17 Meaning · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+
+
+
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px;align-items:stretch}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word .num{display:inline-block;background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:999px;padding:4px 12px;font-size:15px;vertical-align:middle}
+.word>b{font-size:28px;vertical-align:middle;margin:0 6px}
+.word button{display:inline-block;width:auto;max-width:54px;border:1px solid #ddd6fe;background:#f5f3ff;border-radius:999px;padding:6px 12px;cursor:pointer;font-size:16px;vertical-align:middle}
+.word .en{color:#475569;margin-top:8px;font-size:16px}
+.word .ne{color:#9f1239;font-weight:700;font-size:17px;margin-top:2px}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;font-size:15px;line-height:1.65;align-items:start}
+.def b{color:#312e81;font-size:14px;font-weight:800;white-space:nowrap;padding-top:2px}
+.def span{min-width:0;overflow-wrap:break-word}
+@media(max-width:700px){.wordgrid{grid-template-columns:1fr}}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="band" style="background:#ffe4e6"><div class="band-in"><span class="badge">HangulMate</span><h1>Chapter 17 Meaning</h1><p>휴가 · 36 words · explanation</p><div class="ko">뜻</div></div></div><div class="wrap"><input class="search" placeholder="Search Korean / English / नेपाली" oninput="document.querySelectorAll('.word').forEach(r=>r.style.display=r.textContent.toLowerCase().includes(this.value.toLowerCase())?'block':'none')"><div class="wordgrid"><div class="word"><span class="num">1</span> <b>여행을 계획하다</b> <button onclick="speak('여행을 계획하다')">🔊</button>
+<div class="en">to plan a trip</div><div class="ne">भ्रमणको योजना बनाउनु</div>
+<div class="def"><b>한국어</b><span>여행을 계획하다 — 여행을 계획하다 입니다.</span>
+<b>English</b><span>여행을 계획하다 means to plan a trip.</span>
+<b>नेपाली</b><span>여행을 계획하다 भनेको भ्रमणको योजना बनाउनु हो।</span></div></div><div class="word"><span class="num">2</span> <b>표를 사다</b> <button onclick="speak('표를 사다')">🔊</button>
+<div class="en">to buy tickets</div><div class="ne">टिकट किन्नु</div>
+<div class="def"><b>한국어</b><span>표를 사다 — 표를 사다 입니다.</span>
+<b>English</b><span>표를 사다 means to buy tickets.</span>
+<b>नेपाली</b><span>표를 사다 भनेको टिकट किन्नु हो।</span></div></div><div class="word"><span class="num">3</span> <b>숙소를 예약하다</b> <button onclick="speak('숙소를 예약하다')">🔊</button>
+<div class="en">to book an accommodation</div><div class="ne">बासस्थान बुक गर्नु</div>
+<div class="def"><b>한국어</b><span>숙소를 예약하다 — 숙소를 예약하다 입니다.</span>
+<b>English</b><span>숙소를 예약하다 means to book an accommodation.</span>
+<b>नेपाली</b><span>숙소를 예약하다 भनेको बासस्थान बुक गर्नु हो।</span></div></div><div class="word"><span class="num">4</span> <b>짐을 싸다</b> <button onclick="speak('짐을 싸다')">🔊</button>
+<div class="en">to pack luggage</div><div class="ne">सामान प्याक गर्नु</div>
+<div class="def"><b>한국어</b><span>짐을 싸다 — 짐을 싸다 입니다.</span>
+<b>English</b><span>짐을 싸다 means to pack luggage.</span>
+<b>नेपाली</b><span>짐을 싸다 भनेको सामान प्याक गर्नु हो।</span></div></div><div class="word"><span class="num">5</span> <b>출발하다</b> <button onclick="speak('출발하다')">🔊</button>
+<div class="en">to depart</div><div class="ne">प्रस्थान गर्नु</div>
+<div class="def"><b>한국어</b><span>출발하다 — 출발하다 입니다.</span>
+<b>English</b><span>출발하다 means to depart.</span>
+<b>नेपाली</b><span>출발하다 भनेको प्रस्थान गर्नु हो।</span></div></div><div class="word"><span class="num">6</span> <b>도착하다</b> <button onclick="speak('도착하다')">🔊</button>
+<div class="en">to arrive</div><div class="ne">आइपुग्नु</div>
+<div class="def"><b>한국어</b><span>도착하다 — 도착하다 입니다.</span>
+<b>English</b><span>도착하다 means to arrive.</span>
+<b>नेपाली</b><span>도착하다 भनेको आइपुग्नु हो।</span></div></div><div class="word"><span class="num">7</span> <b>짐을 풀다</b> <button onclick="speak('짐을 풀다')">🔊</button>
+<div class="en">to unpack luggage</div><div class="ne">सामान खोल्नु</div>
+<div class="def"><b>한국어</b><span>짐을 풀다 — 짐을 풀다 입니다.</span>
+<b>English</b><span>짐을 풀다 means to unpack luggage.</span>
+<b>नेपाली</b><span>짐을 풀다 भनेको सामान खोल्नु हो।</span></div></div><div class="word"><span class="num">8</span> <b>묵다</b> <button onclick="speak('묵다')">🔊</button>
+<div class="en">to stay</div><div class="ne">बस्नु</div>
+<div class="def"><b>한국어</b><span>묵다 — 묵다 입니다.</span>
+<b>English</b><span>묵다 means to stay.</span>
+<b>नेपाली</b><span>묵다 भनेको बस्नु हो।</span></div></div><div class="word"><span class="num">9</span> <b>이번</b> <button onclick="speak('이번')">🔊</button>
+<div class="en">this time</div><div class="ne">यस पटक</div>
+<div class="def"><b>한국어</b><span>이번 — 마두: 아궁 씨, 이번 휴가 때 뭐 할 거예요?</span>
+<b>English</b><span>이번 means this time.</span>
+<b>नेपाली</b><span>이번 भनेको यस पटक हो।</span></div></div><div class="word"><span class="num">10</span> <b>휴가</b> <button onclick="speak('휴가')">🔊</button>
+<div class="en">vacation</div><div class="ne">बिदा</div>
+<div class="def"><b>한국어</b><span>휴가 — 마두: 아궁 씨, 이번 휴가 때 뭐 할 거예요?</span>
+<b>English</b><span>휴가 means vacation.</span>
+<b>नेपाली</b><span>휴가 भनेको बिदा हो।</span></div></div><div class="word"><span class="num">11</span> <b>그래요?</b> <button onclick="speak('그래요?')">🔊</button>
+<div class="en">really?</div><div class="ne">साँच्चै?</div>
+<div class="def"><b>한국어</b><span>그래요? — 마두: 그래요? 부산에 갈 때 뭘 타고 가요?</span>
+<b>English</b><span>그래요? means really?.</span>
+<b>नेपाली</b><span>그래요? भनेको साँच्चै? हो।</span></div></div><div class="word"><span class="num">12</span> <b>숙소</b> <button onclick="speak('숙소')">🔊</button>
+<div class="en">accommodation</div><div class="ne">बासस्थान</div>
+<div class="def"><b>한국어</b><span>숙소 — 마두: 숙소는 예약했어요?</span>
+<b>English</b><span>숙소 means accommodation.</span>
+<b>नेपाली</b><span>숙소 भनेको बासस्थान हो।</span></div></div><div class="word"><span class="num">13</span> <b>콘도</b> <button onclick="speak('콘도')">🔊</button>
+<div class="en">membership resort</div><div class="ne">सदस्यता रिसोर्ट</div>
+<div class="def"><b>한국어</b><span>콘도 — 콘도 입니다.</span>
+<b>English</b><span>콘도 means membership resort.</span>
+<b>नेपाली</b><span>콘도 भनेको सदस्यता रिसोर्ट हो।</span></div></div><div class="word"><span class="num">14</span> <b>호텔</b> <button onclick="speak('호텔')">🔊</button>
+<div class="en">hotel</div><div class="ne">होटेल</div>
+<div class="def"><b>한국어</b><span>호텔 — 아궁: 네, 싸고 좋은 호텔이 있어서 그 호텔을 예약했어요.</span>
+<b>English</b><span>호텔 means hotel.</span>
+<b>नेपाली</b><span>호텔 भनेको होटेल हो।</span></div></div><div class="word"><span class="num">15</span> <b>민박</b> <button onclick="speak('민박')">🔊</button>
+<div class="en">B&amp;B (bed and breakfast)</div><div class="ne">बी एन्ड बी (बेड र ब्रेकफास्ट)</div>
+<div class="def"><b>한국어</b><span>민박 — 민박 입니다.</span>
+<b>English</b><span>민박 means B&amp;B (bed and breakfast).</span>
+<b>नेपाली</b><span>민박 भनेको बी एन्ड बी (बेड र ब्रेकफास्ट) हो।</span></div></div><div class="word"><span class="num">16</span> <b>유스 호스텔</b> <button onclick="speak('유스 호스텔')">🔊</button>
+<div class="en">youth hostel</div><div class="ne">युथ होस्टेल</div>
+<div class="def"><b>한국어</b><span>유스 호스텔 — 유스 호스텔 입니다.</span>
+<b>English</b><span>유스 호스텔 means youth hostel.</span>
+<b>नेपाली</b><span>유스 호스텔 भनेको युथ होस्टेल हो।</span></div></div><div class="word"><span class="num">17</span> <b>펜션</b> <button onclick="speak('펜션')">🔊</button>
+<div class="en">cottage</div><div class="ne">कटेज</div>
+<div class="def"><b>한국어</b><span>펜션 — 펜션 입니다.</span>
+<b>English</b><span>펜션 means cottage.</span>
+<b>नेपाली</b><span>펜션 भनेको कटेज हो।</span></div></div><div class="word"><span class="num">18</span> <b>산</b> <button onclick="speak('산')">🔊</button>
+<div class="en">mountain</div><div class="ne">पहाड</div>
+<div class="def"><b>한국어</b><span>산 — 아궁: 친구하고 부산에 여행을 갈 거예요.</span>
+<b>English</b><span>산 means mountain.</span>
+<b>नेपाली</b><span>산 भनेको पहाड हो।</span></div></div><div class="word"><span class="num">19</span> <b>호수</b> <button onclick="speak('호수')">🔊</button>
+<div class="en">lake</div><div class="ne">ताल</div>
+<div class="def"><b>한국어</b><span>호수 — 호수 입니다.</span>
+<b>English</b><span>호수 means lake.</span>
+<b>नेपाली</b><span>호수 भनेको ताल हो।</span></div></div><div class="word"><span class="num">20</span> <b>강</b> <button onclick="speak('강')">🔊</button>
+<div class="en">river</div><div class="ne">नदी</div>
+<div class="def"><b>한국어</b><span>강 — 강 입니다.</span>
+<b>English</b><span>강 means river.</span>
+<b>नेपाली</b><span>강 भनेको नदी हो।</span></div></div><div class="word"><span class="num">21</span> <b>바다</b> <button onclick="speak('바다')">🔊</button>
+<div class="en">sea</div><div class="ne">समुद्र</div>
+<div class="def"><b>한국어</b><span>바다 — 바다 입니다.</span>
+<b>English</b><span>바다 means sea.</span>
+<b>नेपाली</b><span>바다 भनेको समुद्र हो।</span></div></div><div class="word"><span class="num">22</span> <b>섬</b> <button onclick="speak('섬')">🔊</button>
+<div class="en">island</div><div class="ne">टापु</div>
+<div class="def"><b>한국어</b><span>섬 — 섬 입니다.</span>
+<b>English</b><span>섬 means island.</span>
+<b>नेपाली</b><span>섬 भनेको टापु हो।</span></div></div><div class="word"><span class="num">23</span> <b>온천</b> <button onclick="speak('온천')">🔊</button>
+<div class="en">hot spring</div><div class="ne">तातो पानी कुण्ड</div>
+<div class="def"><b>한국어</b><span>온천 — 온천 입니다.</span>
+<b>English</b><span>온천 means hot spring.</span>
+<b>नेपाली</b><span>온천 भनेको तातो पानी कुण्ड हो।</span></div></div><div class="word"><span class="num">24</span> <b>유적지</b> <button onclick="speak('유적지')">🔊</button>
+<div class="en">historic site</div><div class="ne">ऐतिहासिक स्थल</div>
+<div class="def"><b>한국어</b><span>유적지 — 유적지 입니다.</span>
+<b>English</b><span>유적지 means historic site.</span>
+<b>नेपाली</b><span>유적지 भनेको ऐतिहासिक स्थल हो।</span></div></div><div class="word"><span class="num">25</span> <b>민속촌</b> <button onclick="speak('민속촌')">🔊</button>
+<div class="en">folk village</div><div class="ne">लोक गाउँ</div>
+<div class="def"><b>한국어</b><span>민속촌 — 민속촌 입니다.</span>
+<b>English</b><span>민속촌 means folk village.</span>
+<b>नेपाली</b><span>민속촌 भनेको लोक गाउँ हो।</span></div></div><div class="word"><span class="num">26</span> <b>놀이공원</b> <button onclick="speak('놀이공원')">🔊</button>
+<div class="en">amusement park</div><div class="ne">मनोरञ्जन पार्क</div>
+<div class="def"><b>한국어</b><span>놀이공원 — 놀이공원 입니다.</span>
+<b>English</b><span>놀이공원 means amusement park.</span>
+<b>नेपाली</b><span>놀이공원 भनेको मनोरञ्जन पार्क हो।</span></div></div><div class="word"><span class="num">27</span> <b>해수욕장</b> <button onclick="speak('해수욕장')">🔊</button>
+<div class="en">beach</div><div class="ne">समुद्र तट</div>
+<div class="def"><b>한국어</b><span>해수욕장 — 왕민: 해수욕장에 갔어요. 그리고 한라산 등산도 했어요.</span>
+<b>English</b><span>해수욕장 means beach.</span>
+<b>नेपाली</b><span>해수욕장 भनेको समुद्र तट हो।</span></div></div><div class="word"><span class="num">28</span> <b>아름답다</b> <button onclick="speak('아름답다')">🔊</button>
+<div class="en">to be beautiful</div><div class="ne">सुन्दर हुनु</div>
+<div class="def"><b>한국어</b><span>아름답다 — 아름답다 입니다.</span>
+<b>English</b><span>아름답다 means to be beautiful.</span>
+<b>नेपाली</b><span>아름답다 भनेको सुन्दर हुनु हो।</span></div></div><div class="word"><span class="num">29</span> <b>유명하다</b> <button onclick="speak('유명하다')">🔊</button>
+<div class="en">to be famous</div><div class="ne">प्रसिद्ध हुनु</div>
+<div class="def"><b>한국어</b><span>유명하다 — 유명하다 입니다.</span>
+<b>English</b><span>유명하다 means to be famous.</span>
+<b>नेपाली</b><span>유명하다 भनेको प्रसिद्ध हुनु हो।</span></div></div><div class="word"><span class="num">30</span> <b>경치가 좋다</b> <button onclick="speak('경치가 좋다')">🔊</button>
+<div class="en">to be scenic</div><div class="ne">दृश्य मनोरम हुनु</div>
+<div class="def"><b>한국어</b><span>경치가 좋다 — 경치가 좋다 입니다.</span>
+<b>English</b><span>경치가 좋다 means to be scenic.</span>
+<b>नेपाली</b><span>경치가 좋다 भनेको दृश्य मनोरम हुनु हो।</span></div></div><div class="word"><span class="num">31</span> <b>구경하다</b> <button onclick="speak('구경하다')">🔊</button>
+<div class="en">to sightsee</div><div class="ne">घुमेर हेर्नु</div>
+<div class="def"><b>한국어</b><span>구경하다 — 구경하다 입니다.</span>
+<b>English</b><span>구경하다 means to sightsee.</span>
+<b>नेपाली</b><span>구경하다 भनेको घुमेर हेर्नु हो।</span></div></div><div class="word"><span class="num">32</span> <b>관람하다</b> <button onclick="speak('관람하다')">🔊</button>
+<div class="en">to watch</div><div class="ne">हेर्नु</div>
+<div class="def"><b>한국어</b><span>관람하다 — 관람하다 입니다.</span>
+<b>English</b><span>관람하다 means to watch.</span>
+<b>नेपाली</b><span>관람하다 भनेको हेर्नु हो।</span></div></div><div class="word"><span class="num">33</span> <b>아주</b> <button onclick="speak('아주')">🔊</button>
+<div class="en">very</div><div class="ne">धेरै</div>
+<div class="def"><b>한국어</b><span>아주 — 왕민: 아주 좋았어요. 경치가 좋고 음식도 맛있었어요.</span>
+<b>English</b><span>아주 means very.</span>
+<b>नेपाली</b><span>아주 भनेको धेरै हो।</span></div></div><div class="word"><span class="num">34</span> <b>등산</b> <button onclick="speak('등산')">🔊</button>
+<div class="en">hiking</div><div class="ne">पदयात्रा</div>
+<div class="def"><b>한국어</b><span>등산 — 왕민: 해수욕장에 갔어요. 그리고 한라산 등산도 했어요.</span>
+<b>English</b><span>등산 means hiking.</span>
+<b>नेपाली</b><span>등산 भनेको पदयात्रा हो।</span></div></div><div class="word"><span class="num">35</span> <b>다음</b> <button onclick="speak('다음')">🔊</button>
+<div class="en">next</div><div class="ne">अर्को</div>
+<div class="def"><b>한국어</b><span>다음 — 자야: 저도 다음 휴가 때 가족하고 제주도에 가려고 해요.</span>
+<b>English</b><span>다음 means next.</span>
+<b>नेपाली</b><span>다음 भनेको अर्को हो।</span></div></div><div class="word"><span class="num">36</span> <b>꼭</b> <button onclick="speak('꼭')">🔊</button>
+<div class="en">definitely</div><div class="ne">पक्कै पनि</div>
+<div class="def"><b>한국어</b><span>꼭 — 왕민: 그래요? 해수욕장하고 한라산에 꼭 가세요. 정말 아름다워요.</span>
+<b>English</b><span>꼭 means definitely.</span>
+<b>नेपाली</b><span>꼭 भनेको पक्कै पनि हो।</span></div></div></div></div><script>function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}</script><footer>HangulMate · Korean · English · नेपाली · EPS-TOPIK students ko lagi</footer></body></html>

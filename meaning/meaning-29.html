@@ -1,0 +1,190 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Chapter 29 Meaning · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+
+
+
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px;align-items:stretch}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word .num{display:inline-block;background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:999px;padding:4px 12px;font-size:15px;vertical-align:middle}
+.word>b{font-size:28px;vertical-align:middle;margin:0 6px}
+.word button{display:inline-block;width:auto;max-width:54px;border:1px solid #ddd6fe;background:#f5f3ff;border-radius:999px;padding:6px 12px;cursor:pointer;font-size:16px;vertical-align:middle}
+.word .en{color:#475569;margin-top:8px;font-size:16px}
+.word .ne{color:#9f1239;font-weight:700;font-size:17px;margin-top:2px}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;font-size:15px;line-height:1.65;align-items:start}
+.def b{color:#312e81;font-size:14px;font-weight:800;white-space:nowrap;padding-top:2px}
+.def span{min-width:0;overflow-wrap:break-word}
+@media(max-width:700px){.wordgrid{grid-template-columns:1fr}}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="band" style="background:#ffe4e6"><div class="band-in"><span class="badge">HangulMate</span><h1>Chapter 29 Meaning</h1><p>한국의 예절 · 35 words · explanation</p><div class="ko">뜻</div></div></div><div class="wrap"><input class="search" placeholder="Search Korean / English / नेपाली" oninput="document.querySelectorAll('.word').forEach(r=>r.style.display=r.textContent.toLowerCase().includes(this.value.toLowerCase())?'block':'none')"><div class="wordgrid"><div class="word"><span class="num">1</span> <b>떠들다</b> <button onclick="speak('떠들다')">🔊</button>
+<div class="en">to make noise</div><div class="ne">हल्ला गर्नु</div>
+<div class="def"><b>한국어</b><span>떠들다 — 떠들다 입니다.</span>
+<b>English</b><span>떠들다 means to make noise.</span>
+<b>नेपाली</b><span>떠들다 भनेको हल्ला गर्नु हो।</span></div></div><div class="word"><span class="num">2</span> <b>뛰어다니다</b> <button onclick="speak('뛰어다니다')">🔊</button>
+<div class="en">to run around</div><div class="ne">दौडधुप गर्नु</div>
+<div class="def"><b>한국어</b><span>뛰어다니다 — 뛰어다니다 입니다.</span>
+<b>English</b><span>뛰어다니다 means to run around.</span>
+<b>नेपाली</b><span>뛰어다니다 भनेको दौडधुप गर्नु हो।</span></div></div><div class="word"><span class="num">3</span> <b>새치기하다</b> <button onclick="speak('새치기하다')">🔊</button>
+<div class="en">to cut in line</div><div class="ne">लाइन मिच्नु</div>
+<div class="def"><b>한국어</b><span>새치기하다 — 새치기하다 입니다.</span>
+<b>English</b><span>새치기하다 means to cut in line.</span>
+<b>नेपाली</b><span>새치기하다 भनेको लाइन मिच्नु हो।</span></div></div><div class="word"><span class="num">4</span> <b>침을 뱉다</b> <button onclick="speak('침을 뱉다')">🔊</button>
+<div class="en">to spit</div><div class="ne">थुक्नु</div>
+<div class="def"><b>한국어</b><span>침을 뱉다 — 침을 뱉다 입니다.</span>
+<b>English</b><span>침을 뱉다 means to spit.</span>
+<b>नेपाली</b><span>침을 뱉다 भनेको थुक्नु हो।</span></div></div><div class="word"><span class="num">5</span> <b>담배를 피우다</b> <button onclick="speak('담배를 피우다')">🔊</button>
+<div class="en">to smoke (a cigarette)</div><div class="ne">चुरोट खानु</div>
+<div class="def"><b>한국어</b><span>담배를 피우다 — 담배를 피우다 입니다.</span>
+<b>English</b><span>담배를 피우다 means to smoke (a cigarette).</span>
+<b>नेपाली</b><span>담배를 피우다 भनेको चुरोट खानु हो।</span></div></div><div class="word"><span class="num">6</span> <b>담배꽁초를 버리다</b> <button onclick="speak('담배꽁초를 버리다')">🔊</button>
+<div class="en">to toss away cigarette butts</div><div class="ne">चुरोटको ठुटो फाल्नु</div>
+<div class="def"><b>한국어</b><span>담배꽁초를 버리다 — 담배꽁초를 버리다 입니다.</span>
+<b>English</b><span>담배꽁초를 버리다 means to toss away cigarette butts.</span>
+<b>नेपाली</b><span>담배꽁초를 버리다 भनेको चुरोटको ठुटो फाल्नु हो।</span></div></div><div class="word"><span class="num">7</span> <b>무단 횡단을 하다</b> <button onclick="speak('무단 횡단을 하다')">🔊</button>
+<div class="en">to jaywalk</div><div class="ne">जथाभावी बाटो काट्नु</div>
+<div class="def"><b>한국어</b><span>무단 횡단을 하다 — 무단 횡단을 하다 입니다.</span>
+<b>English</b><span>무단 횡단을 하다 means to jaywalk.</span>
+<b>नेपाली</b><span>무단 횡단을 하다 भनेको जथाभावी बाटो काट्नु हो।</span></div></div><div class="word"><span class="num">8</span> <b>신호를 위반하다</b> <button onclick="speak('신호를 위반하다')">🔊</button>
+<div class="en">to violate traffic signals</div><div class="ne">ट्राफिक सङ्केत उल्लङ्घन गर्नु</div>
+<div class="def"><b>한국어</b><span>신호를 위반하다 — 신호를 위반하다 입니다.</span>
+<b>English</b><span>신호를 위반하다 means to violate traffic signals.</span>
+<b>नेपाली</b><span>신호를 위반하다 भनेको ट्राफिक सङ्केत उल्लङ्घन गर्नु हो।</span></div></div><div class="word"><span class="num">9</span> <b>(주차 금지 구역에) 주차하다</b> <button onclick="speak('(주차 금지 구역에) 주차하다')">🔊</button>
+<div class="en">to park (in a no-parking zone)</div><div class="ne">निषेध क्षेत्रमा पार्क गर्नु</div>
+<div class="def"><b>한국어</b><span>(주차 금지 구역에) 주차하다 — (주차 금지 구역에) 주차하다 입니다.</span>
+<b>English</b><span>(주차 금지 구역에) 주차하다 means to park (in a no-parking zone).</span>
+<b>नेपाली</b><span>(주차 금지 구역에) 주차하다 भनेको निषेध क्षेत्रमा पार्क गर्नु हो।</span></div></div><div class="word"><span class="num">10</span> <b>음식물을 반입하다</b> <button onclick="speak('음식물을 반입하다')">🔊</button>
+<div class="en">to bring food or drinks</div><div class="ne">खाना वा पेय ल्याउनु</div>
+<div class="def"><b>한국어</b><span>음식물을 반입하다 — 음식물을 반입하다 입니다.</span>
+<b>English</b><span>음식물을 반입하다 means to bring food or drinks.</span>
+<b>नेपाली</b><span>음식물을 반입하다 भनेको खाना वा पेय ल्याउनु हो।</span></div></div><div class="word"><span class="num">11</span> <b>전시품을 만지다</b> <button onclick="speak('전시품을 만지다')">🔊</button>
+<div class="en">to touch exhibits</div><div class="ne">प्रदर्शनीका वस्तु छुनु</div>
+<div class="def"><b>한국어</b><span>전시품을 만지다 — 전시품을 만지다 입니다.</span>
+<b>English</b><span>전시품을 만지다 means to touch exhibits.</span>
+<b>नेपाली</b><span>전시품을 만지다 भनेको प्रदर्शनीका वस्तु छुनु हो।</span></div></div><div class="word"><span class="num">12</span> <b>도서관</b> <button onclick="speak('도서관')">🔊</button>
+<div class="en">library</div><div class="ne">पुस्तकालय</div>
+<div class="def"><b>한국어</b><span>도서관 — 도서관 입니다.</span>
+<b>English</b><span>도서관 means library.</span>
+<b>नेपाली</b><span>도서관 भनेको पुस्तकालय हो।</span></div></div><div class="word"><span class="num">13</span> <b>잠깐</b> <button onclick="speak('잠깐')">🔊</button>
+<div class="en">for a moment</div><div class="ne">एकछिन</div>
+<div class="def"><b>한국어</b><span>잠깐 — 마두 씨, 저는 여기에서 잠깐 담배 피우고 식당에 들어갈게요. 마두 씨 먼저 들어가세요.</span>
+<b>English</b><span>잠깐 means for a moment.</span>
+<b>नेपाली</b><span>잠깐 भनेको एकछिन हो।</span></div></div><div class="word"><span class="num">14</span> <b>박물관</b> <button onclick="speak('박물관')">🔊</button>
+<div class="en">museum</div><div class="ne">सङ्ग्रहालय</div>
+<div class="def"><b>한국어</b><span>박물관 — 박물관 입니다.</span>
+<b>English</b><span>박물관 means museum.</span>
+<b>नेपाली</b><span>박물관 भनेको सङ्ग्रहालय हो।</span></div></div><div class="word"><span class="num">15</span> <b>먼저</b> <button onclick="speak('먼저')">🔊</button>
+<div class="en">first</div><div class="ne">पहिले</div>
+<div class="def"><b>한국어</b><span>먼저 — 마두 씨, 저는 여기에서 잠깐 담배 피우고 식당에 들어갈게요. 마두 씨 먼저 들어가세요.</span>
+<b>English</b><span>먼저 means first.</span>
+<b>नेपाली</b><span>먼저 भनेको पहिले हो।</span></div></div><div class="word"><span class="num">16</span> <b>길</b> <button onclick="speak('길')">🔊</button>
+<div class="en">street</div><div class="ne">सडक</div>
+<div class="def"><b>한국어</b><span>길 — 길 입니다.</span>
+<b>English</b><span>길 means street.</span>
+<b>नेपाली</b><span>길 भनेको सडक हो।</span></div></div><div class="word"><span class="num">17</span> <b>흡연 구역</b> <button onclick="speak('흡연 구역')">🔊</button>
+<div class="en">smoking area</div><div class="ne">धूम्रपान क्षेत्र</div>
+<div class="def"><b>한국어</b><span>흡연 구역 — 네, 여기는 금연 구역이에요. 담배를 피우고 싶으면 흡연 구역에 가야 돼요.</span>
+<b>English</b><span>흡연 구역 means smoking area.</span>
+<b>नेपाली</b><span>흡연 구역 भनेको धूम्रपान क्षेत्र हो।</span></div></div><div class="word"><span class="num">18</span> <b>금연 구역</b> <button onclick="speak('금연 구역')">🔊</button>
+<div class="en">non-smoking area</div><div class="ne">धूम्रपान निषेध क्षेत्र</div>
+<div class="def"><b>한국어</b><span>금연 구역 — 네, 여기는 금연 구역이에요. 담배를 피우고 싶으면 흡연 구역에 가야 돼요.</span>
+<b>English</b><span>금연 구역 means non-smoking area.</span>
+<b>नेपाली</b><span>금연 구역 भनेको धूम्रपान निषेध क्षेत्र हो।</span></div></div><div class="word"><span class="num">19</span> <b>어른들께 하면 안 되는 행동</b> <button onclick="speak('어른들께 하면 안 되는 행동')">🔊</button>
+<div class="en">actions that should not be done towards elders</div><div class="ne">ठूलाबडाप्रति गर्न नहुने व्यवहार</div>
+<div class="def"><b>한국어</b><span>어른들께 하면 안 되는 행동 — 어른들께 하면 안 되는 행동 입니다.</span>
+<b>English</b><span>어른들께 하면 안 되는 행동 means actions that should not be done towards elders.</span>
+<b>नेपाली</b><span>어른들께 하면 안 되는 행동 भनेको ठूलाबडाप्रति गर्न नहुने व्यवहार हो।</span></div></div><div class="word"><span class="num">20</span> <b>손을 흔들다</b> <button onclick="speak('손을 흔들다')">🔊</button>
+<div class="en">to wave (one&#x27;s) hands</div><div class="ne">हात हल्लाउनु</div>
+<div class="def"><b>한국어</b><span>손을 흔들다 — 손을 흔들다 입니다.</span>
+<b>English</b><span>손을 흔들다 means to wave (one&#x27;s) hands.</span>
+<b>नेपाली</b><span>손을 흔들다 भनेको हात हल्लाउनु हो।</span></div></div><div class="word"><span class="num">21</span> <b>반말을 하다</b> <button onclick="speak('반말을 하다')">🔊</button>
+<div class="en">to speak using non-honorific language</div><div class="ne">आदररहित भाषा बोल्नु</div>
+<div class="def"><b>한국어</b><span>반말을 하다 — 반말을 하다 입니다.</span>
+<b>English</b><span>반말을 하다 means to speak using non-honorific language.</span>
+<b>नेपाली</b><span>반말을 하다 भनेको आदररहित भाषा बोल्नु हो।</span></div></div><div class="word"><span class="num">22</span> <b>다리를 꼬고 앉다</b> <button onclick="speak('다리를 꼬고 앉다')">🔊</button>
+<div class="en">to sit cross-legged</div><div class="ne">पलेँटी कसेर बस्नु</div>
+<div class="def"><b>한국어</b><span>다리를 꼬고 앉다 — 다리를 꼬고 앉다 입니다.</span>
+<b>English</b><span>다리를 꼬고 앉다 means to sit cross-legged.</span>
+<b>नेपाली</b><span>다리를 꼬고 앉다 भनेको पलेँटी कसेर बस्नु हो।</span></div></div><div class="word"><span class="num">23</span> <b>이름을 부르다</b> <button onclick="speak('이름을 부르다')">🔊</button>
+<div class="en">to call by name</div><div class="ne">नामले बोलाउनु</div>
+<div class="def"><b>한국어</b><span>이름을 부르다 — 이름을 부르다 입니다.</span>
+<b>English</b><span>이름을 부르다 means to call by name.</span>
+<b>नेपाली</b><span>이름을 부르다 भनेको नामले बोलाउनु हो।</span></div></div><div class="word"><span class="num">24</span> <b>한 손으로 물건을 주다</b> <button onclick="speak('한 손으로 물건을 주다')">🔊</button>
+<div class="en">to give things with one hand</div><div class="ne">एक हातले वस्तु दिनु</div>
+<div class="def"><b>한국어</b><span>한 손으로 물건을 주다 — 한 손으로 물건을 주다 입니다.</span>
+<b>English</b><span>한 손으로 물건을 주다 means to give things with one hand.</span>
+<b>नेपाली</b><span>한 손으로 물건을 주다 भनेको एक हातले वस्तु दिनु हो।</span></div></div><div class="word"><span class="num">25</span> <b>식사할 때 하면 안 되는 행동</b> <button onclick="speak('식사할 때 하면 안 되는 행동')">🔊</button>
+<div class="en">actions that should not be done during meals</div><div class="ne">खाना खाँदा गर्न नहुने व्यवहार</div>
+<div class="def"><b>한국어</b><span>식사할 때 하면 안 되는 행동 — 식사할 때 하면 안 되는 행동 입니다.</span>
+<b>English</b><span>식사할 때 하면 안 되는 행동 means actions that should not be done during meals.</span>
+<b>नेपाली</b><span>식사할 때 하면 안 되는 행동 भनेको खाना खाँदा गर्न नहुने व्यवहार हो।</span></div></div><div class="word"><span class="num">26</span> <b>소리를 내다</b> <button onclick="speak('소리를 내다')">🔊</button>
+<div class="en">to make noise</div><div class="ne">हल्ला गर्नु</div>
+<div class="def"><b>한국어</b><span>소리를 내다 — 소리를 내다 입니다.</span>
+<b>English</b><span>소리를 내다 means to make noise.</span>
+<b>नेपाली</b><span>소리를 내다 भनेको हल्ला गर्नु हो।</span></div></div><div class="word"><span class="num">27</span> <b>밥그릇을 들고 먹다</b> <button onclick="speak('밥그릇을 들고 먹다')">🔊</button>
+<div class="en">to hold the rice bowl while eating</div><div class="ne">खाँदा भातको कचौरा समात्नु</div>
+<div class="def"><b>한국어</b><span>밥그릇을 들고 먹다 — 밥그릇을 들고 먹다 입니다.</span>
+<b>English</b><span>밥그릇을 들고 먹다 means to hold the rice bowl while eating.</span>
+<b>नेपाली</b><span>밥그릇을 들고 먹다 भनेको खाँदा भातको कचौरा समात्नु हो।</span></div></div><div class="word"><span class="num">28</span> <b>코를 풀다</b> <button onclick="speak('코를 풀다')">🔊</button>
+<div class="en">to blow (one&#x27;s) nose</div><div class="ne">नाक फुल्नु</div>
+<div class="def"><b>한국어</b><span>코를 풀다 — 코를 풀다 입니다.</span>
+<b>English</b><span>코를 풀다 means to blow (one&#x27;s) nose.</span>
+<b>नेपाली</b><span>코를 풀다 भनेको नाक फुल्नु हो।</span></div></div><div class="word"><span class="num">29</span> <b>수저를 같이 들다</b> <button onclick="speak('수저를 같이 들다')">🔊</button>
+<div class="en">to hold the spoon and chopsticks together</div><div class="ne">चम्चा र चोपस्टिक सँगै समात्नु</div>
+<div class="def"><b>한국어</b><span>수저를 같이 들다 — 수저를 같이 들다 입니다.</span>
+<b>English</b><span>수저를 같이 들다 means to hold the spoon and chopsticks together.</span>
+<b>नेपाली</b><span>수저를 같이 들다 भनेको चम्चा र चोपस्टिक सँगै समात्नु हो।</span></div></div><div class="word"><span class="num">30</span> <b>어른보다 먼저 식사하다</b> <button onclick="speak('어른보다 먼저 식사하다')">🔊</button>
+<div class="en">to start eating before the elders</div><div class="ne">ठूलाबडाभन्दा पहिले खान सुरु गर्नु</div>
+<div class="def"><b>한국어</b><span>어른보다 먼저 식사하다 — 어른보다 먼저 식사하다 입니다.</span>
+<b>English</b><span>어른보다 먼저 식사하다 means to start eating before the elders.</span>
+<b>नेपाली</b><span>어른보다 먼저 식사하다 भनेको ठूलाबडाभन्दा पहिले खान सुरु गर्नु हो।</span></div></div><div class="word"><span class="num">31</span> <b>인사하다</b> <button onclick="speak('인사하다')">🔊</button>
+<div class="en">to greet</div><div class="ne">अभिवादन गर्नु</div>
+<div class="def"><b>한국어</b><span>인사하다 — 인사하다 입니다.</span>
+<b>English</b><span>인사하다 means to greet.</span>
+<b>नेपाली</b><span>인사하다 भनेको अभिवादन गर्नु हो।</span></div></div><div class="word"><span class="num">32</span> <b>또</b> <button onclick="speak('또')">🔊</button>
+<div class="en">also</div><div class="ne">पनि</div>
+<div class="def"><b>한국어</b><span>또 — 한국에서 식사할 때 지켜야 하는 예절이 또 있어요?</span>
+<b>English</b><span>또 means also.</span>
+<b>नेपाली</b><span>또 भनेको पनि हो।</span></div></div><div class="word"><span class="num">33</span> <b>실수</b> <button onclick="speak('실수')">🔊</button>
+<div class="en">mistake</div><div class="ne">गल्ती</div>
+<div class="def"><b>한국어</b><span>실수 — 저도 처음에는 몰라서 실수를 많이 했어요.</span>
+<b>English</b><span>실수 means mistake.</span>
+<b>नेपाली</b><span>실수 भनेको गल्ती हो।</span></div></div><div class="word"><span class="num">34</span> <b>지키다</b> <button onclick="speak('지키다')">🔊</button>
+<div class="en">to follow (rules)</div><div class="ne">पालना गर्नु (नियम)</div>
+<div class="def"><b>한국어</b><span>지키다 — 지키다 입니다.</span>
+<b>English</b><span>지키다 means to follow (rules).</span>
+<b>नेपाली</b><span>지키다 भनेको पालना गर्नु (नियम) हो।</span></div></div><div class="word"><span class="num">35</span> <b>자리</b> <button onclick="speak('자리')">🔊</button>
+<div class="en">place</div><div class="ne">ठाउँ</div>
+<div class="def"><b>한국어</b><span>자리 — 자리 입니다.</span>
+<b>English</b><span>자리 means place.</span>
+<b>नेपाली</b><span>자리 भनेको ठाउँ हो।</span></div></div></div></div><script>function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}</script><footer>HangulMate · Korean · English · नेपाली · EPS-TOPIK students ko lagi</footer></body></html>

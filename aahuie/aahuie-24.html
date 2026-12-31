@@ -1,0 +1,276 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>chapter 24 어휘 · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word>b{font-size:28px}.word .en{color:#475569}.word .ne{color:#9f1239;font-weight:700}
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.crumb{color:#64748b;margin:18px 0}.crumb a{color:#312e81;font-weight:700;text-decoration:none}
+.head{display:flex;gap:18px;align-items:center}.tileword{background:#e0f2fe;color:#0369a1;font-size:30px;font-weight:900;border-radius:20px;padding:22px}
+.head h1{font-size:42px;margin:0}.head p{color:#64748b;margin:4px 0}
+.searchwrap{display:flex;gap:14px;align-items:center}.searchwrap input{max-width:560px}
+.word{position:relative}.word .spk{position:absolute;top:18px;right:18px;background:#ede9fe;border:0;border-radius:12px;padding:10px 12px;cursor:pointer}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;line-height:1.65;align-items:start}
+.def b{font-size:13px}.def .ko{color:#0f172a}.def .en2{color:#475569}.def .ne2{color:#9f1239}
+.gear{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:#4c1d95;color:#fff;border:0;font-size:26px;cursor:pointer;z-index:20}
+dialog{border:0;border-radius:22px;padding:28px;max-width:420px;width:90%}dialog label{display:block;margin:12px 0;font-weight:700}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="wrap"><div class="crumb"><a href="aahuie.html">Aahuie</a> / <a href="aahuie-book.html">book 어휘</a> / chapter 24</div>
+<div class="head"><div class="tileword">단어</div><div><h1>chapter 24</h1><p>42 words · ⚙ for meaning and text size</p></div></div>
+
+<div class="searchwrap"><input class="search" id="q" placeholder="Search Korean, English or Nepali"><span id="found"></span></div>
+<div class="wordgrid"><div class="word"><button class="spk" onclick="speak('은행')">🔊</button>
+<span class="num">1</span> <b>은행</b>
+<div class="en">bank</div><div class="ne">बैंक</div>
+<div class="def"><b>한국어</b><span class="ko">사람들의 돈을 맡아 관리하고 필요한 사람에게 돈을 빌려주는 기관. 예: 나는 매달 삼십만 원씩 은행에 저축을 하고 있다.</span>
+<b>English</b><span class="en2">An institute that keeps and manages the money people have deposited and lends it to those who need it.</span>
+<b>नेपाली</b><span class="ne2">은행 | बैंक | मानिसहरूले जम्मा गरेको पैसालाई सुरक्षित राख्ने, व्यवस्थापन गर्ने र आवश्यक पर्नेहरूलाई ऋण दिने संस्था।</span></div></div><div class="word"><button class="spk" onclick="speak('통장')">🔊</button>
+<span class="num">2</span> <b>통장</b>
+<div class="en">bankbook</div><div class="ne">पासबुक</div>
+<div class="def"><b>한국어</b><span class="ko">금융 기관에서, 예금한 사람에게 예금의 입금과 출금 내역을 적어 주는 장부. 예: 나는 은행에서 적금 계좌를 개설하고 통장을 받아 왔다.</span>
+<b>English</b><span class="en2">In a financial institution, a book given to a person who deposits money, in which deposits and withdrawals are recorded.</span>
+<b>नेपाली</b><span class="ne2">통장: पासबुक भन्नाले वित्तीय संस्थामा पैसा जम्मा गर्ने व्यक्तिलाई दिइने किताब, जिसमें निक्षेप र झिकिएको रकमको हिसाब रेकर्ड गरिएको हुन्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('도장')">🔊</button>
+<span class="num">3</span> <b>도장</b>
+<div class="en">seal</div><div class="ne">छाप</div>
+<div class="def"><b>한국어</b><span class="ko">무예를 연습하거나 가르치는 곳. 예: 유민이는 태권도 도장을 다니면서 열심히 태권도를 배웠다.</span>
+<b>English</b><span class="en2">A place where martial arts is practiced or taught.</span>
+<b>नेपाली</b><span class="ne2">도장: छाप भन्नाले कागजातमा आधिकारिक रूपमा प्रयोग हुने सही वा आधिकारिक चिनोलाई बुझाउँछ।</span></div></div><div class="word"><button class="spk" onclick="speak('예금주')">🔊</button>
+<span class="num">4</span> <b>예금주</b>
+<div class="en">account holder</div><div class="ne">खातावाला</div>
+<div class="def"><b>한국어</b><span class="ko">예금주</span>
+<b>English</b><span class="en2">account holder</span>
+<b>नेपाली</b><span class="ne2">예금주: खातावाला भन्नाले बैंक वा वित्तीय संस्थामा आफ्नो नाममा खाता खोलेर रकम जम्मा गर्ने वा कारोबार गर्ने व्यक्तिलाई बुझाउँछ।</span></div></div><div class="word"><button class="spk" onclick="speak('서명')">🔊</button>
+<span class="num">5</span> <b>서명</b>
+<div class="en">signature</div><div class="ne">हस्ताक्षर</div>
+<div class="def"><b>한국어</b><span class="ko">어떤 내용을 받아들이는 뜻으로 자기의 이름을 씀. 또는 그 이름. 예: 카드로 계산을 할 때에는 영수증에 서명을 해야 한다.</span>
+<b>English</b><span class="en2">The act of writing one&#x27;s name to indicate consent to certain content, or the name itself.</span>
+<b>नेपाली</b><span class="ne2">서명: हस्ताक्षर भन्नाले कुनै निश्चित विषय वा कागजातमा सहमत जनाउनको लागि आफ्नो नाम आफैँ लेख्ने कार्य वा त्यो नामलाई बुझाउँछ।</span></div></div><div class="word"><button class="spk" onclick="speak('계좌 번호')">🔊</button>
+<span class="num">6</span> <b>계좌 번호</b>
+<div class="en">account number</div><div class="ne">खाता नम्बर</div>
+<div class="def"><b>한국어</b><span class="ko">금융 기관에서 각 고객의 계좌에 부여한 고유한 번호.</span>
+<b>English</b><span class="en2">A unique number provided for each client&#x27;s account by a financial institution.</span>
+<b>नेपाली</b><span class="ne2">계좌 번호: खाता नम्बर भन्नाले वित्तीय संस्थाद्वारा प्रत्येक ग्राहकको खातालाई छुट्टै पहिचान दिनको लागि प्रदान गरिएको विशेष नम्बरलाई बुझाउँछ।</span></div></div><div class="word"><button class="spk" onclick="speak('거래 날짜')">🔊</button>
+<span class="num">7</span> <b>거래 날짜</b>
+<div class="en">transaction date</div><div class="ne">मिति</div>
+<div class="def"><b>한국어</b><span class="ko">거래 날짜</span>
+<b>English</b><span class="en2">transaction date</span>
+<b>नेपाली</b><span class="ne2">거래 날짜: कारोबारको मिति - बैंक वा वित्तीय संस्थामा वित्तीय कारोबार सम्पन्न भएको मिति।</span></div></div><div class="word"><button class="spk" onclick="speak('찾으신 금액')">🔊</button>
+<span class="num">8</span> <b>찾으신 금액</b>
+<div class="en">amount withdrawn</div><div class="ne">निकालेको रकम</div>
+<div class="def"><b>한국어</b><span class="ko">찾으신 금액</span>
+<b>English</b><span class="en2">amount withdrawn</span>
+<b>नेपाली</b><span class="ne2">찾으신 금액: झिकिएको रकम - बैंक खाता वा अन्य वित्तीय स्रोतबाट निकालिएको वा झिकिएको पैसाको मात्रा।</span></div></div><div class="word"><button class="spk" onclick="speak('맡기신 금액')">🔊</button>
+<span class="num">9</span> <b>맡기신 금액</b>
+<div class="en">amount deposited</div><div class="ne">जम्मा रकम</div>
+<div class="def"><b>한국어</b><span class="ko">맡기신 금액</span>
+<b>English</b><span class="en2">amount deposited</span>
+<b>नेपाली</b><span class="ne2">맡기신 금액: जम्मा गरिएको रकम - बैंक खाता वा अन्य कुनै स्थानमा सुरक्षित राख्न वा जम्मा गर्न राखिएको पैसाको मात्रा।</span></div></div><div class="word"><button class="spk" onclick="speak('남은 금액')">🔊</button>
+<span class="num">10</span> <b>남은 금액</b>
+<div class="en">remaining amount</div><div class="ne">बाँकी रकम</div>
+<div class="def"><b>한국어</b><span class="ko">남은 금액</span>
+<b>English</b><span class="en2">remaining amount</span>
+<b>नेपाली</b><span class="ne2">남은 금액: बाँकी रकम - सबै खर्च वा कटौतीपछि खातामा वा हातमा बाँकी रहेको कुल पैसाको परिमाण।</span></div></div><div class="word"><button class="spk" onclick="speak('번호표를 뽑다')">🔊</button>
+<span class="num">11</span> <b>번호표를 뽑다</b>
+<div class="en">to take a ticket number</div><div class="ne">नम्बर टिकट लिनु</div>
+<div class="def"><b>한국어</b><span class="ko">번호표를 뽑다</span>
+<b>English</b><span class="en2">to take a ticket number</span>
+<b>नेपाली</b><span class="ne2">번호표를 뽑다: पालोको नम्बर लिनु - सेवा लिनका लागि लाइनमा बस्न वा आफ्नो पालो सुनिश्चित गर्न टिकट वा नम्बर निकाल्ने काम।</span></div></div><div class="word"><button class="spk" onclick="speak('창구')">🔊</button>
+<span class="num">12</span> <b>창구</b>
+<div class="en">counter</div><div class="ne">काउन्टर</div>
+<div class="def"><b>한국어</b><span class="ko">안과 밖의 의사소통이 가능하도록 창을 내거나 뚫어 놓은 곳. 예: 그는 철망에 난 조그만 창구를 통해 상대와 물건을 주고받았다.</span>
+<b>English</b><span class="en2">A window or hole made to enable communication between the inside and outside.</span>
+<b>नेपाली</b><span class="ne2">창구: काउन्टर - बैंक वा कार्यालयको भित्र र बाहिर वा दुई पक्षबीच कुराकानी, सेवा आदानप्रदान र काम गर्न बनाइएको झ्याल वा खोल्सा।</span></div></div><div class="word"><button class="spk" onclick="speak('신청서')">🔊</button>
+<span class="num">13</span> <b>신청서</b>
+<div class="en">application form</div><div class="ne">आवेदन फारम</div>
+<div class="def"><b>한국어</b><span class="ko">나는 합창단에 가입하기 위해 신청서를 작성했다.</span>
+<b>English</b><span class="en2">A document to fill out when requesting something from a group or institution, etc.</span>
+<b>नेपाली</b><span class="ne2">신청서: आवेदन फारम - कुनै संस्था, समूह वा निकायबाट कुनै सेवा, सुविधा वा कामको माग गर्न विवरण भरेर बुझाउने लिखित कागजात।</span></div></div><div class="word"><button class="spk" onclick="speak('체크 카드')">🔊</button>
+<span class="num">14</span> <b>체크 카드</b>
+<div class="en">debit card</div><div class="ne">डेबिट कार्ड</div>
+<div class="def"><b>한국어</b><span class="ko">체크 카드</span>
+<b>English</b><span class="en2">debit card</span>
+<b>नेपाली</b><span class="ne2">체크 카드: डेबिट कार्ड - बैंक खातामा रहेको आफ्नै पैसा झिक्न वा खरिद गर्दा सिधै खाताबाट काटिने गरी प्रयोग गरिने कार्ड।</span></div></div><div class="word"><button class="spk" onclick="speak('작성하다')">🔊</button>
+<span class="num">15</span> <b>작성하다</b>
+<div class="en">to fill out</div><div class="ne">भर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">원고나 서류 등을 만들다.</span>
+<b>English</b><span class="en2">To make a script, document, etc.</span>
+<b>नेपाली</b><span class="ne2">작성하다: भर्नु - कुनै फारम, कागजात, मस्यौदा वा पत्रमा आवश्यक विवरणहरू लेखेर पूर्ण तयार पार्ने काम।</span></div></div><div class="word"><button class="spk" onclick="speak('거주지')">🔊</button>
+<span class="num">16</span> <b>거주지</b>
+<div class="en">residence</div><div class="ne">बसोबास</div>
+<div class="def"><b>한국어</b><span class="ko">머물러 살고 있는 장소.</span>
+<b>English</b><span class="en2">A place where people dwell and live.</span>
+<b>नेपाली</b><span class="ne2">거주지: बसोबास गर्ने ठाउँ - मानिसहरू स्थायी वा अस्थायी रूपमा बसोबास गर्ने र जीवन बिताउने स्थान।</span></div></div><div class="word"><button class="spk" onclick="speak('준비하다')">🔊</button>
+<span class="num">17</span> <b>준비하다</b>
+<div class="en">to prepare</div><div class="ne">तयारी गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">미리 마련하여 갖추다.</span>
+<b>English</b><span class="en2">To have something in place with advance preparations.</span>
+<b>नेपाली</b><span class="ne2">준비하다: तयारी गर्नु - भविष्यमा आइपर्ने काम वा परिस्थितिका लागि पहिल्यैदेखि आवश्यक बन्दोबस्त र जोहो मिलाएर राख्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('증명')">🔊</button>
+<span class="num">18</span> <b>증명</b>
+<div class="en">proof</div><div class="ne">प्रमाण</div>
+<div class="def"><b>한국어</b><span class="ko">어떤 사건이나 내용이나 판단이 진실인지 아닌지를 증거를 들어서 밝힘. 예: 민준은 친구의 무죄 증명을 위해 재판에서 증인으로 나섰다.</span>
+<b>English</b><span class="en2">The act of establishing that an event, some certain content, or a decision is true by presenting proof. </span>
+<b>नेपाली</b><span class="ne2">증명: प्रमाण - कुनै घटना, विषय वा निर्णय सत्य हो भनेर प्रमाणित गर्नका लागि दरिलो साक्ष्य वा कागजात प्रस्तुत गर्ने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('이용하다')">🔊</button>
+<span class="num">19</span> <b>이용하다</b>
+<div class="en">to use</div><div class="ne">प्रयोग गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">대상을 필요에 따라 이롭거나 쓸모가 있게 쓰다.</span>
+<b>English</b><span class="en2">To use something as occasion demands in a way that is helpful or beneficial to one.</span>
+<b>नेपाली</b><span class="ne2">이용하다: प्रयोग गर्नु - कुनै वस्तु, सेवा वा अवसरलाई आफ्नो आवश्यकता अनुसार फाइदाजनक हुने गरी काममा लगाउनु वा चलाउनु।</span></div></div><div class="word"><button class="spk" onclick="speak('모바일 뱅킹')">🔊</button>
+<span class="num">20</span> <b>모바일 뱅킹</b>
+<div class="en">mobile banking</div><div class="ne">मोबाइल बैंकिङ</div>
+<div class="def"><b>한국어</b><span class="ko">어디서든 인터넷을 통해 은행 거래를 하는 것. 또는  그 서비스.</span>
+<b>English</b><span class="en2">Doing banking transactions via the Internet from anywhere; or its services.</span>
+<b>नेपाली</b><span class="ne2">모바일 뱅킹: मोबाइल बैंकिङ - इन्टरनेटको माध्यमबाट मोबाइल फोन प्रयोग गरी जुनसुकै ठाउँबाट बैंकका वित्तीय कारोबारहरू गर्ने सेवा।</span></div></div><div class="word"><button class="spk" onclick="speak('서류')">🔊</button>
+<span class="num">21</span> <b>서류</b>
+<div class="en">document</div><div class="ne">कागजात</div>
+<div class="def"><b>한국어</b><span class="ko">서류를 준비합니다.</span>
+<b>English</b><span class="en2">A written document. Example: I prepare the documents.</span>
+<b>नेपाली</b><span class="ne2">서류: कागजात - कुनै आधिकारिक जानकारी, विवरण वा कानुनसम्मत कुराहरू लेखिएको लिखित पाना वा दस्ताबेज। उदाहरण: कागजात तयार गर्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('신청하다')">🔊</button>
+<span class="num">22</span> <b>신청하다</b>
+<div class="en">to apply</div><div class="ne">आवेदन गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">단체나 기관 등에 어떤 일을 해 줄 것을 정식으로 요구하다.</span>
+<b>English</b><span class="en2">To make an official request to an organization, institution, etc., asking for it to do something.</span>
+<b>नेपाली</b><span class="ne2">신청하다: आवेदन गर्नु - कुनै संस्था, कार्यालय वा निकाय समक्ष आधिकारिक रूपमा कुनै सेवा वा काम गरिदिनका लागि माग वा निवेदन पेश गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('알맞은 것을 골라 문장을 완성하세요.')">🔊</button>
+<span class="num">23</span> <b>알맞은 것을 골라 문장을 완성하세요.</b>
+<div class="en">Complete the sentences with the correct options.</div><div class="ne">सही विकल्प छानी वाक्यहरू पूरा गर्नुहोस्।</div>
+<div class="def"><b>한국어</b><span class="ko">알맞은 것을 골라 문장을 완성하세요.</span>
+<b>English</b><span class="en2">알맞은 것을 골라 문장을 완성하세요. means Complete the sentences with the correct options..</span>
+<b>नेपाली</b><span class="ne2">알맞은 것을 골라 문장을 완성하세요: सही विकल्प छानी वाक्यहरू पूरा गर्नुहोस् भन्नाले दिइएका विकल्पहरूबाट मिल्ने सही उत्तर छानेर वाक्यहरूलाई पूरा गर्ने अभ्यासलाई बुझाउँछ।</span></div></div><div class="word"><button class="spk" onclick="speak('현금 인출기(ATM)')">🔊</button>
+<span class="num">24</span> <b>현금 인출기(ATM)</b>
+<div class="en">Automated Teller Machine (ATM)</div><div class="ne">स्वचालित टेलर मेसिन (ATM)</div>
+<div class="def"><b>한국어</b><span class="ko">현금 인출기(ATM)</span>
+<b>English</b><span class="en2">현금 인출기(ATM) means Automated Teller Machine (ATM).</span>
+<b>नेपाली</b><span class="ne2">현금 인출기(ATM): स्वचालित टेलर मेसिन (ATM) - बैंकमा नगई कार्ड वा प्रविधिको प्रयोग गरेर आफैँ पैसा झिक्न र राख्न सकिने स्वचालित मेसिन।</span></div></div><div class="word"><button class="spk" onclick="speak('입금')">🔊</button>
+<span class="num">25</span> <b>입금</b>
+<div class="en">deposit</div><div class="ne">जम्मा</div>
+<div class="def"><b>한국어</b><span class="ko">은행과 같은 금융 기관의 계좌에 돈을 넣음. 예: 은행에서 입금을 하고 통장의 액수를 확인했다.</span>
+<b>English</b><span class="en2">An act of putting a sum of money into his/her account or other person&#x27;s account in a financial institution like a bank. </span>
+<b>नेपाली</b><span class="ne2">입금: जम्मा - बैंक वा वित्तीय संस्थामा रहेको आफ्नो वा अर्को व्यक्तिको खातामा पैसा राख It जम्मा गर्ने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('잔액 조회')">🔊</button>
+<span class="num">26</span> <b>잔액 조회</b>
+<div class="en">balance inquiry</div><div class="ne">ब्यालेन्स जाँच</div>
+<div class="def"><b>한국어</b><span class="ko">잔액 조회</span>
+<b>English</b><span class="en2">잔액 조회 means balance inquiry.</span>
+<b>नेपाली</b><span class="ne2">잔액 조회: ब्यालेन्स जाँच - बैंक खातामा हाल कति पैसा बाँकी छ भनेर हेर्ने वा जानकारी लिने प्रक्रिया।</span></div></div><div class="word"><button class="spk" onclick="speak('출금')">🔊</button>
+<span class="num">27</span> <b>출금</b>
+<div class="en">money-withdrawal</div><div class="ne">पैसा झिक्ने</div>
+<div class="def"><b>한국어</b><span class="ko">은행과 같은 금융 기관의 계좌에서 돈을 뺌. 예: 동생은 입금과 출금이 자유로운 통장을 만들었다.</span>
+<b>English</b><span class="en2">An act of taking money out of one’s account in a financial institution such as a bank.</span>
+<b>नेपाली</b><span class="ne2">출금: पैसा झिक्ने - बैंक वा वित्तीय संस्थामा रहेको आफ्नो खाताबाट पैसा निकालेर लिने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('송금')">🔊</button>
+<span class="num">28</span> <b>송금</b>
+<div class="en">money transfer</div><div class="ne">पैसा पठाउने</div>
+<div class="def"><b>한국어</b><span class="ko">은행 등의 금융 기관을 통해 돈을 보냄. 또는 그 돈. 예: 어머니는 매월 일 일이 되면 어김없이 송금을 해 주신다.</span>
+<b>English</b><span class="en2">The act of sending money through a financial institution such as the bank, etc., or the money sent.</span>
+<b>नेपाली</b><span class="ne2">송금: पैसा पठाउने - बैंक वा अन्य वित्तीय माध्यमबाट एक ठाउँबाट अर्को ठाउँमा वा अर्को व्यक्तिको खातामा पैसा पठाउने काम।</span></div></div><div class="word"><button class="spk" onclick="speak('계좌 이체')">🔊</button>
+<span class="num">29</span> <b>계좌 이체</b>
+<div class="en">bank transfer</div><div class="ne">खाता स्थानान्तरण</div>
+<div class="def"><b>한국어</b><span class="ko">계좌 이체</span>
+<b>English</b><span class="en2">계좌 이체 means bank transfer.</span>
+<b>नेपाली</b><span class="ne2">계좌 이체: खाता स्थानान्तरण - एक बैंक खाताबाट अर्को बैंक खातामा डिजिटल वा अनलाइन माध्यमबाट पैसा पठाउने वा सार्ने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('통장 정리')">🔊</button>
+<span class="num">30</span> <b>통장 정리</b>
+<div class="en">bankbook update</div><div class="ne">पासबुक अपडेट</div>
+<div class="def"><b>한국어</b><span class="ko">통장 정리</span>
+<b>English</b><span class="en2">bankbook update</span>
+<b>नेपाली</b><span class="ne2">통장 정리: पासबुक अपडेट - बैंक खातामा भएका नयाँ कारोबार र हालको ब्यालेन्स बैंकको मेसिन वा काउन्टरबाट पासबुकमा प्रिन्ट गरेर अद्यावधिक गर्ने काम।</span></div></div><div class="word"><button class="spk" onclick="speak('버튼을 누르다')">🔊</button>
+<span class="num">31</span> <b>버튼을 누르다</b>
+<div class="en">to press the button</div><div class="ne">बटन थिच्नु</div>
+<div class="def"><b>한국어</b><span class="ko">버튼을 누르다</span>
+<b>English</b><span class="en2">to press (a button)</span>
+<b>नेपाली</b><span class="ne2">버튼을 누르다: बटन थिच्नु - मेसिन, यन्त्र वा उपकरण सञ्चालन गर्न वा काम गराउन औँलाले थिच्ने क्रिया।</span></div></div><div class="word"><button class="spk" onclick="speak('환전하다')">🔊</button>
+<span class="num">32</span> <b>환전하다</b>
+<div class="en">to exchange currency</div><div class="ne">मुद्रा साट्नु</div>
+<div class="def"><b>한국어</b><span class="ko">한 나라의 화폐를 다른 나라의 화폐와 맞바꾸다.</span>
+<b>English</b><span class="en2">To exchange the currency of a country for another country&#x27;s currency. </span>
+<b>नेपाली</b><span class="ne2">환전하다: मुद्रा साट्नु - एक देशको चलनचल्तीको पैसालाई अर्को देशको मुद्रामा परिवर्तन गर्ने वा साट्ने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('환율이 오르다')">🔊</button>
+<span class="num">33</span> <b>환율이 오르다</b>
+<div class="en">to have a rise in the exchange rate</div><div class="ne">विनिमय दर बढ्नु</div>
+<div class="def"><b>한국어</b><span class="ko">환율이 오르다</span>
+<b>English</b><span class="en2">to have a rise in the exchange rate</span>
+<b>नेपाली</b><span class="ne2">환율이 오르다: विनिमय दर बढ्नु - विदेशी मुद्राको तुलनामा स्थानीय मुद्राको मूल्य घट्दा विनिमय दरमा हुने वृद्धि।</span></div></div><div class="word"><button class="spk" onclick="speak('환율이 내리다')">🔊</button>
+<span class="num">34</span> <b>환율이 내리다</b>
+<div class="en">to have a fall in the exchange rate</div><div class="ne">विनिमय दर घट्नु</div>
+<div class="def"><b>한국어</b><span class="ko">환율이 내리다</span>
+<b>English</b><span class="en2">to have a fall in the exchange rate</span>
+<b>नेपाली</b><span class="ne2">환율이 내리다: विनिमय दर घट्नु - विदेशी मुद्राको तुलनामा स्थानीय मुद्राको मूल्य बढ्दा विनिमय दरमा हुने गिरावट।</span></div></div><div class="word"><button class="spk" onclick="speak('거래 내역')">🔊</button>
+<span class="num">35</span> <b>거래 내역</b>
+<div class="en">transaction history</div><div class="ne">कारोबार विवरण</div>
+<div class="def"><b>한국어</b><span class="ko">거래 내역</span>
+<b>English</b><span class="en2">transaction history</span>
+<b>नेपाली</b><span class="ne2">거래 내역: कारोबार विवरण - बैंक वा वित्तीय संस्थामा गरिएको आर्थिक लेनदेनको सम्पूर्ण रेकर्ड वा सूची।</span></div></div><div class="word"><button class="spk" onclick="speak('외국인 등록증')">🔊</button>
+<span class="num">36</span> <b>외국인 등록증</b>
+<div class="en">residence card</div><div class="ne">विदेशी दर्ता कार्ड</div>
+<div class="def"><b>한국어</b><span class="ko">외국인 등록증</span>
+<b>English</b><span class="en2">residence card</span>
+<b>नेपाली</b><span class="ne2">외국인 등록증: विदेशी दर्ता कार्ड - कोरियामा बस्ने विदेशी नागरिकलाई सरकारले जारी गर्ने आधिकारिक परिचय पत्र।</span></div></div><div class="word"><button class="spk" onclick="speak('달러')">🔊</button>
+<span class="num">37</span> <b>달러</b>
+<div class="en">dollar</div><div class="ne">डलर</div>
+<div class="def"><b>한국어</b><span class="ko">미국의 돈. 예: 미국 여행을 하려고 한화를 달러로 바꿨다.</span>
+<b>English</b><span class="en2">The currency of the United States. </span>
+<b>नेपाली</b><span class="ne2">달러: डलर - संयुक्त राज्य अमेरिकाको आधिकारिक मुद्रा।</span></div></div><div class="word"><button class="spk" onclick="speak('예금하다')">🔊</button>
+<span class="num">38</span> <b>예금하다</b>
+<div class="en">to deposit</div><div class="ne">जम्मा गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">은행 등의 금융 기관에 돈을 맡기다.</span>
+<b>English</b><span class="en2">To entrust money in a financial institution such as a bank, etc.</span>
+<b>नेपाली</b><span class="ne2">예금하다: जम्मा गर्नु - बैंक वा वित्तीय संस्थामा सुरक्षा वा ब्याज प्राप्तिको उद्देश्यले पैसा राख्ने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('돈을 찾다')">🔊</button>
+<span class="num">39</span> <b>돈을 찾다</b>
+<div class="en">to take out money</div><div class="ne">पैसा झिक्नु</div>
+<div class="def"><b>한국어</b><span class="ko">돈을 찾다</span>
+<b>English</b><span class="en2">돈을 찾다 means to take out money.</span>
+<b>नेपाली</b><span class="ne2">돈을 찾다: पैसा झिक्नु - बैंक खाता वा एटिएमबाट आफ्नो जम्मा भएको पैसा निकाल्ने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('돈을 보내다')">🔊</button>
+<span class="num">40</span> <b>돈을 보내다</b>
+<div class="en">to send money</div><div class="ne">पैसा पठाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">돈을 보내다</span>
+<b>English</b><span class="en2">돈을 보내다 means to send money.</span>
+<b>नेपाली</b><span class="ne2">돈을 보내다: पैसा पठाउनु - एक व्यक्ति वा स्थानबाट अर्को व्यक्ति वा स्थानमा रकम पठाउने प्रक्रिया।</span></div></div><div class="word"><button class="spk" onclick="speak('돈을 넣다')">🔊</button>
+<span class="num">41</span> <b>돈을 넣다</b>
+<div class="en">to put in money</div><div class="ne">पैसा हाल्नु</div>
+<div class="def"><b>한국어</b><span class="ko">돈을 넣다</span>
+<b>English</b><span class="en2">돈을 넣다 means to put in money.</span>
+<b>नेपाली</b><span class="ne2">돈을 넣다: पैसा हाल्नु - बैंक खातामा वा कुनै निश्चित ठाउँमा पैसा जम्मा गर्ने वा राख्ने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('알맞은 것을 골라 [보기]와 같이 문장을 완성하세요.')">🔊</button>
+<span class="num">42</span> <b>알맞은 것을 골라 [보기]와 같이 문장을 완성하세요.</b>
+<div class="en">Complete the sentences with the correct options as shown in the example.</div><div class="ne">उदाहरणमा जस्तै सही विकल्प छानी वाक्यहरू पूरा गर्नुहोस्।</div>
+<div class="def"><b>한국어</b><span class="ko">알맞은 것을 골라 [보기]와 같이 문장을 완성하세요.</span>
+<b>English</b><span class="en2">알맞은 것을 골라 [보기]와 같이 문장을 완성하세요. means Complete the sentences with the correct options as shown in the example..</span>
+<b>नेपाली</b><span class="ne2">알맞은 것을 골라 [보기]와 같이 문장을 완성하세요.: उदाहरणमा जस्तै सही विकल्प छानी वाक्यहरू पूरा गर्नुहोस्। - दिइएका विकल्पहरूबाट सही उत्तर छानेर उदाहरणमा देखाइए अनुसार वाक्यलाई पूर्ण बनाउनुहोस्।</span></div></div></div></div>
+<button class="gear" onclick="document.getElementById('set').showModal()">⚙</button>
+<dialog id="set"><h3>Settings · सेटिङ</h3>
+<label><input type="checkbox" checked onchange="toggle('.ne',this.checked)"> Show meaning</label>
+<label><input type="checkbox" checked onchange="toggle('.en',this.checked)"> Show English</label>
+<label><input type="checkbox" checked onchange="toggle('.def',this.checked)"> Show details</label>
+<p>Text size <button onclick="ts(-10)">A−</button> <span id="tsp">100%</span> <button onclick="ts(10)">A+</button></p>
+<p>가나다 abc कखग</p><button onclick="location.reload()">Reset</button>
+<button onclick="document.getElementById('set').close()">Close</button></dialog>
+<script>
+function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}
+function toggle(sel,show){document.querySelectorAll(sel).forEach(e=>e.style.display=show?'':'none');}
+let size=100;function ts(d){size+=d;document.getElementById('tsp').textContent=size+'%';document.querySelector('.wordgrid').style.fontSize=size+'%';}
+document.getElementById('q').addEventListener('input',e=>{let n=0;document.querySelectorAll('.word').forEach(r=>{const ok=r.textContent.toLowerCase().includes(e.target.value.toLowerCase());r.style.display=ok?'block':'none';if(ok)n++;});document.getElementById('found').textContent=e.target.value?n+' found':'';});
+</script><footer>HangulMate · Korean · English · नेपाली</footer></body></html>

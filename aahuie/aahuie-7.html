@@ -1,0 +1,231 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>chapter 7 어휘 · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word>b{font-size:28px}.word .en{color:#475569}.word .ne{color:#9f1239;font-weight:700}
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.crumb{color:#64748b;margin:18px 0}.crumb a{color:#312e81;font-weight:700;text-decoration:none}
+.head{display:flex;gap:18px;align-items:center}.tileword{background:#e0f2fe;color:#0369a1;font-size:30px;font-weight:900;border-radius:20px;padding:22px}
+.head h1{font-size:42px;margin:0}.head p{color:#64748b;margin:4px 0}
+.searchwrap{display:flex;gap:14px;align-items:center}.searchwrap input{max-width:560px}
+.word{position:relative}.word .spk{position:absolute;top:18px;right:18px;background:#ede9fe;border:0;border-radius:12px;padding:10px 12px;cursor:pointer}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;line-height:1.65;align-items:start}
+.def b{font-size:13px}.def .ko{color:#0f172a}.def .en2{color:#475569}.def .ne2{color:#9f1239}
+.gear{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:#4c1d95;color:#fff;border:0;font-size:26px;cursor:pointer;z-index:20}
+dialog{border:0;border-radius:22px;padding:28px;max-width:420px;width:90%}dialog label{display:block;margin:12px 0;font-weight:700}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="wrap"><div class="crumb"><a href="aahuie.html">Aahuie</a> / <a href="aahuie-book.html">book 어휘</a> / chapter 7</div>
+<div class="head"><div class="tileword">단어</div><div><h1>chapter 7</h1><p>33 words · ⚙ for meaning and text size</p></div></div>
+
+<div class="searchwrap"><input class="search" id="q" placeholder="Search Korean, English or Nepali"><span id="found"></span></div>
+<div class="wordgrid"><div class="word"><button class="spk" onclick="speak('계절')">🔊</button>
+<span class="num">1</span> <b>계절</b>
+<div class="en">Seasons</div><div class="ne">ऋतुहरू</div>
+<div class="def"><b>한국어</b><span class="ko">일 년을 자연 현상에 따라 봄, 여름, 가을, 겨울로 나눈 것의 한 때. 예: 이른 봄철은 황사가 오는 계절이다.</span>
+<b>English</b><span class="en2">One of four divisions of a year distinguished by natural phenomena,  which are spring, summer, fall, and winter.</span>
+<b>नेपाली</b><span class="ne2">계절 | ऋतुहरू | प्राकृतिक घटनाद्वारा छुट्याइएका वर्षका चार भागहरू, जुन वसन्त, ग्रीष्म, शरद र हिउँद हुन्।</span></div></div><div class="word"><button class="spk" onclick="speak('계절')">🔊</button>
+<span class="num">2</span> <b>계절</b>
+<div class="en">seasons</div><div class="ne">ऋतुहरू</div>
+<div class="def"><b>한국어</b><span class="ko">일 년을 자연 현상에 따라 봄, 여름, 가을, 겨울로 나눈 것의 한 때. 예: 이른 봄철은 황사가 오는 계절이다.</span>
+<b>English</b><span class="en2">One of four divisions of a year distinguished by natural phenomena,  which are spring, summer, fall, and winter.</span>
+<b>नेपाली</b><span class="ne2">계절 | ऋतुहरू | प्राकृतिक घटनाद्वारा छुट्याइएका वर्षका चार भागहरू, जुन वसन्त, ग्रीष्म, शरद र हिउँद हुन्।</span></div></div><div class="word"><button class="spk" onclick="speak('봄')">🔊</button>
+<span class="num">3</span> <b>봄</b>
+<div class="en">spring</div><div class="ne">वसन्त</div>
+<div class="def"><b>한국어</b><span class="ko">네 계절 중의 하나로 겨울과 여름 사이의 계절. 예: 봄이 되자 사람들은 산으로 들로 꽃구경을 하러 갔다.</span>
+<b>English</b><span class="en2">The season between winter and summer.</span>
+<b>नेपाली</b><span class="ne2">봄 | वसन्त | हिउँद र गर्मी बीचको मौसम।</span></div></div><div class="word"><button class="spk" onclick="speak('여름')">🔊</button>
+<span class="num">4</span> <b>여름</b>
+<div class="en">summer</div><div class="ne">गर्मी याम</div>
+<div class="def"><b>한국어</b><span class="ko">네 계절 중의 하나로 봄과 가을 사이의 더운 계절. 예: 무더운 여름이 지나가고 시원한 가을이 돌아왔다.</span>
+<b>English</b><span class="en2">One of four seasons which is hot and comes between spring and fall. </span>
+<b>नेपाली</b><span class="ne2">여름 | गर्मी याम | वसन्त र शरद ऋतुको बीचमा आउने र तातो हुने चार ऋतुहरूमध्ये एक।</span></div></div><div class="word"><button class="spk" onclick="speak('가을')">🔊</button>
+<span class="num">5</span> <b>가을</b>
+<div class="en">fall/autumn</div><div class="ne">शरद ऋतु</div>
+<div class="def"><b>한국어</b><span class="ko">네 계절 중의 하나로 여름과 겨울 사이의 계절. 예: 올 가을은 유난히 짧아서 여름 다음에 바로 겨울이 오는 것 같았다.</span>
+<b>English</b><span class="en2">One of four seasons which comes between summer and winter.</span>
+<b>नेपाली</b><span class="ne2">가을 | शरद ऋतु | गर्मी र जाडोको बीचमा आउने चार ऋतुहरूमध्ये एक।</span></div></div><div class="word"><button class="spk" onclick="speak('겨울')">🔊</button>
+<span class="num">6</span> <b>겨울</b>
+<div class="en">winter</div><div class="ne">जाडो याम</div>
+<div class="def"><b>한국어</b><span class="ko">네 계절 중의 하나로 가을과 봄 사이의 추운 계절. 예: 지금이 삼월인데 아직도 겨울처럼 춥기만 하다.</span>
+<b>English</b><span class="en2">One of four seasons which is the coldest, and comes between fall and spring.</span>
+<b>नेपाली</b><span class="ne2">겨울 | जाडो याम | सबैभन्दा चिसो हुने र शरद र वसन्तको बीचमा आउने चार ऋतुहरूमध्ये एक।</span></div></div><div class="word"><button class="spk" onclick="speak('따뜻하다')">🔊</button>
+<span class="num">7</span> <b>따뜻하다</b>
+<div class="en">to be warm</div><div class="ne">न्यानो हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">지난 주말에는 날씨가 따뜻해서 식구들과 나들이를 다녀왔다.</span>
+<b>English</b><span class="en2">Being an appropriate, pleasant temperature, which is not too high. In a loving and comfortable state of mind, having such emotions or attitude, or being in such an atmosphere, etc.</span>
+<b>नेपाली</b><span class="ne2">따뜻하다 | न्यानो हुनु | धेरै उच्च नभएको उपयुक्त र रमाइलो तापक्रम हुनु। मायालु र आरामदायी मनको अवस्था हुनु, त्यस्तो भावना वा दृष्टिकोण हुनु, वा त्यस्तो वातावरण हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('덥다')">🔊</button>
+<span class="num">8</span> <b>덥다</b>
+<div class="en">to be hot</div><div class="ne">गर्मी हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">몸으로 느끼기에 기온이 높다. 예: 여름이 지났는데도 날씨가 무척 덥군요.</span>
+<b>English</b><span class="en2">For one&#x27;s body to feel that the air is hot and the temperature high.</span>
+<b>नेपाली</b><span class="ne2">덥다 | गर्मी हुनु | हावा तातो छ र तापक्रम उच्च छ भनेर शरीरले अनुभव गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('시원하다')">🔊</button>
+<span class="num">9</span> <b>시원하다</b>
+<div class="en">to be cool</div><div class="ne">शीतल हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">덥지도 춥지도 않고 적당하게 서늘하다. 예: 우리는 시원한 새벽 공기를 맞으며 함께 산을 올랐다.</span>
+<b>English</b><span class="en2">Moderately cool, neither hot nor cold.</span>
+<b>नेपाली</b><span class="ne2">시원하다 | शीतल हुनु | न तातो न चिसो, मध्यम किसिमले चिसो वा आरामदायी हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('춥다')">🔊</button>
+<span class="num">10</span> <b>춥다</b>
+<div class="en">to be cold</div><div class="ne">जाडो हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">대기의 온도가 낮다. 예: 날이 추우니 따뜻하게 입고 나가거라.</span>
+<b>English</b><span class="en2">(temperature) Low.</span>
+<b>नेपाली</b><span class="ne2">춥다 | जाडो हुनु | तापक्रम कम हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('쉽다')">🔊</button>
+<span class="num">11</span> <b>쉽다</b>
+<div class="en">to be easy</div><div class="ne">सजिलो हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">하기에 힘들거나 어렵지 않다. 예: 동생은 항상 간단하게 할 수 있는 쉬운 일만 하려고 한다.</span>
+<b>English</b><span class="en2">Not hard or difficult to do.</span>
+<b>नेपाली</b><span class="ne2">쉽다 | सजिलो हुनु | गर्नको लागि कडा वा कठिन नहुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('어렵다')">🔊</button>
+<span class="num">12</span> <b>어렵다</b>
+<div class="en">to be difficult</div><div class="ne">गाह्रो हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">하기가 복잡하거나 힘이 들다. 예: 지수는 수학 시험에서 어려운 문제 하나를 빼고 모두 맞았다.</span>
+<b>English</b><span class="en2">Very complicated or hard to do.</span>
+<b>नेपाली</b><span class="ne2">어렵다 | गाह्रो हुनु | धेरै जटिल वा गर्नको लागि कठिन हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('차갑다')">🔊</button>
+<span class="num">13</span> <b>차갑다</b>
+<div class="en">to be cold (for objects)</div><div class="ne">चिसो हुनु (वस्तु)</div>
+<div class="def"><b>한국어</b><span class="ko">피부에 닿는 느낌이 차다. 예: 따뜻한 방바닥에 앉으니 추운 날씨에 차갑게 굳었던 몸이 조금씩 풀렸다.</span>
+<b>English</b><span class="en2">The touch of something on one&#x27;s skin being cold.</span>
+<b>नेपाली</b><span class="ne2">차갑다 | चिसो हुनु (वस्तु) | व्यक्तिको छालामा कुनै वस्तु छुँदा चिसो महसुस हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('뜨겁다')">🔊</button>
+<span class="num">14</span> <b>뜨겁다</b>
+<div class="en">to be hot (for objects)</div><div class="ne">तातो हुनु (वस्तु)</div>
+<div class="def"><b>한국어</b><span class="ko">어떤 것의 온도가 높다. 예: 우리는 한여름의 뜨거운 태양을 피하기 위해 가게 안으로 들어갔다.</span>
+<b>English</b><span class="en2">(temperature) High.</span>
+<b>नेपाली</b><span class="ne2">뜨겁다 | तातो हुनु (वस्तु) | तापक्रम उच्च हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('너무')">🔊</button>
+<span class="num">15</span> <b>너무</b>
+<div class="en">too (much)</div><div class="ne">धेरै</div>
+<div class="def"><b>한국어</b><span class="ko">일정한 정도나 한계를 훨씬 넘어선 상태로. 예: 너무 걱정하지 마십시오.</span>
+<b>English</b><span class="en2">To an excessive degree.</span>
+<b>नेपाली</b><span class="ne2">너무 | धेरै | अत्यधिक मात्रामा वा सीमा नाघेको हदसम्म।</span></div></div><div class="word"><button class="spk" onclick="speak('조금')">🔊</button>
+<span class="num">16</span> <b>조금</b>
+<div class="en">a little</div><div class="ne">अलिकति</div>
+<div class="def"><b>한국어</b><span class="ko">적은 분량이나 적은 정도. 예: 어머니는 속이 안 좋으시다며 식사를 조금만 하셨다.</span>
+<b>English</b><span class="en2">A small quantity or degree.</span>
+<b>नेपाली</b><span class="ne2">조금 | अलिकति | थोरै मात्रा वा थोरै डिग्री।</span></div></div><div class="word"><button class="spk" onclick="speak('영어')">🔊</button>
+<span class="num">17</span> <b>영어</b>
+<div class="en">English</div><div class="ne">अङ्ग्रेजी</div>
+<div class="def"><b>한국어</b><span class="ko">영국과 미국 등 세계적으로 가장 널리 쓰이는 언어. 예: 나는 미국에 갔을 때 영어를 잘 못해서 고생한 경험이 있다.</span>
+<b>English</b><span class="en2">The most widely used language in the world, spoken in the UK and the US. </span>
+<b>नेपाली</b><span class="ne2">영어 | अङ्ग्रेजी | बेलायत र अमेरिकामा बोलिने, संसारमा सबैभन्दा बढी प्रयोग हुने भाषा।</span></div></div><div class="word"><button class="spk" onclick="speak('어때요?')">🔊</button>
+<span class="num">18</span> <b>어때요?</b>
+<div class="en">How is it?</div><div class="ne">कस्तो छ?</div>
+<div class="def"><b>한국어</b><span class="ko">어때요?</span>
+<b>English</b><span class="en2">어때요? means How is it?.</span>
+<b>नेपाली</b><span class="ne2">어때요? | कस्तो छ? | 어때요? को अर्थ कस्तो छ भन्ने हुन्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('날씨')">🔊</button>
+<span class="num">19</span> <b>날씨</b>
+<div class="en">Weather</div><div class="ne">मौसम</div>
+<div class="def"><b>한국어</b><span class="ko">그날그날의 기온이나 공기 중에 비, 구름, 바람, 안개 등이 나타나는 상태. 예: 한여름이어서 날씨가 매우 덥다.</span>
+<b>English</b><span class="en2">The daily temperature or the conditions of rain, clouds, wind, fog, etc., in the atmosphere.</span>
+<b>नेपाली</b><span class="ne2">날씨 | मौसम | दैनिक तापक्रम वा वायुमण्डलमा वर्षा, बादल, हावा, हुस्सु आदिको अवस्था।</span></div></div><div class="word"><button class="spk" onclick="speak('날씨')">🔊</button>
+<span class="num">20</span> <b>날씨</b>
+<div class="en">weather</div><div class="ne">मौसम</div>
+<div class="def"><b>한국어</b><span class="ko">그날그날의 기온이나 공기 중에 비, 구름, 바람, 안개 등이 나타나는 상태. 예: 한여름이어서 날씨가 매우 덥다.</span>
+<b>English</b><span class="en2">The daily temperature or the conditions of rain, clouds, wind, fog, etc., in the atmosphere.</span>
+<b>नेपाली</b><span class="ne2">날씨 | मौसम | दैनिक तापक्रम वा वायुमण्डलमा वर्षा, बादल, हावा, हुस्सु आदिको अवस्था।</span></div></div><div class="word"><button class="spk" onclick="speak('날씨가 좋다')">🔊</button>
+<span class="num">21</span> <b>날씨가 좋다</b>
+<div class="en">to have good weather</div><div class="ne">मौसम राम्रो हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">날씨가 좋다</span>
+<b>English</b><span class="en2">to have good weather</span>
+<b>नेपाली</b><span class="ne2">날씨가 좋다 | मौसम राम्रो हुनु | मौसम राम्रो हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('날씨가 나쁘다')">🔊</button>
+<span class="num">22</span> <b>날씨가 나쁘다</b>
+<div class="en">to have bad weather</div><div class="ne">मौसम खराब हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">날씨가 나쁘다</span>
+<b>English</b><span class="en2">to have bad weather</span>
+<b>नेपाली</b><span class="ne2">날씨가 나쁘다 | मौसम खराब हुनु | मौसम खराब हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('맑다')">🔊</button>
+<span class="num">23</span> <b>맑다</b>
+<div class="en">to be clear</div><div class="ne">सफा हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">지저분하고 더러운 것이 섞이지 않아 깨끗하다. 예: 술이 익으면 찌꺼기는 체로 걸러내 맑은 술만 술병에 담는다.</span>
+<b>English</b><span class="en2">Clean and free of something dirty and filthy.</span>
+<b>नेपाली</b><span class="ne2">맑다 | सफा हुनु | सफਾ भएको र कुनै पनि फोहोर वा मैलो नरहेको।</span></div></div><div class="word"><button class="spk" onclick="speak('흐리다')">🔊</button>
+<span class="num">24</span> <b>흐리다</b>
+<div class="en">to be cloudy</div><div class="ne">बादल लाग्नु</div>
+<div class="def"><b>한국어</b><span class="ko">기억이나 생각 등이 분명하지 않다. 예: 담배 연기가 산속의 맑은 공기를 흐렸다.</span>
+<b>English</b><span class="en2">One&#x27;s memory or thought not being clear.</span>
+<b>नेपाली</b><span class="ne2">흐리다 | बादल लाग्नु | व्यक्तिको स्मृति वा विचार स्पष्ट नहुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('바람이 불다')">🔊</button>
+<span class="num">25</span> <b>바람이 불다</b>
+<div class="en">to be windy</div><div class="ne">हावा चल्नु</div>
+<div class="def"><b>한국어</b><span class="ko">바람이 불다</span>
+<b>English</b><span class="en2">to be windy</span>
+<b>नेपाली</b><span class="ne2">바람이 불다 | हावा चल्नु | हावा चल्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('눈이 오다')">🔊</button>
+<span class="num">26</span> <b>눈이 오다</b>
+<div class="en">to snow</div><div class="ne">हिउँ पर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">눈이 오다</span>
+<b>English</b><span class="en2">to snow</span>
+<b>नेपाली</b><span class="ne2">눈이 오다 | हिउँ पर्नु | हिउँ पर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('눈이 그치다')">🔊</button>
+<span class="num">27</span> <b>눈이 그치다</b>
+<div class="en">to stop snowing</div><div class="ne">हिउँ रोकिनु</div>
+<div class="def"><b>한국어</b><span class="ko">눈이 그치다</span>
+<b>English</b><span class="en2">to stop snowing</span>
+<b>नेपाली</b><span class="ne2">눈이 그치다 | हिउँ रोकिनु | हिउँ पर्नु बन्द हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('비가 오다')">🔊</button>
+<span class="num">28</span> <b>비가 오다</b>
+<div class="en">to rain</div><div class="ne">पानी पर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">비가 오다</span>
+<b>English</b><span class="en2">to rain</span>
+<b>नेपाली</b><span class="ne2">비가 오다 | पानी पर्नु | पानी पर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('비가 그치다')">🔊</button>
+<span class="num">29</span> <b>비가 그치다</b>
+<div class="en">to stop raining</div><div class="ne">पानी रोकिनु</div>
+<div class="def"><b>한국어</b><span class="ko">비가 그치다</span>
+<b>English</b><span class="en2">to stop raining</span>
+<b>नेपाली</b><span class="ne2">비가 그치다 | पानी रोकिनु | पानी पर्नु बन्द हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('많이')">🔊</button>
+<span class="num">30</span> <b>많이</b>
+<div class="en">many/much</div><div class="ne">धेरै</div>
+<div class="def"><b>한국어</b><span class="ko">지난 밤에 술을 많이 마셨더니 속이 거북했다.</span>
+<b>English</b><span class="en2">In a state in which a number, amount, degree, etc., are larger than a certain standard.</span>
+<b>नेपाली</b><span class="ne2">많이 | धेरै | संख्या, मात्रा वा डिग्री निश्चित मापदण्डभन्दा बढी भएको अवस्था।</span></div></div><div class="word"><button class="spk" onclick="speak('정말')">🔊</button>
+<span class="num">31</span> <b>정말</b>
+<div class="en">really/truly</div><div class="ne">साँच्चै</div>
+<div class="def"><b>한국어</b><span class="ko">거짓이 없는 사실. 또는 사실과 조금도 틀림이 없는 말. 예: 선생님은 우리 부모님이 이혼했다는 소문이 정말이냐고 물으셨다.</span>
+<b>English</b><span class="en2">A truth without falsehood, or words without any lack of conformity to truth.</span>
+<b>नेपाली</b><span class="ne2">정말 | साँच्चै | झुट नभएको सत्य, वा सत्यसँग मेल खाने शब्दहरू।</span></div></div><div class="word"><button class="spk" onclick="speak('별로')">🔊</button>
+<span class="num">32</span> <b>별로</b>
+<div class="en">not really</div><div class="ne">खासै होइन</div>
+<div class="def"><b>한국어</b><span class="ko">특별히 따로. 또는 그러한 정도로 다르게. 예: 남편은 조용한 성격이어서 말이 별로 없다.</span>
+<b>English</b><span class="en2">Separately in particular; differently to such a degree. </span>
+<b>नेपाली</b><span class="ne2">별로 | खासै होइन | विशेष गरी छुट्टै रूपमा; त्यस्तो हदसम्म भिन्न ढङ्गले।</span></div></div><div class="word"><button class="spk" onclick="speak('여보세요?')">🔊</button>
+<span class="num">33</span> <b>여보세요?</b>
+<div class="en">hello? (on the phone)</div><div class="ne">हेलो? (फोनमा)</div>
+<div class="def"><b>한국어</b><span class="ko">여보세요?</span>
+<b>English</b><span class="en2">여보세요? means hello? (on the phone).</span>
+<b>नेपाली</b><span class="ne2">여보세요? | हेलो? (फोनमा) | 여보세요? को अर्थ फोन गर्दा भनिने हेलो हो।</span></div></div></div></div>
+<button class="gear" onclick="document.getElementById('set').showModal()">⚙</button>
+<dialog id="set"><h3>Settings · सेटिङ</h3>
+<label><input type="checkbox" checked onchange="toggle('.ne',this.checked)"> Show meaning</label>
+<label><input type="checkbox" checked onchange="toggle('.en',this.checked)"> Show English</label>
+<label><input type="checkbox" checked onchange="toggle('.def',this.checked)"> Show details</label>
+<p>Text size <button onclick="ts(-10)">A−</button> <span id="tsp">100%</span> <button onclick="ts(10)">A+</button></p>
+<p>가나다 abc कखग</p><button onclick="location.reload()">Reset</button>
+<button onclick="document.getElementById('set').close()">Close</button></dialog>
+<script>
+function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}
+function toggle(sel,show){document.querySelectorAll(sel).forEach(e=>e.style.display=show?'':'none');}
+let size=100;function ts(d){size+=d;document.getElementById('tsp').textContent=size+'%';document.querySelector('.wordgrid').style.fontSize=size+'%';}
+document.getElementById('q').addEventListener('input',e=>{let n=0;document.querySelectorAll('.word').forEach(r=>{const ok=r.textContent.toLowerCase().includes(e.target.value.toLowerCase());r.style.display=ok?'block':'none';if(ok)n++;});document.getElementById('found').textContent=e.target.value?n+' found':'';});
+</script><footer>HangulMate · Korean · English · नेपाली</footer></body></html>

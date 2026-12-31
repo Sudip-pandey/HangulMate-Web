@@ -1,0 +1,276 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>chapter 25 어휘 · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word>b{font-size:28px}.word .en{color:#475569}.word .ne{color:#9f1239;font-weight:700}
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.crumb{color:#64748b;margin:18px 0}.crumb a{color:#312e81;font-weight:700;text-decoration:none}
+.head{display:flex;gap:18px;align-items:center}.tileword{background:#e0f2fe;color:#0369a1;font-size:30px;font-weight:900;border-radius:20px;padding:22px}
+.head h1{font-size:42px;margin:0}.head p{color:#64748b;margin:4px 0}
+.searchwrap{display:flex;gap:14px;align-items:center}.searchwrap input{max-width:560px}
+.word{position:relative}.word .spk{position:absolute;top:18px;right:18px;background:#ede9fe;border:0;border-radius:12px;padding:10px 12px;cursor:pointer}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;line-height:1.65;align-items:start}
+.def b{font-size:13px}.def .ko{color:#0f172a}.def .en2{color:#475569}.def .ne2{color:#9f1239}
+.gear{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:#4c1d95;color:#fff;border:0;font-size:26px;cursor:pointer;z-index:20}
+dialog{border:0;border-radius:22px;padding:28px;max-width:420px;width:90%}dialog label{display:block;margin:12px 0;font-weight:700}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="wrap"><div class="crumb"><a href="aahuie.html">Aahuie</a> / <a href="aahuie-book.html">book 어휘</a> / chapter 25</div>
+<div class="head"><div class="tileword">단어</div><div><h1>chapter 25</h1><p>42 words · ⚙ for meaning and text size</p></div></div>
+
+<div class="searchwrap"><input class="search" id="q" placeholder="Search Korean, English or Nepali"><span id="found"></span></div>
+<div class="wordgrid"><div class="word"><button class="spk" onclick="speak('한국어 교육')">🔊</button>
+<span class="num">1</span> <b>한국어 교육</b>
+<div class="en">Korean Language Education</div><div class="ne">कोरियाली भाषा शिक्षा</div>
+<div class="def"><b>한국어</b><span class="ko">한국어 교육</span>
+<b>English</b><span class="en2">Korean language education</span>
+<b>नेपाली</b><span class="ne2">한국어 교육: कोरियाली भाषा शिक्षा - कोरियाली भाषाको व्याकरण, शब्दावली र बोल्ने सीप सिकाउने शैक्षिक कार्यक्रम।</span></div></div><div class="word"><button class="spk" onclick="speak('컴퓨터 교육')">🔊</button>
+<span class="num">2</span> <b>컴퓨터 교육</b>
+<div class="en">computer education</div><div class="ne">कम्प्युटर शिक्षा</div>
+<div class="def"><b>한국어</b><span class="ko">컴퓨터 교육</span>
+<b>English</b><span class="en2">컴퓨터 교육 means computer education.</span>
+<b>नेपाली</b><span class="ne2">컴퓨터 교육: कम्प्युटर शिक्षा - कम्प्युटरको आधारभूत ज्ञान, सफ्टवेयर र प्रविधिको प्रयोगबारे दिइने तालिम।</span></div></div><div class="word"><button class="spk" onclick="speak('법률 교육')">🔊</button>
+<span class="num">3</span> <b>법률 교육</b>
+<div class="en">legal education</div><div class="ne">कानुनी शिक्षा</div>
+<div class="def"><b>한국어</b><span class="ko">법률 교육</span>
+<b>English</b><span class="en2">법률 교육 means legal education.</span>
+<b>नेपाली</b><span class="ne2">법률 교육: कानुनी शिक्षा - देशको कानुन, नियम र नागरिक अधिकारका बारेमा दिइने जानकारीमूलक शिक्षा।</span></div></div><div class="word"><button class="spk" onclick="speak('직업 훈련')">🔊</button>
+<span class="num">4</span> <b>직업 훈련</b>
+<div class="en">job training</div><div class="ne">व्यावसायिक तालिम</div>
+<div class="def"><b>한국어</b><span class="ko">직업 훈련</span>
+<b>English</b><span class="en2">직업 훈련 means job training.</span>
+<b>नेपाली</b><span class="ne2">직업 훈련: व्यावसायिक तालिम - रोजगारी प्राप्त गर्न वा काममा दक्षता बढाउनका लागि दिइने विशेष सीपमूलक तालिम।</span></div></div><div class="word"><button class="spk" onclick="speak('안전 교육')">🔊</button>
+<span class="num">5</span> <b>안전 교육</b>
+<div class="en">safety education</div><div class="ne">सुरक्षा शिक्षा</div>
+<div class="def"><b>한국어</b><span class="ko">안전 교육</span>
+<b>English</b><span class="en2">safety education</span>
+<b>नेपाली</b><span class="ne2">안전 교육: सुरक्षा शिक्षा - दुर्घटनाबाट बच्न र कार्यस्थलमा सुरक्षित रहनका लागि दिइने आवश्यक जानकारी र तालिम।</span></div></div><div class="word"><button class="spk" onclick="speak('문화 체험')">🔊</button>
+<span class="num">6</span> <b>문화 체험</b>
+<div class="en">cultural experience</div><div class="ne">सांस्कृतिक अनुभव</div>
+<div class="def"><b>한국어</b><span class="ko">문화 체험</span>
+<b>English</b><span class="en2">문화 체험 means cultural experience.</span>
+<b>नेपाली</b><span class="ne2">문화 체험: सांस्कृतिक अनुभव - कुनै देश वा समुदायको परम्परा, रीतिरिवाज र जीवनशैलीलाई प्रत्यक्ष रूपमा अनुभव गर्ने कार्य।</span></div></div><div class="word"><button class="spk" onclick="speak('모집')">🔊</button>
+<span class="num">7</span> <b>모집</b>
+<div class="en">recruitment</div><div class="ne">भर्ना</div>
+<div class="def"><b>한국어</b><span class="ko">사람이나 작품, 물건 등을 일정한 조건에 맞게 널리 알려 뽑거나 모음. 예: 방송국에서 신입 아나운서 모집 공고를 냈다.</span>
+<b>English</b><span class="en2">An act of selecting or collecting people, works, goods, etc. according to a certain criteria through advertisement or announcement. </span>
+<b>नेपाली</b><span class="ne2">모집: भर्ना - विज्ञापन वा सूचनामार्फत निश्चित मापदण्डका आधारमा मानिसहरू, कामदार वा विद्यार्थीहरू छनोट गर्ने प्रक्रिया।</span></div></div><div class="word"><button class="spk" onclick="speak('교육 기간')">🔊</button>
+<span class="num">8</span> <b>교육 기간</b>
+<div class="en">education period</div><div class="ne">शिक्षा अवधि</div>
+<div class="def"><b>한국어</b><span class="ko">교육 기간</span>
+<b>English</b><span class="en2">education period</span>
+<b>नेपाली</b><span class="ne2">교육 기간: शिक्षा अवधि - कुनै पनि तालिम वा शैक्षिक कार्यक्रम सुरु हुने मितिदेखि अन्त्य हुने मितिसम्मको समय।</span></div></div><div class="word"><button class="spk" onclick="speak('교육 내용')">🔊</button>
+<span class="num">9</span> <b>교육 내용</b>
+<div class="en">course content</div><div class="ne">पाठ्यक्रम विवरण</div>
+<div class="def"><b>한국어</b><span class="ko">교육 내용</span>
+<b>English</b><span class="en2">course content</span>
+<b>नेपाली</b><span class="ne2">교육 내용: पाठ्यक्रम विवरण - तालिम वा कक्षामा के-के विषयहरू पढाइन्छ वा सिकाइन्छ भन्ने कुराको विस्तृत जानकारी।</span></div></div><div class="word"><button class="spk" onclick="speak('초/중/고급 회화')">🔊</button>
+<span class="num">10</span> <b>초/중/고급 회화</b>
+<div class="en">beginner/intermediate/advanced conversation</div><div class="ne">प्रारम्भिक/मध्यम/उन्नत कुराकानी</div>
+<div class="def"><b>한국어</b><span class="ko">작은 규모로 물건을 펼쳐 놓고 파는 집.</span>
+<b>English</b><span class="en2">A place where products are displayed and sold on a small scale.</span>
+<b>नेपाली</b><span class="ne2">초/중/고급 회화: प्रारम्भिक/मध्यम/उन्नत कुराकानी - भाषा सिक्ने व्यक्तिको स्तर अनुसार (सुरुवात, मध्यम, उच्च) कुराकानी गर्ने सीप विकास गर्ने कक्षा।</span></div></div><div class="word"><button class="spk" onclick="speak('토픽(TOPIK) 준비반')">🔊</button>
+<span class="num">11</span> <b>토픽(TOPIK) 준비반</b>
+<div class="en">TOPIK preparation class</div><div class="ne">TOPIK तयारी कक्षा</div>
+<div class="def"><b>한국어</b><span class="ko">토픽(TOPIK) 준비반</span>
+<b>English</b><span class="en2">토픽(TOPIK) 준비반 means TOPIK preparation class.</span>
+<b>नेपाली</b><span class="ne2">토픽(TOPIK) 준비반: TOPIK तयारी कक्षा - कोरियाली भाषा प्रवीणता परीक्षा (TOPIK) मा उत्तीर्ण हुनका लागि गरिने विशेष तयारी कक्षा।</span></div></div><div class="word"><button class="spk" onclick="speak('모집 기간')">🔊</button>
+<span class="num">12</span> <b>모집 기간</b>
+<div class="en">recruitment period</div><div class="ne">भर्ना अवधि</div>
+<div class="def"><b>한국어</b><span class="ko">모집 기간</span>
+<b>English</b><span class="en2">recruitment period</span>
+<b>नेपाली</b><span class="ne2">모집 기간: भर्ना अवधि - कुनै कार्यक्रम वा तालिमका लागि आवेदन दिने वा भर्ना हुने तोकिएको समय सीमा।</span></div></div><div class="word"><button class="spk" onclick="speak('신청 방법')">🔊</button>
+<span class="num">13</span> <b>신청 방법</b>
+<div class="en">application method</div><div class="ne">आवेदन तरिका</div>
+<div class="def"><b>한국어</b><span class="ko">신청 방법</span>
+<b>English</b><span class="en2">application method</span>
+<b>नेपाली</b><span class="ne2">신청 방법: आवेदन तरिका - कुनै कार्यक्रम वा तालिममा सहभागी हुनका लागि आवेदन दिने प्रक्रिया वा माध्यम।</span></div></div><div class="word"><button class="spk" onclick="speak('방문 접수')">🔊</button>
+<span class="num">14</span> <b>방문 접수</b>
+<div class="en">in-person registration</div><div class="ne">प्रत्यक्ष रूपमा दर्ता</div>
+<div class="def"><b>한국어</b><span class="ko">방문 접수</span>
+<b>English</b><span class="en2">방문 접수 means in-person registration.</span>
+<b>नेपाली</b><span class="ne2">방문 접수: प्रत्यक्ष रूपमा दर्ता - सम्बन्धित कार्यालय वा संस्थामा आफैं उपस्थित भएर फारम भर्ने वा दर्ता गर्ने प्रक्रिया।</span></div></div><div class="word"><button class="spk" onclick="speak('전화 접수')">🔊</button>
+<span class="num">15</span> <b>전화 접수</b>
+<div class="en">phone registration</div><div class="ne">फोन दर्ता</div>
+<div class="def"><b>한국어</b><span class="ko">전화 접수</span>
+<b>English</b><span class="en2">전화 접수 means phone registration.</span>
+<b>नेपाली</b><span class="ne2">전화 접수: फोन दर्ता - कार्यालयमा फोन गरेर आफ्नो नाम वा विवरण टिपाउने वा दर्ता गर्ने प्रक्रिया।</span></div></div><div class="word"><button class="spk" onclick="speak('문의/상담')">🔊</button>
+<span class="num">16</span> <b>문의/상담</b>
+<div class="en">inquiries/consultation</div><div class="ne">सोधपुछ/परामर्श</div>
+<div class="def"><b>한국어</b><span class="ko">문의/상담</span>
+<b>English</b><span class="en2">문의/상담 means inquiries/consultation.</span>
+<b>नेपाली</b><span class="ne2">문의/상담: कुनै पनि विषयमा जानकारी माग्ने कार्य वा समस्या समाधानका लागि लिइने सल्लाह।</span></div></div><div class="word"><button class="spk" onclick="speak('외국인근로자지원센터')">🔊</button>
+<span class="num">17</span> <b>외국인근로자지원센터</b>
+<div class="en">Foreign Workers Support Center</div><div class="ne">विदेशी कामदार सहायता केन्द्र</div>
+<div class="def"><b>한국어</b><span class="ko">외국인근로자지원센터</span>
+<b>English</b><span class="en2">외국인근로자지원센터 means Foreign Workers Support Center.</span>
+<b>नेपाली</b><span class="ne2">외국인근로자지원센터: विदेशी कामदारहरूलाई विभिन्न सेवा, परामर्श र सहयोग प्रदान गर्ने आधिकारिक संस्था।</span></div></div><div class="word"><button class="spk" onclick="speak('맞다')">🔊</button>
+<span class="num">18</span> <b>맞다</b>
+<div class="en">to be right/correct</div><div class="ne">ठीक हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">이 문제에 맞는 답을 쓰시오.</span>
+<b>English</b><span class="en2">For the answer to a problem to be correct. For a remark, feeling, fact, etc., to be accurate.</span>
+<b>नेपाली</b><span class="ne2">맞다: कुनै प्रश्नको उत्तर सही हुनु, वा कुनै भनाइ, भावना वा तथ्य यथार्थ हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('여러')">🔊</button>
+<span class="num">19</span> <b>여러</b>
+<div class="en">several</div><div class="ne">धेरै</div>
+<div class="def"><b>한국어</b><span class="ko">세계 지도를 보면 여러 나라의 위치와 수도를 알 수 있다.</span>
+<b>English</b><span class="en2">A large number of.</span>
+<b>नेपाली</b><span class="ne2">여러: धेरै संख्यामा वा धेरै प्रकारका वस्तु वा व्यक्तिहरू।</span></div></div><div class="word"><button class="spk" onclick="speak('다')">🔊</button>
+<span class="num">20</span> <b>다</b>
+<div class="en">all</div><div class="ne">सबै</div>
+<div class="def"><b>한국어</b><span class="ko">남거나 빠진 것이 없는 모든 것. 예: 이것이 지금 내가 가진 돈의 다이다.</span>
+<b>English</b><span class="en2">Everything without anything left out or missing. </span>
+<b>नेपाली</b><span class="ne2">다: कुनै पनि कुरा नछुटाई वा केही पनि बाँकी नराखी सबै कुरा।</span></div></div><div class="word"><button class="spk" onclick="speak('그림을 보고 대화를 완성하세요.')">🔊</button>
+<span class="num">21</span> <b>그림을 보고 대화를 완성하세요.</b>
+<div class="en">Look at the picture and complete the conversations.</div><div class="ne">चित्र हेरेर कुराकानी पूरा गर्नुहोस्।</div>
+<div class="def"><b>한국어</b><span class="ko">그림을 보고 대화를 완성하세요.</span>
+<b>English</b><span class="en2">그림을 보고 대화를 완성하세요. means Look at the picture and complete the conversations..</span>
+<b>नेपाली</b><span class="ne2">그림을 보고 대화를 완성하세요.: चित्रहरू हेरेर कुराकानी पूरा गर्नुहोस्।</span></div></div><div class="word"><button class="spk" onclick="speak('수업을 듣다')">🔊</button>
+<span class="num">22</span> <b>수업을 듣다</b>
+<div class="en">to take a class</div><div class="ne">कक्षा लिनु</div>
+<div class="def"><b>한국어</b><span class="ko">수업을 듣다</span>
+<b>English</b><span class="en2">to take a class</span>
+<b>नेपाली</b><span class="ne2">수업을 듣다: विद्यालय वा कुनै संस्थामा गएर शिक्षकबाट पढाइ वा तालिम लिनु।</span></div></div><div class="word"><button class="spk" onclick="speak('상담을 받다')">🔊</button>
+<span class="num">23</span> <b>상담을 받다</b>
+<div class="en">to receive counseling</div><div class="ne">परामर्श लिनु</div>
+<div class="def"><b>한국어</b><span class="ko">상담을 받다</span>
+<b>English</b><span class="en2">to receive counseling</span>
+<b>नेपाली</b><span class="ne2">상담을 받다: आफ्नो समस्या वा जिज्ञासा समाधानका लागि विशेषज्ञ वा सम्बन्धित व्यक्तिसँग सल्लाह लिनु।</span></div></div><div class="word"><button class="spk" onclick="speak('통역 서비스를 이용하다')">🔊</button>
+<span class="num">24</span> <b>통역 서비스를 이용하다</b>
+<div class="en">to use interpretation services</div><div class="ne">दोभासे सेवा प्रयोग गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">통역 서비스를 이용하다</span>
+<b>English</b><span class="en2">to use interpretation services</span>
+<b>नेपाली</b><span class="ne2">통역 서비스를 이용하다: भाषा नबुझिने अवस्थामा दोभासेको सहयोग लिएर कुराकानी वा काम सम्पन्न गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('행사에 참여하다')">🔊</button>
+<span class="num">25</span> <b>행사에 참여하다</b>
+<div class="en">to participate in an event</div><div class="ne">कार्यक्रममा सहभागी हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">행사에 참여하다</span>
+<b>English</b><span class="en2">to participate in an event</span>
+<b>नेपाली</b><span class="ne2">행사에 참여하다: कुनै कार्यक्रम, उत्सव वा प्रतियोगितामा उपस्थित भएर भाग लिनु।</span></div></div><div class="word"><button class="spk" onclick="speak('무료 진료를 받다')">🔊</button>
+<span class="num">26</span> <b>무료 진료를 받다</b>
+<div class="en">to receive free medical treatment</div><div class="ne">निःशुल्क उपचार लिनु</div>
+<div class="def"><b>한국어</b><span class="ko">무료 진료를 받다</span>
+<b>English</b><span class="en2">to receive free medical treatment</span>
+<b>नेपाली</b><span class="ne2">무료 진료를 받다: पैसा नतिरी अस्पताल वा स्वास्थ्य शिविरमा गएर स्वास्थ्य जाँच वा उपचार गराउनु।</span></div></div><div class="word"><button class="spk" onclick="speak('자원봉사를 하다')">🔊</button>
+<span class="num">27</span> <b>자원봉사를 하다</b>
+<div class="en">to volunteer</div><div class="ne">स्वयंसेवा गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">자원봉사를 하다</span>
+<b>English</b><span class="en2">to volunteer</span>
+<b>नेपाली</b><span class="ne2">자원봉사를 하다: कुनै पारिश्रमिक नलिई समाज वा अरूको हितका लागि स्वेच्छाले काम गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('외국인 K Talent Show')">🔊</button>
+<span class="num">28</span> <b>외국인 K Talent Show</b>
+<div class="en">Talent Show</div><div class="ne">Talent Show</div>
+<div class="def"><b>한국어</b><span class="ko">외국인 K Talent Show</span>
+<b>English</b><span class="en2">외국인 K Talent Show means Talent Show.</span>
+<b>नेपाली</b><span class="ne2">외국인 K Talent Show: विदेशीहरूले आफ्नो प्रतिभा प्रदर्शन गर्ने प्रतियोगिता वा कार्यक्रम।</span></div></div><div class="word"><button class="spk" onclick="speak('참가 대상')">🔊</button>
+<span class="num">29</span> <b>참가 대상</b>
+<div class="en">participation eligibility</div><div class="ne">सहभागी हुन पाउने</div>
+<div class="def"><b>한국어</b><span class="ko">참가 대상</span>
+<b>English</b><span class="en2">participation eligibility</span>
+<b>नेपाली</b><span class="ne2">참가 대상: प्रतियोगिता वा कार्यक्रममा भाग लिन पाउने व्यक्तिहरूको योग्यता वा समूह।</span></div></div><div class="word"><button class="spk" onclick="speak('접수 기간')">🔊</button>
+<span class="num">30</span> <b>접수 기간</b>
+<div class="en">registration period</div><div class="ne">दर्ता अवधि</div>
+<div class="def"><b>한국어</b><span class="ko">접수 기간</span>
+<b>English</b><span class="en2">registration period</span>
+<b>नेपाली</b><span class="ne2">접수 기간: प्रतियोगिता वा कार्यक्रममा सहभागी हुनका लागि नाम दर्ता गर्ने निश्चित समय अवधि।</span></div></div><div class="word"><button class="spk" onclick="speak('접수 방법')">🔊</button>
+<span class="num">31</span> <b>접수 방법</b>
+<div class="en">registration method</div><div class="ne">दर्ता तरिका</div>
+<div class="def"><b>한국어</b><span class="ko">접수 방법</span>
+<b>English</b><span class="en2">registration method</span>
+<b>नेपाली</b><span class="ne2">접수 방법: प्रतियोगिता वा कार्यक्रममा सहभागी हुनका लागि नाम दर्ता गर्ने प्रक्रिया वा तरिका।</span></div></div><div class="word"><button class="spk" onclick="speak('시상 내용')">🔊</button>
+<span class="num">32</span> <b>시상 내용</b>
+<div class="en">prize details</div><div class="ne">पुरस्कार विवरण</div>
+<div class="def"><b>한국어</b><span class="ko">시상 내용</span>
+<b>English</b><span class="en2">prize details</span>
+<b>नेपाली</b><span class="ne2">시상 내용: प्रतियोगितामा उत्कृष्ट हुनेहरूलाई दिइने पुरस्कार वा सम्मानको विवरण।</span></div></div><div class="word"><button class="spk" onclick="speak('대상 100만 원/1등 70만 원/2등 50만 원/3등 30만 원')">🔊</button>
+<span class="num">33</span> <b>대상 100만 원/1등 70만 원/2등 50만 원/3등 30만 원</b>
+<div class="en">Grand Prize 1 million won / 1st Place 700,000 won / 2nd Place 500,000 won / 3rd Place 300,000 won</div><div class="ne">महा पुरस्कार 1,000,000 वोन / १औं स्थान 700,000 वोन / २औं स्थान 500,000 वोन / ३औं स्थान 300,000 वोन</div>
+<div class="def"><b>한국어</b><span class="ko">대상 100만 원/1등 70만 원/2등 50만 원/3등 30만 원</span>
+<b>English</b><span class="en2">대상 100만 원/1등 70만 원/2등 50만 원/3등 30만 원 means Grand Prize 1 million won / 1st Place 700,000 won / 2nd Place 500,000 won / 3rd Place 300,000 won.</span>
+<b>नेपाली</b><span class="ne2">대상 100만 원/1등 70만 원/2등 50만 원/3등 30만 원: महा पुरस्कार १० लाख वोन, प्रथम स्थान ७ लाख वोन, द्वितीय स्थान ५ लाख वोन र तृतीय स्थान ३ लाख वोनको पुरस्कार राशि।</span></div></div><div class="word"><button class="spk" onclick="speak('인기상 10만 원/모든 참가자들에게 선물 증정')">🔊</button>
+<span class="num">34</span> <b>인기상 10만 원/모든 참가자들에게 선물 증정</b>
+<div class="en">Popularity Award 100,000 won / all participants receive gifts</div><div class="ne">लोकप्रियता पुरस्कार 100,000 वोन / सबै सहभागीलाई उपहार</div>
+<div class="def"><b>한국어</b><span class="ko">인기상 10만 원/모든 참가자들에게 선물 증정</span>
+<b>English</b><span class="en2">인기상 10만 원/모든 참가자들에게 선물 증정 means Popularity Award 100,000 won / all participants receive gifts.</span>
+<b>नेपाली</b><span class="ne2">인기상 10만 원/모든 참가자들에게 선물 증정: लोकप्रियता पुरस्कार १ लाख वोन र सबै सहभागीहरूलाई उपहार प्रदान गरिने व्यवस्था।</span></div></div><div class="word"><button class="spk" onclick="speak('참가 분야')">🔊</button>
+<span class="num">35</span> <b>참가 분야</b>
+<div class="en">competition categories</div><div class="ne">प्रतियोगिता विधा</div>
+<div class="def"><b>한국어</b><span class="ko">참가 분야</span>
+<b>English</b><span class="en2">competition categories</span>
+<b>नेपाली</b><span class="ne2">참가 분야: प्रतियोगितामा भाग लिन सकिने विभिन्न विधा वा क्षेत्रहरू।</span></div></div><div class="word"><button class="spk" onclick="speak('문의 안내')">🔊</button>
+<span class="num">36</span> <b>문의 안내</b>
+<div class="en">inquiries</div><div class="ne">सोधपुछ जानकारी</div>
+<div class="def"><b>한국어</b><span class="ko">문의 안내</span>
+<b>English</b><span class="en2">inquires</span>
+<b>नेपाली</b><span class="ne2">문의 안내: कार्यक्रम वा अन्य विषयमा थप जानकारी लिन सम्पर्क गर्ने माध्यम वा सूचना।</span></div></div><div class="word"><button class="spk" onclick="speak('떨리다')">🔊</button>
+<span class="num">37</span> <b>떨리다</b>
+<div class="en">to be nervous</div><div class="ne">आत्तिनु</div>
+<div class="def"><b>한국어</b><span class="ko">몸이나 몸의 일부가 반복해서 빠르게 흔들리다. 예: 나는 너무 추워서 이까지 덜덜 떨렸다.</span>
+<b>English</b><span class="en2">For a part of one&#x27;s body or whole body to be shaken fast and repeatedly.</span>
+<b>नेपाली</b><span class="ne2">떨리다: डर, उत्साह वा चिसोका कारण शरीरको कुनै भाग वा पूरै शरीर बारम्बार काम्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('걱정하다')">🔊</button>
+<span class="num">38</span> <b>걱정하다</b>
+<div class="en">to be worried</div><div class="ne">चिन्ता गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">좋지 않은 일이 있을까 봐 두려워하고 불안해하다.</span>
+<b>English</b><span class="en2">To feel fearful and anxious that something bad might happen.</span>
+<b>नेपाली</b><span class="ne2">걱정하다: केही नराम्रो होला कि भनेर मनमा डर वा चिन्ता लिनु।</span></div></div><div class="word"><button class="spk" onclick="speak('갖다주다')">🔊</button>
+<span class="num">39</span> <b>갖다주다</b>
+<div class="en">to bring (something to someone)</div><div class="ne">ल्याइदिनु</div>
+<div class="def"><b>한국어</b><span class="ko">무엇을 가지고 와서 주다.</span>
+<b>English</b><span class="en2">To bring something and give it.</span>
+<b>नेपाली</b><span class="ne2">갖다주다: कुनै वस्तु कतैबाट ल्याएर अर्को व्यक्तिलाई दिनु।</span></div></div><div class="word"><button class="spk" onclick="speak('그림을 보고 대화를 완성하세요.')">🔊</button>
+<span class="num">40</span> <b>그림을 보고 대화를 완성하세요.</b>
+<div class="en">Look at the pictures and complete the conversations.</div><div class="ne">चित्र हेरेर कुराकानी पूरा गर्नुहोस्।</div>
+<div class="def"><b>한국어</b><span class="ko">그림을 보고 대화를 완성하세요.</span>
+<b>English</b><span class="en2">그림을 보고 대화를 완성하세요. means Look at the pictures and complete the conversations..</span>
+<b>नेपाली</b><span class="ne2">그림을 보고 대화를 완성하세요.: चित्रहरू हेरेर कुराकानी पूरा गर्नुहोस्।</span></div></div><div class="word"><button class="spk" onclick="speak('‘ㄷ’ 불규칙 활용')">🔊</button>
+<span class="num">41</span> <b>‘ㄷ’ 불규칙 활용</b>
+<div class="en">‘ㄷ’ irregular conjugation</div><div class="ne">‘ㄷ’ अनियमित रूप परिवर्तन</div>
+<div class="def"><b>한국어</b><span class="ko">‘ㄷ’ 불규칙 활용</span>
+<b>English</b><span class="en2">‘ㄷ’ 불규칙 활용 means ‘ㄷ’ irregular conjugation.</span>
+<b>नेपाली</b><span class="ne2">‘ㄷ’ 불규칙 활용: कोरियन व्याकरणमा ‘ㄷ’ मा अन्त्य हुने केही शब्दहरूमा हुने अनियमित परिवर्तन।</span></div></div><div class="word"><button class="spk" onclick="speak('용언의 어간이 ‘ㄷ’으로 끝나는 일부 동사는 모음으로 시작하는 어미와 결합할 때 어간의 ‘ㄷ’이 ‘ㄹ’로 바뀐다. 그러나 어간이 ‘ㄷ’으로 끝나는 동사 중 ‘닫다, 받다, (땅에) 묻다’ 등은 규칙 활용을 한다.')">🔊</button>
+<span class="num">42</span> <b>용언의 어간이 ‘ㄷ’으로 끝나는 일부 동사는 모음으로 시작하는 어미와 결합할 때 어간의 ‘ㄷ’이 ‘ㄹ’로 바뀐다. 그러나 어간이 ‘ㄷ’으로 끝나는 동사 중 ‘닫다, 받다, (땅에) 묻다’ 등은 규칙 활용을 한다.</b>
+<div class="en">For some verbs whose stem ends with ‘ㄷ’, the ‘ㄷ’ is changed to ‘ㄹ’ when combined with endings that start with a vowel. However, other verbs which also have a stem ending in ‘ㄷ’ follow regular conjugation, such as ‘닫다 (to close)’, ‘받다 (to receive)’, and ‘묻다 (to bury)’.</div><div class="ne">‘ㄷ’ मा सकिने केही क्रिया वा विशेषणको धातुमा स्वरबाट सुरु हुने अन्त्य जोडिँदा ‘ㄷ’ ‘ㄹ’ मा बदलिन्छ। तर धातु ‘ㄷ’ मा सकिने अन्य क्रिया, जस्तै ‘닫다 (बन्द गर्नु)’, ‘받다 (पाउनु)’, ‘묻다 (गाड्नु)’ ले नियमित रूप परिवर्तन गर्छन्।</div>
+<div class="def"><b>한국어</b><span class="ko">용언의 어간이 ‘ㄷ’으로 끝나는 일부 동사는 모음으로 시작하는 어미와 결합할 때 어간의 ‘ㄷ’이 ‘ㄹ’로 바뀐다. 그러나 어간이 ‘ㄷ’으로 끝나는 동사 중 ‘닫다, 받다, (땅에) 묻다’ 등은 규칙 활용을 한다.</span>
+<b>English</b><span class="en2">용언의 어간이 ‘ㄷ’으로 끝나는 일부 동사는 모음으로 시작하는 어미와 결합할 때 어간의 ‘ㄷ’이 ‘ㄹ’로 바뀐다. 그러나 어간이 ‘ㄷ’으로 끝나는 동사 중 ‘닫다, 받다, (땅에) 묻다’ 등은 규칙 활용을 한다. means For some verbs whose stem ends with ‘ㄷ’, the ‘ㄷ’ is changed to ‘ㄹ’ when combined with endings that start with a vowel. However, other verbs which also have a stem ending in ‘ㄷ’ follow regular conjugation, such as ‘닫다 (to close)’, ‘받다 (to receive)’, and ‘묻다 (to bury)’..</span>
+<b>नेपाली</b><span class="ne2">용언의 어간이 ‘ㄷ’으로 끝나는 일부 동사는 모음으로 시작하는 어미와 결합할 때 어간의 ‘ㄷ’이 ‘ㄹ’로 바뀐다. 그러나 어간이 ‘ㄷ’으로 끝나는 동사 중 ‘닫다, 받다, (땅에) 묻다’ 등은 규칙 활용을 한다.: ‘ㄷ’ मा सकिने केही क्रियाको धातुमा स्वरबाट सुरु हुने अन्त्य जोडिँदा ‘ㄷ’ ‘ㄹ’ मा बदलिन्छ। तर ‘닫다 (बन्द गर्नु)’, ‘받다 (पाउनु)’, ‘묻다 (गाड्नु)’ जस्ता केही क्रियाहरूले भने नियमित रूप परिवर्तन गर्छन्।</span></div></div></div></div>
+<button class="gear" onclick="document.getElementById('set').showModal()">⚙</button>
+<dialog id="set"><h3>Settings · सेटिङ</h3>
+<label><input type="checkbox" checked onchange="toggle('.ne',this.checked)"> Show meaning</label>
+<label><input type="checkbox" checked onchange="toggle('.en',this.checked)"> Show English</label>
+<label><input type="checkbox" checked onchange="toggle('.def',this.checked)"> Show details</label>
+<p>Text size <button onclick="ts(-10)">A−</button> <span id="tsp">100%</span> <button onclick="ts(10)">A+</button></p>
+<p>가나다 abc कखग</p><button onclick="location.reload()">Reset</button>
+<button onclick="document.getElementById('set').close()">Close</button></dialog>
+<script>
+function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}
+function toggle(sel,show){document.querySelectorAll(sel).forEach(e=>e.style.display=show?'':'none');}
+let size=100;function ts(d){size+=d;document.getElementById('tsp').textContent=size+'%';document.querySelector('.wordgrid').style.fontSize=size+'%';}
+document.getElementById('q').addEventListener('input',e=>{let n=0;document.querySelectorAll('.word').forEach(r=>{const ok=r.textContent.toLowerCase().includes(e.target.value.toLowerCase());r.style.display=ok?'block':'none';if(ok)n++;});document.getElementById('found').textContent=e.target.value?n+' found':'';});
+</script><footer>HangulMate · Korean · English · नेपाली</footer></body></html>

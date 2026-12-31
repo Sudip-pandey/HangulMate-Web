@@ -1,0 +1,182 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Chapter 57 Meaning · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+
+
+
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px;align-items:stretch}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word .num{display:inline-block;background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:999px;padding:4px 12px;font-size:15px;vertical-align:middle}
+.word>b{font-size:28px;vertical-align:middle;margin:0 6px}
+.word button{display:inline-block;width:auto;max-width:54px;border:1px solid #ddd6fe;background:#f5f3ff;border-radius:999px;padding:6px 12px;cursor:pointer;font-size:16px;vertical-align:middle}
+.word .en{color:#475569;margin-top:8px;font-size:16px}
+.word .ne{color:#9f1239;font-weight:700;font-size:17px;margin-top:2px}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;font-size:15px;line-height:1.65;align-items:start}
+.def b{color:#312e81;font-size:14px;font-weight:800;white-space:nowrap;padding-top:2px}
+.def span{min-width:0;overflow-wrap:break-word}
+@media(max-width:700px){.wordgrid{grid-template-columns:1fr}}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="band" style="background:#ffe4e6"><div class="band-in"><span class="badge">HangulMate</span><h1>Chapter 57 Meaning</h1><p>고용허가제 · 33 words · explanation</p><div class="ko">뜻</div></div></div><div class="wrap"><input class="search" placeholder="Search Korean / English / नेपाली" oninput="document.querySelectorAll('.word').forEach(r=>r.style.display=r.textContent.toLowerCase().includes(this.value.toLowerCase())?'block':'none')"><div class="wordgrid"><div class="word"><span class="num">1</span> <b>제조업</b> <button onclick="speak('제조업')">🔊</button>
+<div class="en">manufacturing</div><div class="ne">उत्पादन उद्योग</div>
+<div class="def"><b>한국어</b><span>제조업 — 그래요? 이쪽으로 앉으세요. 무슨 업종에서 일하고 싶으세요? 제조업, 농업, 어업, 건설업 여러 업종이 있어요.</span>
+<b>English</b><span>제조업 means manufacturing.</span>
+<b>नेपाली</b><span>제조업 भनेको उत्पादन उद्योग हो।</span></div></div><div class="word"><span class="num">2</span> <b>건설업</b> <button onclick="speak('건설업')">🔊</button>
+<div class="en">construction</div><div class="ne">निर्माण उद्योग</div>
+<div class="def"><b>한국어</b><span>건설업 — 그래요? 이쪽으로 앉으세요. 무슨 업종에서 일하고 싶으세요? 제조업, 농업, 어업, 건설업 여러 업종이 있어요.</span>
+<b>English</b><span>건설업 means construction.</span>
+<b>नेपाली</b><span>건설업 भनेको निर्माण उद्योग हो।</span></div></div><div class="word"><span class="num">3</span> <b>농업</b> <button onclick="speak('농업')">🔊</button>
+<div class="en">agriculture</div><div class="ne">कृषि</div>
+<div class="def"><b>한국어</b><span>농업 — 그래요? 이쪽으로 앉으세요. 무슨 업종에서 일하고 싶으세요? 제조업, 농업, 어업, 건설업 여러 업종이 있어요.</span>
+<b>English</b><span>농업 means agriculture.</span>
+<b>नेपाली</b><span>농업 भनेको कृषि हो।</span></div></div><div class="word"><span class="num">4</span> <b>축산업</b> <button onclick="speak('축산업')">🔊</button>
+<div class="en">livestock</div><div class="ne">पशुपालन</div>
+<div class="def"><b>한국어</b><span>축산업 — 축산업 입니다.</span>
+<b>English</b><span>축산업 means livestock.</span>
+<b>नेपाली</b><span>축산업 भनेको पशुपालन हो।</span></div></div><div class="word"><span class="num">5</span> <b>어업</b> <button onclick="speak('어업')">🔊</button>
+<div class="en">fishery</div><div class="ne">माछापालन</div>
+<div class="def"><b>한국어</b><span>어업 — 그래요? 이쪽으로 앉으세요. 무슨 업종에서 일하고 싶으세요? 제조업, 농업, 어업, 건설업 여러 업종이 있어요.</span>
+<b>English</b><span>어업 means fishery.</span>
+<b>नेपाली</b><span>어업 भनेको माछापालन हो।</span></div></div><div class="word"><span class="num">6</span> <b>조선업</b> <button onclick="speak('조선업')">🔊</button>
+<div class="en">shipbuilding</div><div class="ne">जहाज निर्माण</div>
+<div class="def"><b>한국어</b><span>조선업 — 조선업 입니다.</span>
+<b>English</b><span>조선업 means shipbuilding.</span>
+<b>नेपाली</b><span>조선업 भनेको जहाज निर्माण हो।</span></div></div><div class="word"><span class="num">7</span> <b>임업</b> <button onclick="speak('임업')">🔊</button>
+<div class="en">forestry</div><div class="ne">वन उद्योग</div>
+<div class="def"><b>한국어</b><span>임업 — 임업 입니다.</span>
+<b>English</b><span>임업 means forestry.</span>
+<b>नेपाली</b><span>임업 भनेको वन उद्योग हो।</span></div></div><div class="word"><span class="num">8</span> <b>광업</b> <button onclick="speak('광업')">🔊</button>
+<div class="en">mining</div><div class="ne">खानी उद्योग</div>
+<div class="def"><b>한국어</b><span>광업 — 광업 입니다.</span>
+<b>English</b><span>광업 means mining.</span>
+<b>नेपाली</b><span>광업 भनेको खानी उद्योग हो।</span></div></div><div class="word"><span class="num">9</span> <b>서비스업</b> <button onclick="speak('서비스업')">🔊</button>
+<div class="en">service</div><div class="ne">सेवा उद्योग</div>
+<div class="def"><b>한국어</b><span>서비스업 — 서비스업 입니다.</span>
+<b>English</b><span>서비스업 means service.</span>
+<b>नेपाली</b><span>서비스업 भनेको सेवा उद्योग हो।</span></div></div><div class="word"><span class="num">10</span> <b>호텔·콘도업</b> <button onclick="speak('호텔·콘도업')">🔊</button>
+<div class="en">hotel and condo business</div><div class="ne">होटल तथा कन्डो व्यवसाय</div>
+<div class="def"><b>한국어</b><span>호텔·콘도업 — 호텔·콘도업 입니다.</span>
+<b>English</b><span>호텔·콘도업 means hotel and condo business.</span>
+<b>नेपाली</b><span>호텔·콘도업 भनेको होटल तथा कन्डो व्यवसाय हो।</span></div></div><div class="word"><span class="num">11</span> <b>음식서비스업</b> <button onclick="speak('음식서비스업')">🔊</button>
+<div class="en">food service</div><div class="ne">खाना सेवा उद्योग</div>
+<div class="def"><b>한국어</b><span>음식서비스업 — 음식서비스업 입니다.</span>
+<b>English</b><span>음식서비스업 means food service.</span>
+<b>नेपाली</b><span>음식서비스업 भनेको खाना सेवा उद्योग हो।</span></div></div><div class="word"><span class="num">12</span> <b>업종</b> <button onclick="speak('업종')">🔊</button>
+<div class="en">industry type</div><div class="ne">उद्योगको प्रकार</div>
+<div class="def"><b>한국어</b><span>업종 — 그래요? 이쪽으로 앉으세요. 무슨 업종에서 일하고 싶으세요? 제조업, 농업, 어업, 건설업 여러 업종이 있어요.</span>
+<b>English</b><span>업종 means industry type.</span>
+<b>नेपाली</b><span>업종 भनेको उद्योगको प्रकार हो।</span></div></div><div class="word"><span class="num">13</span> <b>가산점</b> <button onclick="speak('가산점')">🔊</button>
+<div class="en">extra point</div><div class="ne">थप अङ्क</div>
+<div class="def"><b>한국어</b><span>가산점 — 잘됐네요. 같은 업종에서 일해 본 경험이 있으면 가산점을 받을 수 있어요.</span>
+<b>English</b><span>가산점 means extra point.</span>
+<b>नेपाली</b><span>가산점 भनेको थप अङ्क हो।</span></div></div><div class="word"><span class="num">14</span> <b>1차 평가</b> <button onclick="speak('1차 평가')">🔊</button>
+<div class="en">1st round test</div><div class="ne">पहिलो चरणको परीक्षा</div>
+<div class="def"><b>한국어</b><span>1차 평가 — 1차 평가 입니다.</span>
+<b>English</b><span>1차 평가 means 1st round test.</span>
+<b>नेपाली</b><span>1차 평가 भनेको पहिलो चरणको परीक्षा हो।</span></div></div><div class="word"><span class="num">15</span> <b>한국어능력시험(EPS-TOPIK)</b> <button onclick="speak('한국어능력시험(EPS-TOPIK)')">🔊</button>
+<div class="en">Employment Permit System - Test of Proficiency in Korean (EPS-TOPIK)</div><div class="ne">रोजगार अनुमति प्रणाली - कोरियाली भाषा दक्षता परीक्षा (EPS-TOPIK)</div>
+<div class="def"><b>한국어</b><span>한국어능력시험(EPS-TOPIK) — 한국어능력시험(EPS-TOPIK) 입니다.</span>
+<b>English</b><span>한국어능력시험(EPS-TOPIK) means Employment Permit System - Test of Proficiency in Korean (EPS-TOPIK).</span>
+<b>नेपाली</b><span>한국어능력시험(EPS-TOPIK) भनेको रोजगार अनुमति प्रणाली - कोरियाली भाषा दक्षता परीक्षा (EPS-TOPIK) हो।</span></div></div><div class="word"><span class="num">16</span> <b>한국어능력시험(EPS-TOPIK)을 봅니다.</b> <button onclick="speak('한국어능력시험(EPS-TOPIK)을 봅니다.')">🔊</button>
+<div class="en">Job seekers take the Employment Permit System - Test of Proficiency in Korean (EPS-TOPIK)</div><div class="ne">रोजगार खोज्नेहरूले रोजगार अनुमति प्रणाली - कोरियाली भाषा दक्षता परीक्षा (EPS-TOPIK) दिन्छन्।</div>
+<div class="def"><b>한국어</b><span>한국어능력시험(EPS-TOPIK)을 봅니다. — 한국어능력시험(EPS-TOPIK)을 봅니다. 입니다.</span>
+<b>English</b><span>한국어능력시험(EPS-TOPIK)을 봅니다. means Job seekers take the Employment Permit System - Test of Proficiency in Korean (EPS-TOPIK).</span>
+<b>नेपाली</b><span>한국어능력시험(EPS-TOPIK)을 봅니다. भनेको रोजगार खोज्नेहरूले रोजगार अनुमति प्रणाली - कोरियाली भाषा दक्षता परीक्षा (EPS-TOPIK) दिन्छन्। हो।</span></div></div><div class="word"><span class="num">17</span> <b>2차 평가</b> <button onclick="speak('2차 평가')">🔊</button>
+<div class="en">2nd round test</div><div class="ne">दोस्रो चरणको परीक्षा</div>
+<div class="def"><b>한국어</b><span>2차 평가 — 2차 평가 입니다.</span>
+<b>English</b><span>2차 평가 means 2nd round test.</span>
+<b>नेपाली</b><span>2차 평가 भनेको दोस्रो चरणको परीक्षा हो।</span></div></div><div class="word"><span class="num">18</span> <b>기능 시험</b> <button onclick="speak('기능 시험')">🔊</button>
+<div class="en">skills test</div><div class="ne">सीप परीक्षा</div>
+<div class="def"><b>한국어</b><span>기능 시험 — 기능 시험 입니다.</span>
+<b>English</b><span>기능 시험 means skills test.</span>
+<b>नेपाली</b><span>기능 시험 भनेको सीप परीक्षा हो।</span></div></div><div class="word"><span class="num">19</span> <b>기초 기능과 체력 및 면접 평가를 받습니다.</b> <button onclick="speak('기초 기능과 체력 및 면접 평가를 받습니다.')">🔊</button>
+<div class="en">Evaluations are received for basic skills and physical ability, and an interview is conducted.</div><div class="ne">आधारभूत सीप र शारीरिक क्षमताको मूल्याङ्कन हुन्छ र अन्तर्वार्ता लिइन्छ।</div>
+<div class="def"><b>한국어</b><span>기초 기능과 체력 및 면접 평가를 받습니다. — 기초 기능과 체력 및 면접 평가를 받습니다. 입니다.</span>
+<b>English</b><span>기초 기능과 체력 및 면접 평가를 받습니다. means Evaluations are received for basic skills and physical ability, and an interview is conducted..</span>
+<b>नेपाली</b><span>기초 기능과 체력 및 면접 평가를 받습니다. भनेको आधारभूत सीप र शारीरिक क्षमताको मूल्याङ्कन हुन्छ र अन्तर्वार्ता लिइन्छ। हो।</span></div></div><div class="word"><span class="num">20</span> <b>구직자 명부 작성 및 송부</b> <button onclick="speak('구직자 명부 작성 및 송부')">🔊</button>
+<div class="en">request and forwarding of job seekers roster</div><div class="ne">रोजगार खोज्नेहरूको सूची माग र पठाउने</div>
+<div class="def"><b>한국어</b><span>구직자 명부 작성 및 송부 — 구직자 명부 작성 및 송부 입니다.</span>
+<b>English</b><span>구직자 명부 작성 및 송부 means request and forwarding of job seekers roster.</span>
+<b>नेपाली</b><span>구직자 명부 작성 및 송부 भनेको रोजगार खोज्नेहरूको सूची माग र पठाउने हो।</span></div></div><div class="word"><span class="num">21</span> <b>합격한 사람들의 구직자 명부를 작성해서 한국에 보냅니다.</b> <button onclick="speak('합격한 사람들의 구직자 명부를 작성해서 한국에 보냅니다.')">🔊</button>
+<div class="en">Roster of job seekers who passed is requested and sent to Korea.</div><div class="ne">उत्तीर्ण रोजगार खोज्नेहरूको सूची माग गरी कोरिया पठाइन्छ।</div>
+<div class="def"><b>한국어</b><span>합격한 사람들의 구직자 명부를 작성해서 한국에 보냅니다. — 합격한 사람들의 구직자 명부를 작성해서 한국에 보냅니다. 입니다.</span>
+<b>English</b><span>합격한 사람들의 구직자 명부를 작성해서 한국에 보냅니다. means Roster of job seekers who passed is requested and sent to Korea..</span>
+<b>नेपाली</b><span>합격한 사람들의 구직자 명부를 작성해서 한국에 보냅니다. भनेको उत्तीर्ण रोजगार खोज्नेहरूको सूची माग गरी कोरिया पठाइन्छ। हो।</span></div></div><div class="word"><span class="num">22</span> <b>표준근로계약 체결</b> <button onclick="speak('표준근로계약 체결')">🔊</button>
+<div class="en">signing of a standard labor contract</div><div class="ne">मानक श्रम सम्झौतामा हस्ताक्षर</div>
+<div class="def"><b>한국어</b><span>표준근로계약 체결 — 표준근로계약 체결 입니다.</span>
+<b>English</b><span>표준근로계약 체결 means signing of a standard labor contract.</span>
+<b>नेपाली</b><span>표준근로계약 체결 भनेको मानक श्रम सम्झौतामा हस्ताक्षर हो।</span></div></div><div class="word"><span class="num">23</span> <b>한국에서 일할 회사와 근로 계약을 합니다.</b> <button onclick="speak('한국에서 일할 회사와 근로 계약을 합니다.')">🔊</button>
+<div class="en">A labor contract is signed with a company in Korea.</div><div class="ne">कोरियाको कम्पनीसँग श्रम सम्झौता गरिन्छ।</div>
+<div class="def"><b>한국어</b><span>한국에서 일할 회사와 근로 계약을 합니다. — 한국에서 일할 회사와 근로 계약을 합니다. 입니다.</span>
+<b>English</b><span>한국에서 일할 회사와 근로 계약을 합니다. means A labor contract is signed with a company in Korea..</span>
+<b>नेपाली</b><span>한국에서 일할 회사와 근로 계약을 합니다. भनेको कोरियाको कम्पनीसँग श्रम सम्झौता गरिन्छ। हो।</span></div></div><div class="word"><span class="num">24</span> <b>사전 취업 교육</b> <button onclick="speak('사전 취업 교육')">🔊</button>
+<div class="en">pre-employment training</div><div class="ne">रोजगारपूर्व तालिम</div>
+<div class="def"><b>한국어</b><span>사전 취업 교육 — 사전 취업 교육 입니다.</span>
+<b>English</b><span>사전 취업 교육 means pre-employment training.</span>
+<b>नेपाली</b><span>사전 취업 교육 भनेको रोजगारपूर्व तालिम हो।</span></div></div><div class="word"><span class="num">25</span> <b>한국에 가기 전 한국어와 한국문화, 법률, 산업안전 등에 대해 교육을 받습니다.</b> <button onclick="speak('한국에 가기 전 한국어와 한국문화, 법률, 산업안전 등에 대해 교육을 받습니다.')">🔊</button>
+<div class="en">Before going to Korea, workers receive training on Korean language, Korean culture, law, and industry safety.</div><div class="ne">कोरिया जानुअघि कामदारहरूले कोरियाली भाषा, कोरियाली संस्कृति, कानुन र उद्योग सुरक्षाबारे तालिम पाउँछन्।</div>
+<div class="def"><b>한국어</b><span>한국에 가기 전 한국어와 한국문화, 법률, 산업안전 등에 대해 교육을 받습니다. — 한국에 가기 전 한국어와 한국문화, 법률, 산업안전 등에 대해 교육을 받습니다. 입니다.</span>
+<b>English</b><span>한국에 가기 전 한국어와 한국문화, 법률, 산업안전 등에 대해 교육을 받습니다. means Before going to Korea, workers receive training on Korean language, Korean culture, law, and industry safety..</span>
+<b>नेपाली</b><span>한국에 가기 전 한국어와 한국문화, 법률, 산업안전 등에 대해 교육을 받습니다. भनेको कोरिया जानुअघि कामदारहरूले कोरियाली भाषा, कोरियाली संस्कृति, कानुन र उद्योग सुरक्षाबारे तालिम पाउँछन्। हो।</span></div></div><div class="word"><span class="num">26</span> <b>입국 및 취업 교육</b> <button onclick="speak('입국 및 취업 교육')">🔊</button>
+<div class="en">arrival and employment training</div><div class="ne">आगमन तथा रोजगार तालिम</div>
+<div class="def"><b>한국어</b><span>입국 및 취업 교육 — 입국 및 취업 교육 입니다.</span>
+<b>English</b><span>입국 및 취업 교육 means arrival and employment training.</span>
+<b>नेपाली</b><span>입국 및 취업 교육 भनेको आगमन तथा रोजगार तालिम हो।</span></div></div><div class="word"><span class="num">27</span> <b>한국에 입국한 다음 직장 문화, 관계 법령 등에 관한 교육을 받습니다.</b> <button onclick="speak('한국에 입국한 다음 직장 문화, 관계 법령 등에 관한 교육을 받습니다.')">🔊</button>
+<div class="en">After arriving in Korea, workers receive training on workplace culture, relevant laws, etc.</div><div class="ne">कोरिया पुगेपछि कामदारहरूले कार्यस्थल संस्कृति, सम्बन्धित कानुन आदिबारे तालिम पाउँछन्।</div>
+<div class="def"><b>한국어</b><span>한국에 입국한 다음 직장 문화, 관계 법령 등에 관한 교육을 받습니다. — 한국에 입국한 다음 직장 문화, 관계 법령 등에 관한 교육을 받습니다. 입니다.</span>
+<b>English</b><span>한국에 입국한 다음 직장 문화, 관계 법령 등에 관한 교육을 받습니다. means After arriving in Korea, workers receive training on workplace culture, relevant laws, etc..</span>
+<b>नेपाली</b><span>한국에 입국한 다음 직장 문화, 관계 법령 등에 관한 교육을 받습니다. भनेको कोरिया पुगेपछि कामदारहरूले कार्यस्थल संस्कृति, सम्बन्धित कानुन आदिबारे तालिम पाउँछन्। हो।</span></div></div><div class="word"><span class="num">28</span> <b>사업장 배치</b> <button onclick="speak('사업장 배치')">🔊</button>
+<div class="en">job placement</div><div class="ne">कार्यस्थलमा नियुक्ति</div>
+<div class="def"><b>한국어</b><span>사업장 배치 — 사업장 배치 입니다.</span>
+<b>English</b><span>사업장 배치 means job placement.</span>
+<b>नेपाली</b><span>사업장 배치 भनेको कार्यस्थलमा नियुक्ति हो।</span></div></div><div class="word"><span class="num">29</span> <b>계약한 회사에 배치되어 일을 시작합니다.</b> <button onclick="speak('계약한 회사에 배치되어 일을 시작합니다.')">🔊</button>
+<div class="en">Workers are assigned to a company and start working.</div><div class="ne">कामदारहरू कम्पनीमा नियुक्त भएर काम सुरु गर्छन्।</div>
+<div class="def"><b>한국어</b><span>계약한 회사에 배치되어 일을 시작합니다. — 계약한 회사에 배치되어 일을 시작합니다. 입니다.</span>
+<b>English</b><span>계약한 회사에 배치되어 일을 시작합니다. means Workers are assigned to a company and start working..</span>
+<b>नेपाली</b><span>계약한 회사에 배치되어 일을 시작합니다. भनेको कामदारहरू कम्पनीमा नियुक्त भएर काम सुरु गर्छन्। हो।</span></div></div><div class="word"><span class="num">30</span> <b>비자</b> <button onclick="speak('비자')">🔊</button>
+<div class="en">visa</div><div class="ne">भिसा</div>
+<div class="def"><b>한국어</b><span>비자 — 한국에 가기 전에 비자도 신청하고 교육도 받아야 해서 정말 바쁘겠네요.</span>
+<b>English</b><span>비자 means visa.</span>
+<b>नेपाली</b><span>비자 भनेको भिसा हो।</span></div></div><div class="word"><span class="num">31</span> <b>신입 사원</b> <button onclick="speak('신입 사원')">🔊</button>
+<div class="en">new employee</div><div class="ne">नयाँ कर्मचारी</div>
+<div class="def"><b>한국어</b><span>신입 사원 — 신입 사원 입니다.</span>
+<b>English</b><span>신입 사원 means new employee.</span>
+<b>नेपाली</b><span>신입 사원 भनेको नयाँ कर्मचारी हो।</span></div></div><div class="word"><span class="num">32</span> <b>공지</b> <button onclick="speak('공지')">🔊</button>
+<div class="en">notice</div><div class="ne">सूचना</div>
+<div class="def"><b>한국어</b><span>공지 — 공지 입니다.</span>
+<b>English</b><span>공지 means notice.</span>
+<b>नेपाली</b><span>공지 भनेको सूचना हो।</span></div></div><div class="word"><span class="num">33</span> <b>훨씬</b> <button onclick="speak('훨씬')">🔊</button>
+<div class="en">much (more)</div><div class="ne">धेरै (बढी)</div>
+<div class="def"><b>한국어</b><span>훨씬 — 그럼요. 지금보다 훨씬 잘하게 될 거예요.</span>
+<b>English</b><span>훨씬 means much (more).</span>
+<b>नेपाली</b><span>훨씬 भनेको धेरै (बढी) हो।</span></div></div></div></div><script>function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}</script><footer>HangulMate · Korean · English · नेपाली · EPS-TOPIK students ko lagi</footer></body></html>

@@ -1,0 +1,284 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>chapter 19 어휘 · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word>b{font-size:28px}.word .en{color:#475569}.word .ne{color:#9f1239;font-weight:700}
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.crumb{color:#64748b;margin:18px 0}.crumb a{color:#312e81;font-weight:700;text-decoration:none}
+.head{display:flex;gap:18px;align-items:center}.tileword{background:#e0f2fe;color:#0369a1;font-size:30px;font-weight:900;border-radius:20px;padding:22px}
+.head h1{font-size:42px;margin:0}.head p{color:#64748b;margin:4px 0}
+.searchwrap{display:flex;gap:14px;align-items:center}.searchwrap input{max-width:560px}
+.word{position:relative}.word .spk{position:absolute;top:18px;right:18px;background:#ede9fe;border:0;border-radius:12px;padding:10px 12px;cursor:pointer}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;line-height:1.65;align-items:start}
+.def b{font-size:13px}.def .ko{color:#0f172a}.def .en2{color:#475569}.def .ne2{color:#9f1239}
+.gear{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:#4c1d95;color:#fff;border:0;font-size:26px;cursor:pointer;z-index:20}
+dialog{border:0;border-radius:22px;padding:28px;max-width:420px;width:90%}dialog label{display:block;margin:12px 0;font-weight:700}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="wrap"><div class="crumb"><a href="aahuie.html">Aahuie</a> / <a href="aahuie-book.html">book 어휘</a> / chapter 19</div>
+<div class="head"><div class="tileword">단어</div><div><h1>chapter 19</h1><p>43 words · ⚙ for meaning and text size</p></div></div>
+
+<div class="searchwrap"><input class="search" id="q" placeholder="Search Korean, English or Nepali"><span id="found"></span></div>
+<div class="wordgrid"><div class="word"><button class="spk" onclick="speak('맛이 좋다')">🔊</button>
+<span class="num">1</span> <b>맛이 좋다</b>
+<div class="en">to be tasty</div><div class="ne">मीठो हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">맛이 좋다</span>
+<b>English</b><span class="en2">to be tasty</span>
+<b>नेपाली</b><span class="ne2">맛이 좋다: खानेकुरा स्वादिलो हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('맵다')">🔊</button>
+<span class="num">2</span> <b>맵다</b>
+<div class="en">to be spicy</div><div class="ne">पिरो हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">고추나 겨자처럼 맛이 화끈하고 혀끝을 쏘는 느낌이 있다. 예: 지수는 겨자의 톡 쏘는 매운 맛을 좋아한다.</span>
+<b>English</b><span class="en2">Having a tangy taste like red peppers or mustard, which causes a sharp sensation at the tip of the tongue. 
+</span>
+<b>नेपाली</b><span class="ne2">맵다: खुर्सानी वा रायो जस्तो स्वाद भएको, जसले जिब्रोको टुप्पोमा पिरो वा झट्का महसुस गराउँछ।</span></div></div><div class="word"><button class="spk" onclick="speak('달다')">🔊</button>
+<span class="num">3</span> <b>달다</b>
+<div class="en">to be sweet</div><div class="ne">गुलियो हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">꿀이나 설탕의 맛과 같다. 예: 불 위에 올려놓은 철판이 뜨겁게 달아서 벌겋게 되었다.</span>
+<b>English</b><span class="en2">Tasting like honey or sugar.</span>
+<b>नेपाली</b><span class="ne2">달다: मह वा चिनी जस्तो गुलियो स्वाद हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('짜다')">🔊</button>
+<span class="num">4</span> <b>짜다</b>
+<div class="en">to be salty</div><div class="ne">नुनिलो हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">맛이 소금과 같다. 예: 그녀는 오래된 느티나무로 짠 고급 가구들을 좋아했다.</span>
+<b>English</b><span class="en2">Tasting like salt.</span>
+<b>नेपाली</b><span class="ne2">짜다: नुन जस्तो स्वाद हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('싱겁다')">🔊</button>
+<span class="num">5</span> <b>싱겁다</b>
+<div class="en">to be bland</div><div class="ne">खल्लो हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">나는 찌개에 물을 넣어서 싱겁게 먹었다.</span>
+<b>English</b><span class="en2">Not tasting salty enough. A state in which a person&#x27;s words or action is nonsensical, not fitting for his/her situation.</span>
+<b>नेपाली</b><span class="ne2">싱겁다: नुन पर्याप्त नभएको वा खल्लो हुनु। व्यक्तिको कुरा वा व्यवहार अर्थहीन हुनु र उसको परिस्थितಿಗೆ सुहाउँदो नहुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('쓰다')">🔊</button>
+<span class="num">6</span> <b>쓰다</b>
+<div class="en">to be bitter</div><div class="ne">तीतो हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">연필이나 펜 등의 필기도구로 종이 등에 획을 그어서 일정한 글자를 적다. 예: 아이는 새로 산 공책의 앞에 자기 이름을 썼다.</span>
+<b>English</b><span class="en2">To write some letters by drawing strokes on paper with a writing instrument such as a pencil, pen, etc.</span>
+<b>नेपाली</b><span class="ne2">쓰다 | पेन्सिल, पेन जस्ता लेख्ने औजार प्रयोग गरेर कागजमा अक्षरहरू लेख्नु वा टाउकोमा टोपी लगाउनु।</span></div></div><div class="word"><button class="spk" onclick="speak('시다')">🔊</button>
+<span class="num">7</span> <b>시다</b>
+<div class="en">to be sour</div><div class="ne">अमिलो हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">맛이 식초와 같다. 예: 잘 익지 않은 귤은 너무 시어서 먹기가 힘들다.</span>
+<b>English</b><span class="en2">Tasting vinegary.
+</span>
+<b>नेपाली</b><span class="ne2">시다: अमिलो स्वाद हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('고소하다')">🔊</button>
+<span class="num">8</span> <b>고소하다</b>
+<div class="en">to be nutty</div><div class="ne">बास्नादार हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">노동자들은 자신들의 해고가 부당하다며 법원에 회사를 고소했다.</span>
+<b>English</b><span class="en2">For a victim to report a crime to the police or a law enforcement authority and ask them to punish the criminal.</span>
+<b>नेपाली</b><span class="ne2">고소하다: पीडितले प्रहरी वा कानुन कार्यान्वयन निकायमा अपराधको उजुरी दिएर अपराधीलाई सजाय दिन माग गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('레몬')">🔊</button>
+<span class="num">9</span> <b>레몬</b>
+<div class="en">lemon</div><div class="ne">कागती</div>
+<div class="def"><b>한국어</b><span class="ko">신맛이 강하고 새콤한 향기가 나는 타원형의 노란색 열매. 예: 지수는 감기에 걸려서 비타민이 풍부한 레몬 조각을 띄운 차를 만들어 마셨다.</span>
+<b>English</b><span class="en2">A yellow, oval fruit that tastes and smells very sour.</span>
+<b>नेपाली</b><span class="ne2">레몬: कागती - पहेँलो र अण्डाकार आकारको फल, जसको स्वाद र बास्ना धेरै अमिलो हुन्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('한번')">🔊</button>
+<span class="num">10</span> <b>한번</b>
+<div class="en">once</div><div class="ne">एक पटक</div>
+<div class="def"><b>한국어</b><span class="ko">어떤 행동이나 상태 등을 강조함을 나타내는 말. 예: 한번은 우연히 버스 안에서 첫사랑을 만나기도 했지.</span>
+<b>English</b><span class="en2">An adverb used to indicate that the speaker emphasizes a certain action or state of another person or thing.</span>
+<b>नेपाली</b><span class="ne2">한번: एक पटक - वक्ताले अरू व्यक्ति वा वस्तुको कुनै निश्चित कार्य वा अवस्थामा जोड दिन प्रयोग गर्ने क्रियाविशेषण।</span></div></div><div class="word"><button class="spk" onclick="speak('요리법')">🔊</button>
+<span class="num">11</span> <b>요리법</b>
+<div class="en">cooking method</div><div class="ne">पकाउने तरिका</div>
+<div class="def"><b>한국어</b><span class="ko">음식을 만드는 방법. 예: 아내는 몸에 좋은 보양식 요리법을 개발하여 나의 건강을 책임진다.</span>
+<b>English</b><span class="en2">A method of making food. </span>
+<b>नेपाली</b><span class="ne2">요리법: पकाउने तरिका - खाना बनाउने वा तयार गर्ने विधि।</span></div></div><div class="word"><button class="spk" onclick="speak('요리 교실')">🔊</button>
+<span class="num">12</span> <b>요리 교실</b>
+<div class="en">cooking class</div><div class="ne">खाना पकाउने कक्षा</div>
+<div class="def"><b>한국어</b><span class="ko">요리 교실</span>
+<b>English</b><span class="en2">cooking class</span>
+<b>नेपाली</b><span class="ne2">요리 교실: खाना पकाउने कक्षा - खाना पकाउन सिकाइने वा अभ्यास गरिने ठाउँ वा कार्यक्रम।</span></div></div><div class="word"><button class="spk" onclick="speak('다니다')">🔊</button>
+<span class="num">13</span> <b>다니다</b>
+<div class="en">to attend</div><div class="ne">सहभागी हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">언니는 머리를 할 때면 늘 자주 가던 미용실에만 다녔다.</span>
+<b>English</b><span class="en2">To constantly go to a place. To drop in a place because of something.</span>
+<b>नेपाली</b><span class="ne2">다니다: सहभागी हुनु - कुनै ठाउँमा निरन्तर गइरहनु वा कुनै काम विशेषले गर्दा कुनै ठाउँमा आवतजावत गरिरहनु।</span></div></div><div class="word"><button class="spk" onclick="speak('떡볶이')">🔊</button>
+<span class="num">14</span> <b>떡볶이</b>
+<div class="en">tteokbokki</div><div class="ne">तोकबोक्की</div>
+<div class="def"><b>한국어</b><span class="ko">적당히 자른 가래떡에 간장이나 고추장 등의 양념과 여러 가지 채소를 넣고 볶은 음식. 예: 가끔씩 학창 시절 자주 사 먹었던 떡볶이가 먹고 싶다.</span>
+<b>English</b><span class="en2">Boiled rice cake with seasoning, made by boiling garaetteok, rice cake stick, vegetables, seasonings such as soy sauce, gochujang, red chili paste, etc.</span>
+<b>नेपाली</b><span class="ne2">떡볶이: तोकबोक्की - गारेतुक (चामलको लामो टुक्रा), तरकारी र सोया सस वा गोचुजाङ (रातो खुर्सानीको पेस्ट) जस्ता मसलाहरू राखेर पकाइने एक प्रकारको कोरियन परिकार।</span></div></div><div class="word"><button class="spk" onclick="speak('재료')">🔊</button>
+<span class="num">15</span> <b>재료</b>
+<div class="en">ingredient</div><div class="ne">सामग्री</div>
+<div class="def"><b>한국어</b><span class="ko">주된 재료가 털실인 스웨터는 따뜻하고 부드러워 즐겨 입는다.</span>
+<b>English</b><span class="en2">Something that is used to produce an item. A resource used in executing something.</span>
+<b>नेपाली</b><span class="ne2">재료: सामग्री - कुनै वस्तु उत्पादन गर्न प्रयोग गरिने आधारभूत कुरा वा कुनै काम सम्पन्न गर्न प्रयोग गरिने स्रोत।</span></div></div><div class="word"><button class="spk" onclick="speak('고기&amp;생선')">🔊</button>
+<span class="num">16</span> <b>고기&amp;생선</b>
+<div class="en">meat &amp; fish</div><div class="ne">मासु र माछा</div>
+<div class="def"><b>한국어</b><span class="ko">고기&amp;생선</span>
+<b>English</b><span class="en2">고기&amp;생선 means meat &amp; fish.</span>
+<b>नेपाली</b><span class="ne2">고기&amp;생선: मासु र माछा - खानका लागि प्रयोग गरिने जनावरको मासु र पानीमा बस्ने माछा।</span></div></div><div class="word"><button class="spk" onclick="speak('소고기')">🔊</button>
+<span class="num">17</span> <b>소고기</b>
+<div class="en">beef</div><div class="ne">गाईको मासु</div>
+<div class="def"><b>한국어</b><span class="ko">소의 고기. 예: 어머니께서 도시락 반찬으로 소고기 불고기를 싸 주셨다.</span>
+<b>English</b><span class="en2">Meat from cow, bull or ox. </span>
+<b>नेपाली</b><span class="ne2">소고기: गाईको मासु - गाई, गोरु वा बाछाबाट प्राप्त हुने खानयोग्य मासु।</span></div></div><div class="word"><button class="spk" onclick="speak('돼지고기')">🔊</button>
+<span class="num">18</span> <b>돼지고기</b>
+<div class="en">pork</div><div class="ne">सुँगुरको मासु</div>
+<div class="def"><b>한국어</b><span class="ko">음식으로 먹는 돼지의 살. 예: 나는 돼지고기를 좋아해 집에서도 자주 구워 먹는다.</span>
+<b>English</b><span class="en2">Pig flesh eaten as food.</span>
+<b>नेपाली</b><span class="ne2">돼지고기 | सुँगुरको मासु - खानाको रूपमा प्रयोग गरिने सुँगुरको शरीरको मासु।</span></div></div><div class="word"><button class="spk" onclick="speak('닭고기')">🔊</button>
+<span class="num">19</span> <b>닭고기</b>
+<div class="en">chicken</div><div class="ne">कुखुराको मासु</div>
+<div class="def"><b>한국어</b><span class="ko">음식으로 먹는 닭의 살. 예: 나는 친구들과 함께 통닭집에서 닭고기를 먹었다.</span>
+<b>English</b><span class="en2">The flesh of a chicken used for food. </span>
+<b>नेपाली</b><span class="ne2">닭고기: कुखुराको मासु - खानाको रूपमा प्रयोग गरिने कुखुराको मासु।</span></div></div><div class="word"><button class="spk" onclick="speak('생선')">🔊</button>
+<span class="num">20</span> <b>생선</b>
+<div class="en">fish</div><div class="ne">माछा</div>
+<div class="def"><b>한국어</b><span class="ko">먹기 위해서 물에서 잡아 올린 신선한 물고기. 예: 오늘 저녁 반찬은 신선한 생선을 넣고 끓인 얼큰한 매운탕이다.</span>
+<b>English</b><span class="en2">Fresh fish that has just been caught for food.</span>
+<b>नेपाली</b><span class="ne2">생선: माछा - खानका लागि भर्खरै समातिएको वा ताजा माछा।</span></div></div><div class="word"><button class="spk" onclick="speak('채소')">🔊</button>
+<span class="num">21</span> <b>채소</b>
+<div class="en">vegetables</div><div class="ne">तरकारी</div>
+<div class="def"><b>한국어</b><span class="ko">밭에서 기르며 주로 그 잎이나 줄기, 열매를 먹는 농작물. 예: 채소를 먹습니다.</span>
+<b>English</b><span class="en2">A plant grown in a field, of which the leaves, stems, or fruits are edible. Example: I eat vegetables.</span>
+<b>नेपाली</b><span class="ne2">채소: तरकारी - खेतबारीमा उब्जाइने बिरुवा, जसको पात, डाँठ वा फल खान योग्य हुन्छ। उदाहरण: तरकारी खान्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('파')">🔊</button>
+<span class="num">22</span> <b>파</b>
+<div class="en">green onion</div><div class="ne">हरियो प्याज</div>
+<div class="def"><b>한국어</b><span class="ko">잎은 둥근기둥 모양으로 속이 비고 끝이 뾰족하게 길며, 독특한 냄새와 맛이 있어 양념으로 자주 쓰이는 채소. 예: 우리 집은 마당에서 파와 상추를 직접 재배해 먹는다.</span>
+<b>English</b><span class="en2">A vegetable whose long, pointy, cylindrical leaves are empty in the center, and which is often used as garnish or seasoning due to its unique smell and flavor.</span>
+<b>नेपाली</b><span class="ne2">파: हरियो प्याज - लामो, तिखो र बेलनाकार पात भएको तरकारी, जसको भित्री भाग खाली हुन्छ र यसको विशेष बास्ना र स्वादका कारण मसला वा सजावटको रूपमा प्रयोग गरिन्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('양파')">🔊</button>
+<span class="num">23</span> <b>양파</b>
+<div class="en">onion</div><div class="ne">प्याज</div>
+<div class="def"><b>한국어</b><span class="ko">모양은 둥글고 매운맛과 특이한 향기가 있는 채소. 예: 양파를 볶다가 숨이 죽어 투명하게 되면 불을 끄세요.</span>
+<b>English</b><span class="en2">A round-shaped and pungent vegetable with distinctive smell. </span>
+<b>नेपाली</b><span class="ne2">양파: प्याज - गोलो आकारको र कडा बास्ना आउने एक प्रकारको तरकारी।</span></div></div><div class="word"><button class="spk" onclick="speak('마늘')">🔊</button>
+<span class="num">24</span> <b>마늘</b>
+<div class="en">garlic</div><div class="ne">लसुन</div>
+<div class="def"><b>한국어</b><span class="ko">통통한 작은 덩이 여러 쪽이 둥근 모양을 이루고 있고, 독특한 냄새가 있어 양념과 반찬에 널리 쓰이는 채소. 예: 승규는 고기를 먹을 때 항상 마늘을 넣어 쌈을 싸 먹는다.</span>
+<b>English</b><span class="en2">A vegetable with round cloves clustered in a circle, which has a unique smell and used widely for seasoning or side dishes.</span>
+<b>नेपाली</b><span class="ne2">마늘: लसुन - गोलो पोटीहरू मिलेर बनेको तरकारी, जसको विशेष बास्ना हुन्छ र यो मसला वा अचारको रूपमा व्यापक रूपमा प्रयोग गरिन्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('당근')">🔊</button>
+<span class="num">25</span> <b>당근</b>
+<div class="en">carrot</div><div class="ne">गाजर</div>
+<div class="def"><b>한국어</b><span class="ko">붉은색 긴 뿔 모양의 단맛이 나는, 뿌리를 먹는 채소. 예: 어머니는 매일 아침 당근을 갈아서 주스로 만들어 주신다.</span>
+<b>English</b><span class="en2">An orange-colored root vegetable that has a sweet taste and the shape of a horn.</span>
+<b>नेपाली</b><span class="ne2">당근: गाजर - सुन्तला रङको जरामा फल्ने तरकारी, जसको स्वाद गुलियो हुन्छ र यो सिङको आकारको हुन्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('양념')">🔊</button>
+<span class="num">26</span> <b>양념</b>
+<div class="en">seasonings</div><div class="ne">मसलाहरू</div>
+<div class="def"><b>한국어</b><span class="ko">음식의 맛을 좋게 하려고 쓰는 재료. 예: 요리사는 프라이팬에 양념을 넣고 가스 불을 줄였다.</span>
+<b>English</b><span class="en2">An ingredient used to make food taste better.</span>
+<b>नेपाली</b><span class="ne2">양념: मसलाहरू - खानाको स्वाद बढाउन प्रयोग गरिने विभिन्न प्रकारका सामग्रीहरू।</span></div></div><div class="word"><button class="spk" onclick="speak('소금')">🔊</button>
+<span class="num">27</span> <b>소금</b>
+<div class="en">salt</div><div class="ne">नुन</div>
+<div class="def"><b>한국어</b><span class="ko">어머니는 소금으로 간을 맞추고 요리를 하셨다.</span>
+<b>English</b><span class="en2">A white powder that tastes saline. (figurative) An indispensable person.</span>
+<b>नेपाली</b><span class="ne2">소금: नुन - नुनिलो स्वाद हुने सेतो धुलो। (लाक्षणिक अर्थमा) नभई नहुने अपरिहार्य व्यक्ति।</span></div></div><div class="word"><button class="spk" onclick="speak('설탕')">🔊</button>
+<span class="num">28</span> <b>설탕</b>
+<div class="en">sugar</div><div class="ne">चिनी</div>
+<div class="def"><b>한국어</b><span class="ko">설탕은 사탕수수를 가공해서 만든다.</span>
+<b>English</b><span class="en2">White powder that dissolves easily in water and is used to sweeten food.</span>
+<b>नेपाली</b><span class="ne2">설탕: चिनी - पानीमा सजिलै घुल्ने सेतो धुलो, जसलाई खानामा गुलियोपन थप्न प्रयोग गरिन्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('후추')">🔊</button>
+<span class="num">29</span> <b>후추</b>
+<div class="en">pepper</div><div class="ne">मरिच</div>
+<div class="def"><b>한국어</b><span class="ko">후추 같은 향신료는 매운 맛으로 식욕을 돋운다.</span>
+<b>English</b><span class="en2">A black, round-shaped fruit used usually as seasoning for food because of its spicy taste and smell.</span>
+<b>नेपाली</b><span class="ne2">후추: मरिच - कालो र गोलो आकारको फल, जुन यसको पिरो स्वाद र बास्नाका कारण खानामा मसलाको रूपमा प्रयोग गरिन्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('간장')">🔊</button>
+<span class="num">30</span> <b>간장</b>
+<div class="en">soy sauce</div><div class="ne">सोया सास</div>
+<div class="def"><b>한국어</b><span class="ko">국에 간장을 너무 많이 넣었는지 국이 짰다.</span>
+<b>English</b><span class="en2">Salty, black liquid used to flavor food.</span>
+<b>नेपाली</b><span class="ne2">간장: सोया सास - खानामा स्वाद थप्न प्रयोग गरिने नुनिलो र कालो रङको झोल।</span></div></div><div class="word"><button class="spk" onclick="speak('조리법')">🔊</button>
+<span class="num">31</span> <b>조리법</b>
+<div class="en">cooking method</div><div class="ne">पकाउने तरिका</div>
+<div class="def"><b>한국어</b><span class="ko">여러 가지 재료를 이용하여 음식을 만드는 방법. 예: 조리법대로 했는데 음식 맛이 이상하다.</span>
+<b>English</b><span class="en2">A set of instructions for making food with a variety of ingredients.</span>
+<b>नेपाली</b><span class="ne2">조리법: पकाउने तरिका - विभिन्न सामग्रीहरू प्रयोग गरेर खाना बनाउनका लागि दिइने निर्देशन वा विधि।</span></div></div><div class="word"><button class="spk" onclick="speak('깎다')">🔊</button>
+<span class="num">32</span> <b>깎다</b>
+<div class="en">to peel</div><div class="ne">ताछ्नु</div>
+<div class="def"><b>한국어</b><span class="ko">칼과 같은 도구로 물건의 표면이나 과일 등의 껍질을 얇게 벗겨 내다. 예: 할머니는 명절 때면 밤을 깎아서 시장에 내다 파셨다.</span>
+<b>English</b><span class="en2">To remove the surface of something or the skin of a fruit, etc., with a tool such as a knife.</span>
+<b>नेपाली</b><span class="ne2">깎다: ताछ्नु - चक्कु जस्ता औजार प्रयोग गरेर कुनै वस्तुको सतह वा फलफूलको बोक्रा हटाउनु।</span></div></div><div class="word"><button class="spk" onclick="speak('썰다')">🔊</button>
+<span class="num">33</span> <b>썰다</b>
+<div class="en">to slice</div><div class="ne">टुक्रा काट्नु</div>
+<div class="def"><b>한국어</b><span class="ko">칼이나 톱 등을 대고 아래로 누르며 날을 앞뒤로 움직여서 무엇을 자르거나 여러 토막이 나게 하다. 예: 아버지는 창고에서 톱으로 통나무를 썰고 있었다.</span>
+<b>English</b><span class="en2">To cut something into several pieces by pressing a knife, saw, etc., downwards and moving the blade forwards and backwards.</span>
+<b>नेपाली</b><span class="ne2">썰다: टुक्रा काट्नु - चक्कु वा आरा जस्ता औजारले थिचेर र अगाडि-पछाडि चलाएर कुनै वस्तुलाई धेरै टुक्रामा काट्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('끓이다')">🔊</button>
+<span class="num">34</span> <b>끓이다</b>
+<div class="en">to boil (in broth)</div><div class="ne">झोलमा उमाल्नु</div>
+<div class="def"><b>한국어</b><span class="ko">액체를 거품이 솟아오를 정도로 뜨겁게 하다. 예: 물을 끓이면 몇몇 세균은 없앨 수 있다.</span>
+<b>English</b><span class="en2">To heat up liquid to such a high temperature that it bubbles and boils.
+</span>
+<b>नेपाली</b><span class="ne2">끓이다: झोलमा उमाल्नु - तरल पदार्थलाई धेरै उच्च तापक्रममा तताउनु जसले गर्दा त्यसमा फोका उठ्छ र उम्लिन्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('삶다')">🔊</button>
+<span class="num">35</span> <b>삶다</b>
+<div class="en">to boil (in water)</div><div class="ne">पानीमा उमाल्नु</div>
+<div class="def"><b>한국어</b><span class="ko">물에 넣고 끓이다. 예: 어머니는 주말마다 흰 빨래를 모아 삶으신다.</span>
+<b>English</b><span class="en2">To put in water and boil.</span>
+<b>नेपाली</b><span class="ne2">삶다 | पानीमा उमाल्नु | कुनै पनि खाद्य पदार्थलाई पानीमा राखेर उमाल्नु वा पकाउनु।</span></div></div><div class="word"><button class="spk" onclick="speak('찌다')">🔊</button>
+<span class="num">36</span> <b>찌다</b>
+<div class="en">to steam</div><div class="ne">बाफमा पकाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">몸에 살이 붙어 뚱뚱해지다. 예: 겨울 동안 살이 쪘는지 작년 봄에 입었던 옷이 잘 들어가지 않았다.</span>
+<b>English</b><span class="en2">To put more flesh on one&#x27;s body and become fat.</span>
+<b>नेपाली</b><span class="ne2">찌다 | बाफमा पकाउनु | आगोमा पानी उमालेर त्यसबाट आउने बाफको सहायताले खानेकुरा पकाउनु।</span></div></div><div class="word"><button class="spk" onclick="speak('굽다')">🔊</button>
+<span class="num">37</span> <b>굽다</b>
+<div class="en">to grill</div><div class="ne">पोल्नु</div>
+<div class="def"><b>한국어</b><span class="ko">음식을 불에 익히다. 예: 옥수수에 버터를 발라서 구워 먹으면 맛이 좋다.</span>
+<b>English</b><span class="en2">To cook food over a fire.</span>
+<b>नेपाली</b><span class="ne2">굽다 | पोल्नु | आगोमा वा तातोमा राखेर खाना वा खाद्य पदार्थ पकाउनु।</span></div></div><div class="word"><button class="spk" onclick="speak('볶다')">🔊</button>
+<span class="num">38</span> <b>볶다</b>
+<div class="en">to stir fry</div><div class="ne">भुट्नु</div>
+<div class="def"><b>한국어</b><span class="ko">물기를 거의 뺀 음식을 불 위에 놓고 이리저리 저으면서 익히다. 예: 콩을 볶을 때는 타지 않게 약한 불에서 볶는다.</span>
+<b>English</b><span class="en2">To drain most of water from ingredients, put them in a frying pan, and cook them over heat while stirring continuously. </span>
+<b>नेपाली</b><span class="ne2">볶다 | भुट्नु | धेरै जसो पानी सुकाएर, प्यानमा राखेर निरन्तर चलाउँदै तातोमा खाना पकाउनु।</span></div></div><div class="word"><button class="spk" onclick="speak('튀기다')">🔊</button>
+<span class="num">39</span> <b>튀기다</b>
+<div class="en">to deep fry</div><div class="ne">तार्नु</div>
+<div class="def"><b>한국어</b><span class="ko">끓는 기름에 넣어서 부풀게 하다. 예: 가야금 줄을 튀기니 고운 소리가 난다.</span>
+<b>English</b><span class="en2">To put an ingredient in boiling oil, so that it inflates.</span>
+<b>नेपाली</b><span class="ne2">튀기다 | तार्नु | उम्लिरहेको तेलमा खाद्य पदार्थ हालेर फुलाएर वा कुरकुराएर पकाउनु।</span></div></div><div class="word"><button class="spk" onclick="speak('만두')">🔊</button>
+<span class="num">40</span> <b>만두</b>
+<div class="en">dumplings</div><div class="ne">मम</div>
+<div class="def"><b>한국어</b><span class="ko">밀가루를 반죽하여 얇게 민 후 그 위에 다진 고기나 야채 등 여러 가지 음식을 넣고 빚은 음식. 예: 김이 모락모락 나는 만두가 그릇에 놓여 있다.</span>
+<b>English</b><span class="en2">Dumplings, made by kneading and pressing flour and wrapping minced meat, vegetables, etc., with the dough.</span>
+<b>नेपाली</b><span class="ne2">만두 | मम | पिठो मुछेर डल्लो पारी त्यसमा मसला, किमा बनाएको मासु, सागसब्जी आदि राखेर बेरेर बनाइने परिकार।</span></div></div><div class="word"><button class="spk" onclick="speak('데우다')">🔊</button>
+<span class="num">41</span> <b>데우다</b>
+<div class="en">to reheat</div><div class="ne">पुनः तताउनु</div>
+<div class="def"><b>한국어</b><span class="ko">찬 것을 따뜻하게 하다. 예: 찌개 냉장고에 넣어 놨으니까, 데워 드세요.</span>
+<b>English</b><span class="en2">To make something cold become warm.</span>
+<b>नेपाली</b><span class="ne2">데우다 | पुनः तताउनु | चिसो भएको कुनै पनि वस्तु वा खानेकुरालाई तातो बनाउनु।</span></div></div><div class="word"><button class="spk" onclick="speak('계란')">🔊</button>
+<span class="num">42</span> <b>계란</b>
+<div class="en">egg</div><div class="ne">अण्डा</div>
+<div class="def"><b>한국어</b><span class="ko">닭의 알. 예: 끓는 물에 계란을 완전히 익힌 것을 완숙이라고 한다.</span>
+<b>English</b><span class="en2">A chicken egg.</span>
+<b>नेपाली</b><span class="ne2">계란 | अण्डा | कुखुराले पार्ने अण्डा।</span></div></div><div class="word"><button class="spk" onclick="speak('떡')">🔊</button>
+<span class="num">43</span> <b>떡</b>
+<div class="en">rice cake</div><div class="ne">चामलको केक</div>
+<div class="def"><b>한국어</b><span class="ko">인절미, 송편 등과 같이 곡식 가루를 찌거나 삶아서 익힌 것을 빚어서 만든 음식. 예: 배가 고픈 아이들은 상에 올라온 떡을 하나씩 집어 먹기 시작했다.</span>
+<b>English</b><span class="en2">A dish made by steaming or boiling grain powder such as injeolmi, rice cake coated with red bean powder or soy bean powder, and songpyeon, half-moon-shaped rice cake, etc.</span>
+<b>नेपाली</b><span class="ne2">떡 | चामलको केक | चामल वा अन्य अन्नको पिठोलाई बाफमा पकाएर वा उमालेर बनाइने परिकार जस्तै इञ्जोलमि, सङप्योन आदि।</span></div></div></div></div>
+<button class="gear" onclick="document.getElementById('set').showModal()">⚙</button>
+<dialog id="set"><h3>Settings · सेटिङ</h3>
+<label><input type="checkbox" checked onchange="toggle('.ne',this.checked)"> Show meaning</label>
+<label><input type="checkbox" checked onchange="toggle('.en',this.checked)"> Show English</label>
+<label><input type="checkbox" checked onchange="toggle('.def',this.checked)"> Show details</label>
+<p>Text size <button onclick="ts(-10)">A−</button> <span id="tsp">100%</span> <button onclick="ts(10)">A+</button></p>
+<p>가나다 abc कखग</p><button onclick="location.reload()">Reset</button>
+<button onclick="document.getElementById('set').close()">Close</button></dialog>
+<script>
+function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}
+function toggle(sel,show){document.querySelectorAll(sel).forEach(e=>e.style.display=show?'':'none');}
+let size=100;function ts(d){size+=d;document.getElementById('tsp').textContent=size+'%';document.querySelector('.wordgrid').style.fontSize=size+'%';}
+document.getElementById('q').addEventListener('input',e=>{let n=0;document.querySelectorAll('.word').forEach(r=>{const ok=r.textContent.toLowerCase().includes(e.target.value.toLowerCase());r.style.display=ok?'block':'none';if(ok)n++;});document.getElementById('found').textContent=e.target.value?n+' found':'';});
+</script><footer>HangulMate · Korean · English · नेपाली</footer></body></html>

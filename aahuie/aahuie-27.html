@@ -1,0 +1,273 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>chapter 27 어휘 · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word>b{font-size:28px}.word .en{color:#475569}.word .ne{color:#9f1239;font-weight:700}
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.crumb{color:#64748b;margin:18px 0}.crumb a{color:#312e81;font-weight:700;text-decoration:none}
+.head{display:flex;gap:18px;align-items:center}.tileword{background:#e0f2fe;color:#0369a1;font-size:30px;font-weight:900;border-radius:20px;padding:22px}
+.head h1{font-size:42px;margin:0}.head p{color:#64748b;margin:4px 0}
+.searchwrap{display:flex;gap:14px;align-items:center}.searchwrap input{max-width:560px}
+.word{position:relative}.word .spk{position:absolute;top:18px;right:18px;background:#ede9fe;border:0;border-radius:12px;padding:10px 12px;cursor:pointer}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;line-height:1.65;align-items:start}
+.def b{font-size:13px}.def .ko{color:#0f172a}.def .en2{color:#475569}.def .ne2{color:#9f1239}
+.gear{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:#4c1d95;color:#fff;border:0;font-size:26px;cursor:pointer;z-index:20}
+dialog{border:0;border-radius:22px;padding:28px;max-width:420px;width:90%}dialog label{display:block;margin:12px 0;font-weight:700}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="wrap"><div class="crumb"><a href="aahuie.html">Aahuie</a> / <a href="aahuie-book.html">book 어휘</a> / chapter 27</div>
+<div class="head"><div class="tileword">단어</div><div><h1>chapter 27</h1><p>41 words · ⚙ for meaning and text size</p></div></div>
+
+<div class="searchwrap"><input class="search" id="q" placeholder="Search Korean, English or Nepali"><span id="found"></span></div>
+<div class="wordgrid"><div class="word"><button class="spk" onclick="speak('국경일')">🔊</button>
+<span class="num">1</span> <b>국경일</b>
+<div class="en">national holidays</div><div class="ne">राष्ट्रिय बिदाहरू</div>
+<div class="def"><b>한국어</b><span class="ko">나라의 경사를 기념하기 위해 법으로 정하여 축하하는 날. 예: 국경일에는 집집마다 태극기를 달아 그날을 기념한다.</span>
+<b>English</b><span class="en2">A day legally designated as a holiday to commemorate a happy occasion of the nation.</span>
+<b>नेपाली</b><span class="ne2">국경일: राष्ट्रिय बिदाहरू - देशको कुनै खुसीको अवसर वा ऐतिहासिक घटनाको स्मरण गर्न कानुनी रूपमा तोकिएको राष्ट्रिय पर्व वा बिदाको दिन।</span></div></div><div class="word"><button class="spk" onclick="speak('삼일절')">🔊</button>
+<span class="num">2</span> <b>삼일절</b>
+<div class="en">Independence Movement Day</div><div class="ne">स्वतन्त्रता आन्दोलन दिवस</div>
+<div class="def"><b>한국어</b><span class="ko">1919년 3월 1일에 일본의 식민지 지배에 저항하여 일어난 독립운동인 삼일 운동을 기념하기 위한 국경일. 3월 1일이다.</span>
+<b>English</b><span class="en2">Independence Movement Day: A national holiday that commemorates the March 1st Movement, or the independence movement, which occurred on March 1, 1919 as resistance to Japanese colonial rule; it is observed on March 1 every year.</span>
+<b>नेपाली</b><span class="ne2">삼일절: स्वतन्त्रता आन्दोलन दिवस - सन् १९१९ मार्च १ का दिन जापानी औपनिवेशिक शासनविरूद्ध भएको मार्च १ आन्दोलन वा स्वतन्त्रता आन्दोलनको सम्झनामा मनाइने राष्ट्रिय बिदा; यो प्रत्येक वर्ष मार्च १ मा मनाइन्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('광복절')">🔊</button>
+<span class="num">3</span> <b>광복절</b>
+<div class="en">National Liberation Day</div><div class="ne">राष्ट्रिय मुक्ति दिवस</div>
+<div class="def"><b>한국어</b><span class="ko">광복절</span>
+<b>English</b><span class="en2">National Liberation Day</span>
+<b>नेपाली</b><span class="ne2">광복절: राष्ट्रिय मुक्ति दिवस - कोरियाले जापानी उपनिवेशबाट स्वतन्त्रता प्राप्त गरेको दिनको सम्झनामा मनाइने राष्ट्रिय दिवस।</span></div></div><div class="word"><button class="spk" onclick="speak('개천절')">🔊</button>
+<span class="num">4</span> <b>개천절</b>
+<div class="en">National Foundation Day</div><div class="ne">राष्ट्रिय स्थापना दिवस</div>
+<div class="def"><b>한국어</b><span class="ko">단군이 고조선을 건국한 날을 기념하기 위한 국경일. 10월 3일이다.</span>
+<b>English</b><span class="en2">The third of October, the national holiday to commemorate the foundation of the Gojoseon Kingdom, the first country that existed on the Korean Peninsula, by Dangun.</span>
+<b>नेपाली</b><span class="ne2">개천절: राष्ट्रिय स्थापना दिवस - कोरियाली प्रायद्वीपमा अवस्थित पहिलो राज्य गोजोसोनको दङ्गुनद्वारा स्थापना भएको सम्झनामा अक्टोबर ३ मा मनाइने राष्ट्रिय बिदा।</span></div></div><div class="word"><button class="spk" onclick="speak('한글날')">🔊</button>
+<span class="num">5</span> <b>한글날</b>
+<div class="en">Hangeul Day</div><div class="ne">हाङ्गुल दिवस</div>
+<div class="def"><b>한국어</b><span class="ko">세종 대왕이 훈민정음을 창제하고 보급한 것을 기념하는 국경일. 10월 9일이다.</span>
+<b>English</b><span class="en2">Hangeul Day: A national holiday on October 9th, commemorating King Sejong&#x27;s invention and popularization of Huminjeong-eum, the Korean alphabet.</span>
+<b>नेपाली</b><span class="ne2">한글날: हाङ्गुल दिवस - राजा सेजोङले कोरियाली वर्णमाला &#x27;हुमिन्जोङ-उम&#x27; (हाङ्गुल) आविष्कार र प्रचार गरेको सम्झनामा अक्टोबर ९ मा मनाइने राष्ट्रिय बिदा।</span></div></div><div class="word"><button class="spk" onclick="speak('기념일')">🔊</button>
+<span class="num">6</span> <b>기념일</b>
+<div class="en">commemorative days</div><div class="ne">स्मरण दिवसहरू</div>
+<div class="def"><b>한국어</b><span class="ko">우리 대학은 창립 오십 주년 기념일을 맞아 학교 대강당에서 행사를 연다.</span>
+<b>English</b><span class="en2">The day remembered every year on the same day as the day of a special occasion in the past.</span>
+<b>नेपाली</b><span class="ne2">기념일: स्मरण दिवसहरू - विगतका कुनै विशेष घटना वा अवसरको सम्झना स्वरूप हरेक वर्ष त्यही मितिमा मनाइने दिन।</span></div></div><div class="word"><button class="spk" onclick="speak('근로자의 날')">🔊</button>
+<span class="num">7</span> <b>근로자의 날</b>
+<div class="en">Labor Day</div><div class="ne">मजदुर दिवस</div>
+<div class="def"><b>한국어</b><span class="ko">근로자의 날</span>
+<b>English</b><span class="en2">Labor Day</span>
+<b>नेपाली</b><span class="ne2">근로자의 날: मजदुर दिवस - श्रमिकहरूको हकहित र योगदानको सम्मान गर्दै मनाइने दिन।</span></div></div><div class="word"><button class="spk" onclick="speak('어린이날')">🔊</button>
+<span class="num">8</span> <b>어린이날</b>
+<div class="en">Children’s Day</div><div class="ne">बाल दिवस</div>
+<div class="def"><b>한국어</b><span class="ko">어린이의 행복을 위해 정한 기념일. 5월 5일이다.</span>
+<b>English</b><span class="en2">A day designated in Korea for promotion of children&#x27;s happiness; it falls on May 5th.</span>
+<b>नेपाली</b><span class="ne2">어린이날: बाल दिवस - कोरियामा बालबालिकाको सुख र कल्याणका लागि तोकिएको दिन; यो मे ५ मा पर्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('어버이날')">🔊</button>
+<span class="num">9</span> <b>어버이날</b>
+<div class="en">Parent’s Day</div><div class="ne">अभिभावक दिवस</div>
+<div class="def"><b>한국어</b><span class="ko">아버지와 어머니의 사랑과 은혜에 감사하기 위해 정한 기념일. 5월 8일이다. 부모님께 빨간 카네이션을 달아 드린다.</span>
+<b>English</b><span class="en2">A day designated in Korea for expressing gratitude for the love and devotion of parents; it falls on May 8th; children usually give a red carnation to their parents in token of their gratitude.</span>
+<b>नेपाली</b><span class="ne2">어버이날: अभिभावक दिवस - कोरियामा बुवाआमाको प्रेम र त्यागप्रतिको कृतज्ञता व्यक्त गर्न तोकिएको दिन; यो मे ८ मा पर्छ; यस दिन प्रायः सन्तानहरूले अभिभावकप्रति कृतज्ञताको प्रतीकस्वरूप रातो कार्नेनिस फूल दिने गर्छन्।</span></div></div><div class="word"><button class="spk" onclick="speak('스승의 날')">🔊</button>
+<span class="num">10</span> <b>스승의 날</b>
+<div class="en">Teacher’s Day</div><div class="ne">शिक्षक दिवस</div>
+<div class="def"><b>한국어</b><span class="ko">스승의 은혜에 감사하기 위해 정한 기념일. 5월 15일이다.</span>
+<b>English</b><span class="en2">The day to thank teachers for their devotion, which falls on May 15.</span>
+<b>नेपाली</b><span class="ne2">스승의 날: शिक्षक दिवस - शिक्षकहरूको समर्पण र योगदानप्रति धन्यवाद व्यक्त गर्ने दिन, जुन मे १५ मा पर्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('기념하다')">🔊</button>
+<span class="num">11</span> <b>기념하다</b>
+<div class="en">to commemorate</div><div class="ne">स्मरण गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">훌륭한 인물이나 특별한 일 등을 오래도록 잊지 않고 마음에 간직하다.</span>
+<b>English</b><span class="en2">Not to forget and keep the memory of an admirable person, special event, etc., for a long time. 
+</span>
+<b>नेपाली</b><span class="ne2">기념하다: स्मरण गर्नु - कुनै प्रशंसनीय व्यक्ति वा विशेष घटनाको सम्झनालाई लामो समयसम्म नबिराई मनमा राख्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('국기를 달다')">🔊</button>
+<span class="num">12</span> <b>국기를 달다</b>
+<div class="en">to raise the national flag</div><div class="ne">राष्ट्रिय झण्डा फहराउनु</div>
+<div class="def"><b>한국어</b><span class="ko">국기를 달다</span>
+<b>English</b><span class="en2">to raise the national flag</span>
+<b>नेपाली</b><span class="ne2">국기를 달다: राष्ट्रिय झण्डा फहराउनु - राष्ट्रिय पर्व वा विशेष दिनमा देशको झण्डा झुन््याउनु वा फहराउनु।</span></div></div><div class="word"><button class="spk" onclick="speak('행사를 하다')">🔊</button>
+<span class="num">13</span> <b>행사를 하다</b>
+<div class="en">to hold an event</div><div class="ne">कार्यक्रम आयोजना गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">행사를 하다</span>
+<b>English</b><span class="en2">to hold an event</span>
+<b>नेपाली</b><span class="ne2">행사를 하다: कार्यक्रम आयोजना गर्नु - कुनै विशेष अवसरमा सभा, समारोह वा कार्यक्रम सञ्चालन गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('꽃을 달아 드리다')">🔊</button>
+<span class="num">14</span> <b>꽃을 달아 드리다</b>
+<div class="en">to pin on a flower</div><div class="ne">फूल लगाइदिनु</div>
+<div class="def"><b>한국어</b><span class="ko">꽃을 달아 드리다</span>
+<b>English</b><span class="en2">꽃을 달아 드리다 means to pin on a flower.</span>
+<b>नेपाली</b><span class="ne2">꽃을 달아 드리다: फूल लगाइदिनु - कसैको पहिरनमा सम्मान वा मायाको प्रतीकस्वरूप फूल पिन गरिदिनु वा लगाइदिनु।</span></div></div><div class="word"><button class="spk" onclick="speak('마음을 전하다')">🔊</button>
+<span class="num">15</span> <b>마음을 전하다</b>
+<div class="en">to express one’s heart</div><div class="ne">आफ्नो मनको भावना व्यक्त गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">마음을 전하다</span>
+<b>English</b><span class="en2">to express one&#x27;s heart</span>
+<b>नेपाली</b><span class="ne2">마음을 전하다 : आफ्नो मनको गहिरो भावना वा स्नेह अरूलाई स्पष्ट रूपमा बुझाउनु वा प्रकट गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('선물을 주다/드리다')">🔊</button>
+<span class="num">16</span> <b>선물을 주다/드리다</b>
+<div class="en">to give a gift</div><div class="ne">उपहार दिनु</div>
+<div class="def"><b>한국어</b><span class="ko">작은 규모로 물건을 펼쳐 놓고 파는 집.</span>
+<b>English</b><span class="en2">A place where products are displayed and sold on a small scale.</span>
+<b>नेपाली</b><span class="ne2">선물을 주다/드리다 : कसैप्रतिको माया, आदर वा खुसी प्रकट गर्नका लागि उपहार वा कोसेली प्रदान गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('이날')">🔊</button>
+<span class="num">17</span> <b>이날</b>
+<div class="en">this day</div><div class="ne">यो दिन</div>
+<div class="def"><b>한국어</b><span class="ko">바로 앞에서 이야기한 날. 예: 나는 회사를 떠나며 동료들의 인사를 받았고 이날은 내 생일이어서 더욱 쓸쓸했다.</span>
+<b>English</b><span class="en2">The day that has just been mentioned.</span>
+<b>नेपाली</b><span class="ne2">이날 : अघिल्लो कुराकानीमा वा प्रसंगमा भर्खरै उल्लेख गरिएको विशेष दिन।</span></div></div><div class="word"><button class="spk" onclick="speak('감사')">🔊</button>
+<span class="num">18</span> <b>감사</b>
+<div class="en">gratitude</div><div class="ne">कृतज्ञता</div>
+<div class="def"><b>한국어</b><span class="ko">고맙게 여김. 또는 그런 마음. 예: 항상 저를 보살펴 주신 선생님께 감사의 말씀을 드립니다.</span>
+<b>English</b><span class="en2">An act of feeling thankful for something, or such a mind.</span>
+<b>नेपाली</b><span class="ne2">감사 : कसैले गरेको उपकार वा सहयोगप्रति मनमा कृतज्ञता महसुस गर्ने कार्य वा त्यस्तो भाव।</span></div></div><div class="word"><button class="spk" onclick="speak('어리다')">🔊</button>
+<span class="num">19</span> <b>어리다</b>
+<div class="en">to be young</div><div class="ne">सानो उमेरको हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">나이가 적다. 예: 지수의 눈가에 어리던 눈물이 이내 주르륵 흘러내렸다.</span>
+<b>English</b><span class="en2">Low in age.</span>
+<b>नेपाली</b><span class="ne2">어리다 : उमेर वा शारीरिक विकासको हिसाबले सानो वा बालक हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('조카')">🔊</button>
+<span class="num">20</span> <b>조카</b>
+<div class="en">niece/nephew</div><div class="ne">भान्जा/भतिजा</div>
+<div class="def"><b>한국어</b><span class="ko">형제자매가 낳은 자식. 예: 나는 결혼한 형이 둘이나 있어서 조카가 많다.</span>
+<b>English</b><span class="en2">A child of one&#x27;s sibling.</span>
+<b>नेपाली</b><span class="ne2">조카 : आफ्नै दाजुभाइ वा दिदीबहिनीतर्फका छोरा वा छोरी।</span></div></div><div class="word"><button class="spk" onclick="speak('독립')">🔊</button>
+<span class="num">21</span> <b>독립</b>
+<div class="en">independence</div><div class="ne">स्वतन्त्रता</div>
+<div class="def"><b>한국어</b><span class="ko">남에게 의존하거나 매여 있지 않음. 예: 부모님으로부터 독립하려면 경제적 독립부터 이루어야 한다.</span>
+<b>English</b><span class="en2">The state or quality of not depending on or being bound to others.</span>
+<b>नेपाली</b><span class="ne2">독립 : अरूमाथि निर्भर नरही वा कसैको नियन्त्रण वा अधीनमा नरही स्वतन्त्र रूपमा रहने अवस्था।</span></div></div><div class="word"><button class="spk" onclick="speak('돌')">🔊</button>
+<span class="num">22</span> <b>돌</b>
+<div class="en">first birthday</div><div class="ne">पहिलो जन्मदिन</div>
+<div class="def"><b>한국어</b><span class="ko">생일이 돌아온 횟수를 세는 단위. 예: 내가 여덟 살이었을 때, 내 막내 동생은 겨우 돌이 지난 아기였다.</span>
+<b>English</b><span class="en2">A bound noun that serves as a unit for counting the number of times a person&#x27;s birthday recurs.</span>
+<b>नेपाली</b><span class="ne2">돌 : कसैको जन्मिएको दिन वा सालबरास फर्केर आउने क्रमलाई गन्ने एकाइ।</span></div></div><div class="word"><button class="spk" onclick="speak('환갑/회갑')">🔊</button>
+<span class="num">23</span> <b>환갑/회갑</b>
+<div class="en">60th birthday</div><div class="ne">६०औँ जन्मदिन</div>
+<div class="def"><b>한국어</b><span class="ko">환갑/회갑</span>
+<b>English</b><span class="en2">환갑/회갑 means 60th birthday.</span>
+<b>नेपाली</b><span class="ne2">환갑/회갑 : मानिस जन्मिएको साठी वर्ष पुगेको अवसरमा मनाइने ६०औँ जन्मदिन।</span></div></div><div class="word"><button class="spk" onclick="speak('칠순')">🔊</button>
+<span class="num">24</span> <b>칠순</b>
+<div class="en">70th birthday</div><div class="ne">७०औँ जन्मदिन</div>
+<div class="def"><b>한국어</b><span class="ko">일흔 살.</span>
+<b>English</b><span class="en2">The age of seventy.</span>
+<b>नेपाली</b><span class="ne2">칠순 : मानिसको उमेर ७० वर्ष पुगेको अवस्था वा ७०औँ जन्मदिन।</span></div></div><div class="word"><button class="spk" onclick="speak('결혼식')">🔊</button>
+<span class="num">25</span> <b>결혼식</b>
+<div class="en">wedding ceremony</div><div class="ne">विवाह समारोह</div>
+<div class="def"><b>한국어</b><span class="ko">결혼식이 끝나고 예식장 근처에 있는 식당에서 피로연이 열렸다.</span>
+<b>English</b><span class="en2">A ceremony announcing the legal matrimony of a man and woman of legal age.</span>
+<b>नेपाली</b><span class="ne2">결혼식: उमेर पुगेका स्त्री र पुरुषको कानुनी रूपमा वैवाहिक सम्बन्ध जोडिएको घोषणा गर्ने समारोह।</span></div></div><div class="word"><button class="spk" onclick="speak('축의금')">🔊</button>
+<span class="num">26</span> <b>축의금</b>
+<div class="en">congratulatory money</div><div class="ne">बधाई रकम</div>
+<div class="def"><b>한국어</b><span class="ko">축하하기 위해 내는 돈.</span>
+<b>English</b><span class="en2">Money given to someone as a gift, on a happy occasion.</span>
+<b>नेपाली</b><span class="ne2">축의금 : विवाह वा कुनै पनि शुभ अवसरमा बधाई तथा शुभकामना स्वरूप दिइने आर्थिक सहयोग वा रकम।</span></div></div><div class="word"><button class="spk" onclick="speak('장례식')">🔊</button>
+<span class="num">27</span> <b>장례식</b>
+<div class="en">funeral</div><div class="ne">अन्त्येष्टि</div>
+<div class="def"><b>한국어</b><span class="ko">사람이 죽은 후 땅에 묻거나 화장하기까지의 의식. 예: 그는 친구 어머니의 장례식에 참석하려고 검은 양복을 차려 입었다.</span>
+<b>English</b><span class="en2">A set of rituals for a dead person including his/her burial or cremation.</span>
+<b>नेपाली</b><span class="ne2">장례식 : कोही व्यक्तिको मृत्यु भएपछि अन्तिम संस्कारका रूपमा गरिने गाड्ने वा जलाउने लगायतका धार्मिक तथा सामाजिक विधिहरू।</span></div></div><div class="word"><button class="spk" onclick="speak('조의금')">🔊</button>
+<span class="num">28</span> <b>조의금</b>
+<div class="en">condolence money</div><div class="ne">समवेदना रकम</div>
+<div class="def"><b>한국어</b><span class="ko">남의 죽음을 슬퍼하는 뜻으로 내는 돈. 예: 우리는 받은 조의금으로 장례 비용의 대부분을 치렀다.</span>
+<b>English</b><span class="en2">Money offered as a gesture to mourn the death of someone.</span>
+<b>नेपाली</b><span class="ne2">조의금 : कसैको मृत्युमा शोक व्यक्त गर्न र मृतकको परिवारलाई आर्थिक सहयोग गर्न दिइने रकम।</span></div></div><div class="word"><button class="spk" onclick="speak('초대하다')">🔊</button>
+<span class="num">29</span> <b>초대하다</b>
+<div class="en">to invite</div><div class="ne">निमन्त्रणा गर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">다른 사람에게 어떤 자리, 모임, 행사 등에 와 달라고 요청하다.</span>
+<b>English</b><span class="en2">To ask someone to come to a certain place, gathering, event, etc.</span>
+<b>नेपाली</b><span class="ne2">초대하다 : कसैलाई कुनै विशेष ठाउँ, भेला वा कार्यक्रममा उपस्थित हुनका लागि आग्रह गर्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('초대를 받다')">🔊</button>
+<span class="num">30</span> <b>초대를 받다</b>
+<div class="en">to be invited</div><div class="ne">निमन्त्रणा पाउनु</div>
+<div class="def"><b>한국어</b><span class="ko">초대를 받다</span>
+<b>English</b><span class="en2">to be invited</span>
+<b>नेपाली</b><span class="ne2">초대를 받다 : अरू कसैबाट कुनै कार्यक्रम वा ठाउँमा उपस्थित हुनका लागि निम्तो पाउनु।</span></div></div><div class="word"><button class="spk" onclick="speak('참석하다')">🔊</button>
+<span class="num">31</span> <b>참석하다</b>
+<div class="en">to attend</div><div class="ne">सहभागी हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">참석하다</span>
+<b>English</b><span class="en2">To attend Take part in</span>
+<b>नेपाली</b><span class="ne2">참석하다 : कुनै सभा, समारोह, बैठक वा कार्यक्रममा उपस्थित हुनु वा भाग लिनु।</span></div></div><div class="word"><button class="spk" onclick="speak('축하하다')">🔊</button>
+<span class="num">32</span> <b>축하하다</b>
+<div class="en">to congratulate</div><div class="ne">बधाई दिनु</div>
+<div class="def"><b>한국어</b><span class="ko">남의 좋은 일에 대해 기쁜 마음으로 인사하다.</span>
+<b>English</b><span class="en2">To greet someone with pleasure, commenting on his/her happy occasion, achievement, etc.</span>
+<b>नेपाली</b><span class="ne2">축하하다 : कसैको खुसीको अवसर वा सफलतामा प्रसन्नता व्यक्त गर्दै शुभकामना दिनु।</span></div></div><div class="word"><button class="spk" onclick="speak('동료')">🔊</button>
+<span class="num">33</span> <b>동료</b>
+<div class="en">colleague</div><div class="ne">सहकर्मी</div>
+<div class="def"><b>한국어</b><span class="ko">직장에서 함께 일하는 사람. 예: 동료와 일합니다.</span>
+<b>English</b><span class="en2">A person with whom one works at one&#x27;s workplace. Example: I work with coworkers.</span>
+<b>नेपाली</b><span class="ne2">동료 : एउटै कार्यालय वा संस्थामा सँगै काम गर्ने सहकर्मी व्यक्ति। उदाहरण: सहकर्मीसँग काम गर्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('잔치')">🔊</button>
+<span class="num">34</span> <b>잔치</b>
+<div class="en">party</div><div class="ne">पार्टी</div>
+<div class="def"><b>한국어</b><span class="ko">기쁜 일이 있을 때에 음식을 차려 놓고 여러 사람이 모여 즐기는 일. 예: 올림픽 개최 확정 소식에 온 도시가 잔치 분위기이다.</span>
+<b>English</b><span class="en2">An occasion on which a lot of people gather together and enjoy food when there is something to celebrate. </span>
+<b>नेपाली</b><span class="ne2">잔치 : कुनै खुसीको अवसरमा धेरै मानिसहरू जम्मा भएर मीठा परिकार खाँदै रमाइलो गर्ने ठूलो भोज वा उत्सव।</span></div></div><div class="word"><button class="spk" onclick="speak('돌잔치')">🔊</button>
+<span class="num">35</span> <b>돌잔치</b>
+<div class="en">first birthday party</div><div class="ne">पहिलो जन्मदिनको पार्टी</div>
+<div class="def"><b>한국어</b><span class="ko">아이의 첫 번째 생일을 축하하는 잔치.</span>
+<b>English</b><span class="en2">A party to celebrate the first birthday of a child.</span>
+<b>नेपाली</b><span class="ne2">돌잔치 : बच्चा जन्मेको पहिलो वर्ष पूरा भएको खुसियालीमा त्यसको दीर्घायु र सुस्वास्थ्यको कामना गर्दै मनाइने विशेष उत्सव।</span></div></div><div class="word"><button class="spk" onclick="speak('아기')">🔊</button>
+<span class="num">36</span> <b>아기</b>
+<div class="en">baby</div><div class="ne">बच्चा</div>
+<div class="def"><b>한국어</b><span class="ko">아기가 울자 아기 엄마가 아기에게 젖병을 물렸다.</span>
+<b>English</b><span class="en2">An infant that feeds on breast milk. (tender) A young daughter or daughter-in-law.</span>
+<b>नेपाली</b><span class="ne2">아기 : आमाको दूध खाने भर्खरको अति कोमल बच्चा वा मायालु रूपमा सम्बोधन गरिने सानी छोरी।</span></div></div><div class="word"><button class="spk" onclick="speak('첫 번째')">🔊</button>
+<span class="num">37</span> <b>첫 번째</b>
+<div class="en">first</div><div class="ne">पहिलो</div>
+<div class="def"><b>한국어</b><span class="ko">첫 번째</span>
+<b>English</b><span class="en2">첫 번째 means first.</span>
+<b>नेपाली</b><span class="ne2">첫 번째 : क्रम सङ्ख्यामा सबैभन्दा अगाडि रहेको वा पहिलो स्थानमा आउने कुरा।</span></div></div><div class="word"><button class="spk" onclick="speak('장난감')">🔊</button>
+<span class="num">38</span> <b>장난감</b>
+<div class="en">toy</div><div class="ne">खेलौना</div>
+<div class="def"><b>한국어</b><span class="ko">아이들이 가지고 노는 여러 가지 물건. 예: 어린 조카는 소리를 내며 빠르게 움직이는 장난감 기차를 사 달라고 떼를 썼다.</span>
+<b>English</b><span class="en2">Various objects which children play with.</span>
+<b>नेपाली</b><span class="ne2">장난감 : बालबालिकाहरू खेल्नका लागि प्रयोग गर्ने विभिन्न किसिमका वस्तुहरू वा खेलौना।</span></div></div><div class="word"><button class="spk" onclick="speak('금반지')">🔊</button>
+<span class="num">39</span> <b>금반지</b>
+<div class="en">gold ring</div><div class="ne">सुनको औँठी</div>
+<div class="def"><b>한국어</b><span class="ko">금으로 만든 반지.</span>
+<b>English</b><span class="en2">A ring made of gold.</span>
+<b>नेपाली</b><span class="ne2">금반지 : शुद्ध वा मिसावट नगरिएको सुनबाट बनाइएको औँठी।</span></div></div><div class="word"><button class="spk" onclick="speak('아직')">🔊</button>
+<span class="num">40</span> <b>아직</b>
+<div class="en">not yet</div><div class="ne">अझै छैन</div>
+<div class="def"><b>한국어</b><span class="ko">어떤 일이나 상태 또는 어떻게 되기까지 시간이 더 지나야 함을 나타내거나, 어떤 일이나 상태가 끝나지 않고 계속 이어지고 있음을 나타내는 말. 예: 막내 동생은 아직 어려서 혼자 용변을 보지 못한다.</span>
+<b>English</b><span class="en2">An adverb used to indicate that more time is needed to reach a certain state, or that something or a certain state has not ended, but is going on. 
+</span>
+<b>नेपाली</b><span class="ne2">아직 : कुनै निश्चित अवस्थामा पुग्न वा काम पूरा हुन अझै केही समय बाँकी रहेको छ भन्ने बुझाउने क्रियायोगी।</span></div></div><div class="word"><button class="spk" onclick="speak('집들이')">🔊</button>
+<span class="num">41</span> <b>집들이</b>
+<div class="en">housewarming party</div><div class="ne">गृहप्रवेश पार्टी</div>
+<div class="def"><b>한국어</b><span class="ko">이사한 후에 친한 사람들을 불러 집을 구경시키고 음식을 대접하는 일. 예: 나는 새로 이사한 집으로 회사 동료들을 초대해서 집들이를 했다.</span>
+<b>English</b><span class="en2">An event in which one invites one&#x27;s close friends to a new house and serves food after moving.</span>
+<b>नेपाली</b><span class="ne2">집들이 | नयाँ घरमा सरेपछि आफ्ना नजिकका साथीहरूलाई नयाँ घरमा आमन्त्रण गरेर खाना खुवाउने उत्सव वा कार्यक्रम।</span></div></div></div></div>
+<button class="gear" onclick="document.getElementById('set').showModal()">⚙</button>
+<dialog id="set"><h3>Settings · सेटिङ</h3>
+<label><input type="checkbox" checked onchange="toggle('.ne',this.checked)"> Show meaning</label>
+<label><input type="checkbox" checked onchange="toggle('.en',this.checked)"> Show English</label>
+<label><input type="checkbox" checked onchange="toggle('.def',this.checked)"> Show details</label>
+<p>Text size <button onclick="ts(-10)">A−</button> <span id="tsp">100%</span> <button onclick="ts(10)">A+</button></p>
+<p>가나다 abc कखग</p><button onclick="location.reload()">Reset</button>
+<button onclick="document.getElementById('set').close()">Close</button></dialog>
+<script>
+function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}
+function toggle(sel,show){document.querySelectorAll(sel).forEach(e=>e.style.display=show?'':'none');}
+let size=100;function ts(d){size+=d;document.getElementById('tsp').textContent=size+'%';document.querySelector('.wordgrid').style.fontSize=size+'%';}
+document.getElementById('q').addEventListener('input',e=>{let n=0;document.querySelectorAll('.word').forEach(r=>{const ok=r.textContent.toLowerCase().includes(e.target.value.toLowerCase());r.style.display=ok?'block':'none';if(ok)n++;});document.getElementById('found').textContent=e.target.value?n+' found':'';});
+</script><footer>HangulMate · Korean · English · नेपाली</footer></body></html>

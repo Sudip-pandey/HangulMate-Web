@@ -1,0 +1,294 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Chapter 53 Meaning · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+
+
+
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px;align-items:stretch}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word .num{display:inline-block;background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:999px;padding:4px 12px;font-size:15px;vertical-align:middle}
+.word>b{font-size:28px;vertical-align:middle;margin:0 6px}
+.word button{display:inline-block;width:auto;max-width:54px;border:1px solid #ddd6fe;background:#f5f3ff;border-radius:999px;padding:6px 12px;cursor:pointer;font-size:16px;vertical-align:middle}
+.word .en{color:#475569;margin-top:8px;font-size:16px}
+.word .ne{color:#9f1239;font-weight:700;font-size:17px;margin-top:2px}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;font-size:15px;line-height:1.65;align-items:start}
+.def b{color:#312e81;font-size:14px;font-weight:800;white-space:nowrap;padding-top:2px}
+.def span{min-width:0;overflow-wrap:break-word}
+@media(max-width:700px){.wordgrid{grid-template-columns:1fr}}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="band" style="background:#ffe4e6"><div class="band-in"><span class="badge">HangulMate</span><h1>Chapter 53 Meaning</h1><p>산업 안전 및 보건 표지 · 61 words · explanation</p><div class="ko">뜻</div></div></div><div class="wrap"><input class="search" placeholder="Search Korean / English / नेपाली" oninput="document.querySelectorAll('.word').forEach(r=>r.style.display=r.textContent.toLowerCase().includes(this.value.toLowerCase())?'block':'none')"><div class="wordgrid"><div class="word"><span class="num">1</span> <b>일반 경고표지</b> <button onclick="speak('일반 경고표지')">🔊</button>
+<div class="en">general warning sign</div><div class="ne">सामान्य चेतावनी चिह्न</div>
+<div class="def"><b>한국어</b><span>일반 경고표지 — 일반 경고표지 입니다.</span>
+<b>English</b><span>일반 경고표지 means general warning sign.</span>
+<b>नेपाली</b><span>일반 경고표지 भनेको सामान्य चेतावनी चिह्न हो।</span></div></div><div class="word"><span class="num">2</span> <b>위험한 곳이니까 조심하세요.</b> <button onclick="speak('위험한 곳이니까 조심하세요.')">🔊</button>
+<div class="en">Be careful as this place is dangerous.</div><div class="ne">यो ठाउँ खतरनाक छ, सावधान हुनुहोस्।</div>
+<div class="def"><b>한국어</b><span>위험한 곳이니까 조심하세요. — 위험한 곳이니까 조심하세요. 입니다.</span>
+<b>English</b><span>위험한 곳이니까 조심하세요. means Be careful as this place is dangerous..</span>
+<b>नेपाली</b><span>위험한 곳이니까 조심하세요. भनेको यो ठाउँ खतरनाक छ, सावधान हुनुहोस्। हो।</span></div></div><div class="word"><span class="num">3</span> <b>경고: 방사능 물질 또는 이온화 방사선</b> <button onclick="speak('경고: 방사능 물질 또는 이온화 방사선')">🔊</button>
+<div class="en">warning: radioactive materials or ionizing radiation</div><div class="ne">चेतावनी: रेडियोधर्मी पदार्थ वा आयनीकरण विकिरण</div>
+<div class="def"><b>한국어</b><span>경고: 방사능 물질 또는 이온화 방사선 — 경고: 방사능 물질 또는 이온화 방사선 입니다.</span>
+<b>English</b><span>경고: 방사능 물질 또는 이온화 방사선 means warning: radioactive materials or ionizing radiation.</span>
+<b>नेपाली</b><span>경고: 방사능 물질 또는 이온화 방사선 भनेको चेतावनी: रेडियोधर्मी पदार्थ वा आयनीकरण विकिरण हो।</span></div></div><div class="word"><span class="num">4</span> <b>방사능이 나오는 물질이 있으니까 조심하세요.</b> <button onclick="speak('방사능이 나오는 물질이 있으니까 조심하세요.')">🔊</button>
+<div class="en">Be careful as there is radioactive material.</div><div class="ne">रेडियोधर्मी पदार्थ छ, सावधान हुनुहोस्।</div>
+<div class="def"><b>한국어</b><span>방사능이 나오는 물질이 있으니까 조심하세요. — 방사능이 나오는 물질이 있으니까 조심하세요. 입니다.</span>
+<b>English</b><span>방사능이 나오는 물질이 있으니까 조심하세요. means Be careful as there is radioactive material..</span>
+<b>नेपाली</b><span>방사능이 나오는 물질이 있으니까 조심하세요. भनेको रेडियोधर्मी पदार्थ छ, सावधान हुनुहोस्। हो।</span></div></div><div class="word"><span class="num">5</span> <b>경고: 바닥면 장애물</b> <button onclick="speak('경고: 바닥면 장애물')">🔊</button>
+<div class="en">warning: obstacle on floor</div><div class="ne">चेतावनी: भुइँमा अवरोध</div>
+<div class="def"><b>한국어</b><span>경고: 바닥면 장애물 — 경고: 바닥면 장애물 입니다.</span>
+<b>English</b><span>경고: 바닥면 장애물 means warning: obstacle on floor.</span>
+<b>नेपाली</b><span>경고: 바닥면 장애물 भनेको चेतावनी: भुइँमा अवरोध हो।</span></div></div><div class="word"><span class="num">6</span> <b>바닥에 장애물이 있으니까 조심하세요.</b> <button onclick="speak('바닥에 장애물이 있으니까 조심하세요.')">🔊</button>
+<div class="en">Be careful as there are obstacles on the floor.</div><div class="ne">भुइँमा अवरोध छन्, सावधान हुनुहोस्।</div>
+<div class="def"><b>한국어</b><span>바닥에 장애물이 있으니까 조심하세요. — 바닥에 장애물이 있으니까 조심하세요. 입니다.</span>
+<b>English</b><span>바닥에 장애물이 있으니까 조심하세요. means Be careful as there are obstacles on the floor..</span>
+<b>नेपाली</b><span>바닥에 장애물이 있으니까 조심하세요. भनेको भुइँमा अवरोध छन्, सावधान हुनुहोस्। हो।</span></div></div><div class="word"><span class="num">7</span> <b>경고: 추락</b> <button onclick="speak('경고: 추락')">🔊</button>
+<div class="en">warning: fall</div><div class="ne">चेतावनी: लड्ने खतरा</div>
+<div class="def"><b>한국어</b><span>경고: 추락 — 경고: 추락 입니다.</span>
+<b>English</b><span>경고: 추락 means warning: fall.</span>
+<b>नेपाली</b><span>경고: 추락 भनेको चेतावनी: लड्ने खतरा हो।</span></div></div><div class="word"><span class="num">8</span> <b>떨어지면 허리나 머리를 다칠 수 있으니까 조심하세요.</b> <button onclick="speak('떨어지면 허리나 머리를 다칠 수 있으니까 조심하세요.')">🔊</button>
+<div class="en">Be careful as you may hurt your back or head if you fall.</div><div class="ne">लड्दा ढाड वा टाउकोमा चोट लाग्न सक्छ, सावधान हुनुहोस्।</div>
+<div class="def"><b>한국어</b><span>떨어지면 허리나 머리를 다칠 수 있으니까 조심하세요. — 떨어지면 허리나 머리를 다칠 수 있으니까 조심하세요. 입니다.</span>
+<b>English</b><span>떨어지면 허리나 머리를 다칠 수 있으니까 조심하세요. means Be careful as you may hurt your back or head if you fall..</span>
+<b>नेपाली</b><span>떨어지면 허리나 머리를 다칠 수 있으니까 조심하세요. भनेको लड्दा ढाड वा टाउकोमा चोट लाग्न सक्छ, सावधान हुनुहोस्। हो।</span></div></div><div class="word"><span class="num">9</span> <b>경고: 전기</b> <button onclick="speak('경고: 전기')">🔊</button>
+<div class="en">warning: electricity</div><div class="ne">चेतावनी: बिजुली</div>
+<div class="def"><b>한국어</b><span>경고: 전기 — 경고: 전기 입니다.</span>
+<b>English</b><span>경고: 전기 means warning: electricity.</span>
+<b>नेपाली</b><span>경고: 전기 भनेको चेतावनी: बिजुली हो।</span></div></div><div class="word"><span class="num">10</span> <b>감전될 수 있으니까 조심하세요.</b> <button onclick="speak('감전될 수 있으니까 조심하세요.')">🔊</button>
+<div class="en">Be careful as you can get electrocuted.</div><div class="ne">बिजुलीको झट्का लाग्न सक्छ, सावधान हुनुहोस्।</div>
+<div class="def"><b>한국어</b><span>감전될 수 있으니까 조심하세요. — 감전될 수 있으니까 조심하세요. 입니다.</span>
+<b>English</b><span>감전될 수 있으니까 조심하세요. means Be careful as you can get electrocuted..</span>
+<b>नेपाली</b><span>감전될 수 있으니까 조심하세요. भनेको बिजुलीको झट्का लाग्न सक्छ, सावधान हुनुहोस्। हो।</span></div></div><div class="word"><span class="num">11</span> <b>경고: 미끄러운 표면</b> <button onclick="speak('경고: 미끄러운 표면')">🔊</button>
+<div class="en">warning: slippery surface</div><div class="ne">चेतावनी: चिप्लो सतह</div>
+<div class="def"><b>한국어</b><span>경고: 미끄러운 표면 — 경고: 미끄러운 표면 입니다.</span>
+<b>English</b><span>경고: 미끄러운 표면 means warning: slippery surface.</span>
+<b>नेपाली</b><span>경고: 미끄러운 표면 भनेको चेतावनी: चिप्लो सतह हो।</span></div></div><div class="word"><span class="num">12</span> <b>바닥이 미끄러우니까 조심하세요.</b> <button onclick="speak('바닥이 미끄러우니까 조심하세요.')">🔊</button>
+<div class="en">Be careful as the floor is slippery.</div><div class="ne">भुइँ चिप्लो छ, सावधान हुनुहोस्।</div>
+<div class="def"><b>한국어</b><span>바닥이 미끄러우니까 조심하세요. — 바닥이 미끄러우니까 조심하세요. 입니다.</span>
+<b>English</b><span>바닥이 미끄러우니까 조심하세요. means Be careful as the floor is slippery..</span>
+<b>नेपाली</b><span>바닥이 미끄러우니까 조심하세요. भनेको भुइँ चिप्लो छ, सावधान हुनुहोस्। हो।</span></div></div><div class="word"><span class="num">13</span> <b>경고: 생물학적 위해</b> <button onclick="speak('경고: 생물학적 위해')">🔊</button>
+<div class="en">warning: biological hazard</div><div class="ne">चेतावनी: जैविक खतरा</div>
+<div class="def"><b>한국어</b><span>경고: 생물학적 위해 — 경고: 생물학적 위해 입니다.</span>
+<b>English</b><span>경고: 생물학적 위해 means warning: biological hazard.</span>
+<b>नेपाली</b><span>경고: 생물학적 위해 भनेको चेतावनी: जैविक खतरा हो।</span></div></div><div class="word"><span class="num">14</span> <b>생물에 있는 세균이나 바이러스가 유출될 수 있으니까 조심하세요.</b> <button onclick="speak('생물에 있는 세균이나 바이러스가 유출될 수 있으니까 조심하세요.')">🔊</button>
+<div class="en">Be careful as live bacteria or viruses may leak out.</div><div class="ne">जीवित ब्याक्टेरिया वा भाइरस चुहिन सक्छन्, सावधान हुनुहोस्।</div>
+<div class="def"><b>한국어</b><span>생물에 있는 세균이나 바이러스가 유출될 수 있으니까 조심하세요. — 생물에 있는 세균이나 바이러스가 유출될 수 있으니까 조심하세요. 입니다.</span>
+<b>English</b><span>생물에 있는 세균이나 바이러스가 유출될 수 있으니까 조심하세요. means Be careful as live bacteria or viruses may leak out..</span>
+<b>नेपाली</b><span>생물에 있는 세균이나 바이러스가 유출될 수 있으니까 조심하세요. भनेको जीवित ब्याक्टेरिया वा भाइरस चुहिन सक्छन्, सावधान हुनुहोस्। हो।</span></div></div><div class="word"><span class="num">15</span> <b>경고: 지게차와 산업용 운반 기계</b> <button onclick="speak('경고: 지게차와 산업용 운반 기계')">🔊</button>
+<div class="en">warning: forklift trucks and other industrial vehicles</div><div class="ne">चेतावनी: फोर्कलिफ्ट र अन्य औद्योगिक सवारी</div>
+<div class="def"><b>한국어</b><span>경고: 지게차와 산업용 운반 기계 — 경고: 지게차와 산업용 운반 기계 입니다.</span>
+<b>English</b><span>경고: 지게차와 산업용 운반 기계 means warning: forklift trucks and other industrial vehicles.</span>
+<b>नेपाली</b><span>경고: 지게차와 산업용 운반 기계 भनेको चेतावनी: फोर्कलिफ्ट र अन्य औद्योगिक सवारी हो।</span></div></div><div class="word"><span class="num">16</span> <b>지게차와 산업용 운반기계가 다니는 곳이니까 조심하세요.</b> <button onclick="speak('지게차와 산업용 운반기계가 다니는 곳이니까 조심하세요.')">🔊</button>
+<div class="en">Be careful as there are forklifts and industrial equipment moving around.</div><div class="ne">फोर्कलिफ्ट र औद्योगिक उपकरण चलिरहेका छन्, सावधान हुनुहोस्।</div>
+<div class="def"><b>한국어</b><span>지게차와 산업용 운반기계가 다니는 곳이니까 조심하세요. — 지게차와 산업용 운반기계가 다니는 곳이니까 조심하세요. 입니다.</span>
+<b>English</b><span>지게차와 산업용 운반기계가 다니는 곳이니까 조심하세요. means Be careful as there are forklifts and industrial equipment moving around..</span>
+<b>नेपाली</b><span>지게차와 산업용 운반기계가 다니는 곳이니까 조심하세요. भनेको फोर्कलिफ्ट र औद्योगिक उपकरण चलिरहेका छन्, सावधान हुनुहोस्। हो।</span></div></div><div class="word"><span class="num">17</span> <b>경고: 독성 물질</b> <button onclick="speak('경고: 독성 물질')">🔊</button>
+<div class="en">warning: toxic substances</div><div class="ne">चेतावनी: विषाक्त पदार्थ</div>
+<div class="def"><b>한국어</b><span>경고: 독성 물질 — 경고: 독성 물질 입니다.</span>
+<b>English</b><span>경고: 독성 물질 means warning: toxic substances.</span>
+<b>नेपाली</b><span>경고: 독성 물질 भनेको चेतावनी: विषाक्त पदार्थ हो।</span></div></div><div class="word"><span class="num">18</span> <b>독성이 있는 물질이니까 조심하세요.</b> <button onclick="speak('독성이 있는 물질이니까 조심하세요.')">🔊</button>
+<div class="en">Be careful as there are toxic substances.</div><div class="ne">विषाक्त पदार्थ छन्, सावधान हुनुहोस्।</div>
+<div class="def"><b>한국어</b><span>독성이 있는 물질이니까 조심하세요. — 독성이 있는 물질이니까 조심하세요. 입니다.</span>
+<b>English</b><span>독성이 있는 물질이니까 조심하세요. means Be careful as there are toxic substances..</span>
+<b>नेपाली</b><span>독성이 있는 물질이니까 조심하세요. भनेको विषाक्त पदार्थ छन्, सावधान हुनुहोस्। हो।</span></div></div><div class="word"><span class="num">19</span> <b>경고: 뜨거운 표면</b> <button onclick="speak('경고: 뜨거운 표면')">🔊</button>
+<div class="en">warning: hot surface</div><div class="ne">चेतावनी: तातो सतह</div>
+<div class="def"><b>한국어</b><span>경고: 뜨거운 표면 — 경고: 뜨거운 표면 입니다.</span>
+<b>English</b><span>경고: 뜨거운 표면 means warning: hot surface.</span>
+<b>नेपाली</b><span>경고: 뜨거운 표면 भनेको चेतावनी: तातो सतह हो।</span></div></div><div class="word"><span class="num">20</span> <b>표면이 뜨거우니까 조심하세요.</b> <button onclick="speak('표면이 뜨거우니까 조심하세요.')">🔊</button>
+<div class="en">Be careful as the surface is hot.</div><div class="ne">सतह तातो छ, सावधान हुनुहोस्।</div>
+<div class="def"><b>한국어</b><span>표면이 뜨거우니까 조심하세요. — 표면이 뜨거우니까 조심하세요. 입니다.</span>
+<b>English</b><span>표면이 뜨거우니까 조심하세요. means Be careful as the surface is hot..</span>
+<b>नेपाली</b><span>표면이 뜨거우니까 조심하세요. भनेको सतह तातो छ, सावधान हुनुहोस्। हो।</span></div></div><div class="word"><span class="num">21</span> <b>경고: 인화 물질</b> <button onclick="speak('경고: 인화 물질')">🔊</button>
+<div class="en">warning: flammable materials</div><div class="ne">चेतावनी: ज्वलनशील पदार्थ</div>
+<div class="def"><b>한국어</b><span>경고: 인화 물질 — 경고: 인화 물질 입니다.</span>
+<b>English</b><span>경고: 인화 물질 means warning: flammable materials.</span>
+<b>नेपाली</b><span>경고: 인화 물질 भनेको चेतावनी: ज्वलनशील पदार्थ हो।</span></div></div><div class="word"><span class="num">22</span> <b>불이 붙을 수 있으니까 조심하세요.</b> <button onclick="speak('불이 붙을 수 있으니까 조심하세요.')">🔊</button>
+<div class="en">Be careful as this material could catch fire.</div><div class="ne">यो पदार्थमा आगो लाग्न सक्छ, सावधान हुनुहोस्।</div>
+<div class="def"><b>한국어</b><span>불이 붙을 수 있으니까 조심하세요. — 불이 붙을 수 있으니까 조심하세요. 입니다.</span>
+<b>English</b><span>불이 붙을 수 있으니까 조심하세요. means Be careful as this material could catch fire..</span>
+<b>नेपाली</b><span>불이 붙을 수 있으니까 조심하세요. भनेको यो पदार्थमा आगो लाग्न सक्छ, सावधान हुनुहोस्। हो।</span></div></div><div class="word"><span class="num">23</span> <b>경고: 낙하물</b> <button onclick="speak('경고: 낙하물')">🔊</button>
+<div class="en">warning: falling objects</div><div class="ne">चेतावनी: खस्ने वस्तु</div>
+<div class="def"><b>한국어</b><span>경고: 낙하물 — 경고: 낙하물 입니다.</span>
+<b>English</b><span>경고: 낙하물 means warning: falling objects.</span>
+<b>नेपाली</b><span>경고: 낙하물 भनेको चेतावनी: खस्ने वस्तु हो।</span></div></div><div class="word"><span class="num">24</span> <b>위에서 물체가 떨어질 수 있으니까 조심하세요.</b> <button onclick="speak('위에서 물체가 떨어질 수 있으니까 조심하세요.')">🔊</button>
+<div class="en">Be careful as objects may fall from above.</div><div class="ne">माथिबाट वस्तु खस्न सक्छन्, सावधान हुनुहोस्।</div>
+<div class="def"><b>한국어</b><span>위에서 물체가 떨어질 수 있으니까 조심하세요. — 위에서 물체가 떨어질 수 있으니까 조심하세요. 입니다.</span>
+<b>English</b><span>위에서 물체가 떨어질 수 있으니까 조심하세요. means Be careful as objects may fall from above..</span>
+<b>नेपाली</b><span>위에서 물체가 떨어질 수 있으니까 조심하세요. भनेको माथिबाट वस्तु खस्न सक्छन्, सावधान हुनुहोस्। हो।</span></div></div><div class="word"><span class="num">25</span> <b>미끄럽다</b> <button onclick="speak('미끄럽다')">🔊</button>
+<div class="en">to be slippery</div><div class="ne">चिप्लो हुनु</div>
+<div class="def"><b>한국어</b><span>미끄럽다 — 미끄럽다 입니다.</span>
+<b>English</b><span>미끄럽다 means to be slippery.</span>
+<b>नेपाली</b><span>미끄럽다 भनेको चिप्लो हुनु हो।</span></div></div><div class="word"><span class="num">26</span> <b>그냥</b> <button onclick="speak('그냥')">🔊</button>
+<div class="en">just</div><div class="ne">मात्र</div>
+<div class="def"><b>한국어</b><span>그냥 — 이건 그냥 그림이 아니라 경고 표지예요.</span>
+<b>English</b><span>그냥 means just.</span>
+<b>नेपाली</b><span>그냥 भनेको मात्र हो।</span></div></div><div class="word"><span class="num">27</span> <b>위험하다</b> <button onclick="speak('위험하다')">🔊</button>
+<div class="en">to be dangerous</div><div class="ne">खतरनाक हुनु</div>
+<div class="def"><b>한국어</b><span>위험하다 — 위험하다 입니다.</span>
+<b>English</b><span>위험하다 means to be dangerous.</span>
+<b>नेपाली</b><span>위험하다 भनेको खतरनाक हुनु हो।</span></div></div><div class="word"><span class="num">28</span> <b>상황</b> <button onclick="speak('상황')">🔊</button>
+<div class="en">situation</div><div class="ne">अवस्था</div>
+<div class="def"><b>한국어</b><span>상황 — 상황 입니다.</span>
+<b>English</b><span>상황 means situation.</span>
+<b>नेपाली</b><span>상황 भनेको अवस्था हो।</span></div></div><div class="word"><span class="num">29</span> <b>알리다</b> <button onclick="speak('알리다')">🔊</button>
+<div class="en">to notify</div><div class="ne">जानकारी दिनु</div>
+<div class="def"><b>한국어</b><span>알리다 — 알리다 입니다.</span>
+<b>English</b><span>알리다 means to notify.</span>
+<b>नेपाली</b><span>알리다 भनेको जानकारी दिनु हो।</span></div></div><div class="word"><span class="num">30</span> <b>취급하다</b> <button onclick="speak('취급하다')">🔊</button>
+<div class="en">to handle</div><div class="ne">चलाउनु/सम्हाल्नु</div>
+<div class="def"><b>한국어</b><span>취급하다 — 취급하다 입니다.</span>
+<b>English</b><span>취급하다 means to handle.</span>
+<b>नेपाली</b><span>취급하다 भनेको चलाउनु/सम्हाल्नु हो।</span></div></div><div class="word"><span class="num">31</span> <b>데다</b> <button onclick="speak('데다')">🔊</button>
+<div class="en">to get burned</div><div class="ne">पोल्नु</div>
+<div class="def"><b>한국어</b><span>데다 — 데다 입니다.</span>
+<b>English</b><span>데다 means to get burned.</span>
+<b>नेपाली</b><span>데다 भनेको पोल्नु हो।</span></div></div><div class="word"><span class="num">32</span> <b>일반적인 금지표지</b> <button onclick="speak('일반적인 금지표지')">🔊</button>
+<div class="en">General prohibition sign</div><div class="ne">सामान्य निषेध चिह्न</div>
+<div class="def"><b>한국어</b><span>일반적인 금지표지 — 일반적인 금지표지 입니다.</span>
+<b>English</b><span>일반적인 금지표지 means General prohibition sign.</span>
+<b>नेपाली</b><span>일반적인 금지표지 भनेको सामान्य निषेध चिह्न हो।</span></div></div><div class="word"><span class="num">33</span> <b>하지 마세요.</b> <button onclick="speak('하지 마세요.')">🔊</button>
+<div class="en">Do not carry out action.</div><div class="ne">काम नगर्नुहोस्।</div>
+<div class="def"><b>한국어</b><span>하지 마세요. — 하지 마세요. 입니다.</span>
+<b>English</b><span>하지 마세요. means Do not carry out action..</span>
+<b>नेपाली</b><span>하지 마세요. भनेको काम नगर्नुहोस्। हो।</span></div></div><div class="word"><span class="num">34</span> <b>금연(담배를 피우지 마시오)</b> <button onclick="speak('금연(담배를 피우지 마시오)')">🔊</button>
+<div class="en">No smoking</div><div class="ne">धूम्रपान निषेध</div>
+<div class="def"><b>한국어</b><span>금연(담배를 피우지 마시오) — 금연(담배를 피우지 마시오) 입니다.</span>
+<b>English</b><span>금연(담배를 피우지 마시오) means No smoking.</span>
+<b>नेपाली</b><span>금연(담배를 피우지 마시오) भनेको धूम्रपान निषेध हो।</span></div></div><div class="word"><span class="num">35</span> <b>담배를 피우지 마세요.</b> <button onclick="speak('담배를 피우지 마세요.')">🔊</button>
+<div class="en">Do not smoke.</div><div class="ne">धूम्रपान नगर्नुहोस्।</div>
+<div class="def"><b>한국어</b><span>담배를 피우지 마세요. — 담배를 피우지 마세요. 입니다.</span>
+<b>English</b><span>담배를 피우지 마세요. means Do not smoke..</span>
+<b>नेपाली</b><span>담배를 피우지 마세요. भनेको धूम्रपान नगर्नुहोस्। हो।</span></div></div><div class="word"><span class="num">36</span> <b>화기 금지: 화제, 발화원과 방연 금지</b> <button onclick="speak('화기 금지: 화제, 발화원과 방연 금지')">🔊</button>
+<div class="en">No ignition; fire, ignition sources, and smoke prohibited</div><div class="ne">आगो नबाल्नुहोस्; आगो, आगोका स्रोत र धुवाँ निषेध</div>
+<div class="def"><b>한국어</b><span>화기 금지: 화제, 발화원과 방연 금지 — 화기 금지: 화제, 발화원과 방연 금지 입니다.</span>
+<b>English</b><span>화기 금지: 화제, 발화원과 방연 금지 means No ignition; fire, ignition sources, and smoke prohibited.</span>
+<b>नेपाली</b><span>화기 금지: 화제, 발화원과 방연 금지 भनेको आगो नबाल्नुहोस्; आगो, आगोका स्रोत र धुवाँ निषेध हो।</span></div></div><div class="word"><span class="num">37</span> <b>불을 붙이지 마세요.</b> <button onclick="speak('불을 붙이지 마세요.')">🔊</button>
+<div class="en">Do not light a fire.</div><div class="ne">आगो नबाल्नुहोस्।</div>
+<div class="def"><b>한국어</b><span>불을 붙이지 마세요. — 불을 붙이지 마세요. 입니다.</span>
+<b>English</b><span>불을 붙이지 마세요. means Do not light a fire..</span>
+<b>नेपाली</b><span>불을 붙이지 마세요. भनेको आगो नबाल्नुहोस्। हो।</span></div></div><div class="word"><span class="num">38</span> <b>통행 금지(통행하지 마시오)</b> <button onclick="speak('통행 금지(통행하지 마시오)')">🔊</button>
+<div class="en">No thoroughfare</div><div class="ne">आवतजावत निषेध</div>
+<div class="def"><b>한국어</b><span>통행 금지(통행하지 마시오) — 통행 금지(통행하지 마시오) 입니다.</span>
+<b>English</b><span>통행 금지(통행하지 마시오) means No thoroughfare.</span>
+<b>नेपाली</b><span>통행 금지(통행하지 마시오) भनेको आवतजावत निषेध हो।</span></div></div><div class="word"><span class="num">39</span> <b>지나가지 마세요.</b> <button onclick="speak('지나가지 마세요.')">🔊</button>
+<div class="en">Do not pass through.</div><div class="ne">बाटो भएर नजानुहोस्।</div>
+<div class="def"><b>한국어</b><span>지나가지 마세요. — 지나가지 마세요. 입니다.</span>
+<b>English</b><span>지나가지 마세요. means Do not pass through..</span>
+<b>नेपाली</b><span>지나가지 마세요. भनेको बाटो भएर नजानुहोस्। हो।</span></div></div><div class="word"><span class="num">40</span> <b>장갑을 착용하지 마시오</b> <button onclick="speak('장갑을 착용하지 마시오')">🔊</button>
+<div class="en">Do not wear gloves</div><div class="ne">पन्जा नलगाउनुहोस्</div>
+<div class="def"><b>한국어</b><span>장갑을 착용하지 마시오 — 장갑을 착용하지 마시오 입니다.</span>
+<b>English</b><span>장갑을 착용하지 마시오 means Do not wear gloves.</span>
+<b>नेपाली</b><span>장갑을 착용하지 마시오 भनेको पन्जा नलगाउनुहोस् हो।</span></div></div><div class="word"><span class="num">41</span> <b>장갑을 끼지 마세요.</b> <button onclick="speak('장갑을 끼지 마세요.')">🔊</button>
+<div class="en">Do not wear gloves.</div><div class="ne">पन्जा नलगाउनुहोस्।</div>
+<div class="def"><b>한국어</b><span>장갑을 끼지 마세요. — 장갑을 끼지 마세요. 입니다.</span>
+<b>English</b><span>장갑을 끼지 마세요. means Do not wear gloves..</span>
+<b>नेपाली</b><span>장갑을 끼지 마세요. भनेको पन्जा नलगाउनुहोस्। हो।</span></div></div><div class="word"><span class="num">42</span> <b>물로 불을 끄지 마시오</b> <button onclick="speak('물로 불을 끄지 마시오')">🔊</button>
+<div class="en">Do not extinguish with water</div><div class="ne">पानीले ननिभाउनुहोस्</div>
+<div class="def"><b>한국어</b><span>물로 불을 끄지 마시오 — 물로 불을 끄지 마시오 입니다.</span>
+<b>English</b><span>물로 불을 끄지 마시오 means Do not extinguish with water.</span>
+<b>नेपाली</b><span>물로 불을 끄지 마시오 भनेको पानीले ननिभाउनुहोस् हो।</span></div></div><div class="word"><span class="num">43</span> <b>물을 사용해서 불을 끄지 마세요.</b> <button onclick="speak('물을 사용해서 불을 끄지 마세요.')">🔊</button>
+<div class="en">Do not use water to put out fire.</div><div class="ne">आगो निभाउन पानी प्रयोग नगर्नुहोस्।</div>
+<div class="def"><b>한국어</b><span>물을 사용해서 불을 끄지 마세요. — 물을 사용해서 불을 끄지 마세요. 입니다.</span>
+<b>English</b><span>물을 사용해서 불을 끄지 마세요. means Do not use water to put out fire..</span>
+<b>नेपाली</b><span>물을 사용해서 불을 끄지 마세요. भनेको आगो निभाउन पानी प्रयोग नगर्नुहोस्। हो।</span></div></div><div class="word"><span class="num">44</span> <b>손을 넣지 마시오(손 삽입 금지)</b> <button onclick="speak('손을 넣지 마시오(손 삽입 금지)')">🔊</button>
+<div class="en">Do not insert hand</div><div class="ne">हात नहाल्नुहोस्</div>
+<div class="def"><b>한국어</b><span>손을 넣지 마시오(손 삽입 금지) — 손을 넣지 마시오(손 삽입 금지) 입니다.</span>
+<b>English</b><span>손을 넣지 마시오(손 삽입 금지) means Do not insert hand.</span>
+<b>नेपाली</b><span>손을 넣지 마시오(손 삽입 금지) भनेको हात नहाल्नुहोस् हो।</span></div></div><div class="word"><span class="num">45</span> <b>기계나 물건 안에 손을 넣지 마세요.</b> <button onclick="speak('기계나 물건 안에 손을 넣지 마세요.')">🔊</button>
+<div class="en">Do not reach your hand inside the machine or object.</div><div class="ne">मेसिन वा वस्तुभित्र हात नहाल्नुहोस्।</div>
+<div class="def"><b>한국어</b><span>기계나 물건 안에 손을 넣지 마세요. — 기계나 물건 안에 손을 넣지 마세요. 입니다.</span>
+<b>English</b><span>기계나 물건 안에 손을 넣지 마세요. means Do not reach your hand inside the machine or object..</span>
+<b>नेपाली</b><span>기계나 물건 안에 손을 넣지 마세요. भनेको मेसिन वा वस्तुभित्र हात नहाल्नुहोस्। हो।</span></div></div><div class="word"><span class="num">46</span> <b>지게차, 산업용 차량 접근 금지</b> <button onclick="speak('지게차, 산업용 차량 접근 금지')">🔊</button>
+<div class="en">Forklift truck and other industrial vehicle access prohibited</div><div class="ne">फोर्कलिफ्ट र अन्य औद्योगिक सवारी प्रवेश निषेध</div>
+<div class="def"><b>한국어</b><span>지게차, 산업용 차량 접근 금지 — 지게차, 산업용 차량 접근 금지 입니다.</span>
+<b>English</b><span>지게차, 산업용 차량 접근 금지 means Forklift truck and other industrial vehicle access prohibited.</span>
+<b>नेपाली</b><span>지게차, 산업용 차량 접근 금지 भनेको फोर्कलिफ्ट र अन्य औद्योगिक सवारी प्रवेश निषेध हो।</span></div></div><div class="word"><span class="num">47</span> <b>지게차나 산업용 차량을 타지 마세요.</b> <button onclick="speak('지게차나 산업용 차량을 타지 마세요.')">🔊</button>
+<div class="en">Do not ride around on forklifts or industrial vehicles.</div><div class="ne">फोर्कलिफ्ट वा औद्योगिक सवारीमा चढेर नघुम्नुहोस्।</div>
+<div class="def"><b>한국어</b><span>지게차나 산업용 차량을 타지 마세요. — 지게차나 산업용 차량을 타지 마세요. 입니다.</span>
+<b>English</b><span>지게차나 산업용 차량을 타지 마세요. means Do not ride around on forklifts or industrial vehicles..</span>
+<b>नेपाली</b><span>지게차나 산업용 차량을 타지 마세요. भनेको फोर्कलिफ्ट वा औद्योगिक सवारीमा चढेर नघुम्नुहोस्। हो।</span></div></div><div class="word"><span class="num">48</span> <b>스위치의 상태를 바꾸지 마시오</b> <button onclick="speak('스위치의 상태를 바꾸지 마시오')">🔊</button>
+<div class="en">Do not move the switch</div><div class="ne">स्विच नचलाउनुहोस्</div>
+<div class="def"><b>한국어</b><span>스위치의 상태를 바꾸지 마시오 — 스위치의 상태를 바꾸지 마시오 입니다.</span>
+<b>English</b><span>스위치의 상태를 바꾸지 마시오 means Do not move the switch.</span>
+<b>नेपाली</b><span>스위치의 상태를 바꾸지 마시오 भनेको स्विच नचलाउनुहोस् हो।</span></div></div><div class="word"><span class="num">49</span> <b>스위치의 현재 상태를 바꾸지 마세요.</b> <button onclick="speak('스위치의 현재 상태를 바꾸지 마세요.')">🔊</button>
+<div class="en">Do not change the current state of the switch.</div><div class="ne">स्विचको हालको अवस्था नबदल्नुहोस्।</div>
+<div class="def"><b>한국어</b><span>스위치의 현재 상태를 바꾸지 마세요. — 스위치의 현재 상태를 바꾸지 마세요. 입니다.</span>
+<b>English</b><span>스위치의 현재 상태를 바꾸지 마세요. means Do not change the current state of the switch..</span>
+<b>नेपाली</b><span>스위치의 현재 상태를 바꾸지 마세요. भनेको स्विचको हालको अवस्था नबदल्नुहोस्। हो।</span></div></div><div class="word"><span class="num">50</span> <b>휴대용 그라인더에 사용하지 마시오</b> <button onclick="speak('휴대용 그라인더에 사용하지 마시오')">🔊</button>
+<div class="en">Do not use with hand-held grinding machine</div><div class="ne">हातले समात्ने ग्राइन्डिङ मेसिनसँग प्रयोग नगर्नुहोस्</div>
+<div class="def"><b>한국어</b><span>휴대용 그라인더에 사용하지 마시오 — 휴대용 그라인더에 사용하지 마시오 입니다.</span>
+<b>English</b><span>휴대용 그라인더에 사용하지 마시오 means Do not use with hand-held grinding machine.</span>
+<b>नेपाली</b><span>휴대용 그라인더에 사용하지 마시오 भनेको हातले समात्ने ग्राइन्डिङ मेसिनसँग प्रयोग नगर्नुहोस् हो।</span></div></div><div class="word"><span class="num">51</span> <b>휴대용 그라인더를 사용해서 작업하지 마세요.</b> <button onclick="speak('휴대용 그라인더를 사용해서 작업하지 마세요.')">🔊</button>
+<div class="en">Do not use a portable grinder to work with this product.</div><div class="ne">यो उत्पादनमा काम गर्न पोर्टेबल ग्राइन्डर प्रयोग नगर्नुहोस्।</div>
+<div class="def"><b>한국어</b><span>휴대용 그라인더를 사용해서 작업하지 마세요. — 휴대용 그라인더를 사용해서 작업하지 마세요. 입니다.</span>
+<b>English</b><span>휴대용 그라인더를 사용해서 작업하지 마세요. means Do not use a portable grinder to work with this product..</span>
+<b>नेपाली</b><span>휴대용 그라인더를 사용해서 작업하지 마세요. भनेको यो उत्पादनमा काम गर्न पोर्टेबल ग्राइन्डर प्रयोग नगर्नुहोस्। हो।</span></div></div><div class="word"><span class="num">52</span> <b>이 승강기를 승객용으로 사용하지 마시오</b> <button onclick="speak('이 승강기를 승객용으로 사용하지 마시오')">🔊</button>
+<div class="en">Do not use this lift for people</div><div class="ne">यो लिफ्ट मानिसका लागि प्रयोग नगर्नुहोस्</div>
+<div class="def"><b>한국어</b><span>이 승강기를 승객용으로 사용하지 마시오 — 이 승강기를 승객용으로 사용하지 마시오 입니다.</span>
+<b>English</b><span>이 승강기를 승객용으로 사용하지 마시오 means Do not use this lift for people.</span>
+<b>नेपाली</b><span>이 승강기를 승객용으로 사용하지 마시오 भनेको यो लिफ्ट मानिसका लागि प्रयोग नगर्नुहोस् हो।</span></div></div><div class="word"><span class="num">53</span> <b>이 승강기에 타지 마세요.</b> <button onclick="speak('이 승강기에 타지 마세요.')">🔊</button>
+<div class="en">Do not get on and ride this lift.</div><div class="ne">यो लिफ्टमा चढेर नसवार हुनुहोस्।</div>
+<div class="def"><b>한국어</b><span>이 승강기에 타지 마세요. — 이 승강기에 타지 마세요. 입니다.</span>
+<b>English</b><span>이 승강기에 타지 마세요. means Do not get on and ride this lift..</span>
+<b>नेपाली</b><span>이 승강기에 타지 마세요. भनेको यो लिफ्टमा चढेर नसवार हुनुहोस्। हो।</span></div></div><div class="word"><span class="num">54</span> <b>야외용 신발 금지</b> <button onclick="speak('야외용 신발 금지')">🔊</button>
+<div class="en">Outdoor footwear prohibited</div><div class="ne">बाहिरका जुत्ता निषेध</div>
+<div class="def"><b>한국어</b><span>야외용 신발 금지 — 야외용 신발 금지 입니다.</span>
+<b>English</b><span>야외용 신발 금지 means Outdoor footwear prohibited.</span>
+<b>नेपाली</b><span>야외용 신발 금지 भनेको बाहिरका जुत्ता निषेध हो।</span></div></div><div class="word"><span class="num">55</span> <b>밖에서 신는 신발을 신지 마세요.</b> <button onclick="speak('밖에서 신는 신발을 신지 마세요.')">🔊</button>
+<div class="en">Do not wear shoes that you wear outside.</div><div class="ne">बाहिर लगाउने जुत्ता नलगाउनुहोस्।</div>
+<div class="def"><b>한국어</b><span>밖에서 신는 신발을 신지 마세요. — 밖에서 신는 신발을 신지 마세요. 입니다.</span>
+<b>English</b><span>밖에서 신는 신발을 신지 마세요. means Do not wear shoes that you wear outside..</span>
+<b>नेपाली</b><span>밖에서 신는 신발을 신지 마세요. भनेको बाहिर लगाउने जुत्ता नलगाउनुहोस्। हो।</span></div></div><div class="word"><span class="num">56</span> <b>만지지 마시오</b> <button onclick="speak('만지지 마시오')">🔊</button>
+<div class="en">Do not touch</div><div class="ne">नछुनुहोस्</div>
+<div class="def"><b>한국어</b><span>만지지 마시오 — 만지지 마시오 입니다.</span>
+<b>English</b><span>만지지 마시오 means Do not touch.</span>
+<b>नेपाली</b><span>만지지 마시오 भनेको नछुनुहोस् हो।</span></div></div><div class="word"><span class="num">57</span> <b>만지지 마세요.</b> <button onclick="speak('만지지 마세요.')">🔊</button>
+<div class="en">Do not touch.</div><div class="ne">नछुनुहोस्।</div>
+<div class="def"><b>한국어</b><span>만지지 마세요. — 만지지 마세요. 입니다.</span>
+<b>English</b><span>만지지 마세요. means Do not touch..</span>
+<b>नेपाली</b><span>만지지 마세요. भनेको नछुनुहोस्। हो।</span></div></div><div class="word"><span class="num">58</span> <b>기대지 마시오</b> <button onclick="speak('기대지 마시오')">🔊</button>
+<div class="en">No leaning</div><div class="ne">अडेस निषेध</div>
+<div class="def"><b>한국어</b><span>기대지 마시오 — 기대지 마시오 입니다.</span>
+<b>English</b><span>기대지 마시오 means No leaning.</span>
+<b>नेपाली</b><span>기대지 마시오 भनेको अडेस निषेध हो।</span></div></div><div class="word"><span class="num">59</span> <b>기대지 마세요.</b> <button onclick="speak('기대지 마세요.')">🔊</button>
+<div class="en">Do not lean</div><div class="ne">अडेस नलाग्नुहोस्</div>
+<div class="def"><b>한국어</b><span>기대지 마세요. — 기대지 마세요. 입니다.</span>
+<b>English</b><span>기대지 마세요. means Do not lean.</span>
+<b>नेपाली</b><span>기대지 마세요. भनेको अडेस नलाग्नुहोस् हो।</span></div></div><div class="word"><span class="num">60</span> <b>통로</b> <button onclick="speak('통로')">🔊</button>
+<div class="en">passage</div><div class="ne">बाटो</div>
+<div class="def"><b>한국어</b><span>통로 — 아, 안전 표지를 못 봤어요. 그런데 왜 지게차를 타고 갈 수 없어요? 충분히 지나갈 수 있을 정도로 통로가 넓은데요.</span>
+<b>English</b><span>통로 means passage.</span>
+<b>नेपाली</b><span>통로 भनेको बाटो हो।</span></div></div><div class="word"><span class="num">61</span> <b>지나가다</b> <button onclick="speak('지나가다')">🔊</button>
+<div class="en">to pass through</div><div class="ne">बाटो भएर जानु</div>
+<div class="def"><b>한국어</b><span>지나가다 — 지나가다 입니다.</span>
+<b>English</b><span>지나가다 means to pass through.</span>
+<b>नेपाली</b><span>지나가다 भनेको बाटो भएर जानु हो।</span></div></div></div></div><script>function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}</script><footer>HangulMate · Korean · English · नेपाली · EPS-TOPIK students ko lagi</footer></body></html>

@@ -1,0 +1,352 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>chapter 8 어휘 · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word>b{font-size:28px}.word .en{color:#475569}.word .ne{color:#9f1239;font-weight:700}
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.crumb{color:#64748b;margin:18px 0}.crumb a{color:#312e81;font-weight:700;text-decoration:none}
+.head{display:flex;gap:18px;align-items:center}.tileword{background:#e0f2fe;color:#0369a1;font-size:30px;font-weight:900;border-radius:20px;padding:22px}
+.head h1{font-size:42px;margin:0}.head p{color:#64748b;margin:4px 0}
+.searchwrap{display:flex;gap:14px;align-items:center}.searchwrap input{max-width:560px}
+.word{position:relative}.word .spk{position:absolute;top:18px;right:18px;background:#ede9fe;border:0;border-radius:12px;padding:10px 12px;cursor:pointer}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;line-height:1.65;align-items:start}
+.def b{font-size:13px}.def .ko{color:#0f172a}.def .en2{color:#475569}.def .ne2{color:#9f1239}
+.gear{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:#4c1d95;color:#fff;border:0;font-size:26px;cursor:pointer;z-index:20}
+dialog{border:0;border-radius:22px;padding:28px;max-width:420px;width:90%}dialog label{display:block;margin:12px 0;font-weight:700}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="wrap"><div class="crumb"><a href="aahuie.html">Aahuie</a> / <a href="aahuie-book.html">book 어휘</a> / chapter 8</div>
+<div class="head"><div class="tileword">단어</div><div><h1>chapter 8</h1><p>57 words · ⚙ for meaning and text size</p></div></div>
+
+<div class="searchwrap"><input class="search" id="q" placeholder="Search Korean, English or Nepali"><span id="found"></span></div>
+<div class="wordgrid"><div class="word"><button class="spk" onclick="speak('가족')">🔊</button>
+<span class="num">1</span> <b>가족</b>
+<div class="en">Family</div><div class="ne">परिवार</div>
+<div class="def"><b>한국어</b><span class="ko">주로 한 집에 모여 살고 결혼이나 부모, 자식, 형제 등의 관계로 이루어진 사람들의 집단. 또는 그 구성원. 예: 가족이 한국에 있습니다.</span>
+<b>English</b><span class="en2">A group of people who mainly live together in the same house and are related by marriage or as parents, children, siblings, etc., or the members of such a group. Example: My family is in Korea.</span>
+<b>नेपाली</b><span class="ne2">가족 | परिवार | प्रायः एउटै घरमा सँगै बस्ने र विवाह वा आमाबाबु, छोराछोरी, दाजुभाइ दिदीबहिनी आदिका रूपमा सम्बन्धित मानिसहरूको समूह, वा त्यस्तो समूहका सदस्यहरू। उदाहरण: परिवार कोरियामा छ।</span></div></div><div class="word"><button class="spk" onclick="speak('이름')">🔊</button>
+<span class="num">2</span> <b>이름</b>
+<div class="en">name</div><div class="ne">नाम</div>
+<div class="def"><b>한국어</b><span class="ko">다른 것과 구별하기 위해 동물, 사물, 현상 등에 붙여서 부르는 말. 예: 이름이 무엇입니까?</span>
+<b>English</b><span class="en2">A word used to refer to or address an animal, object, phenomenon, etc., to distinguish it from others. Example: What is your name?</span>
+<b>नेपाली</b><span class="ne2">이름: अन्यबाट छुट्याउनका लागि कुनै जनावर, वस्तु, घटना आदिलाई जनाउन वा सम्बोधन गर्न प्रयोग गरिने शब्द। उदाहरण: तपाईंको नाम के हो?</span></div></div><div class="word"><button class="spk" onclick="speak('성함')">🔊</button>
+<span class="num">3</span> <b>성함</b>
+<div class="en">name (honorific)</div><div class="ne">नाम (आदरार्थी)</div>
+<div class="def"><b>한국어</b><span class="ko">(높임말로) 사람의 이름. 예: 선생님은 학생들에게 종이에 부모님의 성함을 적으라고 말했다.</span>
+<b>English</b><span class="en2">(honorific) One&#x27;s name.</span>
+<b>नेपाली</b><span class="ne2">성함 | नाम (आदरार्थी) | (आदरार्थी शब्द) कसैको नाम।</span></div></div><div class="word"><button class="spk" onclick="speak('집')">🔊</button>
+<span class="num">4</span> <b>집</b>
+<div class="en">house</div><div class="ne">घर</div>
+<div class="def"><b>한국어</b><span class="ko">저는 집에 갑니다.</span>
+<b>English</b><span class="en2">A structure built by a human or animal to serve as protection from cold, heat, etc., and as a place to live in. A unit of counting houses built by humans or animals to live in. Example: I am going home.</span>
+<b>नेपाली</b><span class="ne2">집 | घर | चिसो, गर्मी आदिबाट बच्न र बस्नका लागि मानिस वा जनावरले बनाएको संरचना। उदाहरण: म घर जान्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('댁')">🔊</button>
+<span class="num">5</span> <b>댁</b>
+<div class="en">house (honorific)</div><div class="ne">घर (आदरार्थी)</div>
+<div class="def"><b>한국어</b><span class="ko">(높이는 말로) 남의 집이나 가정. 예: 우리는 명절을 맞이하여 선생님 댁을 방문했다.</span>
+<b>English</b><span class="en2">(polite form) Another person&#x27;s home or family. </span>
+<b>नेपाली</b><span class="ne2">댁 | घर (आदरार्थी) | (शिष्ट रूप) अर्को व्यक्तिको घर वा परिवार।</span></div></div><div class="word"><button class="spk" onclick="speak('나이')">🔊</button>
+<span class="num">6</span> <b>나이</b>
+<div class="en">age</div><div class="ne">उमेर</div>
+<div class="def"><b>한국어</b><span class="ko">사람이나 동물 또는 식물 등이 세상에 나서 살아온 햇수. 예: 나이가 몇 살입니까?</span>
+<b>English</b><span class="en2">The number of years a person, animal, or plant has lived since birth. Example: How old are you?</span>
+<b>नेपाली</b><span class="ne2">나이 | उमेर | मानिस, जनावर वा बोटबिरुवा जन्मिएktan यता बाँचिरहेको वर्षहरूको संख्या। उदाहरण: तपाईंको उमेर कति हो?</span></div></div><div class="word"><button class="spk" onclick="speak('연세')">🔊</button>
+<span class="num">7</span> <b>연세</b>
+<div class="en">age (honorific)</div><div class="ne">उमेर (आदरार्थी)</div>
+<div class="def"><b>한국어</b><span class="ko">(높임말로) 사람의 나이. 예: 연세가 많으신 분들은 건강에 유의해야 합니다.</span>
+<b>English</b><span class="en2">(honorific) One&#x27;s age. </span>
+<b>नेपाली</b><span class="ne2">연세: कसैको उमेरलाई आदरपूर्वक जनाउने शब्द।</span></div></div><div class="word"><button class="spk" onclick="speak('있다')">🔊</button>
+<span class="num">8</span> <b>있다</b>
+<div class="en">to exist</div><div class="ne">हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">사람이나 동물이 어느 곳에서 떠나거나 벗어나지 않고 머물다. 예: 나는 서울에 일 년 동안 있었다.</span>
+<b>English</b><span class="en2">For a person or animal to remain in a certain place without leaving or getting out of it.</span>
+<b>नेपाली</b><span class="ne2">있다: कुनै मानिस वा जनावर नछोडिकन वा बाहिर नभई निश्चित ठाउँमा रहनु।</span></div></div><div class="word"><button class="spk" onclick="speak('계시다')">🔊</button>
+<span class="num">9</span> <b>계시다</b>
+<div class="en">to exist (honorific)</div><div class="ne">हुनुहुनु</div>
+<div class="def"><b>한국어</b><span class="ko">(높임말로) 높은 분이나 어른이 어느 곳에 살다. 예: 나는 고향에 계신 할머니께 전화를 드렸다.</span>
+<b>English</b><span class="en2">(honorific) For one&#x27;s senior or superior to live somewhere.</span>
+<b>नेपाली</b><span class="ne2">계시다: जेष्ठ नागरिक वा उच्च पदस्थ व्यक्ति कतै बसोबास गर्नु वा रहनु (आदरार्थी)।</span></div></div><div class="word"><button class="spk" onclick="speak('먹다')">🔊</button>
+<span class="num">10</span> <b>먹다</b>
+<div class="en">to eat</div><div class="ne">खानु</div>
+<div class="def"><b>한국어</b><span class="ko">음식 등을 입을 통하여 배 속에 들여보내다. 예: 밥을 먹습니다.</span>
+<b>English</b><span class="en2">To put food into one&#x27;s mouth and take it in one&#x27;s stomach. Example: I eat rice.</span>
+<b>नेपाली</b><span class="ne2">먹다: मुखमा खाना राखेर पेटमा पुर्‍याउने क्रिया। उदाहरण: भात खान्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('잡수시다/드시다')">🔊</button>
+<span class="num">11</span> <b>잡수시다/드시다</b>
+<div class="en">to eat (honorific)</div><div class="ne">खानुहुनु</div>
+<div class="def"><b>한국어</b><span class="ko">잡수시다/드시다</span>
+<b>English</b><span class="en2">잡수시다/드시다 means to eat (honorific).</span>
+<b>नेपाली</b><span class="ne2">잡수시다/드시다: खाना खानु भन्ने अर्थ बुझाउने आदरार्थी शब्द।</span></div></div><div class="word"><button class="spk" onclick="speak('자다')">🔊</button>
+<span class="num">12</span> <b>자다</b>
+<div class="en">to sleep</div><div class="ne">सुत्नु</div>
+<div class="def"><b>한국어</b><span class="ko">눈을 감고 몸과 정신의 활동을 멈추고 한동안 쉬는 상태가 되다. 예: 남편은 휴일에 침대에서 잠만 잤다.</span>
+<b>English</b><span class="en2">To be in the state of taking a rest for a period of time with one&#x27;s eyes closed and mental activities suspended.</span>
+<b>नेपाली</b><span class="ne2">자다 | सुत्नु | आँखा चिम्लेर र मानसिक गतिविधिहरूलाई स्थगित गरी केही समयका लागि आराम गर्ने अवस्थामा रहनु।</span></div></div><div class="word"><button class="spk" onclick="speak('주무시다')">🔊</button>
+<span class="num">13</span> <b>주무시다</b>
+<div class="en">to sleep (honorific)</div><div class="ne">सुत्नुहुनु</div>
+<div class="def"><b>한국어</b><span class="ko">(높임말로) 자다. 예: 할아버지, 안녕히 주무셨어요?</span>
+<b>English</b><span class="en2">(honorific) To sleep.</span>
+<b>नेपाली</b><span class="ne2">주무시다: आरामसँग सुत्ने काम गर्नु (आदरार्थी)।</span></div></div><div class="word"><button class="spk" onclick="speak('말하다')">🔊</button>
+<span class="num">14</span> <b>말하다</b>
+<div class="en">to speak</div><div class="ne">बोल्नु</div>
+<div class="def"><b>한국어</b><span class="ko">어떤 사실이나 자신의 생각 또는 느낌을 말로 나타내다. 예: 한국말을 합니다.</span>
+<b>English</b><span class="en2">To verbally present a fact or one&#x27;s thoughts or feelings. Example: I speak Korean.</span>
+<b>नेपाली</b><span class="ne2">말하다: कुनै सत्य तथ्य, आफ्ना विचार वा भावनाहरूलाई मौखिक रूपमा प्रस्तुत गर्नु। उदाहरण: कोरियाली बोल्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('말씀하시다')">🔊</button>
+<span class="num">15</span> <b>말씀하시다</b>
+<div class="en">to speak (honorific)</div><div class="ne">बोल्नुहुनु</div>
+<div class="def"><b>한국어</b><span class="ko">말씀하시다</span>
+<b>English</b><span class="en2">to speak (honorific)</span>
+<b>नेपाली</b><span class="ne2">말씀하시다: कुरा गर्नु वा बोल्नु भन्ने अर्थ बुझाउने आदरार्थी शब्द।</span></div></div><div class="word"><button class="spk" onclick="speak('아프다')">🔊</button>
+<span class="num">16</span> <b>아프다</b>
+<div class="en">to be sick</div><div class="ne">बिरामी हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">머리가 아픕니다.</span>
+<b>English</b><span class="en2">Feeling pain or suffering due to an injury or illness. Feeling fatigue or suffering from overuse of a body part. Example: My head hurts.</span>
+<b>नेपाली</b><span class="ne2">아프다: चोट वा बिरामीको कारणले पीडा वा कष्ट महसुस गर्नु। शरीरको कुनै अंगको बढी प्रयोगले थाकेको वा दुखेको महसुस गर्नु। उदाहरण: टाउको दुखेको छ।</span></div></div><div class="word"><button class="spk" onclick="speak('편찮으시다')">🔊</button>
+<span class="num">17</span> <b>편찮으시다</b>
+<div class="en">to be sick (honorific)</div><div class="ne">बिरामी हुनुहुनु</div>
+<div class="def"><b>한국어</b><span class="ko">편찮으시다</span>
+<b>English</b><span class="en2">to be sick (honorific)</span>
+<b>नेपाली</b><span class="ne2">편찮으시다: बिरामी हुनु वा अस्वस्थ हुनु भन्ने अर्थ बुझाउने आदरार्थी शब्द।</span></div></div><div class="word"><button class="spk" onclick="speak('할아버지')">🔊</button>
+<span class="num">18</span> <b>할아버지</b>
+<div class="en">grandfather</div><div class="ne">हजुरबुबा</div>
+<div class="def"><b>한국어</b><span class="ko">아버지의 아버지, 또는 어머니의 아버지. 또는 그 사람을 부르는 말. 예: 우리 할아버지는 손자인 나를 무척이나 아끼신다.</span>
+<b>English</b><span class="en2">A father&#x27;s father, or a mother&#x27;s father. Or a way to call that person.</span>
+<b>नेपाली</b><span class="ne2">할아버지: बुबाको बुबा, वा आमाको बुबा। अथवा त्यस व्यक्तिलाई सम्बोधन गर्ने तरिका।</span></div></div><div class="word"><button class="spk" onclick="speak('할머니')">🔊</button>
+<span class="num">19</span> <b>할머니</b>
+<div class="en">grandmother</div><div class="ne">हजुरआमा</div>
+<div class="def"><b>한국어</b><span class="ko">할머니 생신을 맞아 자식들과 손자, 손녀들이 모두 모였다.</span>
+<b>English</b><span class="en2">A word used to refer to or address the mother of one&#x27;s father or mother. (affectionate) A word used to refer to or address an old woman.</span>
+<b>नेपाली</b><span class="ne2">할머니: बुबा वा आमाकी आमालाई बुझाउन वा सम्बोधन गर्न प्रयोग गरिने शब्द। (मायालु रूपमा) बुढी आमालाई सम्बोधन गर्न प्रयोग गरिने शब्द।</span></div></div><div class="word"><button class="spk" onclick="speak('부모님')">🔊</button>
+<span class="num">20</span> <b>부모님</b>
+<div class="en">parents</div><div class="ne">आमाबुबा</div>
+<div class="def"><b>한국어</b><span class="ko">(높이는 말로) 부모. 예: 우리 형제들은 여름휴가를 부모님이 계시는 시골에서 보낸다.</span>
+<b>English</b><span class="en2">(polite form) Someone&#x27;s parents, including one&#x27;s own.</span>
+<b>नेपाली</b><span class="ne2">부모님: आफ्नै लगायत कसैको पनि आमाबुबालाई जनाउने आदरार्थी रूप।</span></div></div><div class="word"><button class="spk" onclick="speak('아버지(아빠)')">🔊</button>
+<span class="num">21</span> <b>아버지(아빠)</b>
+<div class="en">father (dad)</div><div class="ne">बुबा</div>
+<div class="def"><b>한국어</b><span class="ko">아버지(아빠)</span>
+<b>English</b><span class="en2">아버지(아빠) means father (dad).</span>
+<b>नेपाली</b><span class="ne2">아버지(아빠): बुबा वा बाबा भन्ने अर्थ बुझाउने शब्द।</span></div></div><div class="word"><button class="spk" onclick="speak('어머니(엄마)')">🔊</button>
+<span class="num">22</span> <b>어머니(엄마)</b>
+<div class="en">mother (mom)</div><div class="ne">आमा</div>
+<div class="def"><b>한국어</b><span class="ko">어머니(엄마)</span>
+<b>English</b><span class="en2">어머니(엄마) means mother (mom).</span>
+<b>नेपाली</b><span class="ne2">어머니(엄마): आमा वा ममी भन्ने अर्थ बुझाउने शब्द।</span></div></div><div class="word"><button class="spk" onclick="speak('형/오빠')">🔊</button>
+<span class="num">23</span> <b>형/오빠</b>
+<div class="en">older brother (to a younger brother) / older brother (to a younger sister)</div><div class="ne">दाइ (भाइले भन्ने) / दाइ (बहिनीले भन्ने)</div>
+<div class="def"><b>한국어</b><span class="ko">형/오빠</span>
+<b>English</b><span class="en2">형/오빠 means older brother (to a younger brother) / older brother (to a younger sister).</span>
+<b>नेपाली</b><span class="ne2">형/오빠: दाजु (भाइले बोलाउने) / दाजु (बहिनीले बोलाउने) भन्ने अर्थ बुझाउने शब्द।</span></div></div><div class="word"><button class="spk" onclick="speak('누나/언니')">🔊</button>
+<span class="num">24</span> <b>누나/언니</b>
+<div class="en">older sister (to a younger brother) / older sister (to a younger sister)</div><div class="ne">दिदी (भाइले भन्ने) / दिदी (बहिनीले भन्ने)</div>
+<div class="def"><b>한국어</b><span class="ko">누나/언니</span>
+<b>English</b><span class="en2">누나/언니 means older sister (to a younger brother) / older sister (to a younger sister).</span>
+<b>नेपाली</b><span class="ne2">누나/언니: दिदी (भाइले बोलाउने) / दिदी (बहिनीले बोलाउने) भन्ने अर्थ बुझाउने शब्द।</span></div></div><div class="word"><button class="spk" onclick="speak('나(남자)')">🔊</button>
+<span class="num">25</span> <b>나(남자)</b>
+<div class="en">me (man)</div><div class="ne">म (पुरुष)</div>
+<div class="def"><b>한국어</b><span class="ko">나(남자)</span>
+<b>English</b><span class="en2">나(남자) means me (man).</span>
+<b>नेपाली</b><span class="ne2">나(남자): म (पुरुष) भन्ने अर्थ बुझाउने शब्द।</span></div></div><div class="word"><button class="spk" onclick="speak('아내')">🔊</button>
+<span class="num">26</span> <b>아내</b>
+<div class="en">wife</div><div class="ne">श्रीमती</div>
+<div class="def"><b>한국어</b><span class="ko">결혼하여 남자의 짝이 된 여자. 예: 그녀는 한 남자의 아내이자 아이들의 어머니이다.</span>
+<b>English</b><span class="en2">The man&#x27;s female partner in marriage.</span>
+<b>नेपाली</b><span class="ne2">아내: वैवाहिक सम्बन्धमा रहेकी पुरुषको महिला जोडी अर्थात् श्रीमती।</span></div></div><div class="word"><button class="spk" onclick="speak('여동생')">🔊</button>
+<span class="num">27</span> <b>여동생</b>
+<div class="en">younger sister</div><div class="ne">बहिनी</div>
+<div class="def"><b>한국어</b><span class="ko">여자 동생. 예: 나는 여동생이 하나 있다.</span>
+<b>English</b><span class="en2">A sister who is younger than oneself. </span>
+<b>नेपाली</b><span class="ne2">여동생: आफוभन्दा उमेरले सानी बहिनी।</span></div></div><div class="word"><button class="spk" onclick="speak('남동생')">🔊</button>
+<span class="num">28</span> <b>남동생</b>
+<div class="en">younger brother</div><div class="ne">भाइ</div>
+<div class="def"><b>한국어</b><span class="ko">남자 동생. 예: 누나는 어린 남동생만 집에 두고 놀러 가는 것이 마음에 걸렸다.</span>
+<b>English</b><span class="en2">A brother who is younger.</span>
+<b>नेपाली</b><span class="ne2">남동생: आफוभन्दा उमेरले सानो भाइ।</span></div></div><div class="word"><button class="spk" onclick="speak('나(여자)')">🔊</button>
+<span class="num">29</span> <b>나(여자)</b>
+<div class="en">me (woman)</div><div class="ne">म (महिला)</div>
+<div class="def"><b>한국어</b><span class="ko">나(여자)</span>
+<b>English</b><span class="en2">나(여자) means me (woman).</span>
+<b>नेपाली</b><span class="ne2">나(여자): म (महिला) भन्ने अर्थ बुझाउने शब्द।</span></div></div><div class="word"><button class="spk" onclick="speak('남편')">🔊</button>
+<span class="num">30</span> <b>남편</b>
+<div class="en">husband</div><div class="ne">श्रीमान्</div>
+<div class="def"><b>한국어</b><span class="ko">부부 관계에서의 남자. 예: 언니는 올해 결혼하여 멋진 남편을 얻었다.</span>
+<b>English</b><span class="en2">The man of a married couple.</span>
+<b>नेपाली</b><span class="ne2">남편: वैवाहिक जोडीमध्येको पुरुष मानिस अर्थात् श्रीमान्।</span></div></div><div class="word"><button class="spk" onclick="speak('아들')">🔊</button>
+<span class="num">31</span> <b>아들</b>
+<div class="en">son</div><div class="ne">छोरा</div>
+<div class="def"><b>한국어</b><span class="ko">남자인 자식. 예: 아들이 많은 우리 집에서 막내 동생 지수는 부모님의 사랑을 독차지했다.</span>
+<b>English</b><span class="en2">One&#x27;s male child.</span>
+<b>नेपाली</b><span class="ne2">아들: आफ्नै छोरा वा पुरुष बच्चा।</span></div></div><div class="word"><button class="spk" onclick="speak('딸')">🔊</button>
+<span class="num">32</span> <b>딸</b>
+<div class="en">daughter</div><div class="ne">छोरी</div>
+<div class="def"><b>한국어</b><span class="ko">부모가 낳은 아이 중 여자. 여자인 자식. 예: 학교의 많은 아이들 중에 우리 딸이 제일 예뻐 보였다.</span>
+<b>English</b><span class="en2">A female child in relation to her parents.</span>
+<b>नेपाली</b><span class="ne2">딸: आमाबुबाको सन्तानको रूपमा रहेको छोरी वा महिला बच्चा।</span></div></div><div class="word"><button class="spk" onclick="speak('형제')">🔊</button>
+<span class="num">33</span> <b>형제</b>
+<div class="en">brothers</div><div class="ne">दाजुभाइ</div>
+<div class="def"><b>한국어</b><span class="ko">우리 어머니는 슬하에 아들 형제만 두어서 딸을 낳고 싶어 하신다.</span>
+<b>English</b><span class="en2">A compound noun for older and younger brothers. Children born to or raised by the same parents.</span>
+<b>नेपाली</b><span class="ne2">형제: दाजु र भाइलाई जनाउने संयुक्त संज्ञा। एउटै आमाबुबाबाट जन्मिएका वा हुर्किएका सन्तानहरू।</span></div></div><div class="word"><button class="spk" onclick="speak('자매')">🔊</button>
+<span class="num">34</span> <b>자매</b>
+<div class="en">sisters</div><div class="ne">दिदीबहिनी</div>
+<div class="def"><b>한국어</b><span class="ko">나와 지수는 서로 많이 닮아서 같이 다니면 자매로 본다.</span>
+<b>English</b><span class="en2">The relationship between a woman and her sister. The state of being in the same group or having a close relationship by interacting with each other.</span>
+<b>नेपाली</b><span class="ne2">자매: महिला र उनको दिदीबहिनीबीचको सम्बन्ध। एउटै समूहमा हुनु वा एक-अर्कासँग अन्तरक्रिया गरेर नजिकको सम्बन्ध हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('남매')">🔊</button>
+<span class="num">35</span> <b>남매</b>
+<div class="en">brother and sister</div><div class="ne">दाजुबहिनी</div>
+<div class="def"><b>한국어</b><span class="ko">오빠와 여동생. 예: 오빠와 나는 열 살 터울의 남매 지간이다.</span>
+<b>English</b><span class="en2">A brother and his younger sister.</span>
+<b>नेपाली</b><span class="ne2">남매: दाजु र उनको बहिनीको जोडी।</span></div></div><div class="word"><button class="spk" onclick="speak('피자')">🔊</button>
+<span class="num">36</span> <b>피자</b>
+<div class="en">pizza</div><div class="ne">पिज्जा</div>
+<div class="def"><b>한국어</b><span class="ko">이탈리아에서 유래한 것으로 둥글고 납작한 밀가루 반죽 위에 토마토, 고기, 치즈 등을 얹어 구운 음식. 예: 우리는 근처 이탈리아 레스토랑에 가서 피자와 스파게티를 먹었다.</span>
+<b>English</b><span class="en2">Food originating in Italy, made by baking a round, flat piece of dough topped with tomato, meat, cheese, etc. </span>
+<b>नेपाली</b><span class="ne2">피자: इटालीबाट सुरु भएको खाना, जसको गोलो, चेप्टो पीठोको रोटीमा गोलभेडा, मासु, चिज आदि राखेर पकाइन्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('비빔밥')">🔊</button>
+<span class="num">37</span> <b>비빔밥</b>
+<div class="en">bibimbap</div><div class="ne">बिबिम्बाप</div>
+<div class="def"><b>한국어</b><span class="ko">나는 제사가 끝나고 난 뒤에 남은 나물과 찬밥에 고추장과 참기름을 넣어 비빔밥을 만들어 먹었다.</span>
+<b>English</b><span class="en2">Rice topped with sliced meat, mushrooms, eggs, namul, seasoned vegetables, some seasonings, etc., of which all the ingredients are stirred before eating.</span>
+<b>नेपाली</b><span class="ne2">비빔밥: चामलको भातमा काटिएको मासु, च्याउ, अन्डा, सागसब्जी र विभिन्न मसलाहरू राखेर, खानुका लागि सबै सामग्रीहरू एकसाथ मिसाइएको खाना।</span></div></div><div class="word"><button class="spk" onclick="speak('마당')">🔊</button>
+<span class="num">38</span> <b>마당</b>
+<div class="en">yard</div><div class="ne">आँगन</div>
+<div class="def"><b>한국어</b><span class="ko">마당에서 뛰어노는 아이들의 모습이 사랑스럽다.</span>
+<b>English</b><span class="en2">A flat, empty land attached to a house. A place where a certain thing occurs.</span>
+<b>नेपाली</b><span class="ne2">마당: घरसँग जोडिएको समतल र खाली जग्गा वा आँगन। कुनै निश्चित घटना हुने ठाउँ।</span></div></div><div class="word"><button class="spk" onclick="speak('창문')">🔊</button>
+<span class="num">39</span> <b>창문</b>
+<div class="en">window</div><div class="ne">झ्याल</div>
+<div class="def"><b>한국어</b><span class="ko">공기나 햇빛이 들어올 수 있도록 벽이나 지붕에 만들어 놓은 문. 예: 창문을 엽니다.</span>
+<b>English</b><span class="en2">An opening in the wall or roof made to let in air or light. Example: I open the window.</span>
+<b>नेपाली</b><span class="ne2">창문: हावा वा उज्यालो छिर्न दिने उद्देश्यले पर्खाल वा छानोमा बनाइएको प्वाल वा झ्याल। उदाहरण: झ्याल खोल्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('닦다')">🔊</button>
+<span class="num">40</span> <b>닦다</b>
+<div class="en">to wipe</div><div class="ne">पुछ्नु</div>
+<div class="def"><b>한국어</b><span class="ko">더러운 것을 없애려고 문지르다. 예: 나는 얼굴에 묻은 가루를 휴지로 닦아 냈다.</span>
+<b>English</b><span class="en2">To rub to eliminate dirty things.</span>
+<b>नेपाली</b><span class="ne2">닦다: फोहोर चीजहरू हटाउनका लागि घोट्नु वा पुस्नु।</span></div></div><div class="word"><button class="spk" onclick="speak('외모와 성격')">🔊</button>
+<span class="num">41</span> <b>외모와 성격</b>
+<div class="en">Looks and Personality</div><div class="ne">रूप र स्वभाव</div>
+<div class="def"><b>한국어</b><span class="ko">외모와 성격</span>
+<b>English</b><span class="en2">외모와 성격 means Looks and Personality.</span>
+<b>नेपाली</b><span class="ne2">외모와 성격: रूप र स्वभाव भन्ने अर्थ बुझाउने शब्द।</span></div></div><div class="word"><button class="spk" onclick="speak('예쁘다')">🔊</button>
+<span class="num">42</span> <b>예쁘다</b>
+<div class="en">to be pretty</div><div class="ne">राम्री हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">길가에 예쁜 꽃들이 줄지어 피어 있다.</span>
+<b>English</b><span class="en2">The appearance of someone or something looking good and beautiful. One&#x27;s behavior, movements, way of speaking, etc., being lovely and cute.</span>
+<b>नेपाली</b><span class="ne2">예쁘다: कोπο मानिस वा वस्तु राम्रो र सुन्दर देखिनु। कसैको बानीव्यवहार, चालचलन, बोल्ने तरिका आदि प्यारा र आकर्षक हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('멋있다')">🔊</button>
+<span class="num">43</span> <b>멋있다</b>
+<div class="en">to be good looking</div><div class="ne">राम्रो देखिनु</div>
+<div class="def"><b>한국어</b><span class="ko">매우 좋거나 훌륭하다. 예: 민준이는 우리 학교에서 제일 멋있는 학생이라 인기가 많다.</span>
+<b>English</b><span class="en2">Very good or great.
+</span>
+<b>नेपाली</b><span class="ne2">멋있다: अति उत्तम वा उत्कृष्ट देखिनु।</span></div></div><div class="word"><button class="spk" onclick="speak('귀엽다')">🔊</button>
+<span class="num">44</span> <b>귀엽다</b>
+<div class="en">to be cute</div><div class="ne">मायालु देखिनु</div>
+<div class="def"><b>한국어</b><span class="ko">보기에 예쁘거나 사랑스럽다. 예: 퇴근 후 집에 들어가면 귀여운 고양이 한 마리가 애교 섞인 울음소리로 나를 반겼다.</span>
+<b>English</b><span class="en2">Pretty and adorable.</span>
+<b>नेपाली</b><span class="ne2">귀엽다: हेर्दा सुन्दर र माया लाग्दो हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('잘생기다')">🔊</button>
+<span class="num">45</span> <b>잘생기다</b>
+<div class="en">to be handsome</div><div class="ne">सुन्दर हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">사람의 얼굴 생김새가 훌륭하다. 예: 내 남동생은 눈이 크고 코가 오뚝해서 잘생겼다.</span>
+<b>English</b><span class="en2">Having a pleasing and attractive appearance. </span>
+<b>नेपाली</b><span class="ne2">잘생기다: मनमोहक र आकर्षक रूप हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('키가 크다')">🔊</button>
+<span class="num">46</span> <b>키가 크다</b>
+<div class="en">to be tall</div><div class="ne">अग्लो हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">키가 크다</span>
+<b>English</b><span class="en2">to be tall</span>
+<b>नेपाली</b><span class="ne2">키가 크다: शरीरको उचाइ अग्लो हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('키가 작다')">🔊</button>
+<span class="num">47</span> <b>키가 작다</b>
+<div class="en">to be short</div><div class="ne">होचो हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">키가 작다</span>
+<b>English</b><span class="en2">to be short</span>
+<b>नेपाली</b><span class="ne2">키가 작다: शरीरको उचाइ होचो हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('머리가 길다')">🔊</button>
+<span class="num">48</span> <b>머리가 길다</b>
+<div class="en">to have long hair</div><div class="ne">लामो कपाल हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">머리가 길다</span>
+<b>English</b><span class="en2">to have long hair</span>
+<b>नेपाली</b><span class="ne2">머리가 길다: टाउकोको कपाल लामो हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('머리가 짧다')">🔊</button>
+<span class="num">49</span> <b>머리가 짧다</b>
+<div class="en">to have short hair</div><div class="ne">छोटो कपाल हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">머리가 짧다</span>
+<b>English</b><span class="en2">to have short hair</span>
+<b>नेपाली</b><span class="ne2">머리가 짧다: छोटो कपाल हुनु जसको अर्थ छोटो किसिमको कपाल हुनु वा देखिनु हो।</span></div></div><div class="word"><button class="spk" onclick="speak('재미있다')">🔊</button>
+<span class="num">50</span> <b>재미있다</b>
+<div class="en">to be interesting</div><div class="ne">रमाइलो हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">즐겁고 유쾌한 느낌이 있다. 예: 수학자 아버지께 어렵고 복잡한 수학 이론서는 가장 재미있는 책이다.</span>
+<b>English</b><span class="en2">Feelings of joy and pleasantness being present.</span>
+<b>नेपाली</b><span class="ne2">재미있다: रमाइलो हुनु भनेको आनन्द र प्रसन्नताको भावना हुनु वा कुनै कुराबाट खुसी र मनोरञ्जन प्राप्त हुनु हो।</span></div></div><div class="word"><button class="spk" onclick="speak('친절하다')">🔊</button>
+<span class="num">51</span> <b>친절하다</b>
+<div class="en">to be kind</div><div class="ne">दयालु हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">사람을 대하는 태도가 상냥하고 부드럽다.</span>
+<b>English</b><span class="en2">Treating someone gently and softly.</span>
+<b>नेपाली</b><span class="ne2">친절하다: दयालु हुनु भनेको कसैप्रति कोमल र नम्र ढङ्गले व्यवहार गर्नु वा सहयोगी भावना देखाउनु हो।</span></div></div><div class="word"><button class="spk" onclick="speak('착하다')">🔊</button>
+<span class="num">52</span> <b>착하다</b>
+<div class="en">to be nice</div><div class="ne">असल हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">마음씨나 행동 등이 곱고 바르며 상냥하다. 예: 나는 선한 인상 때문에 항상 착한 역할만을 했는데 가끔은 나쁜 역할도 한번 해 보고 싶다.</span>
+<b>English</b><span class="en2">One&#x27;s heart, behavior, etc., being honest, nice, and friendly.</span>
+<b>नेपाली</b><span class="ne2">착하다: असल हुनु भनेको व्यक्तिको हृदय, बानीबेहोरा आदि इमानदार, राम्रो र मिलनसार हुनु हो।</span></div></div><div class="word"><button class="spk" onclick="speak('부지런하다')">🔊</button>
+<span class="num">53</span> <b>부지런하다</b>
+<div class="en">to be diligent</div><div class="ne">मेहनती हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">게으름을 부리지 않고 꾸준하게 열심히 하는 성향이 있다. 예: 나는 게으르지만 동생은 부지런해서 항상 비교가 된다.</span>
+<b>English</b><span class="en2">Tending to work steadily without being idle.</span>
+<b>नेपाली</b><span class="ne2">부지런하다: मेहनती हुनु भनेको अल्छੀ नगरिकन निरन्तर र इमानदारीपूर्वक काम गर्ने बानी हुनु हो।</span></div></div><div class="word"><button class="spk" onclick="speak('활발하다')">🔊</button>
+<span class="num">54</span> <b>활발하다</b>
+<div class="en">to be active</div><div class="ne">सक्रिय हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">생기가 있고 힘차다. 예: 운동장에서 어린이들이 활발하게 뛰어 놀고 있었다.</span>
+<b>English</b><span class="en2">Being full of life and energy.</span>
+<b>नेपाली</b><span class="ne2">활발하다: सक्रिय हुनु भनेको जीवन र ऊर्जाले भरिपूर्ण हुनु, जोशिलो र फुस्रिलो नभई गतिशील हुनु हो।</span></div></div><div class="word"><button class="spk" onclick="speak('얌전하다')">🔊</button>
+<span class="num">55</span> <b>얌전하다</b>
+<div class="en">to be calm</div><div class="ne">शान्त हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">성격이나 태도가 조용하고 차분하다.</span>
+<b>English</b><span class="en2">Quiet and calm in personality or attitude.</span>
+<b>नेपाली</b><span class="ne2">얌전하다: शान्त हुनु भनेको स्वभाव वा आनीबानीमा निकै शान्त, शालीन र संयमित हुनु हो।</span></div></div><div class="word"><button class="spk" onclick="speak('똑똑하다')">🔊</button>
+<span class="num">56</span> <b>똑똑하다</b>
+<div class="en">to be smart</div><div class="ne">बुद्धिमान् हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">너는 남을 말을 똑똑하게 듣는 연습이 필요하다.</span>
+<b>English</b><span class="en2">Clear and distinct. Intelligent and wise.</span>
+<b>नेपाली</b><span class="ne2">똑똑하다: बुद्धिमान् हुनु भनेको सोचाइ स्पष्ट हुनु तथा तीखो बुद्धि भएको र समझदार हुनु हो।</span></div></div><div class="word"><button class="spk" onclick="speak('성격이 급하다')">🔊</button>
+<span class="num">57</span> <b>성격이 급하다</b>
+<div class="en">to be impatient</div><div class="ne">हतार गर्ने हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">성격이 급하다</span>
+<b>English</b><span class="en2">to be impatient</span>
+<b>नेपाली</b><span class="ne2">성격이 급하다: हतार गर्ने हुनु भनेको स्वभाव वा चरित्रमा धैर्य नभई कुनै पनि काम गर्न अति नै हतार गर्ने हुनु हो।</span></div></div></div></div>
+<button class="gear" onclick="document.getElementById('set').showModal()">⚙</button>
+<dialog id="set"><h3>Settings · सेटिङ</h3>
+<label><input type="checkbox" checked onchange="toggle('.ne',this.checked)"> Show meaning</label>
+<label><input type="checkbox" checked onchange="toggle('.en',this.checked)"> Show English</label>
+<label><input type="checkbox" checked onchange="toggle('.def',this.checked)"> Show details</label>
+<p>Text size <button onclick="ts(-10)">A−</button> <span id="tsp">100%</span> <button onclick="ts(10)">A+</button></p>
+<p>가나다 abc कखग</p><button onclick="location.reload()">Reset</button>
+<button onclick="document.getElementById('set').close()">Close</button></dialog>
+<script>
+function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}
+function toggle(sel,show){document.querySelectorAll(sel).forEach(e=>e.style.display=show?'':'none');}
+let size=100;function ts(d){size+=d;document.getElementById('tsp').textContent=size+'%';document.querySelector('.wordgrid').style.fontSize=size+'%';}
+document.getElementById('q').addEventListener('input',e=>{let n=0;document.querySelectorAll('.word').forEach(r=>{const ok=r.textContent.toLowerCase().includes(e.target.value.toLowerCase());r.style.display=ok?'block':'none';if(ok)n++;});document.getElementById('found').textContent=e.target.value?n+' found':'';});
+</script><footer>HangulMate · Korean · English · नेपाली</footer></body></html>

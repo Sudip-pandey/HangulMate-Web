@@ -1,0 +1,276 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>chapter 26 어휘 · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word>b{font-size:28px}.word .en{color:#475569}.word .ne{color:#9f1239;font-weight:700}
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.crumb{color:#64748b;margin:18px 0}.crumb a{color:#312e81;font-weight:700;text-decoration:none}
+.head{display:flex;gap:18px;align-items:center}.tileword{background:#e0f2fe;color:#0369a1;font-size:30px;font-weight:900;border-radius:20px;padding:22px}
+.head h1{font-size:42px;margin:0}.head p{color:#64748b;margin:4px 0}
+.searchwrap{display:flex;gap:14px;align-items:center}.searchwrap input{max-width:560px}
+.word{position:relative}.word .spk{position:absolute;top:18px;right:18px;background:#ede9fe;border:0;border-radius:12px;padding:10px 12px;cursor:pointer}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;line-height:1.65;align-items:start}
+.def b{font-size:13px}.def .ko{color:#0f172a}.def .en2{color:#475569}.def .ne2{color:#9f1239}
+.gear{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:#4c1d95;color:#fff;border:0;font-size:26px;cursor:pointer;z-index:20}
+dialog{border:0;border-radius:22px;padding:28px;max-width:420px;width:90%}dialog label{display:block;margin:12px 0;font-weight:700}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="wrap"><div class="crumb"><a href="aahuie.html">Aahuie</a> / <a href="aahuie-book.html">book 어휘</a> / chapter 26</div>
+<div class="head"><div class="tileword">단어</div><div><h1>chapter 26</h1><p>42 words · ⚙ for meaning and text size</p></div></div>
+
+<div class="searchwrap"><input class="search" id="q" placeholder="Search Korean, English or Nepali"><span id="found"></span></div>
+<div class="wordgrid"><div class="word"><button class="spk" onclick="speak('한옥')">🔊</button>
+<span class="num">1</span> <b>한옥</b>
+<div class="en">hanok (traditional Korean house)</div><div class="ne">hanok (परम्परागत कोरियाली घर)</div>
+<div class="def"><b>한국어</b><span class="ko">우리나라 고유의 형식으로 지은 집. 예: 이 건물은 한옥으로, 목재와 흙으로 지은 건물에 기와를 얹었다.</span>
+<b>English</b><span class="en2">A traditional Korean house or a house built in such a style.</span>
+<b>नेपाली</b><span class="ne2">한옥: 한옥 (परम्परागत कोरियाली घर) - यो एउटा परम्परागत कोरियाली घर वा त्यस्तै शैलीमा बनेको घर हो।</span></div></div><div class="word"><button class="spk" onclick="speak('지붕')">🔊</button>
+<span class="num">2</span> <b>지붕</b>
+<div class="en">roof</div><div class="ne">छाना</div>
+<div class="def"><b>한국어</b><span class="ko">집의 윗부분을 덮는 덮개. 예: 지붕을 고칩니다.</span>
+<b>English</b><span class="en2">A structure that covers the top of a house. Example: I repair the roof.</span>
+<b>नेपाली</b><span class="ne2">지붕: छाना - यो घरको माथिल्लो भागलाई छोप्ने संरचना हो। उदाहरण: छाना मर्मत गर्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('마당')">🔊</button>
+<span class="num">3</span> <b>마당</b>
+<div class="en">yard</div><div class="ne">आँगन</div>
+<div class="def"><b>한국어</b><span class="ko">마당에서 뛰어노는 아이들의 모습이 사랑스럽다.</span>
+<b>English</b><span class="en2">A flat, empty land attached to a house. A place where a certain thing occurs.</span>
+<b>नेपाली</b><span class="ne2">마당: घरसँग जोडिएको समतल र खाली जग्गा वा आँगन। कुनै निश्चित घटना हुने ठाउँ।</span></div></div><div class="word"><button class="spk" onclick="speak('대문')">🔊</button>
+<span class="num">4</span> <b>대문</b>
+<div class="en">main gate</div><div class="ne">मूल ढोका</div>
+<div class="def"><b>한국어</b><span class="ko">이삿짐을 옮겨야 하니 대문을 활짝 열어 놓아라.</span>
+<b>English</b><span class="en2">A large door for one&#x27;s entrance and exit, which is usually located at the front of a house.</span>
+<b>नेपाली</b><span class="ne2">대문: मूल ढोका - यो आवतजावतका लागि प्रयोग गरिने ठूलो ढोका हो, जुन प्रायः घरको अगाडि अवस्थित हुन्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('담')">🔊</button>
+<span class="num">5</span> <b>담</b>
+<div class="en">perimeter wall</div><div class="ne">कम्पाउन्ड पर्खाल</div>
+<div class="def"><b>한국어</b><span class="ko">집이나 일정한 공간의 둘레를 막기 위해 쌓아 올린 것. 예: 담 밖으로 나온 가지에 감들이 주렁주렁 열려 있다.</span>
+<b>English</b><span class="en2">Something that is erected to enclose a house or other places.</span>
+<b>नेपाली</b><span class="ne2">담: कम्पाउन्ड पर्खाल - यो घर वा अन्य ठाउँहरूलाई घेर्नका लागि ठड्याइएको संरचना हो।</span></div></div><div class="word"><button class="spk" onclick="speak('마루')">🔊</button>
+<span class="num">6</span> <b>마루</b>
+<div class="en">maru (floor space for gathering)</div><div class="ne">maru (भेला हुने भुइँ ठाउँ)</div>
+<div class="def"><b>한국어</b><span class="ko">한옥에서, 땅바닥과 사이를 두고 평평한 널빤지를 깔아 사람이 앉거나 걸을 수 있도록 만든 곳. 예: 저 멀리 뒷동산의 마루에 구름이 한 점 걸려 있다.</span>
+<b>English</b><span class="en2">floor: In hanok, a traditional Korean house, a place built above the ground, covered with flat boards so as to allow one to sit or walk on.</span>
+<b>नेपाली</b><span class="ne2">마루: maru (भेला हुने भुइँ ठाउँ) - हानोक अर्थात् परम्परागत कोरियाली घरमा जमिनभन्दा माथि समथल काठका फल्याकहरू राखेर बनाइएको ठाउँ, जसमा बस्न वा हिँड्न सकिन्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('방문')">🔊</button>
+<span class="num">7</span> <b>방문</b>
+<div class="en">room door</div><div class="ne">कोठाको ढोका</div>
+<div class="def"><b>한국어</b><span class="ko">유민은 열린 방문으로 얼굴을 빼꼼히 내밀었다.</span>
+<b>English</b><span class="en2">A door attached to the entrance of a room so that it can be opened or closed.</span>
+<b>नेपाली</b><span class="ne2">방바닥: भुइँ - यो कोठाको तल्लो सतह वा भुइँ हो।</span></div></div><div class="word"><button class="spk" onclick="speak('온돌')">🔊</button>
+<span class="num">8</span> <b>온돌</b>
+<div class="en">ondol (Korean floor heating)</div><div class="ne">ondol (भुइँ तताउने प्रणाली)</div>
+<div class="def"><b>한국어</b><span class="ko">한국의 전통 가옥에는 방마다 온돌이 놓여 있다.</span>
+<b>English</b><span class="en2">A system of underfloor heating using fire, hot water, or electricity, etc. A room that has a system of underfloor heating using fire, hot water, or electricity, etc.</span>
+<b>नेपाली</b><span class="ne2">방문: कोठाको ढोका - यो कोठाको प्रवेशद्वारमा जोडिएको ढोका हो जसलाई खोल्न वा बन्द गर्न सकिन्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('방바닥')">🔊</button>
+<span class="num">9</span> <b>방바닥</b>
+<div class="en">floor</div><div class="ne">भुइँ</div>
+<div class="def"><b>한국어</b><span class="ko">방의 바닥. 예: 날씨가 너무 추워서 따끈따끈한 방바닥에 눕고 싶은 마음뿐이다.</span>
+<b>English</b><span class="en2">The floor of a room.</span>
+<b>नेपाली</b><span class="ne2">온돌: ondol (भुइँ तताउने प्रणाली) - आगो, तातो पानी वा बिजुली प्रयोग गरेर भुइँ तताउने प्रणाली हो।</span></div></div><div class="word"><button class="spk" onclick="speak('아파트')">🔊</button>
+<span class="num">10</span> <b>아파트</b>
+<div class="en">apartment</div><div class="ne">अपार्टमेन्ट</div>
+<div class="def"><b>한국어</b><span class="ko">단독 주택에 살던 나는 지난달에 십오 층 아파트로 이사했다.</span>
+<b>English</b><span class="en2">A residential building made for many households to live independently in one tall, large building.</span>
+<b>नेपाली</b><span class="ne2">아파트: एउटै अग्लो र ठूलो भवनमा धेरै परिवारहरू स्वतन्त्र रूपमा बस्नका लागि बनाइएको आवासीय भवन।</span></div></div><div class="word"><button class="spk" onclick="speak('베란다')">🔊</button>
+<span class="num">11</span> <b>베란다</b>
+<div class="en">veranda</div><div class="ne">बरन्डा</div>
+<div class="def"><b>한국어</b><span class="ko">주로 아파트와 같은 서양식 주택에서 튀어나오게 만들어 지붕만 덮고 벽을 만들지 않은 공간. 예: 민준은 담배를 피우기 위해 창문을 열고 베란다로 나갔다.</span>
+<b>English</b><span class="en2">The protruding space with a roof and no walls, in a western housing unit, such as an apartment,   </span>
+<b>नेपाली</b><span class="ne2">베란다: बरन्डा - अपार्टमेन्ट जस्ता पश्चिमी शैलीका घरहरूमा छानो भएको तर पर्खाल नभएको बाहिरतिर बढेको खाली ठाउँ हो।</span></div></div><div class="word"><button class="spk" onclick="speak('거실')">🔊</button>
+<span class="num">12</span> <b>거실</b>
+<div class="en">living room</div><div class="ne">बैठक कोठा</div>
+<div class="def"><b>한국어</b><span class="ko">서양식 집에서, 가족이 모여서 생활하거나 손님을 맞는 중심 공간. 예: 거실에는 소파와 탁자가 놓여 있었다.</span>
+<b>English</b><span class="en2">The central room in a western house, where family members spend time together or talk with visitors.</span>
+<b>नेपाली</b><span class="ne2">거실 | बैठक कोठा | पश्चिमी घरको मुख्य कोठा, जहाँ परिवारका सदस्यहरू सँगै समय बिताउँछन् वा पाहुनाहरूसँग कुराकानी गर्छन्।</span></div></div><div class="word"><button class="spk" onclick="speak('현관')">🔊</button>
+<span class="num">13</span> <b>현관</b>
+<div class="en">entrance</div><div class="ne">प्रवेशद्वार</div>
+<div class="def"><b>한국어</b><span class="ko">건물의 출입문이 있는 문간. 예: 문을 열자 현관에서부터 으리으리한 건물 내부가 눈에 들어왔다.</span>
+<b>English</b><span class="en2">The entrance where there is a door to a building. </span>
+<b>नेपाली</b><span class="ne2">현관: प्रवेशद्वार - यो कुनै भवनको ढोका भएको मुख्य प्रवेश गर्ने ठाउँ हो।</span></div></div><div class="word"><button class="spk" onclick="speak('현관문')">🔊</button>
+<span class="num">14</span> <b>현관문</b>
+<div class="en">entrance door</div><div class="ne">प्रवेश ढोका</div>
+<div class="def"><b>한국어</b><span class="ko">현관문</span>
+<b>English</b><span class="en2">entrance door</span>
+<b>नेपाली</b><span class="ne2">현관문: प्रवेश ढोका - यो भवन वा कोठामा प्रवेश गर्ने मुख्य ढोका हो।</span></div></div><div class="word"><button class="spk" onclick="speak('답답하다')">🔊</button>
+<span class="num">15</span> <b>답답하다</b>
+<div class="en">to feel stifled</div><div class="ne">उकुसमुकुस हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">숨이 막힐 듯하거나 숨쉬기가 어렵다. 예: 지수는 급하게 먹은 점심이 소화가 되지 않아 속이 답답하고 불편했다.</span>
+<b>English</b><span class="en2">Feeling stifled or hard to breathe.</span>
+<b>नेपाली</b><span class="ne2">답답하다: उकुसमुकुस हुनु - यो हावा नपाएर वा सास्ती भएर सास फेर्न गाह्रो हुने वा उकुसमुकुस महसुस हुने अवस्था हो।</span></div></div><div class="word"><button class="spk" onclick="speak('마음에 들다')">🔊</button>
+<span class="num">16</span> <b>마음에 들다</b>
+<div class="en">to like (something)</div><div class="ne">मन पर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">마음에 들다</span>
+<b>English</b><span class="en2">to like (something)</span>
+<b>नेपाली</b><span class="ne2">마음에 들다: मन पर्नु - यो कुनै कुरा वा वस्तु आफ्नो मन अनुकूल हुनु वा मन पराउनु हो।</span></div></div><div class="word"><button class="spk" onclick="speak('난방')">🔊</button>
+<span class="num">17</span> <b>난방</b>
+<div class="en">heating</div><div class="ne">हीटिङ</div>
+<div class="def"><b>한국어</b><span class="ko">실내의 온도를 높여 따뜻하게 하는 일. 예: 우리 집의 보일러가 오래돼서 난방이 잘 안 된다.</span>
+<b>English</b><span class="en2">Raising the temperature inside the room to make it warmer.</span>
+<b>नेपाली</b><span class="ne2">난방: हीटिङ - यो कोठाभित्रको तापक्रम बढाएर न्यानो बनाउने प्रक्रिया हो।</span></div></div><div class="word"><button class="spk" onclick="speak('둘러보다')">🔊</button>
+<span class="num">18</span> <b>둘러보다</b>
+<div class="en">to look around</div><div class="ne">घुमेर हेर्नु</div>
+<div class="def"><b>한국어</b><span class="ko">그녀는 인기척에 놀라 주위를 둘러보았지만 아무도 없었다.</span>
+<b>English</b><span class="en2">To look around here and there.</span>
+<b>नेपाली</b><span class="ne2">둘러보다: घुमेर हेर्नु - यो विभिन्न ठाउँहरूमा यताउता अवलोकन गर्दै हेर्नु हो।</span></div></div><div class="word"><button class="spk" onclick="speak('한식')">🔊</button>
+<span class="num">19</span> <b>한식</b>
+<div class="en">Korean food</div><div class="ne">कोरियाली खाना</div>
+<div class="def"><b>한국어</b><span class="ko">이곳에는 옛날의 한식 기와집이 여전히 남아있다.</span>
+<b>English</b><span class="en2">One of Korea&#x27;s traditional holidays; it falls around April 6th, the 105th day from the winter solstice; on this day, people visit the graves of their ancestors, clear the weeds around the grave and hold an ancestral rite.</span>
+<b>नेपाली</b><span class="ne2">한식: कोरियाली खाना - यो कोरियाको एउटा परम्परागत पर्व हो, जुन हिउँदको संक्रान्तिदेखि १०५ औं दिनमा अर्थात् अप्रिल ६ को आसपास पर्छ; यस दिन मानिसहरू आफ्ना पुर्खाको चिहानमा गएर सरसफाइ गर्छन् र पितृ पूजा गर्छन्।</span></div></div><div class="word"><button class="spk" onclick="speak('반찬')">🔊</button>
+<span class="num">20</span> <b>반찬</b>
+<div class="en">side dish</div><div class="ne">साइड डिश</div>
+<div class="def"><b>한국어</b><span class="ko">식사를 할 때 밥에 곁들여 먹는 음식. 예: 나는 엄마가 해 주시는 두부 반찬을 제일 좋아한다.</span>
+<b>English</b><span class="en2">Food to eat with rice when having a meal.</span>
+<b>नेपाली</b><span class="ne2">반찬: साइड डिश - यो खाना खाँदा भासँगै खाने परिकारहरू हुन्।</span></div></div><div class="word"><button class="spk" onclick="speak('젓가락')">🔊</button>
+<span class="num">21</span> <b>젓가락</b>
+<div class="en">chopsticks</div><div class="ne">चोपस्टिक</div>
+<div class="def"><b>한국어</b><span class="ko">음식을 집어 먹거나 물건을 집는 데 쓰는 한 쌍의 가늘고 긴 도구. 예: 승규는 집에 오자마자 젓가락을 들고 식탁에 앉았다.</span>
+<b>English</b><span class="en2">A pair of long, slender sticks used to pick up things or food to eat.</span>
+<b>नेपाली</b><span class="ne2">젓가락: चोपस्टिक - यो खानेकुरा वा अन्य वस्तुहरू उठाउन प्रयोग गरिने दुई वटा लामो र पातलो सिन्काहरू हुन्।</span></div></div><div class="word"><button class="spk" onclick="speak('밥')">🔊</button>
+<span class="num">22</span> <b>밥</b>
+<div class="en">rice</div><div class="ne">भात</div>
+<div class="def"><b>한국어</b><span class="ko">쌀과 다른 곡식에 물을 붓고 물이 없어질 때까지 끓여서 익힌 음식. 예: 밥을 먹습니다.</span>
+<b>English</b><span class="en2">A dish made by boiling rice and other grains until the water has cooked away. Example: I eat rice.</span>
+<b>नेपाली</b><span class="ne2">밥 | भात | चामल र अन्य अन्नलाई पानी सुक्ने गरी उमालेर बनाइएको परिकार। उदाहरण: भात खान्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('국')">🔊</button>
+<span class="num">23</span> <b>국</b>
+<div class="en">soup</div><div class="ne">सुप</div>
+<div class="def"><b>한국어</b><span class="ko">고기나 생선, 채소 등에 물을 많이 붓고 끓인 음식. 예: 국을 먹습니다.</span>
+<b>English</b><span class="en2">A dish made by boiling meat, fish or vegetables in a lot of water. Example: I eat soup.</span>
+<b>नेपाली</b><span class="ne2">국: सुप - यो मासु, माछा वा तरकारीलाई धेरै पानीमा उमालेर बनाइने झोल परिकार हो। उदाहरण: झोल खान्छु।</span></div></div><div class="word"><button class="spk" onclick="speak('숟가락')">🔊</button>
+<span class="num">24</span> <b>숟가락</b>
+<div class="en">spoon</div><div class="ne">चम्चा</div>
+<div class="def"><b>한국어</b><span class="ko">밥 등을 떠먹는 데 쓰는 기구. 예: 아이들은 숟가락을 들고 열심히 밥을 떠먹고 있었다.</span>
+<b>English</b><span class="en2">A utensil used to scoop up rice, etc.</span>
+<b>नेपाली</b><span class="ne2">숟가락: चम्चा - यो भात वा अन्य झोल कुराहरू काट्न वा उठाउन प्रयोग गरिने भाँडो हो।</span></div></div><div class="word"><button class="spk" onclick="speak('깍두기')">🔊</button>
+<span class="num">25</span> <b>깍두기</b>
+<div class="en">cubed radish kimchi</div><div class="ne">मुलाको किम्ची</div>
+<div class="def"><b>한국어</b><span class="ko">무를 작고 네모나게 썰어서 소금에 절인 후 고춧가루 등의 양념을 넣고 버무려 만든 김치.</span>
+<b>English</b><span class="en2">Kimchi made of salt-pickled radish chopped in small cubes mixed with seasonings such as red pepper powder, etc.</span>
+<b>नेपाली</b><span class="ne2">깍두기: मुलाको किम्ची - यो सानो κύब (चौपाटा) आकारमा काटिएको र नुनमा मोलेको मुलामा रातो खुर्सानीको धुलो र अन्य मसला मिसाएर बनाइने किम्ची हो।</span></div></div><div class="word"><button class="spk" onclick="speak('김')">🔊</button>
+<span class="num">26</span> <b>김</b>
+<div class="en">seaweed</div><div class="ne">समुन्द्री झार</div>
+<div class="def"><b>한국어</b><span class="ko">주전자의 물이 끓으면서 김이 났다.</span>
+<b>English</b><span class="en2">A vaporized form liquid turns into when it is heated. Small droplets made when steam becomes frozen.</span>
+<b>नेपाली</b><span class="ne2">김: समुन्द्री झार - यो पानीलाई तताउँदा बाफ बनेर उड्ने रूप वा बाफ जम्दा बन्ने साना थोपा हुन्, साथै यसले खानेकुरामा प्रयोग हुने समुद्री लेउलाई पनि बुझाउँछ।</span></div></div><div class="word"><button class="spk" onclick="speak('생선구이')">🔊</button>
+<span class="num">27</span> <b>생선구이</b>
+<div class="en">grilled fish</div><div class="ne">पोलेको माछा</div>
+<div class="def"><b>한국어</b><span class="ko">생선구이</span>
+<b>English</b><span class="en2">생선구이 means grilled fish.</span>
+<b>नेपाली</b><span class="ne2">생선구이: पोलेको माछा - यसको अर्थ आगोमा पोलेर वा रोस्ट गरेर पकाइने माछा हो।</span></div></div><div class="word"><button class="spk" onclick="speak('생일')">🔊</button>
+<span class="num">28</span> <b>생일</b>
+<div class="en">birthday</div><div class="ne">जन्मदिन</div>
+<div class="def"><b>한국어</b><span class="ko">사람이 세상에 태어난 날. 예: 승규는 여자 친구의 생일을 축하해 주려고 케이크와 꽃을 샀다.</span>
+<b>English</b><span class="en2">The day a person was born.</span>
+<b>नेपाली</b><span class="ne2">생일: कुनै व्यक्तिको जन्म भएको दिन, जन्मदिन।</span></div></div><div class="word"><button class="spk" onclick="speak('미역국')">🔊</button>
+<span class="num">29</span> <b>미역국</b>
+<div class="en">seaweed soup</div><div class="ne">समुन्द्री झारको सुप</div>
+<div class="def"><b>한국어</b><span class="ko">미역을 넣어서 끓인 국. 예: 한국인들은 생일날이면 미역국을 먹는 풍습이 있다.</span>
+<b>English</b><span class="en2">Soup that is made with seaweed.</span>
+<b>नेपाली</b><span class="ne2">미역국: समुद्री लेउ (सीवीड) बाट बनाइने सुप।</span></div></div><div class="word"><button class="spk" onclick="speak('정월대보름')">🔊</button>
+<span class="num">30</span> <b>정월대보름</b>
+<div class="en">daeboreum (full moon day in January)</div><div class="ne">daeboreum (जनवरीको पूर्णिमा)</div>
+<div class="def"><b>한국어</b><span class="ko">정월대보름</span>
+<b>English</b><span class="en2">daeboreum (full moon day in January)</span>
+<b>नेपाली</b><span class="ne2">정월대보름: daeboreum (जनवरीको पूर्णिमा) - यो चन्द्र पात्रो अनुसार वर्षको पहिलो पूर्णिमाको दिन हो, जुन कोरियाली संस्कृतिमा विशेष महत्त्व राख्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('오곡밥')">🔊</button>
+<span class="num">31</span> <b>오곡밥</b>
+<div class="en">five-grain rice</div><div class="ne">पाँच अन्नको भात</div>
+<div class="def"><b>한국어</b><span class="ko">오곡밥</span>
+<b>English</b><span class="en2">Rice cooked by mixing five kinds of grain.</span>
+<b>नेपाली</b><span class="ne2">오곡밥: पाँच अन्नको भात - यो पाँच प्रकारका अन्नहरू मिसाएर पकाइएको विशेष भात हो।</span></div></div><div class="word"><button class="spk" onclick="speak('동지')">🔊</button>
+<span class="num">32</span> <b>동지</b>
+<div class="en">winter solstice</div><div class="ne">हिउँदे संक्रान्ति</div>
+<div class="def"><b>한국어</b><span class="ko">일 년 중 밤이 가장 긴 날로 이십사절기의 하나. 12월 22일경이다. 귀신을 쫓기 위해 붉은 팥으로 죽을 쑤어 먹고 문이나 벽에 팥죽을 조금씩 뿌리는 풍습이 있다. 예: 민준은 동지들과 함께 뜻을 모아 사회 운동을 시작했다.</span>
+<b>English</b><span class="en2">One of the 24 seasonal divisions, said to have the longest night of a year; it falls on December 22nd; on this day, people cook patjuk, red-bean porridge, and sprinkle the porridge on doors or walls little by little to drive away evil spirits.</span>
+<b>नेपाली</b><span class="ne2">동지: हिउँदे संक्रान्ति - वर्षको सबैभन्दा लामो रात हुने मानिने चौबी스 वटा मौसमी विभाजनहरू मध्ये एक; यो डिसेम्बर २२ मा पर्छ; यस दिन मानिसहरू रातो सिमीको जाउलो (पात्जुक) पकाउँछन् र दुष्ट आत्माहरूलाई भगाउन ढोका वा पर्खालहरूमा थोरै थोरै छर्किन्छन्।</span></div></div><div class="word"><button class="spk" onclick="speak('팥죽')">🔊</button>
+<span class="num">33</span> <b>팥죽</b>
+<div class="en">red bean porridge</div><div class="ne">रातो सिमीको जाउलो</div>
+<div class="def"><b>한국어</b><span class="ko">팥죽</span>
+<b>English</b><span class="en2">팥죽 means red bean porridge.</span>
+<b>नेपाली</b><span class="ne2">팥죽: रातो सिमीको जाउलो - यो रातो सिमीबाट बनाइने एक प्रकारको जाउलो वा दलिया हो।</span></div></div><div class="word"><button class="spk" onclick="speak('복날')">🔊</button>
+<span class="num">34</span> <b>복날</b>
+<div class="en">the hottest days of summer</div><div class="ne">गर्मीको सबैभन्दा तातो दिनहरू</div>
+<div class="def"><b>한국어</b><span class="ko">복날</span>
+<b>English</b><span class="en2">the hottest days of summer</span>
+<b>नेपाली</b><span class="ne2">복날: गर्मीको सबैभन्दा तातो दिनहरू - यो ग्रिष्मऋतु वा गर्मीयामका सबैभन्दा अत्यधिक तातो दिनहरू हुन्।</span></div></div><div class="word"><button class="spk" onclick="speak('삼계탕')">🔊</button>
+<span class="num">35</span> <b>삼계탕</b>
+<div class="en">samgyetang</div><div class="ne">samgyetang (कुखुराको सुप)</div>
+<div class="def"><b>한국어</b><span class="ko">어린 닭에 인삼, 찹쌀, 대추 등을 넣고 푹 삶은 음식. 예: 여름철의 대표적인 보양 음식은 삼계탕이다.</span>
+<b>English</b><span class="en2">A dish made by boiling down a young chicken stuffed with ginseng, sticky rice, jujubes, etc.</span>
+<b>नेपाली</b><span class="ne2">삼계탕: कुखुराको सुप - यसमा जिनसेंग, चामल, र सुकेको खजूर आदिले भरिएको सानो कुखुरालाई राम्ररी उमालेर बनाइने परिकार हो।</span></div></div><div class="word"><button class="spk" onclick="speak('예전')">🔊</button>
+<span class="num">36</span> <b>예전</b>
+<div class="en">in the past</div><div class="ne">विगतमा</div>
+<div class="def"><b>한국어</b><span class="ko">나이가 든 그 선수는 세월 탓인지 실력이 예전만 못했다.</span>
+<b>English</b><span class="en2">Past days after which quite a long time has passed.</span>
+<b>नेपाली</b><span class="ne2">예전: विगतमा - यस्तो समय जirिन्छ जसमा काफी लामो समय बितिसकेको हुन्छ।</span></div></div><div class="word"><button class="spk" onclick="speak('포크')">🔊</button>
+<span class="num">37</span> <b>포크</b>
+<div class="en">fork</div><div class="ne">काँटा</div>
+<div class="def"><b>한국어</b><span class="ko">지수가 딸기를 포크로 찍어 입으로 가져갔다.</span>
+<b>English</b><span class="en2">An implement used to eat food by picking it up or laying food on it.</span>
+<b>नेपाली</b><span class="ne2">포크: काँटा - खाना उठाउन वा खानको लागि प्रयोग गरिने एक प्रकारको औजार।</span></div></div><div class="word"><button class="spk" onclick="speak('특별하다')">🔊</button>
+<span class="num">38</span> <b>특별하다</b>
+<div class="en">to be special</div><div class="ne">विशेष हुनु</div>
+<div class="def"><b>한국어</b><span class="ko">그 여자에 대한 나의 감정은 특별하다.</span>
+<b>English</b><span class="en2">Being different from what is normal, with a noticeable gap.</span>
+<b>नेपाली</b><span class="ne2">특별하다: विशेष हुनु - सामान्य अवस्थाभन्दा स्पष्ट भिन्नता र विशेषता हुनु।</span></div></div><div class="word"><button class="spk" onclick="speak('날')">🔊</button>
+<span class="num">39</span> <b>날</b>
+<div class="en">day</div><div class="ne">दिन</div>
+<div class="def"><b>한국어</b><span class="ko">밤 열두 시에서 다음 밤 열두 시까지의 이십사 시간 동안. 예: 나와 내 가장 친한 친구인 영수는 같은 날에 태어났다.</span>
+<b>English</b><span class="en2">The period of twenty-four hours, from midnight to the midnight the next day.</span>
+<b>नेपाली</b><span class="ne2">날: दिन - मध्यरातदेखि अर्को दिनको मध्यरातसम्मको चौबीस घण्टाको समय अवधिलाई बुझाउँछ।</span></div></div><div class="word"><button class="spk" onclick="speak('생선회')">🔊</button>
+<span class="num">40</span> <b>생선회</b>
+<div class="en">raw fish</div><div class="ne">काँचो माछा</div>
+<div class="def"><b>한국어</b><span class="ko">생선회</span>
+<b>English</b><span class="en2">raw fish</span>
+<b>नेपाली</b><span class="ne2">생선회: काँचो माछा - नपकाइकन काँचै काटिएर खाइने माछाको परिकार।</span></div></div><div class="word"><button class="spk" onclick="speak('죽')">🔊</button>
+<span class="num">41</span> <b>죽</b>
+<div class="en">porridge</div><div class="ne">जाउलो</div>
+<div class="def"><b>한국어</b><span class="ko">쌀이나 찹쌀 등의 곡식을 오래 끓여서 몹시 무르게 만든 음식. 예: 새언니는 예단으로 접시를 죽을 채워서 보내 왔다.</span>
+<b>English</b><span class="en2">porridge: A dish made from grains such as rice, glutinous rice, etc., that is cooked really soft by boiling for a long time.</span>
+<b>नेपाली</b><span class="ne2">죽: जाउलो - चामल, लट्टे चामल जस्ता अन्नहरूलाई लामो समयसम्म उमालेर अति नरम गरी बनाइने परिकार।</span></div></div><div class="word"><button class="spk" onclick="speak('대접하다')">🔊</button>
+<span class="num">42</span> <b>대접하다</b>
+<div class="en">to serve</div><div class="ne">पस्कनु</div>
+<div class="def"><b>한국어</b><span class="ko">대접하다</span>
+<b>English</b><span class="en2">To treat To entertain (a guest)</span>
+<b>नेपाली</b><span class="ne2">대접하다: पस्कनु - पाहुनाहरूलाई आदरपूर्वक स्वागत गर्नु र खाना वा सेवा प्रदान गर्नु।</span></div></div></div></div>
+<button class="gear" onclick="document.getElementById('set').showModal()">⚙</button>
+<dialog id="set"><h3>Settings · सेटिङ</h3>
+<label><input type="checkbox" checked onchange="toggle('.ne',this.checked)"> Show meaning</label>
+<label><input type="checkbox" checked onchange="toggle('.en',this.checked)"> Show English</label>
+<label><input type="checkbox" checked onchange="toggle('.def',this.checked)"> Show details</label>
+<p>Text size <button onclick="ts(-10)">A−</button> <span id="tsp">100%</span> <button onclick="ts(10)">A+</button></p>
+<p>가나다 abc कखग</p><button onclick="location.reload()">Reset</button>
+<button onclick="document.getElementById('set').close()">Close</button></dialog>
+<script>
+function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}
+function toggle(sel,show){document.querySelectorAll(sel).forEach(e=>e.style.display=show?'':'none');}
+let size=100;function ts(d){size+=d;document.getElementById('tsp').textContent=size+'%';document.querySelector('.wordgrid').style.fontSize=size+'%';}
+document.getElementById('q').addEventListener('input',e=>{let n=0;document.querySelectorAll('.word').forEach(r=>{const ok=r.textContent.toLowerCase().includes(e.target.value.toLowerCase());r.style.display=ok?'block':'none';if(ok)n++;});document.getElementById('found').textContent=e.target.value?n+' found':'';});
+</script><footer>HangulMate · Korean · English · नेपाली</footer></body></html>

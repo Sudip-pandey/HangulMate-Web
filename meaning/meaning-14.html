@@ -1,0 +1,182 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Chapter 14 Meaning · HangulMate</title><style>*{box-sizing:border-box}body{font-family:'Noto Sans CJK KR','Noto Sans Devanagari',sans-serif;margin:0;background:#f5f3ff;color:#0f172a}
+nav{position:sticky;top:0;z-index:10;background:#fff;padding:14px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 2px 14px rgba(15,23,42,.08)}
+nav a{color:#334155;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px}
+nav a.logo{color:#1e1b4b;font-size:21px;margin-right:auto;padding:0}
+nav a:hover{background:#ede9fe;color:#4c1d95}
+.hero{background:linear-gradient(135deg,#0f172a,#312e81 55%,#1d4ed8);color:#fff;padding:70px 20px}
+.hero-in{max-width:1150px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center}
+@media(max-width:800px){.hero-in{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(32px,5vw,56px);margin:10px 0}.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;background:#fff;color:#1e1b4b;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;margin:8px 8px 0 0}
+.btn.out{background:transparent;color:#fff;border:2px solid #fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tile{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:20px;font-size:22px;font-weight:800}
+.tile small{display:block;font-size:14px;opacity:.85;margin-top:4px}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 18px}
+.band{padding:44px 20px}.band-in{max-width:1150px;margin:0 auto;position:relative}
+.band h1{font-size:44px;margin:6px 0}.band .ko{position:absolute;right:10px;top:0;font-size:90px;font-weight:900;color:transparent;-webkit-text-stroke:2px rgba(15,23,42,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:24px;text-decoration:none;color:#0f172a;box-shadow:0 10px 28px rgba(15,23,42,.07);transition:.2s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(76,29,149,.16)}
+.card b{font-size:21px;color:#312e81}.card span{display:block;margin:7px 0;font-size:17px}.card small{color:#64748b}
+h2.sec{font-size:30px;margin:38px 0 6px}p.secsub{color:#64748b;margin:0 0 18px}
+input.search{width:100%;padding:16px 18px;font-size:18px;border:2px solid #ddd6fe;border-radius:16px;margin:14px 0;background:#fff}
+.row{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px 20px;margin:10px 0;text-decoration:none;color:#0f172a;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.row:hover{border-color:#a78bfa}.num{background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:14px;padding:12px 16px;font-size:18px}
+.row .t{flex:1}.row .t b{font-size:19px}.row .t small{display:block;color:#64748b}
+.pill{background:#dcfce7;color:#166534;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}
+td,th{padding:12px 14px;border-bottom:1px solid #e2e8f0;text-align:left}th{background:#312e81;color:#fff}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px 22px;margin:12px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer;color:#312e81}
+
+
+
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:50px}
+.badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:#fff;border-radius:16px;padding:14px 18px;margin:16px 0;box-shadow:0 6px 18px rgba(15,23,42,.07)}
+.toolbar a{font-weight:800;color:#312e81;text-decoration:none}
+
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px;align-items:stretch}
+.word{background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.word .num{display:inline-block;background:#ede9fe;color:#4c1d95;font-weight:900;border-radius:999px;padding:4px 12px;font-size:15px;vertical-align:middle}
+.word>b{font-size:28px;vertical-align:middle;margin:0 6px}
+.word button{display:inline-block;width:auto;max-width:54px;border:1px solid #ddd6fe;background:#f5f3ff;border-radius:999px;padding:6px 12px;cursor:pointer;font-size:16px;vertical-align:middle}
+.word .en{color:#475569;margin-top:8px;font-size:16px}
+.word .ne{color:#9f1239;font-weight:700;font-size:17px;margin-top:2px}
+.def{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;margin-top:14px;border-top:1px solid #e2e8f0;padding-top:14px;font-size:15px;line-height:1.65;align-items:start}
+.def b{color:#312e81;font-size:14px;font-weight:800;white-space:nowrap;padding-top:2px}
+.def span{min-width:0;overflow-wrap:break-word}
+@media(max-width:700px){.wordgrid{grid-template-columns:1fr}}
+</style></head><body><nav><a class="logo" href="../index.html">🇰🇷 HangulMate</a><a href="../index.html">Home</a><a href="../books/books.html">Books</a><a href="../grammar/grammar.html">Grammar</a><a href="../meaning/meaning.html">Meaning</a><a href="../aahuie/aahuie.html">Aahuie (어휘)</a><a href="../ubt/ubt.html">UBT Exam</a><a href="../search.html">Search</a><a href="../srs.html">SRS</a><a href="../app-features.html">App Features</a></nav><div class="band" style="background:#ffe4e6"><div class="band-in"><span class="badge">HangulMate</span><h1>Chapter 14 Meaning</h1><p>길 찾기 · 33 words · explanation</p><div class="ko">뜻</div></div></div><div class="wrap"><input class="search" placeholder="Search Korean / English / नेपाली" oninput="document.querySelectorAll('.word').forEach(r=>r.style.display=r.textContent.toLowerCase().includes(this.value.toLowerCase())?'block':'none')"><div class="wordgrid"><div class="word"><span class="num">1</span> <b>(의자) 위</b> <button onclick="speak('(의자) 위')">🔊</button>
+<div class="en">on (the chair)</div><div class="ne">(कुर्सी)माथि</div>
+<div class="def"><b>한국어</b><span>(의자) 위 — (의자) 위 입니다.</span>
+<b>English</b><span>(의자) 위 means on (the chair).</span>
+<b>नेपाली</b><span>(의자) 위 भनेको (कुर्सी)माथि हो।</span></div></div><div class="word"><span class="num">2</span> <b>(의자) 아래/밑</b> <button onclick="speak('(의자) 아래/밑')">🔊</button>
+<div class="en">under/beneath (the chair)</div><div class="ne">(कुर्सी)मुनि</div>
+<div class="def"><b>한국어</b><span>(의자) 아래/밑 — (의자) 아래/밑 입니다.</span>
+<b>English</b><span>(의자) 아래/밑 means under/beneath (the chair).</span>
+<b>नेपाली</b><span>(의자) 아래/밑 भनेको (कुर्सी)मुनि हो।</span></div></div><div class="word"><span class="num">3</span> <b>(건물) 앞</b> <button onclick="speak('(건물) 앞')">🔊</button>
+<div class="en">in front of (the building)</div><div class="ne">(भवन)अगाडि</div>
+<div class="def"><b>한국어</b><span>(건물) 앞 — (건물) 앞 입니다.</span>
+<b>English</b><span>(건물) 앞 means in front of (the building).</span>
+<b>नेपाली</b><span>(건물) 앞 भनेको (भवन)अगाडि हो।</span></div></div><div class="word"><span class="num">4</span> <b>(건물) 뒤</b> <button onclick="speak('(건물) 뒤')">🔊</button>
+<div class="en">behind (the building)</div><div class="ne">(भवन)पछाडि</div>
+<div class="def"><b>한국어</b><span>(건물) 뒤 — (건물) 뒤 입니다.</span>
+<b>English</b><span>(건물) 뒤 means behind (the building).</span>
+<b>नेपाली</b><span>(건물) 뒤 भनेको (भवन)पछाडि हो।</span></div></div><div class="word"><span class="num">5</span> <b>(건물) 안</b> <button onclick="speak('(건물) 안')">🔊</button>
+<div class="en">inside (the building)</div><div class="ne">(भवन)भित्र</div>
+<div class="def"><b>한국어</b><span>(건물) 안 — (건물) 안 입니다.</span>
+<b>English</b><span>(건물) 안 means inside (the building).</span>
+<b>नेपाली</b><span>(건물) 안 भनेको (भवन)भित्र हो।</span></div></div><div class="word"><span class="num">6</span> <b>(건물) 밖</b> <button onclick="speak('(건물) 밖')">🔊</button>
+<div class="en">outside (the building)</div><div class="ne">(भवन)बाहिर</div>
+<div class="def"><b>한국어</b><span>(건물) 밖 — (건물) 밖 입니다.</span>
+<b>English</b><span>(건물) 밖 means outside (the building).</span>
+<b>नेपाली</b><span>(건물) 밖 भनेको (भवन)बाहिर हो।</span></div></div><div class="word"><span class="num">7</span> <b>(건물) 옆</b> <button onclick="speak('(건물) 옆')">🔊</button>
+<div class="en">next to (the building)</div><div class="ne">(भवन)छेउमा</div>
+<div class="def"><b>한국어</b><span>(건물) 옆 — (건물) 옆 입니다.</span>
+<b>English</b><span>(건물) 옆 means next to (the building).</span>
+<b>नेपाली</b><span>(건물) 옆 भनेको (भवन)छेउमा हो।</span></div></div><div class="word"><span class="num">8</span> <b>(건물) 사이</b> <button onclick="speak('(건물) 사이')">🔊</button>
+<div class="en">between (the buildings)</div><div class="ne">(भवनहरू)बीचमा</div>
+<div class="def"><b>한국어</b><span>(건물) 사이 — (건물) 사이 입니다.</span>
+<b>English</b><span>(건물) 사이 means between (the buildings).</span>
+<b>नेपाली</b><span>(건물) 사이 भनेको (भवनहरू)बीचमा हो।</span></div></div><div class="word"><span class="num">9</span> <b>왼쪽</b> <button onclick="speak('왼쪽')">🔊</button>
+<div class="en">left hand side</div><div class="ne">बायाँतिर</div>
+<div class="def"><b>한국어</b><span>왼쪽 — 왼쪽 입니다.</span>
+<b>English</b><span>왼쪽 means left hand side.</span>
+<b>नेपाली</b><span>왼쪽 भनेको बायाँतिर हो।</span></div></div><div class="word"><span class="num">10</span> <b>오른쪽</b> <button onclick="speak('오른쪽')">🔊</button>
+<div class="en">right hand side</div><div class="ne">दायाँतिर</div>
+<div class="def"><b>한국어</b><span>오른쪽 — 회사 앞 사거리에서 오른쪽으로 가세요. 그러면 마트가 있어요.</span>
+<b>English</b><span>오른쪽 means right hand side.</span>
+<b>नेपाली</b><span>오른쪽 भनेको दायाँतिर हो।</span></div></div><div class="word"><span class="num">11</span> <b>건너편/맞은편</b> <button onclick="speak('건너편/맞은편')">🔊</button>
+<div class="en">across from/opposite</div><div class="ne">सामुन्ने</div>
+<div class="def"><b>한국어</b><span>건너편/맞은편 — 건너편/맞은편 입니다.</span>
+<b>English</b><span>건너편/맞은편 means across from/opposite.</span>
+<b>नेपाली</b><span>건너편/맞은편 भनेको सामुन्ने हो।</span></div></div><div class="word"><span class="num">12</span> <b>위치 명사는 기준이 되는 사물 뒤에 온다.</b> <button onclick="speak('위치 명사는 기준이 되는 사물 뒤에 온다.')">🔊</button>
+<div class="en">Location nouns come after the reference object.</div><div class="ne">स्थान जनाउने संज्ञा सन्दर्भ वस्तुपछि आउँछ।</div>
+<div class="def"><b>한국어</b><span>위치 명사는 기준이 되는 사물 뒤에 온다. — 위치 명사는 기준이 되는 사물 뒤에 온다. 입니다.</span>
+<b>English</b><span>위치 명사는 기준이 되는 사물 뒤에 온다. means Location nouns come after the reference object..</span>
+<b>नेपाली</b><span>위치 명사는 기준이 되는 사물 뒤에 온다. भनेको स्थान जनाउने संज्ञा सन्दर्भ वस्तुपछि आउँछ। हो।</span></div></div><div class="word"><span class="num">13</span> <b>이쪽</b> <button onclick="speak('이쪽')">🔊</button>
+<div class="en">this way</div><div class="ne">यता</div>
+<div class="def"><b>한국어</b><span>이쪽 — 이쪽 입니다.</span>
+<b>English</b><span>이쪽 means this way.</span>
+<b>नेपाली</b><span>이쪽 भनेको यता हो।</span></div></div><div class="word"><span class="num">14</span> <b>저쪽</b> <button onclick="speak('저쪽')">🔊</button>
+<div class="en">that way</div><div class="ne">त्यता</div>
+<div class="def"><b>한국어</b><span>저쪽 — 저쪽 입니다.</span>
+<b>English</b><span>저쪽 means that way.</span>
+<b>नेपाली</b><span>저쪽 भनेको त्यता हो।</span></div></div><div class="word"><span class="num">15</span> <b>그쪽</b> <button onclick="speak('그쪽')">🔊</button>
+<div class="en">over there</div><div class="ne">उता</div>
+<div class="def"><b>한국어</b><span>그쪽 — 그쪽 입니다.</span>
+<b>English</b><span>그쪽 means over there.</span>
+<b>नेपाली</b><span>그쪽 भनेको उता हो।</span></div></div><div class="word"><span class="num">16</span> <b>어느 쪽</b> <button onclick="speak('어느 쪽')">🔊</button>
+<div class="en">which way</div><div class="ne">कता</div>
+<div class="def"><b>한국어</b><span>어느 쪽 — 어느 쪽 입니다.</span>
+<b>English</b><span>어느 쪽 means which way.</span>
+<b>नेपाली</b><span>어느 쪽 भनेको कता हो।</span></div></div><div class="word"><span class="num">17</span> <b>층</b> <button onclick="speak('층')">🔊</button>
+<div class="en">floor</div><div class="ne">तला</div>
+<div class="def"><b>한국어</b><span>층 — 마두 씨 방은 휴게실 옆에 있어요. 2층으로 가야 돼요.</span>
+<b>English</b><span>층 means floor.</span>
+<b>नेपाली</b><span>층 भनेको तला हो।</span></div></div><div class="word"><span class="num">18</span> <b>내려가다</b> <button onclick="speak('내려가다')">🔊</button>
+<div class="en">to go down</div><div class="ne">तल जानु</div>
+<div class="def"><b>한국어</b><span>내려가다 — 내려가다 입니다.</span>
+<b>English</b><span>내려가다 means to go down.</span>
+<b>नेपाली</b><span>내려가다 भनेको तल जानु हो।</span></div></div><div class="word"><span class="num">19</span> <b>내려오다</b> <button onclick="speak('내려오다')">🔊</button>
+<div class="en">to come down</div><div class="ne">तल आउनु</div>
+<div class="def"><b>한국어</b><span>내려오다 — 내려오다 입니다.</span>
+<b>English</b><span>내려오다 means to come down.</span>
+<b>नेपाली</b><span>내려오다 भनेको तल आउनु हो।</span></div></div><div class="word"><span class="num">20</span> <b>올라가다</b> <button onclick="speak('올라가다')">🔊</button>
+<div class="en">to go up</div><div class="ne">माथि जानु</div>
+<div class="def"><b>한국어</b><span>올라가다 — 올라가다 입니다.</span>
+<b>English</b><span>올라가다 means to go up.</span>
+<b>नेपाली</b><span>올라가다 भनेको माथि जानु हो।</span></div></div><div class="word"><span class="num">21</span> <b>올라오다</b> <button onclick="speak('올라오다')">🔊</button>
+<div class="en">to come up</div><div class="ne">माथि आउनु</div>
+<div class="def"><b>한국어</b><span>올라오다 — 올라오다 입니다.</span>
+<b>English</b><span>올라오다 means to come up.</span>
+<b>नेपाली</b><span>올라오다 भनेको माथि आउनु हो।</span></div></div><div class="word"><span class="num">22</span> <b>들어가다</b> <button onclick="speak('들어가다')">🔊</button>
+<div class="en">to go in</div><div class="ne">भित्र जानु</div>
+<div class="def"><b>한국어</b><span>들어가다 — 들어가다 입니다.</span>
+<b>English</b><span>들어가다 means to go in.</span>
+<b>नेपाली</b><span>들어가다 भनेको भित्र जानु हो।</span></div></div><div class="word"><span class="num">23</span> <b>들어오다</b> <button onclick="speak('들어오다')">🔊</button>
+<div class="en">to come in</div><div class="ne">भित्र आउनु</div>
+<div class="def"><b>한국어</b><span>들어오다 — 들어오다 입니다.</span>
+<b>English</b><span>들어오다 means to come in.</span>
+<b>नेपाली</b><span>들어오다 भनेको भित्र आउनु हो।</span></div></div><div class="word"><span class="num">24</span> <b>나가다</b> <button onclick="speak('나가다')">🔊</button>
+<div class="en">to go out</div><div class="ne">बाहिर जानु</div>
+<div class="def"><b>한국어</b><span>나가다 — 나가다 입니다.</span>
+<b>English</b><span>나가다 means to go out.</span>
+<b>नेपाली</b><span>나가다 भनेको बाहिर जानु हो।</span></div></div><div class="word"><span class="num">25</span> <b>나오다</b> <button onclick="speak('나오다')">🔊</button>
+<div class="en">to come out</div><div class="ne">बाहिर आउनु</div>
+<div class="def"><b>한국어</b><span>나오다 — 나오다 입니다.</span>
+<b>English</b><span>나오다 means to come out.</span>
+<b>नेपाली</b><span>나오다 भनेको बाहिर आउनु हो।</span></div></div><div class="word"><span class="num">26</span> <b>건너가다</b> <button onclick="speak('건너가다')">🔊</button>
+<div class="en">to cross (the street)</div><div class="ne">बाटो तर्नु</div>
+<div class="def"><b>한국어</b><span>건너가다 — 건너가다 입니다.</span>
+<b>English</b><span>건너가다 means to cross (the street).</span>
+<b>नेपाली</b><span>건너가다 भनेको बाटो तर्नु हो।</span></div></div><div class="word"><span class="num">27</span> <b>횡단보도</b> <button onclick="speak('횡단보도')">🔊</button>
+<div class="en">crosswalk</div><div class="ne">जेब्रा क्रसिङ</div>
+<div class="def"><b>한국어</b><span>횡단보도 — 횡단보도 입니다.</span>
+<b>English</b><span>횡단보도 means crosswalk.</span>
+<b>नेपाली</b><span>횡단보도 भनेको जेब्रा क्रसिङ हो।</span></div></div><div class="word"><span class="num">28</span> <b>육교</b> <button onclick="speak('육교')">🔊</button>
+<div class="en">overpass</div><div class="ne">आकाशे पुल</div>
+<div class="def"><b>한국어</b><span>육교 — 육교 입니다.</span>
+<b>English</b><span>육교 means overpass.</span>
+<b>नेपाली</b><span>육교 भनेको आकाशे पुल हो।</span></div></div><div class="word"><span class="num">29</span> <b>옥상</b> <button onclick="speak('옥상')">🔊</button>
+<div class="en">rooftop</div><div class="ne">छत</div>
+<div class="def"><b>한국어</b><span>옥상 — 옥상 입니다.</span>
+<b>English</b><span>옥상 means rooftop.</span>
+<b>नेपाली</b><span>옥상 भनेको छत हो।</span></div></div><div class="word"><span class="num">30</span> <b>지하</b> <button onclick="speak('지하')">🔊</button>
+<div class="en">underground</div><div class="ne">भूमिगत</div>
+<div class="def"><b>한국어</b><span>지하 — 말씀 좀 여쭙겠습니다. 지하철역에 어떻게 가요?</span>
+<b>English</b><span>지하 means underground.</span>
+<b>नेपाली</b><span>지하 भनेको भूमिगत हो।</span></div></div><div class="word"><span class="num">31</span> <b>근처</b> <button onclick="speak('근처')">🔊</button>
+<div class="en">nearby</div><div class="ne">नजिकै</div>
+<div class="def"><b>한국어</b><span>근처 — 회사 근처에 약국이 있어요?</span>
+<b>English</b><span>근처 means nearby.</span>
+<b>नेपाली</b><span>근처 भनेको नजिकै हो।</span></div></div><div class="word"><span class="num">32</span> <b>사거리</b> <button onclick="speak('사거리')">🔊</button>
+<div class="en">intersection</div><div class="ne">चोक</div>
+<div class="def"><b>한국어</b><span>사거리 — 회사 앞 사거리에서 오른쪽으로 가세요. 그러면 마트가 있어요.</span>
+<b>English</b><span>사거리 means intersection.</span>
+<b>नेपाली</b><span>사거리 भनेको चोक हो।</span></div></div><div class="word"><span class="num">33</span> <b>마트</b> <button onclick="speak('마트')">🔊</button>
+<div class="en">mart</div><div class="ne">मार्ट</div>
+<div class="def"><b>한국어</b><span>마트 — 네, 가까워요. 마트 안에 있어요.</span>
+<b>English</b><span>마트 means mart.</span>
+<b>नेपाली</b><span>마트 भनेको मार्ट हो।</span></div></div></div></div><script>function speak(t){const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";speechSynthesis.speak(u);}</script><footer>HangulMate · Korean · English · नेपाली · EPS-TOPIK students ko lagi</footer></body></html>
